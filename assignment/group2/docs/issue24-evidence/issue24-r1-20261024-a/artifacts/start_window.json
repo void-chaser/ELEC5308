@@ -1,0 +1,207 @@
+{
+  "artifact": "a7_start_window",
+  "graph": "examples\\webots_demo\\waypoints\\group2_city_navigation_waypoints.json",
+  "matrix": "examples\\webots_demo\\scenarios\\issue22_city_matrix.json",
+  "rows": [
+    {
+      "case_id": "open_lane_F_left",
+      "direction": "F",
+      "side": "left",
+      "from_lane_id": "G_V_B_2_3:F0",
+      "to_lane_id": "G_V_B_2_3:F1",
+      "from_waypoint_id": "G_V_B_2_3:F0:00016",
+      "from_waypoint_road_s_m": 47.5429,
+      "permission_interval_m": [
+        20.0,
+        59.0
+      ],
+      "start_range_m": [
+        27.0,
+        59.0
+      ],
+      "start_window_width_m": 32.0,
+      "full_crossing_range_m": [
+        20.0,
+        84.0
+      ],
+      "waypoint_in_start_window": true,
+      "ego_initial_pose_xy_m": [
+        -151.75,
+        -94.3143
+      ],
+      "ego_initial_road_s_m": 32.6857,
+      "ego_in_start_window": true,
+      "ego_start_offset_m": 5.685699999999997,
+      "lane_change_no_go_m": 20.0,
+      "combined_lower_bound_m": 27.0,
+      "matrix_generated_from": "examples/webots_demo/scenarios/issue22_city_matrix.json"
+    },
+    {
+      "case_id": "open_lane_F_right",
+      "direction": "F",
+      "side": "right",
+      "from_lane_id": "G_V_B_2_3:F1",
+      "to_lane_id": "G_V_B_2_3:F0",
+      "from_waypoint_id": "G_V_B_2_3:F1:00016",
+      "from_waypoint_road_s_m": 47.5429,
+      "permission_interval_m": [
+        20.0,
+        59.0
+      ],
+      "start_range_m": [
+        27.0,
+        59.0
+      ],
+      "start_window_width_m": 32.0,
+      "full_crossing_range_m": [
+        20.0,
+        84.0
+      ],
+      "waypoint_in_start_window": true,
+      "ego_initial_pose_xy_m": [
+        -155.25,
+        -94.3143
+      ],
+      "ego_initial_road_s_m": 32.6857,
+      "ego_in_start_window": true,
+      "ego_start_offset_m": 5.685699999999997,
+      "lane_change_no_go_m": 20.0,
+      "combined_lower_bound_m": 27.0,
+      "matrix_generated_from": "examples/webots_demo/scenarios/issue22_city_matrix.json"
+    },
+    {
+      "case_id": "open_lane_B_left",
+      "direction": "B",
+      "side": "left",
+      "from_lane_id": "G_V_B_2_3:B0",
+      "to_lane_id": "G_V_B_2_3:B1",
+      "from_waypoint_id": "G_V_B_2_3:B0:00016",
+      "from_waypoint_road_s_m": 56.4571,
+      "permission_interval_m": [
+        20.0,
+        59.0
+      ],
+      "start_range_m": [
+        52.0,
+        59.0
+      ],
+      "start_window_width_m": 7.0,
+      "full_crossing_range_m": [
+        20.0,
+        84.0
+      ],
+      "waypoint_in_start_window": true,
+      "ego_initial_pose_xy_m": [
+        -148.25,
+        -55.6857
+      ],
+      "ego_initial_road_s_m": 71.3143,
+      "ego_in_start_window": false,
+      "ego_start_offset_m": -12.314300000000003,
+      "lane_change_no_go_m": 20.0,
+      "combined_lower_bound_m": 52.0,
+      "matrix_generated_from": "examples/webots_demo/scenarios/issue22_city_matrix.json"
+    },
+    {
+      "case_id": "open_lane_B_right",
+      "direction": "B",
+      "side": "right",
+      "from_lane_id": "G_V_B_2_3:B1",
+      "to_lane_id": "G_V_B_2_3:B0",
+      "from_waypoint_id": "G_V_B_2_3:B1:00016",
+      "from_waypoint_road_s_m": 56.4571,
+      "permission_interval_m": [
+        20.0,
+        59.0
+      ],
+      "start_range_m": [
+        52.0,
+        59.0
+      ],
+      "start_window_width_m": 7.0,
+      "full_crossing_range_m": [
+        20.0,
+        84.0
+      ],
+      "waypoint_in_start_window": true,
+      "ego_initial_pose_xy_m": [
+        -144.75,
+        -55.6857
+      ],
+      "ego_initial_road_s_m": 71.3143,
+      "ego_in_start_window": false,
+      "ego_start_offset_m": -12.314300000000003,
+      "lane_change_no_go_m": 20.0,
+      "combined_lower_bound_m": 52.0,
+      "matrix_generated_from": "examples/webots_demo/scenarios/issue22_city_matrix.json"
+    },
+    {
+      "case_id": "publisher_pause_before_edge_execution_F",
+      "direction": "F",
+      "side": "left",
+      "from_lane_id": "G_V_B_2_3:F0",
+      "to_lane_id": "G_V_B_2_3:F1",
+      "from_waypoint_id": "G_V_B_2_3:F0:00016",
+      "from_waypoint_road_s_m": 47.5429,
+      "permission_interval_m": [
+        20.0,
+        59.0
+      ],
+      "start_range_m": [
+        27.0,
+        59.0
+      ],
+      "start_window_width_m": 32.0,
+      "full_crossing_range_m": [
+        20.0,
+        84.0
+      ],
+      "waypoint_in_start_window": true,
+      "ego_initial_pose_xy_m": [
+        -151.7500009803847,
+        -82.45709999999984
+      ],
+      "ego_initial_road_s_m": 44.54290000000016,
+      "ego_in_start_window": true,
+      "ego_start_offset_m": 14.45709999999984,
+      "lane_change_no_go_m": 20.0,
+      "combined_lower_bound_m": 27.0,
+      "matrix_generated_from": "examples/webots_demo/scenarios/issue22_city_matrix.json"
+    },
+    {
+      "case_id": "publisher_pause_during_execution_B_left",
+      "direction": "B",
+      "side": "left",
+      "from_lane_id": "G_V_B_2_3:B0",
+      "to_lane_id": "G_V_B_2_3:B1",
+      "from_waypoint_id": "G_V_B_2_3:B0:00016",
+      "from_waypoint_road_s_m": 56.4571,
+      "permission_interval_m": [
+        20.0,
+        59.0
+      ],
+      "start_range_m": [
+        52.0,
+        59.0
+      ],
+      "start_window_width_m": 7.0,
+      "full_crossing_range_m": [
+        20.0,
+        84.0
+      ],
+      "waypoint_in_start_window": true,
+      "ego_initial_pose_xy_m": [
+        -148.25,
+        -55.6857
+      ],
+      "ego_initial_road_s_m": 71.3143,
+      "ego_in_start_window": false,
+      "ego_start_offset_m": -12.314300000000003,
+      "lane_change_no_go_m": 20.0,
+      "combined_lower_bound_m": 52.0,
+      "matrix_generated_from": "examples/webots_demo/scenarios/issue22_city_matrix.json"
+    }
+  ],
+  "verdict": "all_change_edge_sources_inside_window",
+  "ego_pose_note": "The ego initial pose is the scenario start, not the change-edge source. In B travel it starts upstream (larger road_s) and enters the start window during the approach; only the change-edge source is filtered by graph_with_safe_lane_changes."
+}

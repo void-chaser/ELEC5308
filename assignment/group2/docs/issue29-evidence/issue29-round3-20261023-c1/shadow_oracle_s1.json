@@ -1,0 +1,116 @@
+{
+ "label": "s1",
+ "trace": "docs/issue29-evidence/issue29-round3-20261023-c1/normal-F-left-run/webots/ego_trace.jsonl",
+ "actor": "GRID_PARKED_006",
+ "proto": "TeslaModel3Simple",
+ "footprints_at_lidar_height_m": [
+  {
+   "rear": -0.7699999999999999,
+   "front": 2.13,
+   "half_width": 0.7500001143781737
+  }
+ ],
+ "scan_cycles": 4496,
+ "attribution_cycles": 877,
+ "first_visible_s": 24.400000000000002,
+ "last_visible_s": 33.25,
+ "nearest_point_error_m": {
+  "count": 877,
+  "median": 0.042849177504799406,
+  "p90": 0.102197291892476,
+  "max": 0.149091568069747,
+  "mean": 0.0495416213511168
+ },
+ "range_residual_m": {
+  "count": 6574,
+  "median": -0.045780438353670405,
+  "p90": 0.05136071903948114,
+  "min": -0.14999060099569617,
+  "max": 0.1498938442426372
+ },
+ "beam_confusion": {
+  "confirmed": 6574,
+  "occluded_by_actor": 0,
+  "occluded_unexplained": 9149,
+  "missing_surface": 34
+ },
+ "clutter_cycles": 0,
+ "clutter_points": 0,
+ "unexplained_beams_total": 21722,
+ "unexplained_beam_buckets": [
+  {
+   "forward_m": 5,
+   "lateral_m": 2,
+   "beams": 2490
+  },
+  {
+   "forward_m": 6,
+   "lateral_m": 2,
+   "beams": 1837
+  },
+  {
+   "forward_m": 4,
+   "lateral_m": 2,
+   "beams": 1561
+  },
+  {
+   "forward_m": 7,
+   "lateral_m": 2,
+   "beams": 1442
+  },
+  {
+   "forward_m": 8,
+   "lateral_m": 2,
+   "beams": 972
+  },
+  {
+   "forward_m": 9,
+   "lateral_m": 2,
+   "beams": 764
+  },
+  {
+   "forward_m": 10,
+   "lateral_m": 1,
+   "beams": 600
+  },
+  {
+   "forward_m": 13,
+   "lateral_m": 6,
+   "beams": 509
+  },
+  {
+   "forward_m": 11,
+   "lateral_m": 1,
+   "beams": 481
+  },
+  {
+   "forward_m": 27,
+   "lateral_m": 6,
+   "beams": 459
+  },
+  {
+   "forward_m": 18,
+   "lateral_m": 6,
+   "beams": 449
+  },
+  {
+   "forward_m": 22,
+   "lateral_m": 6,
+   "beams": 363
+  }
+ ],
+ "clutter_examples": [],
+ "nearest_seen": {
+  "simulation_time_s": 33.25,
+  "measured_point_m": [
+   4.013468243654753,
+   2.3697422481263652
+  ],
+  "predicted_point_m": [
+   4.019971718651343,
+   2.518691905670331
+  ],
+  "error_m": 0.149091568069747,
+  "predicted_range_m": 2.521091568069747
+ }
+}

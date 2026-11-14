@@ -1,0 +1,151 @@
+python.exe : 5/5 checks passed: PASS
+所在位置 行:4 字符: 1
++ & 'C:\Users\ziyan\miniconda3\envs\elec5308\python.exe' examples\webot ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (5/5 checks passed: PASS:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+{
+  "tool": "check_lane_change_map.py",
+  "generated_utc": "2026-10-23T14:50:52Z",
+  "inputs": {
+    "world": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\worlds\\group2_city_demo.wbt",
+    "policy": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\worlds\\group2_city_demo.lane_change_policy.json",
+    "graph": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\waypoints\\group2_city_demo_waypoints.json",
+    "navigation_graph": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\waypoints\\group2_city_navigation_waypoints.json",
+    "matrix": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\scenarios\\issue22_city_matrix.json"
+  },
+  "checks": [
+    {
+      "name": "world_sha256_matches_policy",
+      "status": "PASS",
+      "detail": {
+        "world": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\worlds\\group2_city_demo.wbt",
+        "world_sha256": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+        "policy_source_world_sha256": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b"
+      }
+    },
+    {
+      "name": "policy_rebuild_is_byte_identical",
+      "status": "PASS",
+      "detail": {
+        "generated_bytes": 157420,
+        "committed_bytes": 157420,
+        "generated_sha256": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+        "committed_sha256": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+        "actor_defs": 58,
+        "crossings": 152
+      }
+    },
+    {
+      "name": "graph_metadata_matches_policy",
+      "status": "PASS",
+      "detail": {
+        "expected_boundaries": 152,
+        "graphs": {
+          "demo": {
+            "path": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\waypoints\\group2_city_demo_waypoints.json",
+            "graph_sha256": "c1b9cbfc42509eea6cd2c7e754481a2386d66cf8b5a1df03656e7b021a420da9",
+            "policy_sha256_expected": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+            "policy_sha256_declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+            "world_sha256_expected": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+            "world_sha256_declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+            "boundary_count_declared": 152,
+            "boundary_records": 152,
+            "boundaries_equal_policy": true,
+            "validated": true,
+            "ok": true
+          },
+          "navigation": {
+            "path": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\waypoints\\group2_city_navigation_waypoints.json",
+            "graph_sha256": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+            "policy_sha256_expected": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+            "policy_sha256_declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+            "world_sha256_expected": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+            "world_sha256_declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+            "boundary_count_declared": 152,
+            "boundary_records": 152,
+            "boundaries_equal_policy": true,
+            "validated": true,
+            "ok": true
+          }
+        }
+      }
+    },
+    {
+      "name": "matrix_scene_hashes_match_files",
+      "status": "PASS",
+      "detail": {
+        "matrix": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\scenarios\\issue22_city_matrix.json",
+        "cases": 37,
+        "top_level_scene_ok": true,
+        "failures": []
+      }
+    },
+    {
+      "name": "world_mesh_matches_generator",
+      "status": "PASS",
+      "detail": {
+        "layers": {
+          "GRID_ASPHALT": {
+            "ok": true,
+            "committed_points": 2388,
+            "generated_points": 2388
+          },
+          "GRID_YELLOW": {
+            "ok": true,
+            "committed_points": 480,
+            "generated_points": 480
+          },
+          "GRID_WHITE": {
+            "ok": true,
+            "committed_points": 10960,
+            "generated_points": 10960
+          },
+          "GRID_ZEBRA": {
+            "ok": true,
+            "committed_points": 1920,
+            "generated_points": 1920
+          },
+          "GRID_CURB": {
+            "ok": true,
+            "committed_points": 7856,
+            "generated_points": 7856
+          },
+          "GRID_CONCRETE": {
+            "ok": true,
+            "committed_points": 7856,
+            "generated_points": 7856
+          },
+          "GRID_CURB_VERTICAL": {
+            "ok": true,
+            "committed_points": 16960,
+            "generated_points": 16960
+          },
+          "GRID_CONCRETE_VERTICAL": {
+            "ok": true,
+            "committed_points": 16960,
+            "generated_points": 16960
+          },
+          "GRID_CURB_BOTTOM": {
+            "ok": true,
+            "committed_points": 7856,
+            "generated_points": 7856
+          },
+          "GRID_CONCRETE_BOTTOM": {
+            "ok": true,
+            "committed_points": 7856,
+            "generated_points": 7856
+          }
+        },
+        "note": "only the mesh layer is compared; the world file itself is not byte-reproducible (Viewpoint and number formatting differ)"
+      }
+    }
+  ],
+  "summary": {
+    "checks": 5,
+    "passed": 5,
+    "failed": 0,
+    "verdict": "PASS"
+  }
+}

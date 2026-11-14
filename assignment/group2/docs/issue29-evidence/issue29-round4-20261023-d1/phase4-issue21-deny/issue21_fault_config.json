@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "test_only": true,
+  "enabled": true,
+  "windows": [
+    {
+      "fault": "deny_boundary",
+      "start_s": 2,
+      "end_s": 10,
+      "edge_key": "*"
+    }
+  ]
+}

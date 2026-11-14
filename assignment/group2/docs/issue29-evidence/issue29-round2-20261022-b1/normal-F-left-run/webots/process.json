@@ -1,0 +1,56 @@
+{
+  "argv": [
+    "C:\\Users\\ziyan\\AppData\\Local\\Programs\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+    "--mode=fast",
+    "--batch",
+    "--stdout",
+    "--stderr",
+    "--heartbeat=1000",
+    "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\worlds\\group2_city_demo.wbt"
+  ],
+  "cwd": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo",
+  "started_at_utc": "2026-10-22T11:06:48.433816+00:00",
+  "wall_time_s": 195.71323943138123,
+  "wall_time_limit_s": 300.0,
+  "rendering_enabled": true,
+  "timed_out": false,
+  "exit_code": 0,
+  "root_pid": 46432,
+  "controller_pid_handshakes": [
+    6168,
+    9092
+  ],
+  "only_owned_process_tree_terminated": false,
+  "workstation_lock": {
+    "path": "D:\\Projects\\26-S2-Assignment2-Group2\\.webots_workstation.lock",
+    "owner": {
+      "schema": 1,
+      "issue": 21,
+      "run_id": "f6a1cbcb60ac45fabd493adb03659ac8",
+      "pid": 2076,
+      "process_start_token": "134371407953188209",
+      "host": "Jackal-TX-AIR-2024",
+      "launcher": "run_issue22_scenario",
+      "argv": [
+        "examples/webots_demo/tools/issue21_runtime_adapter.py",
+        "--case",
+        "normal_F_left",
+        "--output",
+        "docs/issue29-evidence/issue29-round2-20261022-b1/normal-F-left-run",
+        "--mode",
+        "fast",
+        "--batch",
+        "--rendering",
+        "--simulation-time-s",
+        "45",
+        "--wall-time-s",
+        "300"
+      ],
+      "cwd": "D:\\Projects\\26-S2-Assignment2-Group2",
+      "acquired_utc": "2026-10-22T11:06:47.352517+00:00",
+      "preexisting_webots_processes": []
+    },
+    "release": "released",
+    "events": []
+  }
+}

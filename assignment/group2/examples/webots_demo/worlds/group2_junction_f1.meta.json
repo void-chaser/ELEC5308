@@ -1,0 +1,15 @@
+{
+  "schema": "junction_world/v1",
+  "base_world": "examples/webots_demo/worlds/group2_road_only_test.wbt",
+  "base_world_sha256": "700b38ccd6d00a60195b354de85d9acf051cfd69b5e7353420ae74b4821b6437",
+  "derived_world_sha256": "639ece9e91fd5003bd91b928db2074b2e2e960e0bf0d6bc02f95504ab628dcb6",
+  "ego_translation_line": 9131,
+  "ego_rotation_line": 9132,
+  "ego_translation_from": "  translation -1.75 -300.0 0.33092150050271635",
+  "ego_translation_to": "  translation -5.25 -300.0 0.33092150050271635",
+  "ego_rotation_from": "  rotation 0 0 1 1.5707963267948966",
+  "ego_rotation_to": "  rotation 0 0 1 1.5707963267948966",
+  "controller_argument": "junction_test",
+  "unchanged": "every other byte of the base world is preserved",
+  "derived_world": "examples/webots_demo/worlds/group2_junction_f1.wbt"
+}

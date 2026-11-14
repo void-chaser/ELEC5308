@@ -1,0 +1,26 @@
+{
+  "schema": "junction_closed_loop_tolerances/v1",
+  "purpose": "Frozen acceptance tolerances for the Issue #49 item-4 junction validation runs.",
+  "fixed_before_runs": true,
+  "lane_width_m": 3.5,
+  "speed_cap_mps": 5.0,
+  "criteria_note": "Every value is an engineering bound fixed before the first run. They are not fitted to a run result and must not be relaxed afterwards.",
+  "criteria": {
+    "handover_lateral_m": 0.75,
+    "handover_heading_deg": 12.0,
+    "max_road_lateral_error_m": 0.40,
+    "max_exit_lateral_error_m": 0.45,
+    "max_heading_error_deg": 6.0,
+    "cruise_min_mps": 3.0,
+    "cruise_max_mps": 5.10,
+    "connector_speed_tolerance_mps": 0.10,
+    "stop_front_margin_min_m": 0.3,
+    "stop_front_margin_max_m": 4.0,
+    "stop_hold_s": 2.0,
+    "reacquire_hold_s": 3.0,
+    "max_source_switches_per_junction": 2,
+    "failure_hold_s": 2.0,
+    "max_stop_travel_after_request_m": 8.0,
+    "max_traverse_lateral_error_m": 1.20
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "output": "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\issue29-evidence\\issue29-round4-20261023-d1\\phase4-normal-F-left-run\\issue21_analysis",
+  "status": "PASS",
+  "parse_status": "PASS",
+  "runtime_status": "OBSERVED",
+  "scenario_status": "PASS",
+  "safety_status": "PASS",
+  "scene_status": "PASS",
+  "sample_count": 4500,
+  "invariant_violation_count": 0,
+  "trajectory": "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\issue29-evidence\\issue29-round4-20261023-d1\\phase4-normal-F-left-run\\issue21_analysis\\trajectory.svg",
+  "summary": "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\issue29-evidence\\issue29-round4-20261023-d1\\phase4-normal-F-left-run\\issue21_analysis\\summary.json"
+}

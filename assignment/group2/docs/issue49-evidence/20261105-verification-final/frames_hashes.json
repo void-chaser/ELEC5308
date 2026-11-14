@@ -1,0 +1,25 @@
+{
+  "schema": "road_only_raw_frame_hashes/v1",
+  "runs": {
+    "run-centre-confirm": {
+      "path": "docs/issue49-evidence/20261105-verification-final/run-centre-confirm/frames.jsonl",
+      "bytes": 3517462,
+      "sha256": "9B03F92E43AC9C9C3190E32A6ED59B16A7DA7062904030891B3AA34D16CC1A0C"
+    },
+    "run-offset-left": {
+      "path": "docs/issue49-evidence/20261105-verification-final/run-offset-left/frames.jsonl",
+      "bytes": 3572473,
+      "sha256": "F297BCE9503AD54051FF93F56091EA6CFCB229CD8B840AE3EC35041754E81521"
+    },
+    "run-offset-right": {
+      "path": "docs/issue49-evidence/20261105-verification-final/run-offset-right/frames.jsonl",
+      "bytes": 3560325,
+      "sha256": "AEE1F92340C743985305D9A6CC308866BAC8ACE9775AA970FA2215368F5BF2FF"
+    },
+    "run-vision-loss": {
+      "path": "docs/issue49-evidence/20261105-verification-final/run-vision-loss/frames.jsonl",
+      "bytes": 1718635,
+      "sha256": "420FC0BCAD4CA47FB067BF8E318556545EA7A4FA3CE7FAF7D4B9C41F7B7E102B"
+    }
+  }
+}

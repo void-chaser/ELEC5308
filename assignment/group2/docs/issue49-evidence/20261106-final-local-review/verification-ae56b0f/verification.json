@@ -1,0 +1,131 @@
+{
+  "schema": "issue49_final_verification/v1",
+  "source_commit": "ae56b0f4904312a48289b115d10cbe7e381e3ad8",
+  "source_tree": "00700b1fb5e4bdebccbd0e85182cdb62be4a7156",
+  "finished_at_utc": "2026-11-06T04:08:39.067461+00:00",
+  "results": [
+    {
+      "label": "Python",
+      "command": [
+        "D:\\Projects\\ELEC5308_Assignment2\\_ci-py311-20261106\\python.exe",
+        "--version"
+      ],
+      "exit_code": 0,
+      "started_at_utc": "2026-11-06T04:06:34.324474+00:00",
+      "finished_at_utc": "2026-11-06T04:06:34.353093+00:00"
+    },
+    {
+      "label": "CPU torch assertion",
+      "command": [
+        "D:\\Projects\\ELEC5308_Assignment2\\_ci-py311-20261106\\python.exe",
+        "-c",
+        "import torch; print(torch.__version__, torch.version.cuda); assert torch.version.cuda is None"
+      ],
+      "exit_code": 0,
+      "started_at_utc": "2026-11-06T04:06:34.353093+00:00",
+      "finished_at_utc": "2026-11-06T04:06:35.936727+00:00"
+    },
+    {
+      "label": "Ruff version",
+      "command": [
+        "D:\\Projects\\ELEC5308_Assignment2\\_ci-py311-20261106\\python.exe",
+        "-m",
+        "ruff",
+        "--version"
+      ],
+      "exit_code": 0,
+      "started_at_utc": "2026-11-06T04:06:35.937727+00:00",
+      "finished_at_utc": "2026-11-06T04:06:36.029355+00:00"
+    },
+    {
+      "label": "Ruff",
+      "command": [
+        "D:\\Projects\\ELEC5308_Assignment2\\_ci-py311-20261106\\python.exe",
+        "-m",
+        "ruff",
+        "check",
+        "."
+      ],
+      "exit_code": 0,
+      "started_at_utc": "2026-11-06T04:06:36.030354+00:00",
+      "finished_at_utc": "2026-11-06T04:06:36.120838+00:00"
+    },
+    {
+      "label": "Full pytest",
+      "command": [
+        "D:\\Projects\\ELEC5308_Assignment2\\_ci-py311-20261106\\python.exe",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q"
+      ],
+      "exit_code": 0,
+      "started_at_utc": "2026-11-06T04:06:36.121838+00:00",
+      "finished_at_utc": "2026-11-06T04:08:36.669786+00:00"
+    },
+    {
+      "label": "Documentation Python",
+      "command": [
+        "D:\\Projects\\ELEC5308_Assignment2\\_ci-docs-20261106\\python.exe",
+        "--version"
+      ],
+      "exit_code": 0,
+      "started_at_utc": "2026-11-06T04:08:37.005012+00:00",
+      "finished_at_utc": "2026-11-06T04:08:37.026333+00:00"
+    },
+    {
+      "label": "Generate API reference",
+      "command": [
+        "D:\\Projects\\ELEC5308_Assignment2\\_ci-docs-20261106\\python.exe",
+        "scripts/generate_api_docs.py"
+      ],
+      "exit_code": 0,
+      "started_at_utc": "2026-11-06T04:08:37.026333+00:00",
+      "finished_at_utc": "2026-11-06T04:08:37.182718+00:00"
+    },
+    {
+      "label": "Strict documentation build",
+      "command": [
+        "D:\\Projects\\ELEC5308_Assignment2\\_ci-docs-20261106\\python.exe",
+        "-m",
+        "mkdocs",
+        "build",
+        "--strict"
+      ],
+      "exit_code": 0,
+      "started_at_utc": "2026-11-06T04:08:37.188567+00:00",
+      "finished_at_utc": "2026-11-06T04:08:38.555878+00:00"
+    },
+    {
+      "label": "Rendered HTML checks",
+      "command": [
+        "D:\\Projects\\ELEC5308_Assignment2\\_ci-docs-20261106\\python.exe",
+        "scripts/check_docs_html.py"
+      ],
+      "exit_code": 0,
+      "started_at_utc": "2026-11-06T04:08:38.555878+00:00",
+      "finished_at_utc": "2026-11-06T04:08:38.627986+00:00"
+    },
+    {
+      "label": "Documentation packaging",
+      "command": [
+        "D:\\Projects\\ELEC5308_Assignment2\\_ci-docs-20261106\\python.exe",
+        "scripts/package_docs_artifact.py"
+      ],
+      "exit_code": 0,
+      "started_at_utc": "2026-11-06T04:08:38.627986+00:00",
+      "finished_at_utc": "2026-11-06T04:08:38.684060+00:00"
+    }
+  ],
+  "pytest_summary": "3216 passed, 38 skipped in 118.51s (0:01:58)",
+  "job_a_inputs_unchanged": true,
+  "historical_logs_and_manifest_unchanged": true,
+  "platform_limit": "Windows local checks only; not GitHub Ubuntu CI.",
+  "log_storage": "UTF-8 with LF; actual subprocess output captured directly.",
+  "artifact_sha256": {
+    "snapshot_manifest.json": "203236544af6861f0616035ea03d1a7bfa10cf755649f9de730e73c93f9f5da7",
+    "job_a.log": "bc0b32cd431d2e3ce12518cbb3f6a1cbfbace15776d8a80e0935ebd88adf9b84",
+    "docs_checks.log": "682077e44c1cfa855a7d98824f2ba28a28e445c35d28ded4564698e590828c61"
+  }
+}

@@ -1,0 +1,180 @@
+{
+ "run_id": "merge-baseline-junction-two",
+ "controller_file": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\examples\\webots_demo\\controllers\\group2_demo\\group2_demo.py",
+ "python_executable": "C:\\Users\\ziyan\\miniforge3\\envs\\elec5308\\python.exe",
+ "controller_arguments": [
+  "junction_test"
+ ],
+ "mode": "junction",
+ "road_only": false,
+ "junction": {
+  "mode": "junction_test",
+  "route_id": "j-two-junction",
+  "scenario": "two_junctions",
+  "route_epoch": 1,
+  "start_lane_id": "G_V_C_1_2:F0",
+  "goal_waypoint_id": "G_H_3_C_D:F0:00026",
+  "graph_source": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+  "graph_sha256": "95b39c21b327bf7f1b027b6c6fdbd158ae0bdbd59f41ab1d69d242547ebfdabb",
+  "plan": {
+   "route_id": "j-two-junction",
+   "route_epoch": 1,
+   "start_lane_id": "G_V_C_1_2:F0",
+   "start_waypoint_id": "G_V_C_1_2:F0:00000",
+   "goal_waypoint_id": "G_H_3_C_D:F0:00026",
+   "goal_lane_id": "G_H_3_C_D:F0",
+   "goal_station_m": 395.2494621091149,
+   "route_length_m": 395.2494621091149,
+   "segments": [
+    {
+     "junction_id": "G_C2",
+     "connector_id": "G_C2:C00073",
+     "action": "straight",
+     "entry_lane_id": "G_V_C_1_2:F0",
+     "exit_lane_id": "G_V_C_2_3:F0",
+     "entry_station_m": 127.0,
+     "exit_station_m": 173.0,
+     "connector_length_m": 46.0,
+     "min_radius_m": null,
+     "speed_cap_mps": 5.0,
+     "geometry": {
+      "steering_needed_rad": 0.0,
+      "steering_limit_rad": 0.5,
+      "steering_within_limit": true,
+      "endpoints": {
+       "entry_lateral_m": 0.0,
+       "entry_along_m": 0.0,
+       "entry_heading_deg": 0.0,
+       "exit_lateral_m": 0.0,
+       "exit_along_m": 0.0,
+       "exit_heading_deg": 0.0,
+       "passed": true,
+       "checks": {
+        "entry_lateral": true,
+        "entry_along": true,
+        "entry_heading": true,
+        "exit_lateral": true,
+        "exit_along": true,
+        "exit_heading": true
+       }
+      },
+      "swept_body_outside_points": 0,
+      "swept_body_outside_sample": [],
+      "passed": true
+     },
+     "route_epoch": 1
+    },
+    {
+     "junction_id": "G_C3",
+     "connector_id": "G_C3:C00102",
+     "action": "right",
+     "entry_lane_id": "G_V_C_2_3:F0",
+     "exit_lane_id": "G_H_3_C_D:F0",
+     "entry_station_m": 277.00000000000006,
+     "exit_station_m": 317.9923621091147,
+     "connector_length_m": 40.992362109114815,
+     "min_radius_m": 14.351625354506657,
+     "speed_cap_mps": 4.63976702343555,
+     "geometry": {
+      "steering_needed_rad": 0.206068,
+      "steering_limit_rad": 0.5,
+      "steering_within_limit": true,
+      "endpoints": {
+       "entry_lateral_m": 0.0,
+       "entry_along_m": 0.0,
+       "entry_heading_deg": 0.0,
+       "exit_lateral_m": 0.0,
+       "exit_along_m": 0.0,
+       "exit_heading_deg": 0.0,
+       "passed": true,
+       "checks": {
+        "entry_lateral": true,
+        "entry_along": true,
+        "entry_heading": true,
+        "exit_lateral": true,
+        "exit_along": true,
+        "exit_heading": true
+       }
+      },
+      "swept_body_outside_points": 0,
+      "swept_body_outside_sample": [],
+      "passed": true
+     },
+     "route_epoch": 1
+    }
+   ],
+   "graph_source": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+   "graph_sha256": "95b39c21b327bf7f1b027b6c6fdbd158ae0bdbd59f41ab1d69d242547ebfdabb"
+  },
+  "map_region": {
+   "junction_id": "G_C2",
+   "connector_id": "G_C2:C00073",
+   "map_from_station_m": 107.0,
+   "map_to_station_m": 193.0
+  },
+  "calibration_profiles": [
+   {
+    "name": "issue49_static_approach_20261105",
+    "bias_m": 0.099206,
+    "fitted_on": "G_V_C_1_2:F0 lateral -0.5/0/+0.5 m, y=-300/-280 m (6 poses)",
+    "evidence": "docs/issue49-evidence/20261105-offset-diagnosis/static_analysis.json",
+    "applies_to_lane_ids": [
+     "G_V_C_1_2:F0"
+    ]
+   },
+   {
+    "name": "issue49_static_exit_20261105",
+    "bias_m": 0.099206,
+    "fitted_on": "not fitted here: same constant as the approach profile",
+    "evidence": "docs/issue49-evidence/20261105-junction-calibration/static_analysis.json",
+    "applies_to_lane_ids": []
+   }
+  ],
+  "suppress_vision_on_reacquire": false,
+  "limits": {
+   "approach_start_m": 20.0,
+   "handover_lead_m": 2.0,
+   "handover_latest_m": 4.0,
+   "exit_confirm_m": 2.0,
+   "handover_max_lateral_m": 0.75,
+   "handover_max_heading_deg": 12.0,
+   "traverse_max_lateral_m": 2.0,
+   "traverse_max_time_s": 20.0,
+   "reacquire_max_time_s": 6.0,
+   "reacquire_max_distance_m": 20.0,
+   "reacquire_stable_frames_min": 3,
+   "reacquire_stable_hold_s": 0.3,
+   "reacquire_max_lateral_near_m": 0.65,
+   "reacquire_max_lateral_far_m": 0.9,
+   "reacquire_max_heading_deg": 15.0,
+   "road_speed_cap_mps": 5.0,
+   "reacquire_speed_cap_mps": 4.0
+  }
+ },
+ "junction_start": {
+  "station_m": 0.0,
+  "lateral_m": -1.5586643087317498e-11,
+  "expected_lane_id": "G_V_C_1_2:F0",
+  "region": "entry",
+  "start_lane_id": "G_V_C_1_2:F0"
+ },
+ "boundary_cap_wired": true,
+ "perception_age_limit_s": 0.2,
+ "reference_mode": "real_model",
+ "lane_calibration": {
+  "enabled": false,
+  "bias_m": null,
+  "source": null
+ },
+ "vision_loss_injection": {
+  "enabled": false,
+  "arm_after_s": 9.0,
+  "min_speed_mps": 4.5,
+  "min_front_remaining_m": 40.0
+ },
+ "heading_convention": {
+  "lane_heading_rad": 1.5707963267948966,
+  "heading_error": "wrap(vehicle_heading - lane_heading)",
+  "lateral_error": "+left of lane centre"
+ }
+}

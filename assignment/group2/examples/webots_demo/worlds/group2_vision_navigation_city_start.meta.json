@@ -1,0 +1,35 @@
+{
+  "schema": "derived_world/v1",
+  "purpose": "The normal vision-navigation entry started from the original city-demo default pose. Only the ego translation/rotation change; the controller argument stays vision_navigation.",
+  "base_world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+  "base_world_sha256": "df93987e34cd669c2ee07bd109ce6488af1d032708063d4d84479895287ab328",
+  "derived_world": "examples/webots_demo/worlds/group2_vision_navigation_city_start.wbt",
+  "derived_world_sha256": "ebcca5237fbf8a44117d99365f310fafd41b5606255a05000cd6757c24da9498",
+  "original_world": "examples/webots_demo/worlds/group2_city_demo.wbt",
+  "original_ego_pose": [
+    -301.68114796640856,
+    -148.19999999925815,
+    0
+  ],
+  "original_ego_rotation_line": "rotation -4.22010520482486e-07 -0.9999999999999081 7.51134277005896e-08 0.004493937375851026",
+  "changed_lines": [
+    "translation -301.68114796640856 -148.19999999925815 0.33092150050271635",
+    "rotation -4.22010520482486e-07 -0.9999999999999081 7.51134277005896e-08 0.004493937375851026"
+  ],
+  "start_profile": "city_default",
+  "expected_lane": "G_H_2_A_B:F0",
+  "note": "The original world's pose is (-301.68114796640856, -148.19999999925815) with a tiny pitch rotation; the controller argument is changed from the original navigation_guidance world to the accepted vision_navigation chain here. No road, bay, vehicle or signal was changed.",
+  "controller_argument": "vision_navigation",
+  "base_world_sha256_previous": "05b3f60bb58c3565ca97b276611cfdc2ef331a9cb69cac31feedae63a6589a9a",
+  "base_world_text_sha256": "bd7c7205384fda73adb37a5dc7edabc9231e8da6364b87d8fbab4c314be1e741",
+  "derived_world_text_sha256": "ba8a0e2af77a538d9713c93b511b892cdbaab067d70814f3af5f6750689e6c6e",
+  "previous_derived_world_sha256": "3d87bf4a1e8eb9b6b9b880f7d697f6cbe2fdd2a9b903bbd9b3305ad1f7e47ce5",
+  "previous_bare_lf_lines": [
+    9131,
+    9132,
+    9136
+  ],
+  "line_endings": "crlf",
+  "previous_line_endings": "crlf except the listed lines, which ended with a bare lf",
+  "line_ending_note": "The world text is unchanged. The previous file wrote the declared scene edits with LF line endings, so its bytes and sha256 depended on how the edit was made. Converting exactly the listed lines back to LF reproduces the previous digest."
+}

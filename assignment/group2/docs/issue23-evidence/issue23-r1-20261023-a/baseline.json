@@ -1,0 +1,110 @@
+{
+  "baseline_ref": "upstream/main = ccbc48b1cc9795302dc34423354dbb0dc4221001",
+  "head_at_baseline": "ccbc48b1cc9795302dc34423354dbb0dc4221001",
+  "generated_utc": "2026-10-23T10:12:25Z",
+  "assets": {
+    "world": {
+      "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+      "bytes": 3218164,
+      "sha256": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b"
+    },
+    "policy": {
+      "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+      "bytes": 157420,
+      "sha256": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3"
+    },
+    "graphs": {
+      "demo": {
+        "path": "examples/webots_demo/waypoints/group2_city_demo_waypoints.json",
+        "bytes": 10082483,
+        "sha256": "c1b9cbfc42509eea6cd2c7e754481a2386d66cf8b5a1df03656e7b021a420da9"
+      },
+      "navigation": {
+        "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+        "bytes": 11487501,
+        "sha256": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0"
+      }
+    },
+    "matrix": {
+      "path": "examples/webots_demo/scenarios/issue22_city_matrix.json",
+      "bytes": 110164,
+      "sha256": "ff2f43e4c1b9a6d401654009413f32932e8fae576b967d9a00ae9a8312df7aa3"
+    }
+  },
+  "chain": {
+    "world_sha_matches_policy_source": true,
+    "policy_sha_matches_graph_metadata": true
+  },
+  "policy_counts": {
+    "crossings": 152,
+    "by_direction_side": {
+      "F-left": 38,
+      "F-right": 38,
+      "B-left": 38,
+      "B-right": 38
+    },
+    "roads": 24,
+    "actor_defs": 58,
+    "schema_version": 2
+  },
+  "world_counts": {
+    "roads": 24,
+    "junctions": 9,
+    "parked_actors": 58
+  },
+  "expected": {
+    "world_sha256": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+    "policy_sha256": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+    "policy_bytes": 157420,
+    "crossings": 152,
+    "roads": 24,
+    "junctions": 9,
+    "actors": 58
+  },
+  "expected_matches": {
+    "world_sha256": true,
+    "policy_sha256": true,
+    "policy_bytes": true,
+    "crossings": true,
+    "roads": true,
+    "junctions": true,
+    "actors": true,
+    "direction_side_each_38": true
+  },
+  "d10_policy_rebuild": {
+    "generated_bytes": 157420,
+    "committed_bytes": 157420,
+    "byte_identical_after_crlf": true,
+    "sha256": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3"
+  },
+  "d04_world_rebuild": {
+    "generated_bytes_crlf": 3787193,
+    "committed_bytes": 3218164,
+    "byte_identical_after_crlf": false,
+    "first_differing_line": {
+      "line_index_1_based": 2,
+      "committed": "",
+      "generated": "EXTERNPROTO \"https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/road/protos/Road.proto\""
+    },
+    "viewpoint_committed": "{\r\n  fieldOfView 0.9\r\n  orientation -0.008833740600700616 0.9955995381780366 -0.09329268249267675 0.17070942804910186\r\n  position -310.14980641605894 -148.15024050806264 4.080276721489851\r\n  description \"BMW third-person follow camera\"\r\n  near 0.1\r\n  follow \"vehicle\"\r\n  followType \"Mounted Shot\"\r\n  followSmoothness 0\r\n}",
+    "viewpoint_generated": "{\n  position 0 0 1050\n  orientation 0 0 1 0\n  fieldOfView 0.85\n  near 0.1\n  description \"A-E / 1-5 road overview\"\n}",
+    "viewpoint_differs": true,
+    "coulomb_friction_committed": "\n        8\n      ",
+    "coulomb_friction_generated": " 8 ",
+    "coulomb_friction_differs": true,
+    "mesh_layers_identical": {
+      "GRID_ASPHALT": true,
+      "GRID_YELLOW": true,
+      "GRID_WHITE": true,
+      "GRID_ZEBRA": true,
+      "GRID_CURB": true,
+      "GRID_CONCRETE": true,
+      "GRID_CURB_VERTICAL": true,
+      "GRID_CONCRETE_VERTICAL": true,
+      "GRID_CURB_BOTTOM": true,
+      "GRID_CONCRETE_BOTTOM": true
+    },
+    "mesh_layers_all_identical": true
+  },
+  "verdict": "PASS"
+}

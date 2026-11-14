@@ -1,0 +1,233 @@
+{
+ "run_id": "issue29-round4-20261023-d1",
+ "head": null,
+ "e1": {
+  "trace": "docs\\issue29-evidence\\issue29-round3-20261023-c1\\phase4-neg-adjacent-lane-actor-F-left\\ego_trace.jsonl",
+  "cycle_count": 1500,
+  "distinct_positions": [
+   [
+    -151.75,
+    -82.456
+   ],
+   [
+    -151.75,
+    -82.46
+   ],
+   [
+    -151.75,
+    -82.457
+   ],
+   [
+    -151.75,
+    -82.461
+   ],
+   [
+    -151.75,
+    -82.458
+   ],
+   [
+    -151.75,
+    -82.459
+   ]
+  ],
+  "max_speed_mps_after_1s": 0.08875807964908103,
+  "max_speed_mps_whole_run": 2.256300000000001,
+  "max_position_drift_m": 0.0040723927122030545,
+  "before_2s_speed_limit": [
+   null
+  ],
+  "before_2s_gate_reasons": [
+   "navigation_not_active"
+  ],
+  "after_2.01s_zero_obstacle_cycles": 1300,
+  "after_2.01s_cycles": 1300,
+  "after_2.01s_first_zero": {
+   "t": 2.0100000000000002,
+   "nearest_clearance_m": 3.524003979476161
+  },
+  "gate_reason_counts": {
+   "navigation_not_active": 200,
+   "planner_accepted_exact_edge": 1,
+   "null": 1299
+  },
+  "conclusion": "ego stays at the start pose for the whole run (the only motion is the <=0.24 s spawn drop, max 2.256 m/s, zero translation); t<2 s is navigation_not_active and t>=2.01 s is the lidar rule returning 0. N1 proves 'does not start with a 3.62 m gap', not 'stops when approaching from motion'."
+ },
+ "e2": {
+  "cruise_speed_mps": 25.0,
+  "stop_distance_m": 5.0,
+  "slow_distance_m": 10.0,
+  "formula": "obstacle_speed = cruise * (clearance - 5.0) / 5.0 while 5 < clearance < 10",
+  "clearance_where_below_5mps": 5.6,
+  "clearance_where_below_8mps": 6.6,
+  "table": [
+   {
+    "clearance_m": 12.0,
+    "obstacle_speed_mps": 25.0,
+    "below_nav_5": false,
+    "below_nav_8": false
+   },
+   {
+    "clearance_m": 11.0,
+    "obstacle_speed_mps": 25.0,
+    "below_nav_5": false,
+    "below_nav_8": false
+   },
+   {
+    "clearance_m": 10.0,
+    "obstacle_speed_mps": 25.0,
+    "below_nav_5": false,
+    "below_nav_8": false
+   },
+   {
+    "clearance_m": 9.0,
+    "obstacle_speed_mps": 20.0,
+    "below_nav_5": false,
+    "below_nav_8": false
+   },
+   {
+    "clearance_m": 8.0,
+    "obstacle_speed_mps": 15.0,
+    "below_nav_5": false,
+    "below_nav_8": false
+   },
+   {
+    "clearance_m": 7.0,
+    "obstacle_speed_mps": 10.0,
+    "below_nav_5": false,
+    "below_nav_8": false
+   },
+   {
+    "clearance_m": 6.8,
+    "obstacle_speed_mps": 8.999999999999995,
+    "below_nav_5": false,
+    "below_nav_8": false
+   },
+   {
+    "clearance_m": 6.6,
+    "obstacle_speed_mps": 7.999999999999999,
+    "below_nav_5": false,
+    "below_nav_8": true
+   },
+   {
+    "clearance_m": 6.4,
+    "obstacle_speed_mps": 7.000000000000002,
+    "below_nav_5": false,
+    "below_nav_8": true
+   },
+   {
+    "clearance_m": 6.2,
+    "obstacle_speed_mps": 6.000000000000005,
+    "below_nav_5": false,
+    "below_nav_8": true
+   },
+   {
+    "clearance_m": 6.0,
+    "obstacle_speed_mps": 5.0,
+    "below_nav_5": false,
+    "below_nav_8": true
+   },
+   {
+    "clearance_m": 5.6,
+    "obstacle_speed_mps": 2.9999999999999982,
+    "below_nav_5": true,
+    "below_nav_8": true
+   },
+   {
+    "clearance_m": 5.2,
+    "obstacle_speed_mps": 1.0000000000000053,
+    "below_nav_5": true,
+    "below_nav_8": true
+   },
+   {
+    "clearance_m": 5.0,
+    "obstacle_speed_mps": 0.0,
+    "below_nav_5": true,
+    "below_nav_8": true
+   }
+  ],
+  "conclusion": "with cruise 25 the slow zone only binds below 6.6 m for the 8 m/s nav cap and below 6.0 m for 5 m/s; the Demo cruise is 25.0 (CRUISE_SPEED_MPS) and the scenario target speed is applied as a nav cap in NavigationPlannerBridge, so E2 holds."
+ },
+ "e3": {
+  "cluster_columns": [
+   100.0,
+   104.0
+  ],
+  "bbox_columns": [
+   60.0,
+   200.0
+  ],
+  "overlap_ratio": 1.0,
+  "bbox_width_normalised_coverage": 0.02857142857142857,
+  "conclusion": "_column_overlap_ratio divides by min(cluster width, bbox width): a 4 px pole inside a 140 px bbox scores 1.0, so fuse_range_scan associates it and (when it is outside the corridor) drops the camera detection. The new coverage rule must normalise by bbox width and must prefer any in-corridor cluster."
+ },
+ "e4": {
+  "max_perception_age_s": 0.3,
+  "results": {
+   "age_0s": {
+    "diagnostics_present": true,
+    "skipped_reason": null,
+    "associated_detections": 0,
+    "lidar_only_count": 1,
+    "fusion_speed_mps": 9.112499999999999
+   },
+   "age_1s": {
+    "diagnostics_present": true,
+    "skipped_reason": null,
+    "associated_detections": 0,
+    "lidar_only_count": 1,
+    "fusion_speed_mps": 9.112499999999999
+   },
+   "age_100s": {
+    "diagnostics_present": true,
+    "skipped_reason": null,
+    "associated_detections": 0,
+    "lidar_only_count": 1,
+    "fusion_speed_mps": 9.112499999999999
+   }
+  },
+  "conclusion": "a 100 s old scan is still fused (no age check inside fuse_range_scan); the planner's perception-age rule only looks at perception.timestamp vs the vehicle clock. E4 holds."
+ },
+ "e5": {
+  "trace": "docs\\issue29-evidence\\issue29-round3-20261023-c1\\phase4-issue21-deny\\webots\\ego_trace.jsonl",
+  "parse_issues": [],
+  "round3_summary_status": "FAIL",
+  "round3_wait_before_boundary_assertion": {
+   "assertion": "wait_before_boundary",
+   "checker": "trace:denied_body_clearance",
+   "status": "FAIL",
+   "denied_sample_count": 2038
+  },
+  "denied_rows": 2038,
+  "denied_with_margin": 2038,
+  "denied_min_margin_m": -2.7447576004906864,
+  "denied_negative_margin_rows": [
+   {
+    "t": 33.67,
+    "final_gate_reason": "change_completed_progress_feedback_pending",
+    "body_signed_margin_to_boundary_m": -2.7447576004906864,
+    "completed_lane_change_identity": [
+     1,
+     "1:13:G_V_B_2_3:F0:00015->G_V_B_2_3:F1:00017:change_left"
+    ],
+    "completion_feedback": null,
+    "edge_key": "1:13:G_V_B_2_3:F0:00015->G_V_B_2_3:F1:00017:change_left",
+    "route_epoch": 1,
+    "planner_state": "IDLE"
+   }
+  ],
+  "completion_handshake_rows": [
+   {
+    "t": 33.67,
+    "final_gate_result": "denied",
+    "completed_lane_change_identity": [
+     1,
+     "1:13:G_V_B_2_3:F0:00015->G_V_B_2_3:F1:00017:change_left"
+    ],
+    "completion_feedback": null,
+    "body_signed_margin_to_boundary_m": -2.7447576004906864
+   }
+  ],
+  "invariant_violation_count": 0,
+  "conclusion": "the only denied row with a negative body margin is the t=33.67 completion handshake row; wait_before_boundary requires every denied row to be non-negative, so it FAILs. E5 holds."
+ }
+}

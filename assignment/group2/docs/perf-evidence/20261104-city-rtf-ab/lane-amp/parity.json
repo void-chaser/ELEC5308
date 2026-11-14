@@ -1,0 +1,136 @@
+{
+  "checkpoint": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\checkpoints\\road_perception\\inference_fp32.pt",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "frames": [
+    "docs\\perf-evidence\\20261104-city-rtf-ab\\lane-amp\\frames\\frame_000000.jpg",
+    "docs\\perf-evidence\\20261104-city-rtf-ab\\lane-amp\\frames\\frame_000682.jpg",
+    "docs\\perf-evidence\\20261104-city-rtf-ab\\lane-amp\\frames\\frame_001363.jpg",
+    "docs\\perf-evidence\\20261104-city-rtf-ab\\lane-amp\\frames\\frame_002045.jpg",
+    "docs\\perf-evidence\\20261104-city-rtf-ab\\lane-amp\\frames\\frame_002727.jpg",
+    "docs\\perf-evidence\\20261104-city-rtf-ab\\lane-amp\\frames\\frame_003409.jpg",
+    "docs\\perf-evidence\\20261104-city-rtf-ab\\lane-amp\\frames\\frame_004090.jpg",
+    "docs\\perf-evidence\\20261104-city-rtf-ab\\lane-amp\\frames\\frame_004772.jpg",
+    "docs\\perf-evidence\\20261104-city-rtf-ab\\lane-amp\\frames\\frame_005454.jpg",
+    "docs\\perf-evidence\\20261104-city-rtf-ab\\lane-amp\\frames\\frame_006136.jpg",
+    "docs\\perf-evidence\\20261104-city-rtf-ab\\lane-amp\\frames\\frame_006817.jpg",
+    "docs\\perf-evidence\\20261104-city-rtf-ab\\lane-amp\\frames\\frame_007499.jpg"
+  ],
+  "frame_count": 12,
+  "thresholds": {
+    "probability_max_abs": 0.01,
+    "confidence": 0.02,
+    "lateral_offset_m": 0.05,
+    "centreline_px": 2.0
+  },
+  "maxima": {
+    "probability_max_abs": 0.010465502738952637,
+    "confidence": 0.00015940666198721587,
+    "lateral_offset_m": 0.00018143325815822564,
+    "centreline_px": 0.018905898946513844
+  },
+  "passed": {
+    "probability_max_abs": false,
+    "confidence": true,
+    "lateral_offset_m": true,
+    "centreline_px": true
+  },
+  "verdict": "FAIL",
+  "rows": [
+    {
+      "frame_id": 0,
+      "probability_max_abs": 4.044163506478071e-05,
+      "confidence": 0.0,
+      "lateral_offset_m": null,
+      "centreline_px": null,
+      "centreline_points": 0
+    },
+    {
+      "frame_id": 1,
+      "probability_max_abs": 0.0030421316623687744,
+      "confidence": 1.6844272613503186e-05,
+      "lateral_offset_m": 0.0,
+      "centreline_px": 0.0,
+      "centreline_points": 12
+    },
+    {
+      "frame_id": 2,
+      "probability_max_abs": 0.0065999627113342285,
+      "confidence": 2.5856494903608862e-05,
+      "lateral_offset_m": 0.0,
+      "centreline_px": 0.0,
+      "centreline_points": 12
+    },
+    {
+      "frame_id": 3,
+      "probability_max_abs": 0.0047299861907958984,
+      "confidence": 4.506111144997327e-06,
+      "lateral_offset_m": 0.0,
+      "centreline_px": 0.0,
+      "centreline_points": 12
+    },
+    {
+      "frame_id": 4,
+      "probability_max_abs": 0.010465502738952637,
+      "confidence": 0.00015940666198721587,
+      "lateral_offset_m": 0.00018143325815822564,
+      "centreline_px": 0.018905898946513844,
+      "centreline_points": 12
+    },
+    {
+      "frame_id": 5,
+      "probability_max_abs": 0.0028627216815948486,
+      "confidence": 1.0138750076382763e-05,
+      "lateral_offset_m": 0.0,
+      "centreline_px": 0.0,
+      "centreline_points": 12
+    },
+    {
+      "frame_id": 6,
+      "probability_max_abs": 0.0024306774139404297,
+      "confidence": 1.5497207641601562e-05,
+      "lateral_offset_m": 0.0,
+      "centreline_px": 0.0,
+      "centreline_points": 12
+    },
+    {
+      "frame_id": 7,
+      "probability_max_abs": 0.002897322177886963,
+      "confidence": 4.291534423384036e-07,
+      "lateral_offset_m": 0.0,
+      "centreline_px": 0.0,
+      "centreline_points": 12
+    },
+    {
+      "frame_id": 8,
+      "probability_max_abs": 0.001999199390411377,
+      "confidence": 1.57177448272261e-05,
+      "lateral_offset_m": 0.0,
+      "centreline_px": 0.0,
+      "centreline_points": 12
+    },
+    {
+      "frame_id": 9,
+      "probability_max_abs": 0.0069768428802490234,
+      "confidence": 8.773803710893091e-06,
+      "lateral_offset_m": 0.0,
+      "centreline_px": 0.0,
+      "centreline_points": 12
+    },
+    {
+      "frame_id": 10,
+      "probability_max_abs": 0.0015621781349182129,
+      "confidence": 6.2763690947820194e-06,
+      "lateral_offset_m": 0.0,
+      "centreline_px": 0.0,
+      "centreline_points": 12
+    },
+    {
+      "frame_id": 11,
+      "probability_max_abs": 0.003219902515411377,
+      "confidence": 1.7112493514992444e-05,
+      "lateral_offset_m": 0.0,
+      "centreline_px": 0.0,
+      "centreline_points": 12
+    }
+  ]
+}

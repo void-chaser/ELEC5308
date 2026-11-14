@@ -1,0 +1,107 @@
+{
+  "schema": "road_only_closed_loop_tolerances/v2",
+  "written_before_any_run_result": true,
+  "freeze_evidence": "This boolean is not the proof of order. The proof is: (1) this file is committed in the candidate commit that is also the code under test, and (2) each run record stores this file's SHA-256 and that commit before Webots is launched. The analyzer fails a run whose recorded criteria hash differs from this file.",
+  "source_world": "examples/webots_demo/worlds/group2_road_only_test.wbt",
+  "test_lane": "G_V_C_1_2:F0",
+  "lane_centre_x_m": -1.75,
+  "lane_heading_rad": 1.5707963267948966,
+  "lane_half_width_m": 1.75,
+  "body_half_width_m": 0.865,
+  "control_period_s": 0.01,
+  "max_gap_s": 0.02,
+  "control_target_tolerance_mps": 0.0001,
+  "speed_cap_mps": 5.0,
+  "stop_margin_m": 2.0,
+  "comfort_decel_mps2": 1.5,
+  "control_delay_s": 0.3,
+  "front_extent_m": 3.6775,
+  "threshold_provenance": {
+    "pre_registered_before_this_branch": [
+      "stop margin 2.0 m, comfort deceleration 1.5 m/s^2, control delay 0.3 s, front extent 3.6775 m",
+      "speed cap 5.0 m/s",
+      "perception age 0.2 s, minimum lane confidence 0.30, 0.5 m lateral step, 10 m minimum forward extent",
+      "body half width 0.865 m and lane half width 1.75 m (lane containment)"
+    ],
+    "formed_after_the_exploration_run": [
+      "rest_front_clearance_min_m = 1.90 m: the exploration run (docs/issue49-evidence/20261105-road-only-endpoint) measured a 0.053 m creep after the target reached zero, stopping at front_remaining 1.9468 m. 1.90 m is a subsequent confirmation bound derived from that measurement, not a pre-registered standard of the previous round.",
+      "cruise_speed_min_mps = 4.5: 0.9 x the 5.0 m/s ceiling, chosen after the exploration run showed 4.915-4.920 m/s cruise.",
+      "hold_min_s = 5.0 s for the endpoint run and 2.0 s for the vision-loss run; both are fixed here before the confirmation runs.",
+      "boundary_entry_sample_tolerance_m = 0.05 m: one control period of travel at the measured 4.92 m/s cap-crossing speed (0.0492 m), a sampling bound, not a relaxation of the crossing.",
+      "convergence sustained_window_s = 3.0 s and model_vs_map_lateral_max_m = 0.5 m: fixed before the offset runs."
+    ],
+    "not_measured_before_this_round": [
+      "heading_error on the real vehicle",
+      "small-offset convergence in Webots",
+      "the explicit visual-loss stop in Webots"
+    ]
+  },
+  "criteria": {
+    "centred_follow": {
+      "lateral_error_max_m": 0.885,
+      "lateral_error_basis": "lane half width 1.75 m (lane width 3.5 m) minus body half width 0.865 m (1.73 m body): the body stays inside the lane",
+      "heading_error_max_deg": 5,
+      "heading_error_basis": "design bound for steady lane following, applied to the cruise window; the offset transient is reported separately and gated only in its sustained convergence window. Not measured before this round.",
+      "heading_error_definition": "wrap(vehicle_heading_rad - 1.5707963267948966), reported in degrees as an absolute value"
+    },
+    "offset_convergence": {
+      "initial_offset_m": 0.5,
+      "initial_offset_basis": "one eighth of the 3.5 m lane width, a shift inside the lane",
+      "initial_offset_tolerance_m": 0.05,
+      "converged_within_s": 10,
+      "converged_lateral_error_max_m": 0.1,
+      "sustained_window_s": 3.0,
+      "sustained_min_speed_mps": 4.5,
+      "model_vs_map_lateral_max_m": 0.5,
+      "convergence_basis": "the 0.1 m / 10 s bounds are design bounds fixed before the run; the 3.0 s sustained window prevents a single zero crossing from counting as convergence. The window must also be driven at or above the cruise floor.",
+      "sign_convention": "lateral_error_m is positive when the vehicle reference point is LEFT of the lane centre. With lane heading +90 deg, vehicle left maps to world -x, so left offset +0.5 m is world x = -2.25 m and right offset -0.5 m is world x = -1.25 m."
+    },
+    "visual_loss_stop": {
+      "trigger_min_speed_mps": 4.5,
+      "trigger_min_front_remaining_m": 40.0,
+      "trigger_max_perception_age_s": 0.2,
+      "trigger_min_target_mps": 0.5,
+      "max_perception_age_s": 0.2,
+      "stop_distance_allowance_m": 1.0,
+      "rest_speed_max_mps": 0.05,
+      "hold_min_s": 2.0,
+      "emergency_stop_allowed": false,
+      "stop_distance_definition": "reference-point displacement from the injection cycle to rest. It is NOT a front-bumper distance and must not be compared with distances that include front_extent_m.",
+      "stop_distance_max_m": "braking reference distance v*tau + v^2/(2a) at the injection speed + 1.0 m allowance",
+      "stop_distance_basis": "the planner's vision-loss target uses the reference-point curve with the 2.0 m margin and control delay; the 1.0 m is a measurement allowance. The 3.6775 m front extent is used only to check that the vehicle front did not pass the last valid path end, never added to the stop displacement.",
+      "boundary_rule": "from the injection cycle to rest, the test-end boundary must not be the reason the target was lowered (no test_end_* reason) and boundary_cap must not be below planner_target",
+      "freshness_rule": "the injector replaces only the lane result and preserves the observation timestamp; the run must keep perception_age_s <= 0.2 s so the stop is vision loss, not perception expiry",
+      "fault_rule": "the only injected fault is an explicitly unavailable lane result at the perception-consumer boundary. No speed target, brake command or planned path is written by the injector; the planner's own vision-loss policy must produce them."
+    },
+    "test_end_stop": {
+      "front_before_test_end_required": true,
+      "test_end_s_m": 102,
+      "test_end_basis": "25 m before the G_C2 junction boundary on a 127 m lane",
+      "speed_at_stop_max_mps": 0.05,
+      "stop_margin_m": 2.0,
+      "target_zero_margin_error_max_m": 0.01,
+      "target_zero_basis": "the cycle whose final target first reaches zero must have a front remaining distance within 0.01 m of the declared margin. Basis: one control period (0.01 s) of travel at the cap-crossing speed (about 0.234 m/s) is 0.0023 m; 0.01 m is a conservative bound for that quantisation. This is the check that the front extent is charged once: with the double deduction the target reaches zero about one front extent earlier.",
+      "rest_front_clearance_min_m": 1.9,
+      "rest_clearance_basis": "subsequent confirmation bound, NOT a pre-registered standard and NOT a second front deduction. The exploration run measured 0.053 m of creep after the target reached zero under proportional braking and rested at 1.9468 m. 1.90 m does not mean the vehicle always keeps at least 2.0 m: the declared margin is 2.0 m at the target-zero cycle, and the rest point can be lower by the creep.",
+      "restart_speed_max_mps": 0.2,
+      "hold_min_s": 5.0,
+      "boundary_entry_front_remaining_m": 11.833333,
+      "boundary_entry_sample_tolerance_m": 0.05,
+      "boundary_entry_basis": "solving M + v*tau + v^2/(2a) at v = 5.0 m/s and a = 1.5 m/s^2, tau = 0.3 s, M = 2.0 m gives 11.833333 m. The 11.5448 m crossing belongs to v = 4.92 m/s and is not a valid 5.0 m/s entry threshold. The 0.05 m allowance is one control period of travel at 4.92 m/s. The exploration run entered at 11.8104 m (0.0229 m below the analytic crossing).",
+      "reference_y_predicted_m": -203.6775,
+      "reference_y_predicted_basis": "static check only: test end y - FRONT_EXTENT_M - STOP_MARGIN_M. It is not a promise about the driven stop, which also includes the creep above.",
+      "first_target_reduction_vs_first_brake": "reported separately: the first test_end_curve cycle lowers the target; the first brake > 0 may be a later cycle and is not the same event"
+    },
+    "cruise": {
+      "cruise_speed_min_mps": 4.5,
+      "cruise_min_duration_s": 5.0,
+      "cruise_basis": "0.9 x ROAD_ONLY_SPEED_CAP_MPS while the boundary is clear; a lower or shorter interval means the boundary or another rule is braking too early"
+    }
+  },
+  "limits_on_judgement": [
+    "Thresholds are fixed here and committed with the candidate code. A result that misses one is reported as a failure, not re-scoped.",
+    "A run that does not reach the controller is reported as not verified, not as a failure of the criterion.",
+    "A metric that is absent from the raw records is UNVERIFIED, never PASS.",
+    "The previous round's files are kept unchanged. Its summary's boundary-entry PASS claim (11.8104 <= 11.55) was arithmetically wrong and is corrected in this round; the raw data is still valid exploration evidence."
+  ]
+}

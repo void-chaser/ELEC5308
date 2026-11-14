@@ -1,0 +1,8 @@
+"all_change_edge_sources_inside_window"
+open_lane_F_left                              dir=F side=left  wp_s=47.54 ego_s=32.69 start=[27.0, 59.0] width=32.00 wp_in=True ego_in=True
+open_lane_F_right                             dir=F side=right wp_s=47.54 ego_s=32.69 start=[27.0, 59.0] width=32.00 wp_in=True ego_in=True
+open_lane_B_left                              dir=B side=left  wp_s=56.46 ego_s=71.31 start=[52.0, 59.0] width=7.00 wp_in=True ego_in=False
+open_lane_B_right                             dir=B side=right wp_s=56.46 ego_s=71.31 start=[52.0, 59.0] width=7.00 wp_in=True ego_in=False
+publisher_pause_before_edge_execution_F       dir=F side=left  wp_s=47.54 ego_s=44.54 start=[27.0, 59.0] width=32.00 wp_in=True ego_in=True
+publisher_pause_during_execution_B_left       dir=B side=left  wp_s=56.46 ego_s=71.31 start=[52.0, 59.0] width=7.00 wp_in=True ego_in=False
+exit=0

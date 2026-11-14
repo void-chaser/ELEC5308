@@ -1,0 +1,89 @@
+{
+  "actor_registry": {
+    "expected_count": 58,
+    "source": "city_world_controllerArgs"
+  },
+  "actors": [],
+  "ego": {
+    "initial_pose": {
+      "heading_rad": -1.570796,
+      "x_m": -148.25,
+      "y_m": -55.6857,
+      "z_m": 0.65
+    },
+    "initial_speed_mps": 0.0,
+    "target_speed_mps": 5.0
+  },
+  "expected": {
+    "gate_branch": "truth_snapshot_stale_or_future",
+    "outcome": "recover"
+  },
+  "faults": [
+    {
+      "duration_s": 0.6,
+      "fault": "pause_publisher",
+      "id": "pause-active",
+      "layer": "publisher",
+      "recovery": "restore publisher/topology and require a newer fresh complete channel-42 packet",
+      "start_condition": {
+        "equals": "EXECUTING",
+        "type": "planner_state"
+      }
+    }
+  ],
+  "lane_change": {
+    "direction": "B",
+    "from_lane_id": "G_V_B_2_3:B0",
+    "from_waypoint_id": "G_V_B_2_3:B0:00016",
+    "goal_waypoint_id": "G_V_B_2_3:B1:00028",
+    "lane_tangent_xy": [
+      3.2679489653813835e-07,
+      -0.9999999999999466
+    ],
+    "road_id": "G_V_B_2_3",
+    "side": "left",
+    "target_lane_reference_xy_m": [
+      -144.75,
+      -76.4857
+    ],
+    "to_lane_id": "G_V_B_2_3:B1",
+    "to_waypoint_id": "G_V_B_2_3:B1:00018"
+  },
+  "limits": {
+    "simulation_time_s": 30.0,
+    "wall_time_s": 240.0
+  },
+  "navigation_request": {
+    "from_waypoint_id": "G_V_B_2_3:B0:00016",
+    "goal_waypoint_id": "G_V_B_2_3:B1:00028",
+    "to_waypoint_id": "G_V_B_2_3:B1:00018"
+  },
+  "request_trigger": {
+    "at_s": 2.0,
+    "type": "simulation_time"
+  },
+  "scenario_id": "publisher_pause_during_execution_B_left",
+  "scene": {
+    "policy": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+    "policy_sha256": "753648b7b36e66dd4aeb85ff6fe7e9f7adc2dd440f9fb1cc362fef4dcf3a4b84",
+    "waypoint_graph": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+    "waypoint_graph_sha256": "e0165de2064c664d39ffd477e5afe8a185d37d1f2771cbefc0d19710d82ec065",
+    "world": "examples/webots_demo/worlds/group2_city_demo.wbt",
+    "world_sha256": "a9de04d73d5b25c28fe3ced5e4c550bcea432b9e21955a278774e3d63671cf93"
+  },
+  "schema_version": 1,
+  "stop_condition": {
+    "stable_window_s": 0.75,
+    "type": "faults_recovered_fresh_packets"
+  },
+  "test_only": true,
+  "tolerances": {
+    "actor_velocity_derivative_mps": 1.0,
+    "closing_speed_mps": 1.0,
+    "gap_m": 1.0,
+    "lane_center_error_m": 0.75,
+    "speed_mps": 0.75,
+    "stable_window_s": 0.75,
+    "ttc_s": 0.35
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "first_acceptance_lower_bound_s": 2.4099999999999997,
+  "first_gate_s": 2.01,
+  "first_packet_after_recovery_s": 2.4099999999999997,
+  "last_packet_before_pause_s": 1.79,
+  "max_truth_age_s": 0.15,
+  "packet_age_at_first_gate_s": 0.22,
+  "pause_end_s": 2.4,
+  "pause_start_s": 1.8,
+  "request_s": 2.0,
+  "stale_at_first_gate": true
+}

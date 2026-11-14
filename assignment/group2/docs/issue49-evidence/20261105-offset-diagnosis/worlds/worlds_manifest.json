@@ -1,0 +1,170 @@
+{
+  "schema": "offset_diagnosis_worlds/v1",
+  "base_world": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\examples\\webots_demo\\worlds\\group2_road_only_test.wbt",
+  "base_sha256": "700b38ccd6d00a60195b354de85d9acf051cfd69b5e7353420ae74b4821b6437",
+  "worlds": [
+    {
+      "role": "camera_mount_probe",
+      "path": "examples/webots_demo/worlds/group2_road_only_camera_probe.wbt",
+      "sha256": "899540969d95601a3c36bebcf424ae25eef400c1a89fb066653d3158a46c03e2",
+      "changes": [
+        "controller -> road_only_still",
+        "DEF PROBE_CAMERA added",
+        "camera_probe_supervisor appended"
+      ]
+    },
+    {
+      "role": "static_perception",
+      "label": "centre",
+      "path": "examples/webots_demo/worlds/group2_road_only_still_centre_y300.wbt",
+      "sha256": "6afebb42f54b77a4e58504cb914c643725c9f1f8a0d678815058942a69f3d682",
+      "ego_x_m": -1.75,
+      "ego_y_m": -300.0,
+      "expected_lateral_error_m": 0.0,
+      "changes": [
+        {
+          "line": 9131,
+          "from": "  translation -1.75 -300.0 0.33092150050271635",
+          "to": "  translation -1.75 -300.0 0.33092150050271635"
+        },
+        "controller -> road_only_still"
+      ]
+    },
+    {
+      "role": "static_perception",
+      "label": "centre",
+      "path": "examples/webots_demo/worlds/group2_road_only_still_centre_y280.wbt",
+      "sha256": "806a9ee3248c6f0f4cb859403603194d861e1b6578157b38da64c10f21ebd848",
+      "ego_x_m": -1.75,
+      "ego_y_m": -280.0,
+      "expected_lateral_error_m": 0.0,
+      "changes": [
+        {
+          "line": 9131,
+          "from": "  translation -1.75 -300.0 0.33092150050271635",
+          "to": "  translation -1.75 -280.0 0.33092150050271635"
+        },
+        "controller -> road_only_still"
+      ]
+    },
+    {
+      "role": "static_perception",
+      "label": "left",
+      "path": "examples/webots_demo/worlds/group2_road_only_still_left_y300.wbt",
+      "sha256": "ba09b4dc7ff88dda55057d29c4664ffbac6d9f5ea19f586784d5fd541974b94a",
+      "ego_x_m": -2.25,
+      "ego_y_m": -300.0,
+      "expected_lateral_error_m": 0.5,
+      "changes": [
+        {
+          "line": 9131,
+          "from": "  translation -1.75 -300.0 0.33092150050271635",
+          "to": "  translation -2.25 -300.0 0.33092150050271635"
+        },
+        "controller -> road_only_still"
+      ]
+    },
+    {
+      "role": "static_perception",
+      "label": "left",
+      "path": "examples/webots_demo/worlds/group2_road_only_still_left_y280.wbt",
+      "sha256": "22c3864cb96b1aafbd012f306ed0ece48e15d72e3d74ec362054b6ec86ca2942",
+      "ego_x_m": -2.25,
+      "ego_y_m": -280.0,
+      "expected_lateral_error_m": 0.5,
+      "changes": [
+        {
+          "line": 9131,
+          "from": "  translation -1.75 -300.0 0.33092150050271635",
+          "to": "  translation -2.25 -280.0 0.33092150050271635"
+        },
+        "controller -> road_only_still"
+      ]
+    },
+    {
+      "role": "static_perception",
+      "label": "right",
+      "path": "examples/webots_demo/worlds/group2_road_only_still_right_y300.wbt",
+      "sha256": "e0d317e2a45ed0393f143766096c7a2350a6f0c482f69965aa0c03c0d5b2791c",
+      "ego_x_m": -1.25,
+      "ego_y_m": -300.0,
+      "expected_lateral_error_m": -0.5,
+      "changes": [
+        {
+          "line": 9131,
+          "from": "  translation -1.75 -300.0 0.33092150050271635",
+          "to": "  translation -1.25 -300.0 0.33092150050271635"
+        },
+        "controller -> road_only_still"
+      ]
+    },
+    {
+      "role": "static_perception",
+      "label": "right",
+      "path": "examples/webots_demo/worlds/group2_road_only_still_right_y280.wbt",
+      "sha256": "567495b5d0380f0e7ef19e7f671bc55e77feb64a4e00f27cdac7a2adf42b761d",
+      "ego_x_m": -1.25,
+      "ego_y_m": -280.0,
+      "expected_lateral_error_m": -0.5,
+      "changes": [
+        {
+          "line": 9131,
+          "from": "  translation -1.75 -300.0 0.33092150050271635",
+          "to": "  translation -1.25 -280.0 0.33092150050271635"
+        },
+        "controller -> road_only_still"
+      ]
+    },
+    {
+      "role": "static_perception_validation",
+      "label": "val_left25",
+      "path": "examples/webots_demo/worlds/group2_road_only_still_val_left25_y260.wbt",
+      "sha256": "3ef592bfecbe46411d8d9c72a90d11b5ab590012208acb7437cf21da7c472850",
+      "ego_x_m": -2.0,
+      "ego_y_m": -260.0,
+      "expected_lateral_error_m": 0.25,
+      "changes": [
+        {
+          "line": 9131,
+          "from": "  translation -1.75 -300.0 0.33092150050271635",
+          "to": "  translation -2.0 -260.0 0.33092150050271635"
+        },
+        "controller -> road_only_still"
+      ]
+    },
+    {
+      "role": "static_perception_validation",
+      "label": "val_right25",
+      "path": "examples/webots_demo/worlds/group2_road_only_still_val_right25_y260.wbt",
+      "sha256": "5e54080de7e9225810b3d36b85b12d37aa63a3fb74e69d29b2fc1a1fdf40a7a8",
+      "ego_x_m": -1.5,
+      "ego_y_m": -260.0,
+      "expected_lateral_error_m": -0.25,
+      "changes": [
+        {
+          "line": 9131,
+          "from": "  translation -1.75 -300.0 0.33092150050271635",
+          "to": "  translation -1.5 -260.0 0.33092150050271635"
+        },
+        "controller -> road_only_still"
+      ]
+    },
+    {
+      "role": "static_perception_validation",
+      "label": "val_centre",
+      "path": "examples/webots_demo/worlds/group2_road_only_still_val_centre_y260.wbt",
+      "sha256": "b825bc789b90e85ef22c75dea2ce08299111203e2e0fe2139075700d9fce80f7",
+      "ego_x_m": -1.75,
+      "ego_y_m": -260.0,
+      "expected_lateral_error_m": 0.0,
+      "changes": [
+        {
+          "line": 9131,
+          "from": "  translation -1.75 -300.0 0.33092150050271635",
+          "to": "  translation -1.75 -260.0 0.33092150050271635"
+        },
+        "controller -> road_only_still"
+      ]
+    }
+  ]
+}

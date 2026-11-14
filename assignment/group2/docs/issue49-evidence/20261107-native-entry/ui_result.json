@@ -1,0 +1,40 @@
+{
+  "ready_status": "WAITING_FOR_DESTINATION",
+  "available_options": 12,
+  "disabled_options": 10,
+  "selected": {
+    "found": true,
+    "value": "EXIT_G_V_C_4_5",
+    "text": "D3 u00b7 EXIT_G_V_C_4_5 (old Exit 4)",
+    "disabled": false
+  },
+  "timeline": [
+    {
+      "t": "2026-11-07T03:43:10.918Z",
+      "status": "GO_CLICKED",
+      "detail": ""
+    },
+    {
+      "t": "2026-11-07T03:43:10.920Z",
+      "status": "DRIVING",
+      "detail": "Destination EXIT_G_V_C_4_5 · Phase ROAD_LANE_KEEP · Path ego_corridor"
+    },
+    {
+      "t": "2026-11-07T03:44:39.657Z",
+      "status": "PARKING_APPROACH",
+      "detail": "Destination EXIT_G_V_C_4_5 · Phase PARK_APPROACH · Path parking_approach"
+    },
+    {
+      "t": "2026-11-07T03:44:43.683Z",
+      "status": "PARKING_EXECUTE",
+      "detail": "Destination EXIT_G_V_C_4_5 · Phase PARK_EXECUTE · Path parking_trajectory"
+    },
+    {
+      "t": "2026-11-07T03:45:01.779Z",
+      "status": "PARKED",
+      "detail": "Destination EXIT_G_V_C_4_5 · Phase PARK_COMPLETE · Path none — parked in the declared bay; restart requires a simulator reset"
+    }
+  ],
+  "final_status": "PARKED",
+  "final_detail": "Destination EXIT_G_V_C_4_5 · Phase PARK_COMPLETE · Path none — parked in the declared bay; restart requires a simulator reset"
+}

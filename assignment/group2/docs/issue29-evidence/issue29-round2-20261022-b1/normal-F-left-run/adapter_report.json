@@ -1,0 +1,2022 @@
+{
+  "scenario_id": "normal_F_left",
+  "static_route_status": "PASS_STATIC",
+  "runtime_status": "SUPPORTED_PENDING_RUNTIME",
+  "unsupported_reasons": [],
+  "manifest_fields_consumed": [
+    "ego.start_offset_m",
+    "ego.speed_mps",
+    "route_selection",
+    "request_trigger",
+    "fault_windows",
+    "actions",
+    "assertions"
+  ],
+  "assertion_mapping": [
+    {
+      "assertion": "expected_edge_in_a_star_route",
+      "checker": "preflight_and_actual_route:exact_edge_identity",
+      "status": "PASS"
+    },
+    {
+      "assertion": "exact_permission_identity",
+      "checker": "actual_route+map+trace:permission_record_hash_and_scope",
+      "status": "PASS"
+    },
+    {
+      "assertion": "lane_change_complete",
+      "checker": "ego_trace:matching_completion_feedback",
+      "status": "PASS"
+    }
+  ],
+  "expected_route": {
+    "destination_id": "ISSUE21:G_V_B_2_3:F1:00029",
+    "start_id": "G_V_B_2_3:F0:00002",
+    "goal_id": "G_V_B_2_3:F1:00029",
+    "waypoints": [
+      {
+        "id": "G_V_B_2_3:F0:00002",
+        "x": -151.75,
+        "y": -121.0571,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F0",
+        "lane_index": 0,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 5.9429,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F0:00003",
+          "G_V_B_2_3:F1:00004"
+        ],
+        "previous": [
+          "G_V_B_2_3:F0:00001"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F0:00003",
+        "x": -151.75,
+        "y": -118.0857,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F0",
+        "lane_index": 0,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 8.9143,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F0:00004",
+          "G_V_B_2_3:F1:00005"
+        ],
+        "previous": [
+          "G_V_B_2_3:F0:00002"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F0:00004",
+        "x": -151.75,
+        "y": -115.1143,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F0",
+        "lane_index": 0,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 11.8857,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F0:00005",
+          "G_V_B_2_3:F1:00006"
+        ],
+        "previous": [
+          "G_V_B_2_3:F0:00003",
+          "G_V_B_2_3:F1:00002"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F0:00005",
+        "x": -151.75,
+        "y": -112.1429,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F0",
+        "lane_index": 0,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 14.8571,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F0:00006",
+          "G_V_B_2_3:F1:00007"
+        ],
+        "previous": [
+          "G_V_B_2_3:F0:00004",
+          "G_V_B_2_3:F1:00003"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F0:00006",
+        "x": -151.75,
+        "y": -109.1714,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F0",
+        "lane_index": 0,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 17.8286,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F0:00007",
+          "G_V_B_2_3:F1:00008"
+        ],
+        "previous": [
+          "G_V_B_2_3:F0:00005",
+          "G_V_B_2_3:F1:00004"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F0:00007",
+        "x": -151.75,
+        "y": -106.2,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F0",
+        "lane_index": 0,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 20.8,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F0:00008",
+          "G_V_B_2_3:F1:00009"
+        ],
+        "previous": [
+          "G_V_B_2_3:F0:00006",
+          "G_V_B_2_3:F1:00005"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F0:00008",
+        "x": -151.75,
+        "y": -103.2286,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F0",
+        "lane_index": 0,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 23.7714,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F0:00009",
+          "G_V_B_2_3:F1:00010"
+        ],
+        "previous": [
+          "G_V_B_2_3:F0:00007",
+          "G_V_B_2_3:F1:00006"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F0:00009",
+        "x": -151.75,
+        "y": -100.2571,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F0",
+        "lane_index": 0,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 26.7429,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F0:00010",
+          "G_V_B_2_3:F1:00011"
+        ],
+        "previous": [
+          "G_V_B_2_3:F0:00008",
+          "G_V_B_2_3:F1:00007"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F0:00010",
+        "x": -151.75,
+        "y": -97.2857,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F0",
+        "lane_index": 0,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 29.7143,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F0:00011",
+          "G_V_B_2_3:F1:00012"
+        ],
+        "previous": [
+          "G_V_B_2_3:F0:00009",
+          "G_V_B_2_3:F1:00008"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F0:00011",
+        "x": -151.75,
+        "y": -94.3143,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F0",
+        "lane_index": 0,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 32.6857,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F0:00012",
+          "G_V_B_2_3:F1:00013"
+        ],
+        "previous": [
+          "G_V_B_2_3:F0:00010",
+          "G_V_B_2_3:F1:00009"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F0:00012",
+        "x": -151.75,
+        "y": -91.3429,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F0",
+        "lane_index": 0,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 35.6571,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F0:00013",
+          "G_V_B_2_3:F1:00014"
+        ],
+        "previous": [
+          "G_V_B_2_3:F0:00011",
+          "G_V_B_2_3:F1:00010"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F0:00013",
+        "x": -151.75,
+        "y": -88.3714,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F0",
+        "lane_index": 0,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 38.6286,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F0:00014",
+          "G_V_B_2_3:F1:00015"
+        ],
+        "previous": [
+          "G_V_B_2_3:F0:00012",
+          "G_V_B_2_3:F1:00011"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F0:00014",
+        "x": -151.75,
+        "y": -85.4,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F0",
+        "lane_index": 0,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 41.6,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F0:00015",
+          "G_V_B_2_3:F1:00016"
+        ],
+        "previous": [
+          "G_V_B_2_3:F0:00013",
+          "G_V_B_2_3:F1:00012"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F0:00015",
+        "x": -151.75,
+        "y": -82.4286,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F0",
+        "lane_index": 0,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 44.5714,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F0:00016",
+          "G_V_B_2_3:F1:00017"
+        ],
+        "previous": [
+          "G_V_B_2_3:F0:00014",
+          "G_V_B_2_3:F1:00013"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F1:00017",
+        "x": -155.25,
+        "y": -76.4857,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F1",
+        "lane_index": 1,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 50.5143,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F1:00018",
+          "G_V_B_2_3:F0:00019"
+        ],
+        "previous": [
+          "G_V_B_2_3:F1:00016",
+          "G_V_B_2_3:F0:00015"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F1:00018",
+        "x": -155.25,
+        "y": -73.5143,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F1",
+        "lane_index": 1,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 53.4857,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F1:00019",
+          "G_V_B_2_3:F0:00020"
+        ],
+        "previous": [
+          "G_V_B_2_3:F1:00017",
+          "G_V_B_2_3:F0:00016"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F1:00019",
+        "x": -155.25,
+        "y": -70.5429,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F1",
+        "lane_index": 1,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 56.4571,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F1:00020",
+          "G_V_B_2_3:F0:00021"
+        ],
+        "previous": [
+          "G_V_B_2_3:F1:00018",
+          "G_V_B_2_3:F0:00017"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F1:00020",
+        "x": -155.25,
+        "y": -67.5714,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F1",
+        "lane_index": 1,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 59.4286,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F1:00021",
+          "G_V_B_2_3:F0:00022"
+        ],
+        "previous": [
+          "G_V_B_2_3:F1:00019",
+          "G_V_B_2_3:F0:00018"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F1:00021",
+        "x": -155.25,
+        "y": -64.6,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F1",
+        "lane_index": 1,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 62.4,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F1:00022",
+          "G_V_B_2_3:F0:00023"
+        ],
+        "previous": [
+          "G_V_B_2_3:F1:00020",
+          "G_V_B_2_3:F0:00019"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F1:00022",
+        "x": -155.25,
+        "y": -61.6286,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F1",
+        "lane_index": 1,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 65.3714,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F1:00023",
+          "G_V_B_2_3:F0:00024"
+        ],
+        "previous": [
+          "G_V_B_2_3:F1:00021",
+          "G_V_B_2_3:F0:00020"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F1:00023",
+        "x": -155.25,
+        "y": -58.6571,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F1",
+        "lane_index": 1,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 68.3429,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F1:00024",
+          "G_V_B_2_3:F0:00025"
+        ],
+        "previous": [
+          "G_V_B_2_3:F1:00022",
+          "G_V_B_2_3:F0:00021"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F1:00024",
+        "x": -155.25,
+        "y": -55.6857,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F1",
+        "lane_index": 1,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 71.3143,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F1:00025",
+          "G_V_B_2_3:F0:00026"
+        ],
+        "previous": [
+          "G_V_B_2_3:F1:00023",
+          "G_V_B_2_3:F0:00022"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F1:00025",
+        "x": -155.25,
+        "y": -52.7143,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F1",
+        "lane_index": 1,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 74.2857,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F1:00026",
+          "G_V_B_2_3:F0:00027"
+        ],
+        "previous": [
+          "G_V_B_2_3:F1:00024",
+          "G_V_B_2_3:F0:00023"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F1:00026",
+        "x": -155.25,
+        "y": -49.7429,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F1",
+        "lane_index": 1,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 77.2571,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F1:00027",
+          "G_V_B_2_3:F0:00028"
+        ],
+        "previous": [
+          "G_V_B_2_3:F1:00025",
+          "G_V_B_2_3:F0:00024"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F1:00027",
+        "x": -155.25,
+        "y": -46.7714,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F1",
+        "lane_index": 1,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 80.2286,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F1:00028",
+          "G_V_B_2_3:F0:00029"
+        ],
+        "previous": [
+          "G_V_B_2_3:F1:00026",
+          "G_V_B_2_3:F0:00025"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F1:00028",
+        "x": -155.25,
+        "y": -43.8,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F1",
+        "lane_index": 1,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 83.2,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F1:00029",
+          "G_V_B_2_3:F0:00030"
+        ],
+        "previous": [
+          "G_V_B_2_3:F1:00027",
+          "G_V_B_2_3:F0:00026"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F1:00029",
+        "x": -155.25,
+        "y": -40.8286,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F1",
+        "lane_index": 1,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 86.1714,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F1:00030",
+          "G_V_B_2_3:F0:00031"
+        ],
+        "previous": [
+          "G_V_B_2_3:F1:00028",
+          "G_V_B_2_3:F0:00027"
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "from": "G_V_B_2_3:F0:00002",
+        "to": "G_V_B_2_3:F0:00003",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F0:00003",
+        "to": "G_V_B_2_3:F0:00004",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F0:00004",
+        "to": "G_V_B_2_3:F0:00005",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F0:00005",
+        "to": "G_V_B_2_3:F0:00006",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F0:00006",
+        "to": "G_V_B_2_3:F0:00007",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F0:00007",
+        "to": "G_V_B_2_3:F0:00008",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F0:00008",
+        "to": "G_V_B_2_3:F0:00009",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F0:00009",
+        "to": "G_V_B_2_3:F0:00010",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F0:00010",
+        "to": "G_V_B_2_3:F0:00011",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F0:00011",
+        "to": "G_V_B_2_3:F0:00012",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F0:00012",
+        "to": "G_V_B_2_3:F0:00013",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F0:00013",
+        "to": "G_V_B_2_3:F0:00014",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F0:00014",
+        "to": "G_V_B_2_3:F0:00015",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F0:00015",
+        "to": "G_V_B_2_3:F1:00017",
+        "type": "change_left",
+        "speed_mps": 13.8889,
+        "candidate": true,
+        "from_lane_id": "G_V_B_2_3:F0",
+        "to_lane_id": "G_V_B_2_3:F1",
+        "crossing_side": "left"
+      },
+      {
+        "from": "G_V_B_2_3:F1:00017",
+        "to": "G_V_B_2_3:F1:00018",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F1:00018",
+        "to": "G_V_B_2_3:F1:00019",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F1:00019",
+        "to": "G_V_B_2_3:F1:00020",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F1:00020",
+        "to": "G_V_B_2_3:F1:00021",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F1:00021",
+        "to": "G_V_B_2_3:F1:00022",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F1:00022",
+        "to": "G_V_B_2_3:F1:00023",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F1:00023",
+        "to": "G_V_B_2_3:F1:00024",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F1:00024",
+        "to": "G_V_B_2_3:F1:00025",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F1:00025",
+        "to": "G_V_B_2_3:F1:00026",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F1:00026",
+        "to": "G_V_B_2_3:F1:00027",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F1:00027",
+        "to": "G_V_B_2_3:F1:00028",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F1:00028",
+        "to": "G_V_B_2_3:F1:00029",
+        "type": "follow",
+        "speed_mps": 13.8889
+      }
+    ],
+    "estimated_travel_time_s": 5.348558921152863,
+    "lane_change_map_valid": true,
+    "route_uses_lane_change_edge": true
+  },
+  "route_selection_details": {
+    "scenario_id": "normal_F_left",
+    "status": "PASS_A_STAR_ROUTE_VERIFIED",
+    "runtime_status": "SUPPORTED_PENDING_RUNTIME",
+    "start": {
+      "waypoint_id": "G_V_B_2_3:F0:00002",
+      "offset_m": 38.628499999999995,
+      "position_xy_m": [
+        -151.75,
+        -121.0571
+      ],
+      "heading_rad": 1.570796,
+      "road_s_m": 5.9429
+    },
+    "goal": {
+      "waypoint_id": "G_V_B_2_3:F1:00029",
+      "offset_m": 35.65710000000001,
+      "position_xy_m": [
+        -155.25,
+        -40.8286
+      ]
+    },
+    "expected_change_edges": [
+      {
+        "from_waypoint_id": "G_V_B_2_3:F0:00015",
+        "to_waypoint_id": "G_V_B_2_3:F1:00017",
+        "edge_type": "change_left",
+        "direction": "F",
+        "side": "left",
+        "boundary_permission_key": "G_V_B_2_3:F0->G_V_B_2_3:F1:left",
+        "source_road_s_m": 44.5714
+      }
+    ],
+    "edge_selections": [
+      {
+        "requested_hint": 45,
+        "selected_station": 44.5714,
+        "selected_from_waypoint_id": "G_V_B_2_3:F0:00015",
+        "selected_to_waypoint_id": "G_V_B_2_3:F1:00017",
+        "selected_edge_type": "change_left",
+        "candidate_min": 29.7143,
+        "candidate_max": 56.4571,
+        "candidate_start_interval_m": [
+          27.0,
+          59.0
+        ],
+        "theoretical_boundary_station": null,
+        "distance_to_theoretical_boundary_m": null
+      }
+    ],
+    "turn_before_change": false,
+    "runtime_assertions": [
+      {
+        "assertion": "expected_edge_in_a_star_route",
+        "checker": "trace:expected_edge_in_a_star_route",
+        "status": "PENDING_RUNTIME"
+      },
+      {
+        "assertion": "exact_permission_identity",
+        "checker": "trace:exact_permission_identity",
+        "status": "PENDING_RUNTIME"
+      },
+      {
+        "assertion": "lane_change_complete",
+        "checker": "trace:lane_change_complete",
+        "status": "PENDING_RUNTIME"
+      }
+    ],
+    "route_edge_count": 26,
+    "route_uses_lane_change_edge": true
+  },
+  "converted_request": {
+    "from_waypoint_id": "G_V_B_2_3:F0:00015",
+    "to_waypoint_id": "G_V_B_2_3:F1:00017",
+    "goal_waypoint_id": "G_V_B_2_3:F1:00029"
+  },
+  "converted_ego": {
+    "initial_pose": {
+      "x_m": -151.75,
+      "y_m": -121.0571,
+      "z_m": 0.65,
+      "heading_rad": 1.570796
+    },
+    "initial_speed_mps": 5.0,
+    "target_speed_mps": 5.0
+  },
+  "run_budget": {
+    "limits": {
+      "simulation_time_s": 45.0,
+      "wall_time_s": 300.0
+    },
+    "stop_condition": {
+      "type": "simulation_time",
+      "at_s": 45.0
+    },
+    "overridden": true
+  },
+  "bounded_runner_summary": {
+    "issue": 22,
+    "run_id": "f6a1cbcb60ac45fabd493adb03659ac8",
+    "scenario_id": "normal_F_left",
+    "status": "PASS",
+    "runtime_status": "RUN",
+    "preflight_check_result": "CHECKED",
+    "webots_process": {
+      "argv": [
+        "C:\\Users\\ziyan\\AppData\\Local\\Programs\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+        "--mode=fast",
+        "--batch",
+        "--stdout",
+        "--stderr",
+        "--heartbeat=1000",
+        "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\worlds\\group2_city_demo.wbt"
+      ],
+      "cwd": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo",
+      "started_at_utc": "2026-10-22T11:06:48.433816+00:00",
+      "wall_time_s": 195.71323943138123,
+      "wall_time_limit_s": 300.0,
+      "rendering_enabled": true,
+      "timed_out": false,
+      "exit_code": 0,
+      "root_pid": 46432,
+      "controller_pid_handshakes": [
+        6168,
+        9092
+      ],
+      "only_owned_process_tree_terminated": false,
+      "workstation_lock": {
+        "path": "D:\\Projects\\26-S2-Assignment2-Group2\\.webots_workstation.lock",
+        "owner": {
+          "schema": 1,
+          "issue": 21,
+          "run_id": "f6a1cbcb60ac45fabd493adb03659ac8",
+          "pid": 2076,
+          "process_start_token": "134371407953188209",
+          "host": "Jackal-TX-AIR-2024",
+          "launcher": "run_issue22_scenario",
+          "argv": [
+            "examples/webots_demo/tools/issue21_runtime_adapter.py",
+            "--case",
+            "normal_F_left",
+            "--output",
+            "docs/issue29-evidence/issue29-round2-20261022-b1/normal-F-left-run",
+            "--mode",
+            "fast",
+            "--batch",
+            "--rendering",
+            "--simulation-time-s",
+            "45",
+            "--wall-time-s",
+            "300"
+          ],
+          "cwd": "D:\\Projects\\26-S2-Assignment2-Group2",
+          "acquired_utc": "2026-10-22T11:06:47.352517+00:00",
+          "preexisting_webots_processes": []
+        },
+        "release": "released",
+        "events": []
+      }
+    },
+    "scene_loaded_and_supervisor_started": true,
+    "camera_frame_received_by_production_pipeline": true,
+    "first_camera_frame": {
+      "controller": "group2_demo",
+      "stage": "first_camera_frame",
+      "pid": 6168,
+      "parent_pid": 54100,
+      "executable": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe",
+      "version": "3.12.14 | packaged by Anaconda, Inc. | (main, Aug 27 2026, 14:37:13) [MSC v.1942 64 bit (AMD64)]",
+      "wall_time_utc": "2026-10-22T11:07:04.052157+00:00",
+      "monotonic_time_s": 376499.187,
+      "simulation_time_s": 0.01,
+      "shape": [
+        180,
+        320,
+        3
+      ],
+      "byte_count": 172800
+    },
+    "production_perception_initialized": true,
+    "production_perception_components": {
+      "controller": "group2_demo",
+      "stage": "production_perception_initialized",
+      "pid": 6168,
+      "parent_pid": 54100,
+      "executable": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe",
+      "version": "3.12.14 | packaged by Anaconda, Inc. | (main, Aug 27 2026, 14:37:13) [MSC v.1942 64 bit (AMD64)]",
+      "wall_time_utc": "2026-10-22T11:07:03.108089+00:00",
+      "monotonic_time_s": 376498.25,
+      "lane_backend": "multitask_corridor",
+      "lane_detector_class": "CorridorLaneDetector",
+      "lane_checkpoint": "D:\\Projects\\26-S2-Assignment2-Group2\\checkpoints\\road_perception\\inference_fp32.pt",
+      "lane_model_loaded": true,
+      "object_detector_class": "YOLOObjectDetector",
+      "object_model_path": "D:\\Projects\\26-S2-Assignment2-Group2\\yolo26n.pt",
+      "object_model_loaded": true,
+      "object_image_size": 1280,
+      "traffic_sign_classifier_class": "GTSRBTrafficSignClassifier",
+      "traffic_sign_weights": "",
+      "traffic_sign_model_loaded": true,
+      "object_tracker_class": "DeepSORTObjectTracker",
+      "camera_period_ms": 50,
+      "basic_timestep_ms": 10,
+      "perception_gated": true,
+      "max_perception_age_s": 0.3,
+      "profiler_enabled": false
+    },
+    "actual_channel_packet_rows_by_channel": {
+      "42": 4500
+    },
+    "communication_smoke": {
+      "valid_rows": 2817,
+      "longest_fresh_sequence_rows": 2817,
+      "span_s": 28.160000000000004,
+      "sessions": [
+        "8df2608babab47409a13afbb0df2fc90"
+      ]
+    },
+    "publisher_packet_oracle": {
+      "valid_channel_42_coverage_packets": 4499,
+      "longest_contiguous_rows": 4499,
+      "span_s": 44.980000000000004,
+      "source_timestamps_s": [
+        0.01,
+        44.99
+      ],
+      "sequence_range": [
+        0,
+        4498
+      ],
+      "session_id": "8df2608babab47409a13afbb0df2fc90"
+    },
+    "receiver_publisher_correlation": {
+      "correlated_observation_rows": 2817,
+      "longest_contiguous_correlated_rows": 2817,
+      "span_s": 28.160000000000004,
+      "session_id": "8df2608babab47409a13afbb0df2fc90",
+      "sequence_range": [
+        549,
+        3365
+      ],
+      "source_timestamp_range_s": [
+        5.5,
+        33.660000000000004
+      ],
+      "age_min_s": 0.00999999999999801,
+      "age_max_s": 0.010000000000005116,
+      "correlation_failures": [],
+      "correlation_not_applicable_count": 1683,
+      "correlation_not_applicable_samples": [
+        {
+          "trace_index": 0,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 1,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 2,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 3,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 4,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 5,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 6,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 7,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 8,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 9,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 10,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 11,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 12,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 13,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 14,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 15,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 16,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 17,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 18,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 19,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 20,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 21,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 22,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 23,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 24,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 25,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 26,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 27,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 28,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 29,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 30,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 31,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 32,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 33,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 34,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 35,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 36,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 37,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 38,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 39,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 40,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 41,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 42,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 43,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 44,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 45,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 46,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 47,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 48,
+          "reason": "no packet observed or claimed for this planning cycle"
+        },
+        {
+          "trace_index": 49,
+          "reason": "no packet observed or claimed for this planning cycle"
+        }
+      ],
+      "status": "PASS"
+    },
+    "expected_gate_branch": "planner_accepted_exact_edge",
+    "expected_gate_branch_observed_by_log_or_oracle": true,
+    "independent_traffic_geometry_oracle": {
+      "sample_count": 0,
+      "samples": [],
+      "packet_correlation_failures": [
+        {
+          "trace_index": 4400,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4401,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4402,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4403,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4404,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4405,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4406,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4407,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4408,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4409,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4410,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4411,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4412,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4413,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4414,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4415,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4416,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4417,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4418,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4419,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4420,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4421,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4422,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4423,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4424,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4425,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4426,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4427,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4428,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4429,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4430,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4431,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4432,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4433,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4434,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4435,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4436,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4437,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4438,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4439,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4440,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4441,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4442,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4443,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4444,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4445,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4446,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4447,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4448,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4449,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4450,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4451,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4452,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4453,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4454,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4455,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4456,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4457,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4458,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4459,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4460,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4461,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4462,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4463,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4464,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4465,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4466,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4467,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4468,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4469,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4470,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4471,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4472,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4473,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4474,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4475,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4476,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4477,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4478,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4479,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4480,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4481,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4482,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4483,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4484,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4485,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4486,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4487,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4488,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4489,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4490,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4491,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4492,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4493,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4494,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4495,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4496,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4497,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4498,
+          "reason": "trace row has no valid packet identity"
+        },
+        {
+          "trace_index": 4499,
+          "reason": "trace row has no valid packet identity"
+        }
+      ],
+      "packet_correlated_trace_row_count": 0,
+      "rear_gap_gt_15_and_ttc_lt_3_matches": [],
+      "all_rear_gap_gt_15_and_ttc_lt_3_matches": [],
+      "expected_actor_id": null,
+      "expected_actor_ids": [],
+      "expected_actor_samples": [],
+      "expected_actor_front_gap_below_15_matches": [],
+      "expected_actor_rear_gap_below_15_matches": [],
+      "expected_actor_far_no_ttc_matches": [],
+      "expected_actor_roles_observed": {
+        "front": [],
+        "rear": []
+      },
+      "expected_front_and_rear_ids_observed": false,
+      "packet_target_lane_membership_sample_count": 4500,
+      "packet_target_lane_actor_ids_tail": [
+        {
+          "simulation_time_s": 44.910000000000004,
+          "target_lane_actor_ids": []
+        },
+        {
+          "simulation_time_s": 44.92,
+          "target_lane_actor_ids": []
+        },
+        {
+          "simulation_time_s": 44.93,
+          "target_lane_actor_ids": []
+        },
+        {
+          "simulation_time_s": 44.94,
+          "target_lane_actor_ids": []
+        },
+        {
+          "simulation_time_s": 44.95,
+          "target_lane_actor_ids": []
+        },
+        {
+          "simulation_time_s": 44.96,
+          "target_lane_actor_ids": []
+        },
+        {
+          "simulation_time_s": 44.97,
+          "target_lane_actor_ids": []
+        },
+        {
+          "simulation_time_s": 44.980000000000004,
+          "target_lane_actor_ids": []
+        },
+        {
+          "simulation_time_s": 44.99,
+          "target_lane_actor_ids": []
+        },
+        {
+          "simulation_time_s": 45.0,
+          "target_lane_actor_ids": []
+        }
+      ],
+      "expected_adjacent_actor_excluded_from_target_lane": false
+    },
+    "dynamic_actor_motion_oracle": {
+      "applicable": false,
+      "status": "NOT_APPLICABLE"
+    },
+    "lane_change_completion_oracle": {
+      "route_contains_exact_edge": true,
+      "route_epoch": 1,
+      "edge_key": "1:13:G_V_B_2_3:F0:00015->G_V_B_2_3:F1:00017:change_left",
+      "exact_edge_acceptance_rows": 1,
+      "acceptance_precedes_completion_feedback": true,
+      "identity_completion_feedback_rows": 2,
+      "identity_completion_feedback_time_s": 33.67,
+      "post_feedback_trace_rows": 1134,
+      "stable_target_lane_samples": 1134,
+      "stable_target_lane_span_s": 11.329999999999998,
+      "stable_target_lane_window_times_s": [
+        33.67,
+        45.0
+      ],
+      "max_stable_lateral_error_m": 0.04959126780241263,
+      "stable_sample_gap_limit_s": 0.12,
+      "stable_window_model": "continuous original trace order; exact edge/epoch, IDLE, lateral bound, increasing nonnegative time, bounded sample gap",
+      "complete": true
+    },
+    "rejection_measurement_gate_oracle": {},
+    "fault_recovery_oracle": [],
+    "diagnostic_tail": {
+      "stdout": "",
+      "stderr": ""
+    },
+    "evidence_files": {
+      "manifest": "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\issue29-evidence\\issue29-round2-20261022-b1\\normal-F-left-run\\webots\\scenario_manifest.json",
+      "configuration": "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\issue29-evidence\\issue29-round2-20261022-b1\\normal-F-left-run\\webots\\scenario.json",
+      "packets": "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\issue29-evidence\\issue29-round2-20261022-b1\\normal-F-left-run\\webots\\publisher_packets.jsonl",
+      "ego_trace": "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\issue29-evidence\\issue29-round2-20261022-b1\\normal-F-left-run\\webots\\ego_trace.jsonl",
+      "actor_motion": "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\issue29-evidence\\issue29-round2-20261022-b1\\normal-F-left-run\\webots\\actor_motion.jsonl",
+      "supervisor_events": "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\issue29-evidence\\issue29-round2-20261022-b1\\normal-F-left-run\\webots\\supervisor_runtime.jsonl",
+      "stdout": "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\issue29-evidence\\issue29-round2-20261022-b1\\normal-F-left-run\\webots\\webots_stdout.log",
+      "stderr": "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\issue29-evidence\\issue29-round2-20261022-b1\\normal-F-left-run\\webots\\webots_stderr.log",
+      "controller_startup": "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\issue29-evidence\\issue29-round2-20261022-b1\\normal-F-left-run\\webots\\controller_startup"
+    }
+  },
+  "bounded_runner_exit_code": 0,
+  "final_analysis_command": [
+    "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe",
+    "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\tools\\analyze_lane_change_trace.py",
+    "--trace",
+    "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\issue29-evidence\\issue29-round2-20261022-b1\\normal-F-left-run\\webots\\ego_trace.jsonl",
+    "--graph",
+    "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\waypoints\\group2_city_navigation_waypoints.json",
+    "--manifest",
+    "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\scenarios\\issue21_lane_change_acceptance.json",
+    "--scenario-id",
+    "normal_F_left",
+    "--route-json",
+    "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\issue29-evidence\\issue29-round2-20261022-b1\\normal-F-left-run\\webots\\navigation",
+    "--events",
+    "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\issue29-evidence\\issue29-round2-20261022-b1\\normal-F-left-run\\webots\\supervisor_runtime.jsonl",
+    "--world",
+    "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\worlds\\group2_city_demo.wbt",
+    "--out-dir",
+    "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\issue29-evidence\\issue29-round2-20261022-b1\\normal-F-left-run\\issue21_analysis"
+  ],
+  "final_analysis": {
+    "status": "PASS",
+    "reported_status": "PASS",
+    "binding_issues": [],
+    "summary_path": "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\issue29-evidence\\issue29-round2-20261022-b1\\normal-F-left-run\\issue21_analysis\\summary.json",
+    "evidence": {
+      "trace_path": "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\issue29-evidence\\issue29-round2-20261022-b1\\normal-F-left-run\\webots\\ego_trace.jsonl",
+      "trace_sha256": "9f6513d1f6009bfaddb166d7ddd66b492e19566c1dd41a60bd7059f545d79617",
+      "manifest_path": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\scenarios\\issue21_lane_change_acceptance.json",
+      "manifest_sha256": "c147879457fa478937f48435427223523a89ac27f9c7ac5c87edc25cc5b09e83",
+      "scenario_id": "normal_F_left",
+      "actual_route_path": "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\issue29-evidence\\issue29-round2-20261022-b1\\normal-F-left-run\\webots\\navigation\\current_route.json",
+      "actual_route_sha256": "72f2c78b43c250589c22928d942c13520c15cf1ced6efd1655e4cf10908cb9e6",
+      "supervisor_events_path": "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\issue29-evidence\\issue29-round2-20261022-b1\\normal-F-left-run\\webots\\supervisor_runtime.jsonl",
+      "supervisor_events_sha256": "9593a5f686e0dc0034d8cd738bf91e90a2d9efc5fd393e0ef355c9329b6378f7",
+      "run_id": "f6a1cbcb60ac45fabd493adb03659ac8",
+      "route_epoch": 1,
+      "actual_route_candidates": [
+        {
+          "path": "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\issue29-evidence\\issue29-round2-20261022-b1\\normal-F-left-run\\webots\\navigation\\current_route.json",
+          "sha256": "72f2c78b43c250589c22928d942c13520c15cf1ced6efd1655e4cf10908cb9e6",
+          "route_epoch": 1
+        }
+      ],
+      "map_path": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\waypoints\\group2_city_navigation_waypoints.json",
+      "map_sha256": "e0165de2064c664d39ffd477e5afe8a185d37d1f2771cbefc0d19710d82ec065",
+      "map_version": 2,
+      "world_path": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\worlds\\group2_city_demo.wbt",
+      "world_sha256": "a9de04d73d5b25c28fe3ced5e4c550bcea432b9e21955a278774e3d63671cf93",
+      "world_version": "R2025a",
+      "policy_path": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\worlds\\group2_city_demo.lane_change_policy.json",
+      "policy_sha256": "753648b7b36e66dd4aeb85ff6fe7e9f7adc2dd440f9fb1cc362fef4dcf3a4b84"
+    },
+    "scene_status": "PASS",
+    "scenario_status": "PASS",
+    "scenario_assertions": [
+      {
+        "assertion": "actual_route_identity",
+        "checker": "actual_route:epoch_and_edge_key_match_trace",
+        "status": "PASS",
+        "matched_identity_count": 1
+      },
+      {
+        "assertion": "expected_edge_in_a_star_route",
+        "checker": "actual_route_exact_edge_identity",
+        "status": "PASS",
+        "expected_edges": [
+          [
+            "G_V_B_2_3:F0:00015",
+            "G_V_B_2_3:F1:00017",
+            "change_left"
+          ]
+        ],
+        "matched_edges": 1
+      },
+      {
+        "assertion": "exact_permission_identity",
+        "checker": "actual_route+map+trace:permission_record_hash_and_scope",
+        "status": "PASS",
+        "reason": null,
+        "failure_count": 0,
+        "missing_evidence": [],
+        "qualified_observation_count": 1,
+        "edges": [
+          {
+            "route_epoch": 1,
+            "edge_key": "1:13:G_V_B_2_3:F0:00015->G_V_B_2_3:F1:00017:change_left",
+            "permission_record_id": "G_V_B_2_3:F0->G_V_B_2_3:F1:left",
+            "permission_record_key": "729306ddc7b840db75e259d823c4a27915adb8963f1b537e198bd9b70f380713",
+            "trace_sample_count": 2817,
+            "start_range_m": [
+              27.0,
+              59.0
+            ],
+            "crossing_range_m": [
+              20.0,
+              84.0
+            ]
+          }
+        ]
+      },
+      {
+        "assertion": "lane_change_complete",
+        "checker": "trace:matching_feedback_then_stable_target_lane",
+        "status": "PASS",
+        "evidence": {
+          "complete": true,
+          "route_epoch": 1,
+          "edge_key": "1:13:G_V_B_2_3:F0:00015->G_V_B_2_3:F1:00017:change_left",
+          "feedback_time_s": 33.67,
+          "stable_target_lane_span_s": 11.32,
+          "stable_sample_count": 1133,
+          "maximum_lane_center_error_m": 0.04959126780241263
+        }
+      }
+    ],
+    "analyzer_exit_code": 0
+  },
+  "status": "FINAL_PASS",
+  "actual_route_candidates": [
+    {
+      "path": "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\issue29-evidence\\issue29-round2-20261022-b1\\normal-F-left-run\\webots\\navigation\\current_route.json",
+      "sha256": "72f2c78b43c250589c22928d942c13520c15cf1ced6efd1655e4cf10908cb9e6"
+    },
+    {
+      "path": "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\issue29-evidence\\issue29-round2-20261022-b1\\normal-F-left-run\\webots\\navigation\\navigation_request.json",
+      "sha256": "c46e816d94c829d66b30fbff75dabf2be4bdf33f2e7501c511440c5543e51a57"
+    }
+  ]
+}

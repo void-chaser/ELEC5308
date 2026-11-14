@@ -1,0 +1,103 @@
+{
+ "matrix_schema_version": 1,
+ "title": "Issue #31 round 2 - straight 8 m/s approach on G_V_D_4_5",
+ "scene": {
+  "policy": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+  "policy_sha256": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+  "waypoint_graph": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+  "waypoint_graph_sha256": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+  "world": "examples/webots_demo/worlds/group2_city_demo.wbt",
+  "world_sha256": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b"
+ },
+ "cases": [
+  {
+   "actor_registry": {
+    "expected_count": 58,
+    "source": "city_world_controllerArgs"
+   },
+   "actors": [
+    {
+     "control_mode": "physics_solid_stationary",
+     "def": "GRID_PARKED_001",
+     "position": {
+      "heading_rad": 1.570796,
+      "x_m": 148.25,
+      "y_m": 295.6698,
+      "z_m": 0.65
+     }
+    }
+   ],
+   "ego": {
+    "initial_pose": {
+     "x_m": 144.75,
+     "y_m": 228.5698,
+     "z_m": 0.65,
+     "heading_rad": 1.570796
+    },
+    "initial_speed_mps": 0.0,
+    "target_speed_mps": 8.0
+   },
+   "expected": {
+    "gate_branch": "planner_accepted_exact_edge",
+    "outcome": "lane_change_complete",
+    "expected_actor_id": "GRID_PARKED_001"
+   },
+   "faults": [],
+   "lane_change": {
+    "direction": "F",
+    "from_lane_id": "G_V_D_4_5:F1",
+    "from_waypoint_id": "G_V_D_4_5:F1:00020",
+    "goal_waypoint_id": "G_V_D_4_5:F0:00042",
+    "lane_tangent_xy": [
+     0.0,
+     1.0
+    ],
+    "road_id": "G_V_D_4_5",
+    "side": "right",
+    "target_lane_reference_xy_m": [
+     148.25,
+     237.9767
+    ],
+    "to_lane_id": "G_V_D_4_5:F0",
+    "to_waypoint_id": "G_V_D_4_5:F0:00022"
+   },
+   "limits": {
+    "simulation_time_s": 25.0,
+    "wall_time_s": 420.0
+   },
+   "navigation_request": {
+    "from_waypoint_id": "G_V_D_4_5:F1:00020",
+    "goal_waypoint_id": "G_V_D_4_5:F0:00042",
+    "to_waypoint_id": "G_V_D_4_5:F0:00022"
+   },
+   "request_trigger": {
+    "at_s": 2.0,
+    "type": "simulation_time"
+   },
+   "scenario_id": "straight_080mps_F0",
+   "scene": {
+    "policy": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+    "policy_sha256": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+    "waypoint_graph": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+    "waypoint_graph_sha256": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+    "world": "examples/webots_demo/worlds/group2_city_demo.wbt",
+    "world_sha256": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b"
+   },
+   "schema_version": 1,
+   "stop_condition": {
+    "type": "simulation_time",
+    "at_s": 25.0
+   },
+   "test_only": true,
+   "tolerances": {
+    "actor_velocity_derivative_mps": 1.0,
+    "closing_speed_mps": 1.0,
+    "gap_m": 1.0,
+    "lane_center_error_m": 0.75,
+    "speed_mps": 0.75,
+    "stable_window_s": 0.75,
+    "ttc_s": 0.35
+   }
+  }
+ ]
+}

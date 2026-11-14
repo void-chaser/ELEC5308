@@ -1,0 +1,23 @@
+{
+  "username": "void-chaser",
+  "timestamp": "2026-08-12T23:04:46.591485",
+  "lab": "lab2",
+  "comet_url": "https://www.comet.com/void-chaser/elec5308-lab2/6bd0050f13ee421b92b9fdbbc1b61eb4",
+  "M1_num_classes": 43,
+  "M1_train_size": 22644,
+  "M1_val_size": 3996,
+  "M1_test_size": 12630,
+  "M2_model_name": "TrafficSignCNN",
+  "M2_param_count": 589771,
+  "M3_best_val_acc": 0.994994994994995,
+  "M3_n_epochs": 15,
+  "M3_final_train_loss": 0.07425816221048503,
+  "M4_test_accuracy": 0.947347585114806,
+  "M4_f1_macro": 0.9170051555025853,
+  "M4_f1_micro": 0.947347585114806,
+  "M4_f1_weighted": 0.9473585307760756,
+  "M4_precision_macro": 0.9256716255284867,
+  "M4_recall_macro": 0.9165511875870821,
+  "M5_tl_test_accuracy": 0.9770387965162312,
+  "M5_tl_f1_macro": 0.9578735300703735
+}

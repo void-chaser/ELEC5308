@@ -1,0 +1,99 @@
+﻿Lint and unit tests	Run Ruff	﻿2026-10-23T10:45:20.2457017Z ##[group]Run python -m ruff check .
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.2457303Z ^[[36;1mpython -m ruff check .^[[0m
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.2490538Z shell: /usr/bin/bash -e {0}
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.2490771Z env:
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.2490973Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.17/x64
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.2491446Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.17/x64/lib/pkgconfig
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.2491776Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.17/x64
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.2492048Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.17/x64
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.2492319Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.17/x64
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.2492580Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.17/x64/lib
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.2492805Z ##[endgroup]
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3305019Z F401 [*] `pytest` imported but unused
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3305611Z   --> examples/webots_demo/tests/test_check_lane_change_map.py:14:8
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3305980Z    |
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3306241Z 12 | from pathlib import Path
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3306586Z 13 |
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3306829Z 14 | import pytest
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3307089Z    |        ^^^^^^
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3307333Z 15 |
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3307609Z 16 | ROOT = Path(__file__).resolve().parents[3]
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3308064Z    |
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3308327Z help: Remove unused import: `pytest`
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3308617Z    |
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3308843Z 13 |
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3309077Z    - import pytest
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3309327Z 14 |
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3309546Z    |
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3309697Z 
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3311794Z RUF100 [*] Unused `noqa` directive (non-enabled: `E402`)
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3312388Z   --> examples/webots_demo/tests/test_check_lane_change_map.py:20:42
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3314390Z    |
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3314783Z 18 | sys.path.insert(0, str(TOOLS))
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3315311Z 19 |
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3315683Z 20 | import check_lane_change_map as checker  # noqa: E402
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3316212Z    |                                          ^^^^^^^^^^^^
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3316882Z 21 |
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3317069Z 22 | EXPECTED_CHECKS = [
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3317317Z    |
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3317497Z help: Remove unused `noqa` directive
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3317726Z    |
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3317900Z 19 |
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3318125Z    - import check_lane_change_map as checker  # noqa: E402
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3318428Z 20 + import check_lane_change_map as checker
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3318665Z 21 |
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3318826Z    |
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3318908Z 
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3319039Z EXE001 Shebang is present but file is not executable
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3319368Z  --> examples/webots_demo/tools/check_lane_change_map.py:1:1
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3319641Z   |
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3319814Z 1 | #!/usr/bin/env python3
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3320142Z   | ^^^^^^^^^^^^^^^^^^^^^^
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3320447Z 2 | """Read-only consistency check for the chained city map assets (issue #23).
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3320727Z   |
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3320817Z 
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3320916Z RUF059 Unpacked variable `top_row` is never used
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3321396Z    --> examples/webots_demo/tools/check_lane_change_map.py:226:13
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3321656Z     |
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3321804Z 224 |         return row["ok"], row
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3321987Z 225 |
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3322159Z 226 |     top_ok, top_row = scene_ok(data.get("scene", {}))
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3322374Z     |             ^^^^^^^
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3322539Z 227 |     cases = data.get("cases", [])
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3322720Z 228 |     failures = []
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3322866Z     |
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3323078Z help: Prefix it with an underscore or any other dummy variable pattern
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3323315Z     |
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3323437Z 225 |
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3323603Z     -     top_ok, top_row = scene_ok(data.get("scene", {}))
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3323851Z 226 +     top_ok, _top_row = scene_ok(data.get("scene", {}))
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3324070Z 227 |     cases = data.get("cases", [])
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3324427Z     |
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3324604Z note: This is an unsafe fix and may change runtime behavior
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3324763Z 
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3324834Z UP017 [*] Use `datetime.UTC` alias
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3325065Z    --> examples/webots_demo/tools/check_lane_change_map.py:292:39
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3325301Z     |
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3325438Z 290 |     report = {
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3325619Z 291 |         "tool": "check_lane_change_map.py",
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3325914Z 292 |         "generated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3326244Z     |                                       ^^^^^^^^^^^^
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3326495Z 293 |         "inputs": {"world": str(world), "policy": str(policy),
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3326817Z 294 |                    "graph": str(graph), "navigation_graph": str(navigation),
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3327051Z     |
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3327193Z help: Convert to `datetime.UTC` alias
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3327370Z     |
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3327503Z 36  | import sys
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3327670Z     - from datetime import datetime, timezone
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3327893Z 37  + from datetime import datetime, timezone, UTC
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3328107Z 38  | from pathlib import Path
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3328418Z --------------------------------------------------------------------------------
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3328676Z 291 |         "tool": "check_lane_change_map.py",
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3328963Z     -         "generated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3329287Z 292 +         "generated_utc": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"),
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3329577Z 293 |         "inputs": {"world": str(world), "policy": str(policy),
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3329791Z     |
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3329881Z 
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3329939Z Found 5 errors.
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3330178Z [*] 3 fixable with `--fix` (1 unsafe fix available with `--fix --unsafe-fixes`).
+Lint and unit tests	Run Ruff	2026-10-23T10:45:20.3339016Z ##[error]Process completed with exit code 1.

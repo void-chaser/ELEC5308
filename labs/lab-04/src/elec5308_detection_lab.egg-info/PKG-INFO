@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: elec5308-detection-lab
+Version: 0.1.0
+Summary: ELEC5308 Week 4 lab: confidence filtering and non-maximum suppression
+Requires-Python: >=3.10
+Requires-Dist: numpy>=1.24
+Requires-Dist: matplotlib>=3.7

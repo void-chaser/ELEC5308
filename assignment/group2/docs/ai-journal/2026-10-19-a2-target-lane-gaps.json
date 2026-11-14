@@ -1,0 +1,46 @@
+{
+  "studentId": "Tianyu-Lin1",
+  "groupId": "2",
+  "taskId": "Assignment 2 - Target-lane vehicle association and gaps",
+  "tool": "ChatGPT (Codex)",
+  "isPaid": false,
+  "modelVersion": "GPT-6 (Codex)",
+  "language": "Chinese (Simplified) and English",
+  "interactions": [
+    {
+      "prompt": "Inspect the Assignment 2 Perception and Lane Change Planner interface, confirm ownership of the five TargetLaneObservation fields, and identify missing live outputs without changing teammates' code.",
+      "response": "Read the repository's responsibility table and traced the shared Detection, LaneResult and planning interfaces. Confirmed that object perception owns vehicle detection, tracking and distance evidence for front/rear gaps; lane/road perception owns target-lane geometry and crossing evidence. The existing Webots adapter has only a front camera, and the live demo does not build a TargetLaneObservation.",
+      "intent": "Interface and ownership review",
+      "aiAccuracy": "Mostly Correct",
+      "verificationMethod": "Source and documentation inspection",
+      "evaluationConfidence": 4
+    },
+    {
+      "prompt": "Implement my target-lane vehicle association and gap outputs, write the AI journal, then push the change and open a pull request.",
+      "response": "Added a perception-side TargetLaneGapEstimator with an explicit adjacent-lane corridor input. It associates projected front vehicles and ego-frame rear observations with target-lane boundaries, selects nearest front/rear clearances, and returns None when geometry, localisation or certified observation coverage is missing. It does not modify the lane detector, planner, controller or Webots adapter, and does not fabricate rear sensing. Added eight focused tests and interface documentation.",
+      "intent": "Implementation and contribution",
+      "aiAccuracy": "Mostly Correct",
+      "verificationMethod": "50 related tests, Ruff, formatting and diff review",
+      "evaluationConfidence": 4
+    },
+    {
+      "prompt": "Address the PR #14 review finding that camera-relative vehicle distances were compared with an ego-frame target-lane corridor, add a coordinate-frame regression test, and update the pull request.",
+      "response": "Merged current upstream main, whose Webots adapter and ground-plane distance estimator now publish vehicle-frame Detection distances using the measured camera forward offset. Clarified that the target-lane corridor, detections, rear observations and certified ranges must share the vehicle origin, while bumper offsets only adjust final clearance. Added a regression case where using camera depth at the wrong station would associate a vehicle with a curved target lane, but the corrected ego-frame distance excludes it.",
+      "intent": "Review remediation and integration",
+      "aiAccuracy": "Mostly Correct",
+      "verificationMethod": "Target-lane and distance unit tests, Ruff, source inspection and Git diff review; no live Webots lane-change run",
+      "evaluationConfidence": 4
+    }
+  ],
+  "metaReflection": {
+    "utilityScore": 4,
+    "processEvolution": "The interface review showed that the current detection stream contains forward range and lateral bounds but no target-lane assignment or rear observation. The implementation therefore introduced a small perception-side association API that accepts explicit target-lane geometry and independently certified front/rear observation ranges.",
+    "criticalMoment": "An empty detection list cannot prove that the target lane is clear. The estimator reports a finite clearance lower bound only when the corresponding sensor range and lane geometry are supplied; otherwise it returns None. This preserves the planner's fail-closed behaviour when the existing front-only Webots setup has no rear view.",
+    "skillDependency": "AI assisted with interface tracing, the estimator implementation, focused regression cases and documentation. Team members still need to supply adjacent-lane geometry and legal marking interpretation, rear/side sensing or other verified rear coverage, camera calibration, and live Webots validation before enabling real lane changes.",
+    "synthesis": "The new gap interface passes 50 related tests and Ruff checks. It converts suitably localised target-lane vehicle observations into conservative front/rear distances, but the current demo cannot provide a real rear gap or complete TargetLaneObservation. No end-to-end lane-change success is claimed."
+  },
+  "tags": ["Assignment2", "perception", "lane-change", "tracking", "distance", "integration"],
+  "status": "complete",
+  "id": "a690d919-182d-4f46-a504-6b3b15112933",
+  "createdAt": "2026-10-19T05:35:19Z"
+}

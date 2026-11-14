@@ -1,0 +1,24 @@
+status FAIL RUN
+completion {
+ "route_contains_exact_edge": true,
+ "route_epoch": 1,
+ "edge_key": "1:1:G_V_B_2_3:F0:00016->G_V_B_2_3:F1:00018:change_left",
+ "exact_edge_acceptance_rows": 1,
+ "acceptance_precedes_completion_feedback": false,
+ "identity_completion_feedback_rows": 0,
+ "identity_completion_feedback_time_s": null,
+ "post_feedback_trace_rows": 0,
+ "stable_target_lane_samples": 0,
+ "stable_target_lane_span_s": 0.0,
+ "stable_target_lane_window_times_s": [],
+ "max_stable_lateral_error_m": null,
+ "stable_sample_gap_limit_s": 0.12,
+ "stable_window_model": "continuous original trace order; exact edge/epoch, IDLE, lateral bound, increasing nonnegative time, bounded sample gap",
+ "complete": false
+}
+rejection {}
+rows 1500 last t 15.0
+gate reasons [(None, 1299), ('navigation_not_active', 200), ('planner_accepted_exact_edge', 1)]
+gate results [('maintained', 1299), ('not_requested', 200), ('accepted', 1)]
+planner states [('EXECUTING', 1300), ('IDLE', 200)]
+ego speed max 2.256300000000001 mean last 50 4.7371171174331124e-09

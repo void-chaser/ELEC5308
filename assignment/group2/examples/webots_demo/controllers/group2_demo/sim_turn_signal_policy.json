@@ -1,0 +1,14 @@
+{
+  "note": "Webots-only coursework assumption: these turns are modelled as unsignalised LEFT turns. Not a real-road traffic rule. Requires GROUP2_SIM_LEFT_TURN_SIGNAL_EXEMPT=1.",
+  "left_turn_signal_exempt_junctions": [
+    "G_B2",
+    "G_B3",
+    "G_B4",
+    "G_C2",
+    "G_C3",
+    "G_C4",
+    "G_D2",
+    "G_D3",
+    "G_D4"
+  ]
+}

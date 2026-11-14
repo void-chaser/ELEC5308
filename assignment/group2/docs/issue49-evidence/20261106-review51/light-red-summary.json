@@ -1,0 +1,63 @@
+{
+  "run_dir": "docs\\issue49-evidence\\20261106-review51\\webots-light-straight-r2",
+  "run_id": "review51-light-straight-r2",
+  "scenario": "light_straight",
+  "monitor_reason": "route end rest held",
+  "t_last": 64.29,
+  "records": 6429,
+  "candidate_commit": null,
+  "final_state": null,
+  "final_phase": null,
+  "final_station_m": null,
+  "events": [
+    {
+      "t": 34.5,
+      "kind": "release",
+      "state": null,
+      "phase": "JUNCTION_APPROACH",
+      "x_m": -1.778,
+      "y_m": -188.942,
+      "heading_rad": 1.58874,
+      "speed_mps": 0.0,
+      "latched": false,
+      "track_id": null,
+      "map_verified": false,
+      "cached_remaining_m": null,
+      "map_stop_line_position_m": null,
+      "map_stop_line_remaining_m": null,
+      "payload": {
+        "reason": "map_verified_same_signal_green",
+        "signal_id": 1012,
+        "cached_remaining_m": 2.81,
+        "observed_green_distance_m": 2.81
+      }
+    }
+  ],
+  "red_stops": [
+    {
+      "start_t": 26.11,
+      "start_x_m": -1.777,
+      "start_y_m": -188.954,
+      "start_heading_rad": 1.58869,
+      "track_id": 1012,
+      "map_verified": true,
+      "map_stop_line_position_m": [
+        0.0,
+        -182.42
+      ],
+      "map_remaining_min_m": 2.811679268270555,
+      "map_remaining_max_m": 2.8232251154753394,
+      "cached_remaining_min_m": 2.811679268270555,
+      "cached_remaining_max_m": 2.823225115475343,
+      "frames": 839,
+      "end_t": 34.5,
+      "end_speed_mps": 0.0
+    }
+  ],
+  "checks": {
+    "geometric_releases": 0,
+    "false_release_before_line": 0,
+    "has_ignored_passed_line": false,
+    "has_estimated_anchor_hold": false
+  }
+}

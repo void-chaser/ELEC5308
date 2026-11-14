@@ -1,0 +1,33 @@
+{
+ "normal_F_left": {
+  "run_dir": "docs\\issue22-evidence\\issue22-r3-20261023-a\\normal_F_left",
+  "cycles": 4500,
+  "runner_exit_code": 0,
+  "timed_out": false,
+  "webots_wall_time_s": 239.58040523529053,
+  "simulation_time_s": 45.0,
+  "realtime_factor": 0.18782838252488038,
+  "analyzer_status": "PASS",
+  "analyzer_safety_status": "PASS",
+  "invariant_violation_count": 0,
+  "runner_status": "FINAL_PASS",
+  "verifier_completion": null,
+  "completion_time_s": 33.68,
+  "completion_window_cycles": 201,
+  "completion_window_emergency_stops": 0,
+  "completion_window_hold": 0,
+  "whole_run_hold": 0,
+  "zero_obstacle_speed_cycles": 0,
+  "fusion_cycles": 4300,
+  "dropped_detections": 335,
+  "skipped_fusion_cycles": 0,
+  "skipped_reasons": {},
+  "completed_label_rows": 1,
+  "completed_rows": [
+   {
+    "t": 33.67,
+    "reason": "change_completed_progress_feedback_pending"
+   }
+  ]
+ }
+}

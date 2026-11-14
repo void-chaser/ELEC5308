@@ -1,0 +1,143 @@
+{
+  "schema": "junction_validation_scene/v1",
+  "name": "J3",
+  "purpose": "Minimal three-lane-to-three-lane junction for offline verification of the two explicit connectors in junction_connector_allowlist.json. This is a synthetic validation scene. It is not a change to group2_city_demo.wbt, to the city navigation graph, or to the map hash chain.",
+  "traffic_side": "left",
+  "step_m": 2,
+  "turn_step_m": 0.5,
+  "arm_length_m": 60,
+  "junction_radius_m": 23,
+  "junction_radius_source": "Measured on group2_city_navigation_waypoints.json: road centreline endpoints lie 23.0 m from each junction centre (all 24 arm ends), and connector nodes lie within 24.42 m of the centre.",
+  "roads": {
+    "H_W": {
+      "start_junction": "",
+      "end_junction": "J",
+      "lanes": 3,
+      "forward_lanes": 3,
+      "width_m": 10.5,
+      "speed_mps": 13.9,
+      "heading": "east (entry)",
+      "centreline_m": [
+        [
+          -60,
+          0
+        ],
+        [
+          -23,
+          0
+        ]
+      ]
+    },
+    "H_E": {
+      "start_junction": "J",
+      "end_junction": "",
+      "lanes": 3,
+      "forward_lanes": 3,
+      "width_m": 10.5,
+      "speed_mps": 13.9,
+      "heading": "east (exit)",
+      "centreline_m": [
+        [
+          23,
+          0
+        ],
+        [
+          60,
+          0
+        ]
+      ]
+    },
+    "V_N": {
+      "start_junction": "",
+      "end_junction": "J",
+      "lanes": 3,
+      "forward_lanes": 3,
+      "width_m": 10.5,
+      "speed_mps": 13.9,
+      "heading": "south (entry)",
+      "centreline_m": [
+        [
+          0,
+          -60
+        ],
+        [
+          0,
+          -23
+        ]
+      ]
+    },
+    "V_S": {
+      "start_junction": "J",
+      "end_junction": "",
+      "lanes": 3,
+      "forward_lanes": 3,
+      "width_m": 10.5,
+      "speed_mps": 13.9,
+      "heading": "north (exit)",
+      "centreline_m": [
+        [
+          0,
+          23
+        ],
+        [
+          0,
+          60
+        ]
+      ]
+    }
+  },
+  "junctions": {
+    "J": {
+      "x": 0,
+      "y": 0,
+      "connected_road_ids": [
+        "H_W",
+        "H_E",
+        "V_N",
+        "V_S"
+      ]
+    }
+  },
+  "acceptance": {
+    "_note": "Thresholds are fixed before any run. Sources are the measured base city graph (basis) and the geometry of the base generator (basis_2).",
+    "max_connector_radius_m": 24.5,
+    "radius_basis": "Base city connectors reach 24.42 m from the junction centre; the arm end is 23.0 m. 24.5 m allows the base maximum plus rounding.",
+    "max_end_gap_m": 2,
+    "gap_basis": "Base city connector-to-exit joints have a gap of 1.98 m at most.",
+    "max_end_heading_jump_deg": 5.5,
+    "heading_basis": "Base city left turns show a heading jump of 5.5 deg at most.",
+    "max_heading_step_deg": 8,
+    "heading_step_basis": "At 0.5 m sampling, the connector's heading changes by at most 8 deg between adjacent nodes. The base generator at 3 m sampling produces 30 deg steps, and this threshold rejects that regime.",
+    "straight_turn_tolerance_deg": 2,
+    "left_turn_target_deg": 90,
+    "left_turn_tolerance_deg": 5,
+    "left_turn_basis": "A left turn from heading east to heading north changes heading by 90 deg. Tolerance covers the connector's residual joint error."
+  },
+  "geometry_acceptance": {
+    "_note": "Vehicle-geometry checks for the two representative connectors only. Fixed before the run; each value names its source. They check the vehicle body and the controller's steering model; they are not a measured vehicle manoeuvre test.",
+    "vehicle": {
+      "front_extent_m": 3.6775,
+      "rear_extent_m": 0.8775,
+      "body_width_m": 1.73,
+      "source": "navigation_planner_bridge.py (FRONT_SWEEP_M, REAR_SWEEP_M, VEHICLE_BODY_WIDTH_M); front extent is the BmwX5 collision box (BmwX5.proto), as used by the navigation bridge"
+    },
+    "steering_model": {
+      "wheelbase_m": 3,
+      "max_steering_angle_rad": 0.5,
+      "source": "basic_controller.py defaults. The demo does not override them, so these are the controller's design assumptions, not measured BmwX5 values"
+    },
+    "allowed_area": {
+      "junction_radius_m": 23,
+      "lane_half_band_m": 1.75,
+      "entry_band_extends_into_junction_m": 23,
+      "exit_band_extends_into_junction_m": 23,
+      "source": "junction_radius_m is the scene's junction radius; lane_half_band is half of the lane width 10.5/3 m; each lane band extends by the junction radius to reach the junction interior. A sensitivity check shows the test fails when the half band is narrowed to 1.0 m (left turn) or 0.5 m (both)."
+    },
+    "endpoint_tolerance": {
+      "lateral_m": 0.05,
+      "along_lane_m": "turn_step_m + 0.05",
+      "heading_deg": 1,
+      "source": "Measured on the two connectors (before this change): the end offset is 0.494-0.497 m, almost entirely along the lane (lateral 2-6 mm, heading 0.2-0.9 deg). The along-lane part equals one sampling step (turn_step_m = 0.5 m) because the connector's first and last nodes are the points one step beyond the lane ends. The check is therefore split into the quantity it means to test: lateral misalignment (5 cm), along-lane offset within one sampling step plus 5 cm, and heading (1 deg). The 2 m end-gap threshold in 'acceptance' is unchanged."
+    }
+  }
+}

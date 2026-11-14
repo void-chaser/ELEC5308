@@ -1,0 +1,1134 @@
+{
+  "schema": "issue49_junction_exit_route_comparison/v1",
+  "start_pose": [
+    -1.75,
+    -300.0,
+    1.5707963267948966
+  ],
+  "base_graph": {
+    "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+    "sha256": "95b39c21b327bf7f1b027b6c6fdbd158ae0bdbd59f41ab1d69d242547ebfdabb"
+  },
+  "selected_graph": {
+    "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json + examples/webots_demo/config/junction_exit_selection_v2.json",
+    "sha256": "2dc9d502c04c9d56b2eed5e6ecbc10b71bbeb750928d0ae96874893fc64954b6"
+  },
+  "destinations": [
+    {
+      "destination_id": "EXIT_G_V_B_1_2",
+      "label": "D1 \u00b7 EXIT_G_V_B_1_2 (old Exit 1)",
+      "parking_space_id": "PARK_G_V_B_1_2_R_04",
+      "before": {
+        "length_m": 965.7,
+        "estimated_travel_time_s": 210.03,
+        "junction_count": 6,
+        "turns": {
+          "straight": 2,
+          "left": 1,
+          "right": 3
+        },
+        "repeated_junctions": [
+          "G_C2"
+        ],
+        "connectors": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00073",
+            "action": "straight",
+            "entry_lane": "G_V_C_1_2:F0",
+            "exit_lane": "G_V_C_2_3:F0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00102",
+            "action": "right",
+            "entry_lane": "G_V_C_2_3:F0",
+            "exit_lane": "G_H_3_C_D:F0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_D3",
+            "connector": "G_D3:C00197",
+            "action": "right",
+            "entry_lane": "G_H_3_C_D:F0",
+            "exit_lane": "G_V_D_2_3:B0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00164",
+            "action": "right",
+            "entry_lane": "G_V_D_2_3:B0",
+            "exit_lane": "G_H_2_C_D:B3",
+            "is_generated": false
+          },
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00100",
+            "action": "straight",
+            "entry_lane": "G_H_2_C_D:B3",
+            "exit_lane": "G_H_2_B_C:B2",
+            "is_generated": false
+          },
+          {
+            "junction": "G_B2",
+            "connector": "G_B2:C00019",
+            "action": "left",
+            "entry_lane": "G_H_2_B_C:B2",
+            "exit_lane": "G_V_B_1_2:B0",
+            "is_generated": false
+          }
+        ],
+        "classification": "parking_junction_exit_select"
+      },
+      "after": {
+        "length_m": 652.0,
+        "estimated_travel_time_s": 144.97,
+        "junction_count": 4,
+        "turns": {
+          "straight": 2,
+          "left": 2,
+          "right": 0
+        },
+        "repeated_junctions": [],
+        "connectors": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:X08763026",
+            "action": "straight",
+            "entry_lane": "G_V_C_1_2:F0",
+            "exit_lane": "G_V_C_2_3:F2",
+            "is_generated": true
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00105",
+            "action": "left",
+            "entry_lane": "G_V_C_2_3:F2",
+            "exit_lane": "G_H_3_B_C:B1",
+            "is_generated": false
+          },
+          {
+            "junction": "G_B3",
+            "connector": "G_B3:C00043",
+            "action": "left",
+            "entry_lane": "G_H_3_B_C:B1",
+            "exit_lane": "G_V_B_2_3:B1",
+            "is_generated": false
+          },
+          {
+            "junction": "G_B2",
+            "connector": "G_B2:C00009",
+            "action": "straight",
+            "entry_lane": "G_V_B_2_3:B1",
+            "exit_lane": "G_V_B_1_2:B0",
+            "is_generated": false
+          }
+        ],
+        "classification": "parking_junction_exit_select"
+      },
+      "delta_length_m": -313.7
+    },
+    {
+      "destination_id": "EXIT_G_V_B_4_5",
+      "label": "D2 \u00b7 EXIT_G_V_B_4_5 (old Exit 2)",
+      "parking_space_id": "PARK_G_V_B_4_5_L_04",
+      "before": {
+        "length_m": 946.7,
+        "estimated_travel_time_s": 208.31,
+        "junction_count": 6,
+        "turns": {
+          "straight": 2,
+          "left": 2,
+          "right": 2
+        },
+        "repeated_junctions": [],
+        "connectors": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00077",
+            "action": "right",
+            "entry_lane": "G_V_C_1_2:F0",
+            "exit_lane": "G_H_2_C_D:F3",
+            "is_generated": false
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00175",
+            "action": "left",
+            "entry_lane": "G_H_2_C_D:F3",
+            "exit_lane": "G_V_D_2_3:F3",
+            "is_generated": false
+          },
+          {
+            "junction": "G_D3",
+            "connector": "G_D3:C00191",
+            "action": "left",
+            "entry_lane": "G_V_D_2_3:F3",
+            "exit_lane": "G_H_3_C_D:B0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00124",
+            "action": "straight",
+            "entry_lane": "G_H_3_C_D:B0",
+            "exit_lane": "G_H_3_B_C:B0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_B3",
+            "connector": "G_B3:C00041",
+            "action": "right",
+            "entry_lane": "G_H_3_B_C:B0",
+            "exit_lane": "G_V_B_3_4:F2",
+            "is_generated": false
+          },
+          {
+            "junction": "G_B4",
+            "connector": "G_B4:C00050",
+            "action": "straight",
+            "entry_lane": "G_V_B_3_4:F2",
+            "exit_lane": "G_V_B_4_5:F1",
+            "is_generated": false
+          }
+        ],
+        "classification": "parking_junction_exit_select"
+      },
+      "after": {
+        "length_m": 946.7,
+        "estimated_travel_time_s": 208.31,
+        "junction_count": 6,
+        "turns": {
+          "straight": 2,
+          "left": 2,
+          "right": 2
+        },
+        "repeated_junctions": [],
+        "connectors": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00077",
+            "action": "right",
+            "entry_lane": "G_V_C_1_2:F0",
+            "exit_lane": "G_H_2_C_D:F3",
+            "is_generated": false
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00175",
+            "action": "left",
+            "entry_lane": "G_H_2_C_D:F3",
+            "exit_lane": "G_V_D_2_3:F3",
+            "is_generated": false
+          },
+          {
+            "junction": "G_D3",
+            "connector": "G_D3:C00191",
+            "action": "left",
+            "entry_lane": "G_V_D_2_3:F3",
+            "exit_lane": "G_H_3_C_D:B0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00124",
+            "action": "straight",
+            "entry_lane": "G_H_3_C_D:B0",
+            "exit_lane": "G_H_3_B_C:B0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_B3",
+            "connector": "G_B3:C00041",
+            "action": "right",
+            "entry_lane": "G_H_3_B_C:B0",
+            "exit_lane": "G_V_B_3_4:F2",
+            "is_generated": false
+          },
+          {
+            "junction": "G_B4",
+            "connector": "G_B4:C00050",
+            "action": "straight",
+            "entry_lane": "G_V_B_3_4:F2",
+            "exit_lane": "G_V_B_4_5:F1",
+            "is_generated": false
+          }
+        ],
+        "classification": "parking_junction_exit_select"
+      },
+      "delta_length_m": 0.0
+    },
+    {
+      "destination_id": "EXIT_G_V_C_4_5",
+      "label": "D3 \u00b7 EXIT_G_V_C_4_5 (old Exit 4)",
+      "parking_space_id": "PARK_G_V_C_4_5_L_04",
+      "before": {
+        "length_m": 800.0,
+        "estimated_travel_time_s": 177.96,
+        "junction_count": 5,
+        "turns": {
+          "straight": 1,
+          "left": 2,
+          "right": 2
+        },
+        "repeated_junctions": [],
+        "connectors": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00077",
+            "action": "right",
+            "entry_lane": "G_V_C_1_2:F0",
+            "exit_lane": "G_H_2_C_D:F3",
+            "is_generated": false
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00175",
+            "action": "left",
+            "entry_lane": "G_H_2_C_D:F3",
+            "exit_lane": "G_V_D_2_3:F3",
+            "is_generated": false
+          },
+          {
+            "junction": "G_D3",
+            "connector": "G_D3:C00191",
+            "action": "left",
+            "entry_lane": "G_V_D_2_3:F3",
+            "exit_lane": "G_H_3_C_D:B0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00123",
+            "action": "right",
+            "entry_lane": "G_H_3_C_D:B0",
+            "exit_lane": "G_V_C_3_4:F3",
+            "is_generated": false
+          },
+          {
+            "junction": "G_C4",
+            "connector": "G_C4:C00130",
+            "action": "straight",
+            "entry_lane": "G_V_C_3_4:F3",
+            "exit_lane": "G_V_C_4_5:F2",
+            "is_generated": false
+          }
+        ],
+        "classification": "parking_junction_exit_select"
+      },
+      "after": {
+        "length_m": 538.2,
+        "estimated_travel_time_s": 117.76,
+        "junction_count": 3,
+        "turns": {
+          "straight": 3,
+          "left": 0,
+          "right": 0
+        },
+        "repeated_junctions": [],
+        "connectors": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:X08763026",
+            "action": "straight",
+            "entry_lane": "G_V_C_1_2:F0",
+            "exit_lane": "G_V_C_2_3:F2",
+            "is_generated": true
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00104",
+            "action": "straight",
+            "entry_lane": "G_V_C_2_3:F2",
+            "exit_lane": "G_V_C_3_4:F3",
+            "is_generated": false
+          },
+          {
+            "junction": "G_C4",
+            "connector": "G_C4:C00130",
+            "action": "straight",
+            "entry_lane": "G_V_C_3_4:F3",
+            "exit_lane": "G_V_C_4_5:F2",
+            "is_generated": false
+          }
+        ],
+        "classification": "parking_junction_exit_select"
+      },
+      "delta_length_m": -261.8
+    },
+    {
+      "destination_id": "EXIT_G_V_D_1_2",
+      "label": "D4 \u00b7 EXIT_G_V_D_1_2 (old Exit 5)",
+      "parking_space_id": "PARK_G_V_D_1_2_R_04",
+      "before": {
+        "length_m": 383.2,
+        "estimated_travel_time_s": 86.76,
+        "junction_count": 2,
+        "turns": {
+          "straight": 0,
+          "left": 0,
+          "right": 2
+        },
+        "repeated_junctions": [],
+        "connectors": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00074",
+            "action": "right",
+            "entry_lane": "G_V_C_1_2:F0",
+            "exit_lane": "G_H_2_C_D:F0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00171",
+            "action": "right",
+            "entry_lane": "G_H_2_C_D:F0",
+            "exit_lane": "G_V_D_1_2:B2",
+            "is_generated": false
+          }
+        ],
+        "classification": "parking_junction_exit_select"
+      },
+      "after": {
+        "length_m": 383.2,
+        "estimated_travel_time_s": 86.76,
+        "junction_count": 2,
+        "turns": {
+          "straight": 0,
+          "left": 0,
+          "right": 2
+        },
+        "repeated_junctions": [],
+        "connectors": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00074",
+            "action": "right",
+            "entry_lane": "G_V_C_1_2:F0",
+            "exit_lane": "G_H_2_C_D:F0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00171",
+            "action": "right",
+            "entry_lane": "G_H_2_C_D:F0",
+            "exit_lane": "G_V_D_1_2:B2",
+            "is_generated": false
+          }
+        ],
+        "classification": "parking_junction_exit_select"
+      },
+      "delta_length_m": 0.0
+    },
+    {
+      "destination_id": "EXIT_G_V_D_4_5",
+      "label": "D5 \u00b7 EXIT_G_V_D_4_5 (old Exit 6)",
+      "parking_space_id": "PARK_G_V_D_4_5_L_04",
+      "before": {
+        "length_m": 663.7,
+        "estimated_travel_time_s": 146.27,
+        "junction_count": 4,
+        "turns": {
+          "straight": 2,
+          "left": 1,
+          "right": 1
+        },
+        "repeated_junctions": [],
+        "connectors": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00077",
+            "action": "right",
+            "entry_lane": "G_V_C_1_2:F0",
+            "exit_lane": "G_H_2_C_D:F3",
+            "is_generated": false
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00175",
+            "action": "left",
+            "entry_lane": "G_H_2_C_D:F3",
+            "exit_lane": "G_V_D_2_3:F3",
+            "is_generated": false
+          },
+          {
+            "junction": "G_D3",
+            "connector": "G_D3:C00190",
+            "action": "straight",
+            "entry_lane": "G_V_D_2_3:F3",
+            "exit_lane": "G_V_D_3_4:F2",
+            "is_generated": false
+          },
+          {
+            "junction": "G_D4",
+            "connector": "G_D4:C00212",
+            "action": "straight",
+            "entry_lane": "G_V_D_3_4:F2",
+            "exit_lane": "G_V_D_4_5:F1",
+            "is_generated": false
+          }
+        ],
+        "classification": "parking_junction_exit_select"
+      },
+      "after": {
+        "length_m": 663.7,
+        "estimated_travel_time_s": 146.27,
+        "junction_count": 4,
+        "turns": {
+          "straight": 2,
+          "left": 1,
+          "right": 1
+        },
+        "repeated_junctions": [],
+        "connectors": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00077",
+            "action": "right",
+            "entry_lane": "G_V_C_1_2:F0",
+            "exit_lane": "G_H_2_C_D:F3",
+            "is_generated": false
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00175",
+            "action": "left",
+            "entry_lane": "G_H_2_C_D:F3",
+            "exit_lane": "G_V_D_2_3:F3",
+            "is_generated": false
+          },
+          {
+            "junction": "G_D3",
+            "connector": "G_D3:C00190",
+            "action": "straight",
+            "entry_lane": "G_V_D_2_3:F3",
+            "exit_lane": "G_V_D_3_4:F2",
+            "is_generated": false
+          },
+          {
+            "junction": "G_D4",
+            "connector": "G_D4:C00212",
+            "action": "straight",
+            "entry_lane": "G_V_D_3_4:F2",
+            "exit_lane": "G_V_D_4_5:F1",
+            "is_generated": false
+          }
+        ],
+        "classification": "parking_junction_exit_select"
+      },
+      "delta_length_m": 0.0
+    },
+    {
+      "destination_id": "EXIT_G_H_2_A_B",
+      "label": "D6 \u00b7 EXIT_G_H_2_A_B (old Exit 7)",
+      "parking_space_id": "PARK_G_H_2_A_B_R_04",
+      "before": {
+        "length_m": 981.9,
+        "estimated_travel_time_s": 211.13,
+        "junction_count": 6,
+        "turns": {
+          "straight": 3,
+          "left": 0,
+          "right": 3
+        },
+        "repeated_junctions": [
+          "G_C2"
+        ],
+        "connectors": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00073",
+            "action": "straight",
+            "entry_lane": "G_V_C_1_2:F0",
+            "exit_lane": "G_V_C_2_3:F0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00102",
+            "action": "right",
+            "entry_lane": "G_V_C_2_3:F0",
+            "exit_lane": "G_H_3_C_D:F0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_D3",
+            "connector": "G_D3:C00197",
+            "action": "right",
+            "entry_lane": "G_H_3_C_D:F0",
+            "exit_lane": "G_V_D_2_3:B0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00164",
+            "action": "right",
+            "entry_lane": "G_V_D_2_3:B0",
+            "exit_lane": "G_H_2_C_D:B3",
+            "is_generated": false
+          },
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00100",
+            "action": "straight",
+            "entry_lane": "G_H_2_C_D:B3",
+            "exit_lane": "G_H_2_B_C:B2",
+            "is_generated": false
+          },
+          {
+            "junction": "G_B2",
+            "connector": "G_B2:C00020",
+            "action": "straight",
+            "entry_lane": "G_H_2_B_C:B2",
+            "exit_lane": "G_H_2_A_B:B1",
+            "is_generated": false
+          }
+        ],
+        "classification": "parking_junction_exit_select"
+      },
+      "after": {
+        "length_m": 652.9,
+        "estimated_travel_time_s": 145.54,
+        "junction_count": 4,
+        "turns": {
+          "straight": 1,
+          "left": 2,
+          "right": 1
+        },
+        "repeated_junctions": [],
+        "connectors": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:X08763026",
+            "action": "straight",
+            "entry_lane": "G_V_C_1_2:F0",
+            "exit_lane": "G_V_C_2_3:F2",
+            "is_generated": true
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00105",
+            "action": "left",
+            "entry_lane": "G_V_C_2_3:F2",
+            "exit_lane": "G_H_3_B_C:B1",
+            "is_generated": false
+          },
+          {
+            "junction": "G_B3",
+            "connector": "G_B3:X06198433",
+            "action": "left",
+            "entry_lane": "G_H_3_B_C:B1",
+            "exit_lane": "G_V_B_2_3:B0",
+            "is_generated": true
+          },
+          {
+            "junction": "G_B2",
+            "connector": "G_B2:C00008",
+            "action": "right",
+            "entry_lane": "G_V_B_2_3:B0",
+            "exit_lane": "G_H_2_A_B:B1",
+            "is_generated": false
+          }
+        ],
+        "classification": "parking_junction_exit_select"
+      },
+      "delta_length_m": -329.0
+    },
+    {
+      "destination_id": "EXIT_G_H_2_D_E",
+      "label": "D7 \u00b7 EXIT_G_H_2_D_E (old Exit 8)",
+      "parking_space_id": "PARK_G_H_2_D_E_L_04",
+      "before": {
+        "length_m": 391.7,
+        "estimated_travel_time_s": 87.82,
+        "junction_count": 2,
+        "turns": {
+          "straight": 1,
+          "left": 0,
+          "right": 1
+        },
+        "repeated_junctions": [],
+        "connectors": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00077",
+            "action": "right",
+            "entry_lane": "G_V_C_1_2:F0",
+            "exit_lane": "G_H_2_C_D:F3",
+            "is_generated": false
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00176",
+            "action": "straight",
+            "entry_lane": "G_H_2_C_D:F3",
+            "exit_lane": "G_H_2_D_E:F2",
+            "is_generated": false
+          }
+        ],
+        "classification": "parking_junction_exit_select"
+      },
+      "after": {
+        "length_m": 391.7,
+        "estimated_travel_time_s": 87.82,
+        "junction_count": 2,
+        "turns": {
+          "straight": 1,
+          "left": 0,
+          "right": 1
+        },
+        "repeated_junctions": [],
+        "connectors": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00077",
+            "action": "right",
+            "entry_lane": "G_V_C_1_2:F0",
+            "exit_lane": "G_H_2_C_D:F3",
+            "is_generated": false
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00176",
+            "action": "straight",
+            "entry_lane": "G_H_2_C_D:F3",
+            "exit_lane": "G_H_2_D_E:F2",
+            "is_generated": false
+          }
+        ],
+        "classification": "parking_junction_exit_select"
+      },
+      "delta_length_m": 0.0
+    },
+    {
+      "destination_id": "EXIT_G_H_3_A_B",
+      "label": "D8 \u00b7 EXIT_G_H_3_A_B (old Exit 9)",
+      "parking_space_id": "PARK_G_H_3_A_B_R_04",
+      "before": {
+        "length_m": 1100.7,
+        "estimated_travel_time_s": 238.53,
+        "junction_count": 7,
+        "turns": {
+          "straight": 2,
+          "left": 1,
+          "right": 4
+        },
+        "repeated_junctions": [
+          "G_C2"
+        ],
+        "connectors": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00073",
+            "action": "straight",
+            "entry_lane": "G_V_C_1_2:F0",
+            "exit_lane": "G_V_C_2_3:F0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00102",
+            "action": "right",
+            "entry_lane": "G_V_C_2_3:F0",
+            "exit_lane": "G_H_3_C_D:F0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_D3",
+            "connector": "G_D3:C00197",
+            "action": "right",
+            "entry_lane": "G_H_3_C_D:F0",
+            "exit_lane": "G_V_D_2_3:B0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00161",
+            "action": "right",
+            "entry_lane": "G_V_D_2_3:B0",
+            "exit_lane": "G_H_2_C_D:B0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00096",
+            "action": "straight",
+            "entry_lane": "G_H_2_C_D:B0",
+            "exit_lane": "G_H_2_B_C:B0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_B2",
+            "connector": "G_B2:C00016",
+            "action": "right",
+            "entry_lane": "G_H_2_B_C:B0",
+            "exit_lane": "G_V_B_2_3:F1",
+            "is_generated": false
+          },
+          {
+            "junction": "G_B3",
+            "connector": "G_B3:C00025",
+            "action": "left",
+            "entry_lane": "G_V_B_2_3:F1",
+            "exit_lane": "G_H_3_A_B:B2",
+            "is_generated": false
+          }
+        ],
+        "classification": "parking_junction_exit_select"
+      },
+      "after": {
+        "length_m": 518.6,
+        "estimated_travel_time_s": 115.79,
+        "junction_count": 3,
+        "turns": {
+          "straight": 2,
+          "left": 1,
+          "right": 0
+        },
+        "repeated_junctions": [],
+        "connectors": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:X08763026",
+            "action": "straight",
+            "entry_lane": "G_V_C_1_2:F0",
+            "exit_lane": "G_V_C_2_3:F2",
+            "is_generated": true
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00105",
+            "action": "left",
+            "entry_lane": "G_V_C_2_3:F2",
+            "exit_lane": "G_H_3_B_C:B1",
+            "is_generated": false
+          },
+          {
+            "junction": "G_B3",
+            "connector": "G_B3:C00044",
+            "action": "straight",
+            "entry_lane": "G_H_3_B_C:B1",
+            "exit_lane": "G_H_3_A_B:B2",
+            "is_generated": false
+          }
+        ],
+        "classification": "parking_junction_exit_select"
+      },
+      "delta_length_m": -582.1
+    },
+    {
+      "destination_id": "EXIT_G_H_3_D_E",
+      "label": "D9 \u00b7 EXIT_G_H_3_D_E (old Exit 10)",
+      "parking_space_id": "PARK_G_H_3_D_E_L_04",
+      "before": {
+        "length_m": 813.9,
+        "estimated_travel_time_s": 177.83,
+        "junction_count": 5,
+        "turns": {
+          "straight": 2,
+          "left": 1,
+          "right": 2
+        },
+        "repeated_junctions": [],
+        "connectors": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00073",
+            "action": "straight",
+            "entry_lane": "G_V_C_1_2:F0",
+            "exit_lane": "G_V_C_2_3:F0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00101",
+            "action": "straight",
+            "entry_lane": "G_V_C_2_3:F0",
+            "exit_lane": "G_V_C_3_4:F0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_C4",
+            "connector": "G_C4:C00126",
+            "action": "right",
+            "entry_lane": "G_V_C_3_4:F0",
+            "exit_lane": "G_H_4_C_D:F0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_D4",
+            "connector": "G_D4:C00221",
+            "action": "right",
+            "entry_lane": "G_H_4_C_D:F0",
+            "exit_lane": "G_V_D_3_4:B2",
+            "is_generated": false
+          },
+          {
+            "junction": "G_D3",
+            "connector": "G_D3:C00196",
+            "action": "left",
+            "entry_lane": "G_V_D_3_4:B2",
+            "exit_lane": "G_H_3_D_E:F1",
+            "is_generated": false
+          }
+        ],
+        "classification": "parking_junction_exit_select"
+      },
+      "after": {
+        "length_m": 532.2,
+        "estimated_travel_time_s": 117.2,
+        "junction_count": 3,
+        "turns": {
+          "straight": 2,
+          "left": 0,
+          "right": 1
+        },
+        "repeated_junctions": [],
+        "connectors": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00073",
+            "action": "straight",
+            "entry_lane": "G_V_C_1_2:F0",
+            "exit_lane": "G_V_C_2_3:F0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00102",
+            "action": "right",
+            "entry_lane": "G_V_C_2_3:F0",
+            "exit_lane": "G_H_3_C_D:F0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_D3",
+            "connector": "G_D3:X01647385",
+            "action": "straight",
+            "entry_lane": "G_H_3_C_D:F0",
+            "exit_lane": "G_H_3_D_E:F1",
+            "is_generated": true
+          }
+        ],
+        "classification": "parking_junction_exit_select"
+      },
+      "delta_length_m": -281.7
+    },
+    {
+      "destination_id": "EXIT_G_H_4_A_B",
+      "label": "D10 \u00b7 EXIT_G_H_4_A_B (old Exit 11)",
+      "parking_space_id": "PARK_G_H_4_A_B_R_04",
+      "before": {
+        "length_m": 921.4,
+        "estimated_travel_time_s": 205.52,
+        "junction_count": 6,
+        "turns": {
+          "straight": 1,
+          "left": 3,
+          "right": 2
+        },
+        "repeated_junctions": [],
+        "connectors": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00077",
+            "action": "right",
+            "entry_lane": "G_V_C_1_2:F0",
+            "exit_lane": "G_H_2_C_D:F3",
+            "is_generated": false
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00175",
+            "action": "left",
+            "entry_lane": "G_H_2_C_D:F3",
+            "exit_lane": "G_V_D_2_3:F3",
+            "is_generated": false
+          },
+          {
+            "junction": "G_D3",
+            "connector": "G_D3:C00191",
+            "action": "left",
+            "entry_lane": "G_V_D_2_3:F3",
+            "exit_lane": "G_H_3_C_D:B0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00124",
+            "action": "straight",
+            "entry_lane": "G_H_3_C_D:B0",
+            "exit_lane": "G_H_3_B_C:B0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_B3",
+            "connector": "G_B3:C00041",
+            "action": "right",
+            "entry_lane": "G_H_3_B_C:B0",
+            "exit_lane": "G_V_B_3_4:F2",
+            "is_generated": false
+          },
+          {
+            "junction": "G_B4",
+            "connector": "G_B4:C00051",
+            "action": "left",
+            "entry_lane": "G_V_B_3_4:F2",
+            "exit_lane": "G_H_4_A_B:B3",
+            "is_generated": false
+          }
+        ],
+        "classification": "parking_junction_exit_select"
+      },
+      "after": {
+        "length_m": 663.1,
+        "estimated_travel_time_s": 146.01,
+        "junction_count": 4,
+        "turns": {
+          "straight": 3,
+          "left": 1,
+          "right": 0
+        },
+        "repeated_junctions": [],
+        "connectors": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:X08763026",
+            "action": "straight",
+            "entry_lane": "G_V_C_1_2:F0",
+            "exit_lane": "G_V_C_2_3:F2",
+            "is_generated": true
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00104",
+            "action": "straight",
+            "entry_lane": "G_V_C_2_3:F2",
+            "exit_lane": "G_V_C_3_4:F3",
+            "is_generated": false
+          },
+          {
+            "junction": "G_C4",
+            "connector": "G_C4:C00131",
+            "action": "left",
+            "entry_lane": "G_V_C_3_4:F3",
+            "exit_lane": "G_H_4_B_C:B2",
+            "is_generated": false
+          },
+          {
+            "junction": "G_B4",
+            "connector": "G_B4:C00072",
+            "action": "straight",
+            "entry_lane": "G_H_4_B_C:B2",
+            "exit_lane": "G_H_4_A_B:B3",
+            "is_generated": false
+          }
+        ],
+        "classification": "parking_junction_exit_select"
+      },
+      "delta_length_m": -258.3
+    },
+    {
+      "destination_id": "EXIT_G_H_4_D_E",
+      "label": "D11 \u00b7 EXIT_G_H_4_D_E (old Exit 12)",
+      "parking_space_id": "PARK_G_H_4_D_E_L_04",
+      "before": {
+        "length_m": 682.0,
+        "estimated_travel_time_s": 148.16,
+        "junction_count": 4,
+        "turns": {
+          "straight": 3,
+          "left": 0,
+          "right": 1
+        },
+        "repeated_junctions": [],
+        "connectors": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00073",
+            "action": "straight",
+            "entry_lane": "G_V_C_1_2:F0",
+            "exit_lane": "G_V_C_2_3:F0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00101",
+            "action": "straight",
+            "entry_lane": "G_V_C_2_3:F0",
+            "exit_lane": "G_V_C_3_4:F0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_C4",
+            "connector": "G_C4:C00126",
+            "action": "right",
+            "entry_lane": "G_V_C_3_4:F0",
+            "exit_lane": "G_H_4_C_D:F0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_D4",
+            "connector": "G_D4:C00222",
+            "action": "straight",
+            "entry_lane": "G_H_4_C_D:F0",
+            "exit_lane": "G_H_4_D_E:F0",
+            "is_generated": false
+          }
+        ],
+        "classification": "parking_junction_exit_select"
+      },
+      "after": {
+        "length_m": 682.0,
+        "estimated_travel_time_s": 148.16,
+        "junction_count": 4,
+        "turns": {
+          "straight": 3,
+          "left": 0,
+          "right": 1
+        },
+        "repeated_junctions": [],
+        "connectors": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00073",
+            "action": "straight",
+            "entry_lane": "G_V_C_1_2:F0",
+            "exit_lane": "G_V_C_2_3:F0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00101",
+            "action": "straight",
+            "entry_lane": "G_V_C_2_3:F0",
+            "exit_lane": "G_V_C_3_4:F0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_C4",
+            "connector": "G_C4:C00126",
+            "action": "right",
+            "entry_lane": "G_V_C_3_4:F0",
+            "exit_lane": "G_H_4_C_D:F0",
+            "is_generated": false
+          },
+          {
+            "junction": "G_D4",
+            "connector": "G_D4:C00222",
+            "action": "straight",
+            "entry_lane": "G_H_4_C_D:F0",
+            "exit_lane": "G_H_4_D_E:F0",
+            "is_generated": false
+          }
+        ],
+        "classification": "parking_junction_exit_select"
+      },
+      "delta_length_m": 0.0
+    }
+  ]
+}

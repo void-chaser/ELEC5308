@@ -1,0 +1,134 @@
+{
+  "schema": "ui_stop_evidence/v1",
+  "page_url": "http://localhost:1234/robot_windows/group2_navigation_map/group2_navigation_map.html?name=vehicle",
+  "method": "Edge headless CDP against the real Webots Robot Window page",
+  "requests": [
+    {
+      "request_id": "ui-1",
+      "action": "navigate",
+      "accepted": true,
+      "reason": null,
+      "route_epoch": 1,
+      "kind": "parking",
+      "at_s": 4.15
+    },
+    {
+      "request_id": "ui-2",
+      "action": "stop",
+      "accepted": true,
+      "reason": "operator_stop",
+      "at_s": 10.790000000000001
+    },
+    {
+      "request_id": "ui-3",
+      "action": "navigate",
+      "accepted": false,
+      "reason": "restart_requires_reset",
+      "at_s": 16.4
+    },
+    {
+      "request_id": "ui-4",
+      "action": "stop",
+      "accepted": true,
+      "reason": "operator_stop",
+      "at_s": 91.93
+    },
+    {
+      "request_id": "ui-5",
+      "action": "stop",
+      "accepted": true,
+      "reason": "operator_stop",
+      "at_s": 93.96000000000001
+    },
+    {
+      "request_id": "ui-6",
+      "action": "stop",
+      "accepted": true,
+      "reason": "operator_stop",
+      "at_s": 93.96000000000001
+    },
+    {
+      "request_id": "ui-7",
+      "action": "stop",
+      "accepted": true,
+      "reason": "operator_stop",
+      "at_s": 94.37
+    },
+    {
+      "request_id": "ui-8",
+      "action": "stop",
+      "accepted": true,
+      "reason": "operator_stop",
+      "at_s": 94.37
+    },
+    {
+      "request_id": "ui-9",
+      "action": "stop",
+      "accepted": true,
+      "reason": "operator_stop",
+      "at_s": 94.57000000000001
+    },
+    {
+      "request_id": "ui-10",
+      "action": "stop",
+      "accepted": true,
+      "reason": "operator_stop",
+      "at_s": 94.98
+    },
+    {
+      "request_id": "ui-11",
+      "action": "stop",
+      "accepted": true,
+      "reason": "operator_stop",
+      "at_s": 95.18
+    },
+    {
+      "request_id": "ui-12",
+      "action": "stop",
+      "accepted": true,
+      "reason": "operator_stop",
+      "at_s": 95.39
+    },
+    {
+      "request_id": "ui-13",
+      "action": "stop",
+      "accepted": true,
+      "reason": "operator_stop",
+      "at_s": 95.59
+    }
+  ],
+  "frames": 13684,
+  "t_first": 0.01,
+  "t_last": 136.84,
+  "final_state": "STOPPED",
+  "final_speed_mps": 0.0,
+  "frames_sha256": "3fa43fd5f5301bfe6d118f00d06ae0bbbee5b35a88d0bac93c80025277ae3d9a",
+  "frames_bytes": 133988054,
+  "screenshots": [
+    "01-ready.png",
+    "02-go-clicked.png",
+    "03-driving.png",
+    "04-stopped.png",
+    "05-late-go.png"
+  ],
+  "note": "ui-1 to ui-3 are the accepted GO, accepted STOP and refused late GO. ui-4 to ui-13 are repeated STOP clicks from the still-open page; STOP is idempotent and cannot release the latch.",
+  "navigation_requests": [
+    {
+      "request_id": "ui-1",
+      "action": "navigate",
+      "accepted": true,
+      "reason": null,
+      "route_epoch": 1,
+      "kind": "parking",
+      "at_s": 4.15
+    },
+    {
+      "request_id": "ui-3",
+      "action": "navigate",
+      "accepted": false,
+      "reason": "restart_requires_reset",
+      "at_s": 16.4
+    }
+  ],
+  "stop_requests": 11
+}

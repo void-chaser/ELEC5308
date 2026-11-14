@@ -1,0 +1,91 @@
+{
+ "trace": "docs/issue29-evidence/issue29-round3-20261023-c1/phase4-normal-F-left-run/webots/ego_trace.jsonl",
+ "recorded_dropped_detections": 410,
+ "recorded_dropped_cycles": 410,
+ "replayed_cycles": 410,
+ "skipped_cycles": 0,
+ "camera_range_bias_m": 1.94,
+ "sensitivity": [
+  {
+   "box_model": "cluster",
+   "bbox_margin_px": 0.0,
+   "cycles": 410,
+   "still_dropped": 410,
+   "kept": 0,
+   "dropped_share": 1.0
+  },
+  {
+   "box_model": "cluster",
+   "bbox_margin_px": 5.0,
+   "cycles": 410,
+   "still_dropped": 410,
+   "kept": 0,
+   "dropped_share": 1.0
+  },
+  {
+   "box_model": "cluster",
+   "bbox_margin_px": 10.0,
+   "cycles": 410,
+   "still_dropped": 395,
+   "kept": 15,
+   "dropped_share": 0.9634146341463414
+  },
+  {
+   "box_model": "cluster",
+   "bbox_margin_px": 20.0,
+   "cycles": 410,
+   "still_dropped": 275,
+   "kept": 135,
+   "dropped_share": 0.6707317073170732
+  },
+  {
+   "box_model": "cluster",
+   "bbox_margin_px": 30.0,
+   "cycles": 410,
+   "still_dropped": 150,
+   "kept": 260,
+   "dropped_share": 0.36585365853658536
+  },
+  {
+   "box_model": "union",
+   "bbox_margin_px": 0.0,
+   "cycles": 410,
+   "still_dropped": 400,
+   "kept": 10,
+   "dropped_share": 0.975609756097561
+  },
+  {
+   "box_model": "union",
+   "bbox_margin_px": 5.0,
+   "cycles": 410,
+   "still_dropped": 353,
+   "kept": 57,
+   "dropped_share": 0.8609756097560975
+  },
+  {
+   "box_model": "union",
+   "bbox_margin_px": 10.0,
+   "cycles": 410,
+   "still_dropped": 306,
+   "kept": 104,
+   "dropped_share": 0.7463414634146341
+  },
+  {
+   "box_model": "union",
+   "bbox_margin_px": 20.0,
+   "cycles": 410,
+   "still_dropped": 151,
+   "kept": 259,
+   "dropped_share": 0.36829268292682926
+  },
+  {
+   "box_model": "union",
+   "bbox_margin_px": 30.0,
+   "cycles": 410,
+   "still_dropped": 125,
+   "kept": 285,
+   "dropped_share": 0.3048780487804878
+  }
+ ],
+ "note": "A cycle is replayed only when the trace recorded a dropped detection and the scan plus planned path are both present. The camera box is rebuilt from the associated cluster's columns, so the margin column is the unknown; the real number comes from the phase-4 Webots run."
+}

@@ -1,0 +1,50 @@
+{
+  "case": "open_lane_F_right",
+  "reviewedCommit": "fd2b4707c720b715dd39cc4c920d18f369ab5551",
+  "analyzerPath": "examples/webots_demo/tools/analyze_issue24_offset_trace.py",
+  "analyzerGitBlob": "2963ce9b816cf098c7a5234e9d5e4af0dcaa857a",
+  "analyzerSha256": "804983a02b4fb3b9785dba4ae6cbd6b780a0fafc1e40f4241bc130c522531268",
+  "command": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe -B examples\\webots_demo\\tools\\analyze_issue24_offset_trace.py docs\\issue24-evidence\\issue24-r1-20261024-c1\\open_lane_F_right --output docs\\issue24-evidence\\issue24-r1-20261024-d1\\open_lane_F_right\\issue24_offset_analysis.json --convergence-mode required",
+  "commandArgv": [
+    "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe",
+    "-B",
+    "examples\\webots_demo\\tools\\analyze_issue24_offset_trace.py",
+    "docs\\issue24-evidence\\issue24-r1-20261024-c1\\open_lane_F_right",
+    "--output",
+    "docs\\issue24-evidence\\issue24-r1-20261024-d1\\open_lane_F_right\\issue24_offset_analysis.json",
+    "--convergence-mode",
+    "required"
+  ],
+  "startedAt": "2026-10-23T17:00:35.535Z",
+  "finishedAt": "2026-10-23T17:00:35.955Z",
+  "exitCode": 0,
+  "convergenceMode": "required",
+  "convergenceModeRationale": "open-lane acceptance requires analyzer 1-5 PASS",
+  "convergenceRequired": true,
+  "inputSha256": {
+    "ego_trace.jsonl": "f3fba3358548ac1a10a28a8ab0ef9a8dee49288b90a457cf8045b01bff9b58a7",
+    "group2_city_navigation_waypoints.json": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+    "ego_trace_bytes": 19389707
+  },
+  "outputSha256": {
+    "issue24_offset_analysis.json": "e4f4849f407fcace18773fd1c55bdf6671c5a08328466d4b23a9d59ffa346bd8"
+  },
+  "overall": "PASS",
+  "checks": {
+    "offset_consistency": "PASS",
+    "execution_convergence": "PASS",
+    "authorized_freshness": "PASS",
+    "authorized_clearance": "PASS",
+    "null_semantics": "PASS"
+  },
+  "matchesCommittedPhaseC": true,
+  "committedComparison": {
+    "committedOverall": "PASS",
+    "differences": [],
+    "differenceCount": 0
+  },
+  "phaseCCommitedExitCode": {
+    "present": false,
+    "note": "no exit-code record was written for this case in phase C"
+  }
+}

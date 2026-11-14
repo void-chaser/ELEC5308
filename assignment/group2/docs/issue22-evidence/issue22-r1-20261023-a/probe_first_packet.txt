@@ -1,0 +1,4 @@
+normalF rows 4500 first packet row t 5.51 coverage True
+   first coverage_valid row t 5.51
+denyF rows 277 first packet row t 2.0100000000000002 coverage True
+   first coverage_valid row t 2.0100000000000002

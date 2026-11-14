@@ -1,0 +1,29 @@
+{
+  "adjacent_lane_actor_F_left": {
+    "trace_rows": 4108,
+    "rows_with_front_gap": 0,
+    "front_actor_ids": [],
+    "gap_window_s": null,
+    "first_gap_m": null,
+    "closest_gap_m": null,
+    "closest_gap_time_s": null,
+    "closest_gap_ego_speed_mps": null,
+    "closest_gap_obstacles_mps": null,
+    "obstacles_mps_zero_rows": 0,
+    "obstacles_mps_below_navigation_cap_rows": 0,
+    "gate_results": {},
+    "final_speed_mps": 0.0020860932490832226,
+    "last_simulation_time_s": 41.08
+  },
+  "front_gap_below_15_F_left": {
+    "trace_rows": 277,
+    "accepted_rows": 0,
+    "executing_rows": 0,
+    "denied_rows": 77,
+    "gate_reasons": {
+      "navigation_not_active": 200,
+      "front_gap_below_minimum": 77
+    },
+    "last_simulation_time_s": 2.77
+  }
+}

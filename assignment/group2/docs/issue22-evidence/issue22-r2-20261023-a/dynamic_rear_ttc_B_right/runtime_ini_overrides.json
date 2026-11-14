@@ -1,0 +1,32 @@
+{
+  "method": "Webots controller-local runtime.ini [python] COMMAND",
+  "entries": [
+    {
+      "path": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\controllers\\group2_demo\\runtime.ini",
+      "existed_before": true,
+      "original_sha256": "198be6285c583284f2c57292ea77f9baf73db49e8a562ed31898bdec11382b32",
+      "applied_sha256": "198be6285c583284f2c57292ea77f9baf73db49e8a562ed31898bdec11382b32",
+      "controller_python": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe",
+      "restore_status": "restored",
+      "applied": true
+    },
+    {
+      "path": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\controllers\\lane_change_truth\\runtime.ini",
+      "existed_before": true,
+      "original_sha256": "198be6285c583284f2c57292ea77f9baf73db49e8a562ed31898bdec11382b32",
+      "applied_sha256": "198be6285c583284f2c57292ea77f9baf73db49e8a562ed31898bdec11382b32",
+      "controller_python": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe",
+      "restore_status": "restored",
+      "applied": true
+    },
+    {
+      "path": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\controllers\\city_traffic_lights\\runtime.ini",
+      "existed_before": true,
+      "original_sha256": "198be6285c583284f2c57292ea77f9baf73db49e8a562ed31898bdec11382b32",
+      "applied_sha256": "198be6285c583284f2c57292ea77f9baf73db49e8a562ed31898bdec11382b32",
+      "controller_python": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe",
+      "restore_status": "restored",
+      "applied": true
+    }
+  ]
+}

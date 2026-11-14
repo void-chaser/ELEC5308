@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "test_only": true,
+  "scenario_id": "no_permission_runtime_deny",
+  "scene": {
+    "world": "examples\\webots_demo\\worlds\\group2_city_demo.wbt",
+    "world_sha256": "a9de04d73d5b25c28fe3ced5e4c550bcea432b9e21955a278774e3d63671cf93",
+    "policy": "examples\\webots_demo\\worlds\\group2_city_demo.lane_change_policy.json",
+    "policy_sha256": "753648b7b36e66dd4aeb85ff6fe7e9f7adc2dd440f9fb1cc362fef4dcf3a4b84",
+    "waypoint_graph": "examples\\webots_demo\\waypoints\\group2_city_navigation_waypoints.json",
+    "waypoint_graph_sha256": "e0165de2064c664d39ffd477e5afe8a185d37d1f2771cbefc0d19710d82ec065"
+  },
+  "actor_registry": {
+    "source": "city_world_controllerArgs",
+    "expected_count": 58
+  },
+  "lane_change": {
+    "road_id": "G_V_B_2_3",
+    "from_lane_id": "G_V_B_2_3:F0",
+    "to_lane_id": "G_V_B_2_3:F1",
+    "direction": "F",
+    "side": "left",
+    "from_waypoint_id": "G_V_B_2_3:F0:00015",
+    "to_waypoint_id": "G_V_B_2_3:F1:00017",
+    "goal_waypoint_id": "G_V_B_2_3:F1:00029",
+    "lane_tangent_xy": [
+      3.2679489653813835e-07,
+      0.9999999999999466
+    ],
+    "target_lane_reference_xy_m": [
+      -155.25,
+      -40.8286
+    ]
+  },
+  "ego": {
+    "initial_pose": {
+      "x_m": -151.75,
+      "y_m": -121.0571,
+      "z_m": 0.65,
+      "heading_rad": 1.570796
+    },
+    "initial_speed_mps": 5.0,
+    "target_speed_mps": 5.0
+  },
+  "actors": [],
+  "navigation_request": {
+    "from_waypoint_id": "G_V_B_2_3:F0:00015",
+    "to_waypoint_id": "G_V_B_2_3:F1:00017",
+    "goal_waypoint_id": "G_V_B_2_3:F1:00029"
+  },
+  "request_trigger": {
+    "type": "simulation_time",
+    "at_s": 2
+  },
+  "issue21_actions": [],
+  "issue21_fault_windows": [
+    {
+      "fault": "deny_boundary",
+      "start_s": 2,
+      "end_s": 10,
+      "edge_key": "*"
+    }
+  ],
+  "faults": [],
+  "limits": {
+    "simulation_time_s": 120.0,
+    "wall_time_s": 180.0
+  },
+  "expected": {
+    "gate_branch": "planner_accepted_exact_edge",
+    "outcome": "lane_change_complete"
+  },
+  "stop_condition": {
+    "type": "simulation_time",
+    "at_s": 120.0
+  },
+  "tolerances": {
+    "lane_center_error_m": 0.75,
+    "speed_mps": 0.75,
+    "gap_m": 1.0,
+    "closing_speed_mps": 1.0,
+    "ttc_s": 0.35,
+    "actor_velocity_derivative_mps": 1.0,
+    "stable_window_s": 0.75
+  }
+}

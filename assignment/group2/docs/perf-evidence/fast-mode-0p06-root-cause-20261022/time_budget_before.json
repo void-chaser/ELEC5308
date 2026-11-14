@@ -1,0 +1,543 @@
+{
+  "run_dir": "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\perf-evidence\\perf-before-normal-F-left-20261022-a",
+  "warmup_excluded_s": 2.0,
+  "ego_controller": {
+    "windows": 40,
+    "steps": 1000,
+    "sim_time_start_s": 2.0100000000000002,
+    "sim_time_end_s": 12.0,
+    "sim_span_s": 9.99,
+    "wall_s": 160.11515889962902,
+    "sim_per_wall": 0.06239259336002287,
+    "step_wall_mean_ms": 160.11515889962902,
+    "measured_mean_ms": 158.5443938022945,
+    "unattributed_mean_ms": 1.5707650973345153,
+    "stages": {
+      "driver.step": {
+        "calls": 1000,
+        "mean_ms": 118.3084814005415,
+        "mean_per_call_ms": 118.3084814005415,
+        "max_ms": 163.87930000200868,
+        "p95_upper_ms": 153.76379998633638
+      },
+      "perception.lane": {
+        "calls": 1000,
+        "mean_ms": 16.54568540060427,
+        "mean_per_call_ms": 16.54568540060427,
+        "max_ms": 24.747600022237748,
+        "p95_upper_ms": 20.0003000209108
+      },
+      "perception.yolo": {
+        "calls": 1000,
+        "mean_ms": 14.816891199210659,
+        "mean_per_call_ms": 14.816891199210659,
+        "max_ms": 22.30229997076094,
+        "p95_upper_ms": 18.996500002685934
+      },
+      "perception.tracker": {
+        "calls": 1000,
+        "mean_ms": 3.5636038001975976,
+        "mean_per_call_ms": 3.5636038001975976,
+        "max_ms": 85.26279998477548,
+        "p95_upper_ms": 79.57339996937662
+      },
+      "navigation.update": {
+        "calls": 1000,
+        "mean_ms": 1.31281300005503,
+        "mean_per_call_ms": 1.31281300005503,
+        "max_ms": 158.37610000744462,
+        "p95_upper_ms": 1.2437999830581248
+      },
+      "render.overlay": {
+        "calls": 1000,
+        "mean_ms": 1.2126133994897828,
+        "mean_per_call_ms": 1.2126133994897828,
+        "max_ms": 2.1190999541431665,
+        "p95_upper_ms": 1.9698000396601856
+      },
+      "lane_change.truth_read": {
+        "calls": 650,
+        "mean_ms": 1.0609920002752915,
+        "mean_per_call_ms": 1.63229538503891,
+        "max_ms": 220.94939998351038,
+        "p95_upper_ms": 1.9868999952450395
+      },
+      "perception.signs": {
+        "calls": 1000,
+        "mean_ms": 0.39400829980149865,
+        "mean_per_call_ms": 0.39400829980149865,
+        "max_ms": 0.8409000001847744,
+        "p95_upper_ms": 0.6274000043049455
+      },
+      "perception.stop_line": {
+        "calls": 1000,
+        "mean_ms": 0.38876689999597147,
+        "mean_per_call_ms": 0.38876689999597147,
+        "max_ms": 0.6975999567657709,
+        "p95_upper_ms": 0.5838999641127884
+      },
+      "perception.sign_candidates": {
+        "calls": 1000,
+        "mean_ms": 0.38315480086021125,
+        "mean_per_call_ms": 0.38315480086021125,
+        "max_ms": 0.818600005004555,
+        "p95_upper_ms": 0.6077999714761972
+      },
+      "perception.segmenter": {
+        "calls": 1000,
+        "mean_ms": 0.3054459003615193,
+        "mean_per_call_ms": 0.3054459003615193,
+        "max_ms": 0.5359000060707331,
+        "p95_upper_ms": 0.4525999538600445
+      },
+      "trace.write": {
+        "calls": 1000,
+        "mean_ms": 0.16425790049834177,
+        "mean_per_call_ms": 0.16425790049834177,
+        "max_ms": 0.37349999183788896,
+        "p95_upper_ms": 0.32539997482672334
+      },
+      "lane_change.build": {
+        "calls": 650,
+        "mean_ms": 0.029543400567490608,
+        "mean_per_call_ms": 0.045451385488447085,
+        "max_ms": 0.11590000940486789,
+        "p95_upper_ms": 0.0716999638825655
+      },
+      "perception.lights": {
+        "calls": 1000,
+        "mean_ms": 0.01580389990704134,
+        "mean_per_call_ms": 0.01580389990704134,
+        "max_ms": 0.2584999892860651,
+        "p95_upper_ms": 0.21020002895966172
+      },
+      "perception.detection_distance": {
+        "calls": 1000,
+        "mean_ms": 0.013224800117313862,
+        "mean_per_call_ms": 0.013224800117313862,
+        "max_ms": 0.05520001286640763,
+        "p95_upper_ms": 0.045599997974932194
+      },
+      "perception.hazard": {
+        "calls": 1000,
+        "mean_ms": 0.012111900141462684,
+        "mean_per_call_ms": 0.012111900141462684,
+        "max_ms": 0.13860000763088465,
+        "p95_upper_ms": 0.08289999095723033
+      },
+      "perception.sign_tracker": {
+        "calls": 1000,
+        "mean_ms": 0.009304299659561366,
+        "mean_per_call_ms": 0.009304299659561366,
+        "max_ms": 0.10699999984353781,
+        "p95_upper_ms": 0.06660004146397114
+      },
+      "perception.sign_distance": {
+        "calls": 1000,
+        "mean_ms": 0.005750200187321752,
+        "mean_per_call_ms": 0.005750200187321752,
+        "max_ms": 0.024300010409206152,
+        "p95_upper_ms": 0.017200014553964138
+      },
+      "perception.sign_inference": {
+        "calls": 1000,
+        "mean_ms": 0.0019412998226471245,
+        "mean_per_call_ms": 0.0019412998226471245,
+        "max_ms": 0.15929999062791467,
+        "p95_upper_ms": 0.146100006531924
+      }
+    }
+  },
+  "truth_supervisor": {
+    "windows": 40,
+    "steps": 1000,
+    "sim_time_start_s": 2.0100000000000002,
+    "sim_time_end_s": 12.0,
+    "sim_span_s": 9.99,
+    "wall_s": 160.84369479957968,
+    "sim_per_wall": 0.062109988286753195,
+    "step_wall_mean_ms": 160.84369479957968,
+    "measured_mean_ms": 311.17896670178743,
+    "unattributed_mean_ms": 0.0,
+    "stages": {
+      "truth.snapshot": {
+        "calls": 1000,
+        "mean_ms": 150.46900489967084,
+        "mean_per_call_ms": 150.46900489967084,
+        "max_ms": 891.5453000226989,
+        "p95_upper_ms": 181.53430003440008
+      },
+      "truth.inventory": {
+        "calls": 1000,
+        "mean_ms": 136.39414550119545,
+        "mean_per_call_ms": 136.39414550119545,
+        "max_ms": 890.6913999817334,
+        "p95_upper_ms": 167.89939999580383
+      },
+      "truth.actor_reads": {
+        "calls": 1000,
+        "mean_ms": 14.008583000686485,
+        "mean_per_call_ms": 14.008583000686485,
+        "max_ms": 32.67230000346899,
+        "p95_upper_ms": 22.106199990957975
+      },
+      "truth.supervisor.step": {
+        "calls": 1000,
+        "mean_ms": 8.702158200321719,
+        "mean_per_call_ms": 8.702158200321719,
+        "max_ms": 124.62740001501516,
+        "p95_upper_ms": 11.427899997215718
+      },
+      "truth.runtime.tick": {
+        "calls": 1000,
+        "mean_ms": 1.2008349993266165,
+        "mean_per_call_ms": 1.2008349993266165,
+        "max_ms": 21.715399983804673,
+        "p95_upper_ms": 1.7550000338815153
+      },
+      "truth.packet_log": {
+        "calls": 1000,
+        "mean_ms": 0.19151020020944998,
+        "mean_per_call_ms": 0.19151020020944998,
+        "max_ms": 0.43699995148926973,
+        "p95_upper_ms": 0.32320001628249884
+      },
+      "truth.serialize": {
+        "calls": 1000,
+        "mean_ms": 0.1848284006700851,
+        "mean_per_call_ms": 0.1848284006700851,
+        "max_ms": 0.40229997830465436,
+        "p95_upper_ms": 0.27439999394118786
+      },
+      "truth.runtime.publisher_action": {
+        "calls": 1000,
+        "mean_ms": 0.015419600589666516,
+        "mean_per_call_ms": 0.015419600589666516,
+        "max_ms": 0.08230004459619522,
+        "p95_upper_ms": 0.02220005262643099
+      },
+      "truth.emit": {
+        "calls": 1000,
+        "mean_ms": 0.01248189911711961,
+        "mean_per_call_ms": 0.01248189911711961,
+        "max_ms": 0.235399988014251,
+        "p95_upper_ms": 0.03700004890561104
+      }
+    }
+  },
+  "ego_summary_whole_run": {
+    "schema": "group2.step_profile.summary",
+    "format_version": 1,
+    "label": "group2_demo",
+    "steps": 1200,
+    "windows": 48,
+    "window_steps": 25,
+    "sim_time_start_s": 0.01,
+    "sim_time_end_s": 12.0,
+    "sim_time_span_s": 11.99,
+    "wall_time_s": 194.4054088999983,
+    "sim_per_wall": 0.06167523870782644,
+    "step_wall": {
+      "n": 1200,
+      "total_ms": 191797.7288000402,
+      "mean_ms": 159.83144066670016,
+      "p50_ms": 157.59309998247772,
+      "p95_ms": 186.140300007537,
+      "max_ms": 1019.7919000056572
+    },
+    "stages": {
+      "driver.step": {
+        "n": 1200,
+        "total_ms": 142575.79890073976,
+        "mean_ms": 118.81316575061646,
+        "p50_ms": 118.4909000294283,
+        "p95_ms": 142.6903000101447,
+        "max_ms": 439.80150000425056
+      },
+      "lane_change.build": {
+        "n": 650,
+        "total_ms": 29.543400567490608,
+        "mean_ms": 0.045451385488447085,
+        "p50_ms": 0.044000043999403715,
+        "p95_ms": 0.05909998435527086,
+        "max_ms": 0.11590000940486789
+      },
+      "lane_change.truth_read": {
+        "n": 650,
+        "total_ms": 1060.9920002752915,
+        "mean_ms": 1.63229538503891,
+        "p50_ms": 1.260699995327741,
+        "p95_ms": 1.631600025575608,
+        "max_ms": 220.94939998351038
+      },
+      "navigation.update": {
+        "n": 1200,
+        "total_ms": 1402.6208002469502,
+        "mean_ms": 1.1688506668724585,
+        "p50_ms": 0.7701999857090414,
+        "p95_ms": 1.0996999917551875,
+        "max_ms": 158.37610000744462
+      },
+      "perception.detection_distance": {
+        "n": 1200,
+        "total_ms": 15.469699632376432,
+        "mean_ms": 0.012891416360313695,
+        "p50_ms": 0.011299969628453255,
+        "p95_ms": 0.03290001768618822,
+        "max_ms": 0.05520001286640763
+      },
+      "perception.hazard": {
+        "n": 1200,
+        "total_ms": 13.881000399123877,
+        "mean_ms": 0.011567500332603231,
+        "p50_ms": 0.008700008038431406,
+        "p95_ms": 0.04710000939667225,
+        "max_ms": 0.13860000763088465
+      },
+      "perception.lane": {
+        "n": 1200,
+        "total_ms": 20041.019100463018,
+        "mean_ms": 16.700849250385847,
+        "p50_ms": 16.243999998550862,
+        "p95_ms": 19.130900036543608,
+        "max_ms": 273.79170001950115
+      },
+      "perception.lights": {
+        "n": 1200,
+        "total_ms": 17.52410043263808,
+        "mean_ms": 0.014603417027198399,
+        "p50_ms": 0.008700008038431406,
+        "p95_ms": 0.017000013031065464,
+        "max_ms": 0.2584999892860651
+      },
+      "perception.segmenter": {
+        "n": 1200,
+        "total_ms": 365.3208004543558,
+        "mean_ms": 0.30443400037862983,
+        "p50_ms": 0.29559998074546456,
+        "p95_ms": 0.3929000231437385,
+        "max_ms": 0.5359000060707331
+      },
+      "perception.sign_candidates": {
+        "n": 1200,
+        "total_ms": 456.1401003738865,
+        "mean_ms": 0.3801167503115721,
+        "p50_ms": 0.3700000233948231,
+        "p95_ms": 0.479700043797493,
+        "max_ms": 0.818600005004555
+      },
+      "perception.sign_distance": {
+        "n": 1200,
+        "total_ms": 6.810700113419443,
+        "mean_ms": 0.005675583427849537,
+        "p50_ms": 0.005299982149153948,
+        "p95_ms": 0.008000002708286047,
+        "max_ms": 0.024300010409206152
+      },
+      "perception.sign_inference": {
+        "n": 1200,
+        "total_ms": 2.066799788735807,
+        "mean_ms": 0.001722333157279839,
+        "p50_ms": 0.000600004568696022,
+        "p95_ms": 0.001100008375942707,
+        "max_ms": 0.15929999062791467
+      },
+      "perception.sign_tracker": {
+        "n": 1200,
+        "total_ms": 10.918799554929137,
+        "mean_ms": 0.009098999629107613,
+        "p50_ms": 0.008100003469735384,
+        "p95_ms": 0.013700046110898256,
+        "max_ms": 0.10699999984353781
+      },
+      "perception.signs": {
+        "n": 1200,
+        "total_ms": 468.7444001319818,
+        "mean_ms": 0.3906203334433182,
+        "p50_ms": 0.37919997703284025,
+        "p95_ms": 0.49970002146437764,
+        "max_ms": 0.8409000001847744
+      },
+      "perception.stop_line": {
+        "n": 1200,
+        "total_ms": 463.53369986172765,
+        "mean_ms": 0.38627808321810636,
+        "p50_ms": 0.37700001848861575,
+        "p95_ms": 0.5034999921917915,
+        "max_ms": 0.6975999567657709
+      },
+      "perception.tracker": {
+        "n": 1200,
+        "total_ms": 3573.6385002965108,
+        "mean_ms": 2.978032083580426,
+        "p50_ms": 0.05219999002292752,
+        "p95_ms": 19.58660001400858,
+        "max_ms": 85.26279998477548
+      },
+      "perception.yolo": {
+        "n": 1200,
+        "total_ms": 18050.20339944167,
+        "mean_ms": 15.041836166201392,
+        "p50_ms": 14.674999983981252,
+        "p95_ms": 17.799400025978684,
+        "max_ms": 267.69229996716604
+      },
+      "render.overlay": {
+        "n": 1200,
+        "total_ms": 1409.6365996520035,
+        "mean_ms": 1.1746971663766694,
+        "p50_ms": 1.121999986935407,
+        "p95_ms": 1.5699000214226544,
+        "max_ms": 17.130899999756366
+      },
+      "trace.write": {
+        "n": 1200,
+        "total_ms": 184.34260023059323,
+        "mean_ms": 0.15361883352549438,
+        "p50_ms": 0.15129998791962862,
+        "p95_ms": 0.22460002219304442,
+        "max_ms": 0.37349999183788896
+      }
+    },
+    "stage_total_s": {
+      "driver.step": 142.57579890073976,
+      "lane_change.build": 0.029543400567490608,
+      "lane_change.truth_read": 1.0609920002752915,
+      "navigation.update": 1.4026208002469502,
+      "perception.detection_distance": 0.015469699632376432,
+      "perception.hazard": 0.013881000399123877,
+      "perception.lane": 20.041019100463018,
+      "perception.lights": 0.01752410043263808,
+      "perception.segmenter": 0.3653208004543558,
+      "perception.sign_candidates": 0.4561401003738865,
+      "perception.sign_distance": 0.006810700113419443,
+      "perception.sign_inference": 0.002066799788735807,
+      "perception.sign_tracker": 0.010918799554929137,
+      "perception.signs": 0.4687444001319818,
+      "perception.stop_line": 0.46353369986172765,
+      "perception.tracker": 3.5736385002965108,
+      "perception.yolo": 18.05020339944167,
+      "render.overlay": 1.4096365996520035,
+      "trace.write": 0.18434260023059323
+    },
+    "total_stage_time_s": 190.14820540265646,
+    "summary": {
+      "camera_period_ms": 10,
+      "fresh_frames": 1200,
+      "reused_steps": 0,
+      "object_image_size": 1280,
+      "max_perception_age_s": 0.3
+    }
+  },
+  "truth_summary_whole_run": {
+    "schema": "group2.step_profile.summary",
+    "format_version": 1,
+    "label": "lane_change_truth",
+    "steps": 1200,
+    "windows": 48,
+    "window_steps": 25,
+    "sim_time_start_s": 0.01,
+    "sim_time_end_s": 12.0,
+    "sim_time_span_s": 11.99,
+    "wall_time_s": 196.46057360002305,
+    "sim_per_wall": 0.0610300569742335,
+    "step_wall": {
+      "n": 1200,
+      "total_ms": 196427.5157994125,
+      "mean_ms": 163.68959649951043,
+      "p50_ms": 158.32039999077097,
+      "p95_ms": 184.13360003614798,
+      "max_ms": 4520.064200041816
+    },
+    "stages": {
+      "truth.actor_reads": {
+        "n": 1200,
+        "total_ms": 16768.37170071667,
+        "mean_ms": 13.97364308393056,
+        "p50_ms": 13.498700049240142,
+        "p95_ms": 17.04150001751259,
+        "max_ms": 32.67230000346899
+      },
+      "truth.emit": {
+        "n": 1200,
+        "total_ms": 14.895399333909154,
+        "mean_ms": 0.012412832778257627,
+        "p50_ms": 0.009399955160915852,
+        "p95_ms": 0.02239999594166875,
+        "max_ms": 0.235399988014251
+      },
+      "truth.inventory": {
+        "n": 1200,
+        "total_ms": 163016.22890122235,
+        "mean_ms": 135.8468574176853,
+        "p50_ms": 134.69020003685728,
+        "p95_ms": 157.63050003442913,
+        "max_ms": 890.6913999817334
+      },
+      "truth.packet_log": {
+        "n": 1200,
+        "total_ms": 229.9360003671609,
+        "mean_ms": 0.19161333363930075,
+        "p50_ms": 0.17889996524900198,
+        "p95_ms": 0.26569998590275645,
+        "max_ms": 0.43699995148926973
+      },
+      "truth.runtime.publisher_action": {
+        "n": 1200,
+        "total_ms": 18.437300459481776,
+        "mean_ms": 0.015364417049568146,
+        "p50_ms": 0.014999997802078724,
+        "p95_ms": 0.018600025214254856,
+        "max_ms": 0.08230004459619522
+      },
+      "truth.runtime.tick": {
+        "n": 1200,
+        "total_ms": 1336.5439989720471,
+        "mean_ms": 1.1137866658100393,
+        "p50_ms": 1.0894000297412276,
+        "p95_ms": 1.5013999654911458,
+        "max_ms": 21.715399983804673
+      },
+      "truth.serialize": {
+        "n": 1200,
+        "total_ms": 219.88660091301426,
+        "mean_ms": 0.18323883409417854,
+        "p50_ms": 0.17899996601045132,
+        "p95_ms": 0.23790000705048442,
+        "max_ms": 0.40229997830465436
+      },
+      "truth.snapshot": {
+        "n": 1200,
+        "total_ms": 179863.00539952936,
+        "mean_ms": 149.88583783294112,
+        "p50_ms": 148.5579000436701,
+        "p95_ms": 173.5814000130631,
+        "max_ms": 891.5453000226989
+      },
+      "truth.supervisor.step": {
+        "n": 1200,
+        "total_ms": 14662.304300058167,
+        "mean_ms": 12.21858691671514,
+        "p50_ms": 8.268100034911186,
+        "p95_ms": 10.30460000038147,
+        "max_ms": 4229.706100013573
+      }
+    },
+    "stage_total_s": {
+      "truth.actor_reads": 16.76837170071667,
+      "truth.emit": 0.014895399333909154,
+      "truth.inventory": 163.01622890122235,
+      "truth.packet_log": 0.2299360003671609,
+      "truth.runtime.publisher_action": 0.018437300459481776,
+      "truth.runtime.tick": 1.3365439989720471,
+      "truth.serialize": 0.21988660091301426,
+      "truth.snapshot": 179.86300539952936,
+      "truth.supervisor.step": 14.662304300058167
+    },
+    "total_stage_time_s": 376.12960960157216,
+    "summary": {
+      "actor_count": 58,
+      "basic_timestep_ms": 10
+    }
+  }
+}

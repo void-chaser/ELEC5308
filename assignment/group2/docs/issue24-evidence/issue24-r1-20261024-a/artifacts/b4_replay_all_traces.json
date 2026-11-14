@@ -1,0 +1,740 @@
+{
+  "artifact": "b4_replay_all_traces",
+  "pattern": "docs/issue2[1-9]-evidence/**/ego_trace.jsonl",
+  "files_scanned": 63,
+  "files_with_authorized_rows": 43,
+  "authorized_rows": 32352,
+  "side_rows_recomputed": 64704,
+  "changed_rows": 0,
+  "expected_changed_rows": 0,
+  "observation_constructed_absent_rows": 640,
+  "fallback_rows_sample": [
+    {
+      "file": "docs\\issue22-evidence\\runs\\city-after-active-heading-fix-20261022-a\\ego_trace.jsonl",
+      "line": 1003,
+      "time_s": 10.03
+    },
+    {
+      "file": "docs\\issue22-evidence\\runs\\city-after-active-heading-fix-20261022-a\\ego_trace.jsonl",
+      "line": 1004,
+      "time_s": 10.040000000000001
+    },
+    {
+      "file": "docs\\issue22-evidence\\runs\\city-after-active-heading-fix-20261022-a\\ego_trace.jsonl",
+      "line": 1005,
+      "time_s": 10.05
+    },
+    {
+      "file": "docs\\issue22-evidence\\runs\\city-after-active-heading-fix-20261022-a\\ego_trace.jsonl",
+      "line": 1006,
+      "time_s": 10.06
+    },
+    {
+      "file": "docs\\issue22-evidence\\runs\\city-after-active-heading-fix-20261022-a\\ego_trace.jsonl",
+      "line": 1007,
+      "time_s": 10.07
+    },
+    {
+      "file": "docs\\issue22-evidence\\runs\\city-after-active-heading-fix-20261022-a\\ego_trace.jsonl",
+      "line": 1008,
+      "time_s": 10.08
+    },
+    {
+      "file": "docs\\issue22-evidence\\runs\\city-after-active-heading-fix-20261022-a\\ego_trace.jsonl",
+      "line": 1009,
+      "time_s": 10.09
+    },
+    {
+      "file": "docs\\issue22-evidence\\runs\\city-after-active-heading-fix-20261022-a\\ego_trace.jsonl",
+      "line": 1010,
+      "time_s": 10.1
+    },
+    {
+      "file": "docs\\issue22-evidence\\runs\\city-after-active-heading-fix-20261022-a\\ego_trace.jsonl",
+      "line": 1011,
+      "time_s": 10.11
+    },
+    {
+      "file": "docs\\issue22-evidence\\runs\\city-after-active-heading-fix-20261022-a\\ego_trace.jsonl",
+      "line": 1012,
+      "time_s": 10.120000000000001
+    },
+    {
+      "file": "docs\\issue22-evidence\\runs\\city-after-active-heading-fix-20261022-a\\ego_trace.jsonl",
+      "line": 1013,
+      "time_s": 10.13
+    },
+    {
+      "file": "docs\\issue22-evidence\\runs\\city-after-active-heading-fix-20261022-a\\ego_trace.jsonl",
+      "line": 1014,
+      "time_s": 10.14
+    },
+    {
+      "file": "docs\\issue22-evidence\\runs\\city-after-active-heading-fix-20261022-a\\ego_trace.jsonl",
+      "line": 1015,
+      "time_s": 10.15
+    },
+    {
+      "file": "docs\\issue22-evidence\\runs\\city-after-active-heading-fix-20261022-a\\ego_trace.jsonl",
+      "line": 1016,
+      "time_s": 10.16
+    },
+    {
+      "file": "docs\\issue22-evidence\\runs\\city-after-active-heading-fix-20261022-a\\ego_trace.jsonl",
+      "line": 1017,
+      "time_s": 10.17
+    },
+    {
+      "file": "docs\\issue22-evidence\\runs\\city-after-active-heading-fix-20261022-a\\ego_trace.jsonl",
+      "line": 1018,
+      "time_s": 10.18
+    },
+    {
+      "file": "docs\\issue22-evidence\\runs\\city-after-active-heading-fix-20261022-a\\ego_trace.jsonl",
+      "line": 1019,
+      "time_s": 10.19
+    },
+    {
+      "file": "docs\\issue22-evidence\\runs\\city-after-active-heading-fix-20261022-a\\ego_trace.jsonl",
+      "line": 1020,
+      "time_s": 10.200000000000001
+    },
+    {
+      "file": "docs\\issue22-evidence\\runs\\city-after-active-heading-fix-20261022-a\\ego_trace.jsonl",
+      "line": 1021,
+      "time_s": 10.21
+    },
+    {
+      "file": "docs\\issue22-evidence\\runs\\city-after-active-heading-fix-20261022-a\\ego_trace.jsonl",
+      "line": 1022,
+      "time_s": 10.22
+    }
+  ],
+  "raw_status_rows": 64704,
+  "raw_status_combinations": {
+    "('clear', 'none', 'none')": 56859,
+    "('finite', 'numeric', 'numeric')": 4625,
+    "('no_closing', 'numeric', 'numeric')": 3220
+  },
+  "raw_status_inconsistent_rows": 0,
+  "raw_status_inconsistent_sample": [],
+  "decode_errors": [],
+  "missing_or_changed_rows": [],
+  "per_file": [
+    {
+      "file": "docs\\issue21-evidence\\serial-round-20261022-r2a\\run-normal-F-left-r2\\webots\\ego_trace.jsonl",
+      "authorized_rows": 338,
+      "side_rows_recomputed": 676,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 338
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 676
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue21-evidence\\serial-round-20261022-r2a\\run-normal-F-left\\webots\\ego_trace.jsonl",
+      "authorized_rows": 1121,
+      "side_rows_recomputed": 2242,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 1121
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 2242
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue21-evidence\\serial-round-20261022-r3a\\diag-run\\webots\\ego_trace.jsonl",
+      "authorized_rows": 338,
+      "side_rows_recomputed": 676,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 338
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 676
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue21-evidence\\serial-round-20261022-r3a\\run-normal-F-left-r3\\webots\\ego_trace.jsonl",
+      "authorized_rows": 1913,
+      "side_rows_recomputed": 3826,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 1913
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 3826
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue21-evidence\\serial-round-20261022-r3a\\run-normal-F-left-r3b\\webots\\ego_trace.jsonl",
+      "authorized_rows": 1913,
+      "side_rows_recomputed": 3826,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 1913
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 3826
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue21-evidence\\serial-round-20261022-r3a\\run-normal-F-left-r3c\\webots\\ego_trace.jsonl",
+      "authorized_rows": 1013,
+      "side_rows_recomputed": 2026,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 1013
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 2026
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue22-evidence\\issue22-postmerge-20261023-a\\normal_F_left\\webots\\ego_trace.jsonl",
+      "authorized_rows": 779,
+      "side_rows_recomputed": 1558,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 779
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 1558
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue22-evidence\\issue22-r1-20261023-c\\front_and_rear_far_B_right\\ego_trace.jsonl",
+      "authorized_rows": 801,
+      "side_rows_recomputed": 1602,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('numeric', False, True, 'numeric'), ('numeric', False, True, 'numeric')]": 801
+      },
+      "raw_status_combinations": {
+        "('finite', 'numeric', 'numeric')": 801,
+        "('no_closing', 'numeric', 'numeric')": 801
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue22-evidence\\issue22-r1-20261023-c\\front_and_rear_far_F_left\\ego_trace.jsonl",
+      "authorized_rows": 809,
+      "side_rows_recomputed": 1618,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('numeric', False, True, 'numeric'), ('numeric', False, True, 'numeric')]": 809
+      },
+      "raw_status_combinations": {
+        "('finite', 'numeric', 'numeric')": 809,
+        "('no_closing', 'numeric', 'numeric')": 809
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue22-evidence\\issue22-r1-20261023-c\\publisher_pause_during_execution_B_left\\ego_trace.jsonl",
+      "authorized_rows": 85,
+      "side_rows_recomputed": 170,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 85
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 170
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue22-evidence\\issue22-r1-20261023-c\\remove_registered_actor_during_execution_B_left\\ego_trace.jsonl",
+      "authorized_rows": 2,
+      "side_rows_recomputed": 4,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 2
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 4
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue22-evidence\\issue22-r2-20261023-a\\adjacent_lane_actor_F_left\\ego_trace.jsonl",
+      "authorized_rows": 823,
+      "side_rows_recomputed": 1646,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 823
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 1646
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue22-evidence\\issue22-r2-20261023-a\\conflicting_duplicate_sequence_B_left\\ego_trace.jsonl",
+      "authorized_rows": 72,
+      "side_rows_recomputed": 144,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 72
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 144
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue22-evidence\\issue22-r2-20261023-a\\insert_unregistered_vehicle_during_execution_F_right\\ego_trace.jsonl",
+      "authorized_rows": 73,
+      "side_rows_recomputed": 146,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 73
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 146
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue22-evidence\\issue22-r2-20261023-a\\open_lane_B_left\\ego_trace.jsonl",
+      "authorized_rows": 845,
+      "side_rows_recomputed": 1690,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 845
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 1690
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue22-evidence\\issue22-r2-20261023-a\\out_of_order_sequence_F_left\\ego_trace.jsonl",
+      "authorized_rows": 80,
+      "side_rows_recomputed": 160,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 80
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 160
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue22-evidence\\issue22-r2-20261023-a\\publisher_pause_before_edge_execution_F\\ego_trace.jsonl",
+      "authorized_rows": 816,
+      "side_rows_recomputed": 1632,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 816
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 1632
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue22-evidence\\issue22-r2-20261023-a\\remove_registered_actor_during_execution_B_left\\ego_trace.jsonl",
+      "authorized_rows": 73,
+      "side_rows_recomputed": 146,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 73
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 146
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue22-evidence\\issue22-r2-20261023-a\\wrong_channel_during_execution_B_right\\ego_trace.jsonl",
+      "authorized_rows": 85,
+      "side_rows_recomputed": 170,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 85
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 170
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue22-evidence\\issue22-r3-20261023-a\\front_and_rear_far_B_right\\ego_trace.jsonl",
+      "authorized_rows": 801,
+      "side_rows_recomputed": 1602,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('numeric', False, True, 'numeric'), ('numeric', False, True, 'numeric')]": 801
+      },
+      "raw_status_combinations": {
+        "('finite', 'numeric', 'numeric')": 801,
+        "('no_closing', 'numeric', 'numeric')": 801
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue22-evidence\\issue22-r3-20261023-a\\front_and_rear_far_F_left\\ego_trace.jsonl",
+      "authorized_rows": 809,
+      "side_rows_recomputed": 1618,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('numeric', False, True, 'numeric'), ('numeric', False, True, 'numeric')]": 809
+      },
+      "raw_status_combinations": {
+        "('finite', 'numeric', 'numeric')": 809,
+        "('no_closing', 'numeric', 'numeric')": 809
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue22-evidence\\issue22-r3-20261023-a\\normal_F_left\\webots\\ego_trace.jsonl",
+      "authorized_rows": 779,
+      "side_rows_recomputed": 1558,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 779
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 1558
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue22-evidence\\issue22-r3-20261023-a\\publisher_pause_during_execution_B_left\\ego_trace.jsonl",
+      "authorized_rows": 85,
+      "side_rows_recomputed": 170,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 85
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 170
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue22-evidence\\runs\\city-after-active-heading-fix-20261022-a\\ego_trace.jsonl",
+      "authorized_rows": 254,
+      "side_rows_recomputed": 508,
+      "changed": 0,
+      "observation_constructed_absent_rows": 254,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 254
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 508
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue22-evidence\\runs\\city-after-startup-fixes-full-20261022-a\\ego_trace.jsonl",
+      "authorized_rows": 74,
+      "side_rows_recomputed": 148,
+      "changed": 0,
+      "observation_constructed_absent_rows": 74,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 74
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 148
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue22-evidence\\runs\\city-lane-completion-long-20261022-a\\ego_trace.jsonl",
+      "authorized_rows": 312,
+      "side_rows_recomputed": 624,
+      "changed": 0,
+      "observation_constructed_absent_rows": 312,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 312
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 624
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue23-evidence\\issue23-postmerge-20261023-a\\no_permission_runtime_deny\\webots\\ego_trace.jsonl",
+      "authorized_rows": 779,
+      "side_rows_recomputed": 1558,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 779
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 1558
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue23-evidence\\issue23-postmerge-20261023-a\\normal_F_left\\webots\\ego_trace.jsonl",
+      "authorized_rows": 779,
+      "side_rows_recomputed": 1558,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 779
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 1558
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue23-evidence\\issue23-postmerge-20261023-b\\no_permission_runtime_deny\\webots\\ego_trace.jsonl",
+      "authorized_rows": 779,
+      "side_rows_recomputed": 1558,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 779
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 1558
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue23-evidence\\issue23-postmerge-20261023-b\\normal_F_left\\webots\\ego_trace.jsonl",
+      "authorized_rows": 779,
+      "side_rows_recomputed": 1558,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 779
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 1558
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue29-evidence\\issue29-postmerge-20261023-e1\\postmerge-normal-F-left-run\\webots\\ego_trace.jsonl",
+      "authorized_rows": 779,
+      "side_rows_recomputed": 1558,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 779
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 1558
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue29-evidence\\issue29-rootcause-20261022-a1\\normal-F-left-run\\webots\\ego_trace.jsonl",
+      "authorized_rows": 777,
+      "side_rows_recomputed": 1554,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 777
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 1554
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue29-evidence\\issue29-round2-20261022-b1\\neg-adjacent-lane-actor-F-left\\ego_trace.jsonl",
+      "authorized_rows": 3908,
+      "side_rows_recomputed": 7816,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 3908
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 7816
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue29-evidence\\issue29-round2-20261022-b1\\normal-F-left-run\\webots\\ego_trace.jsonl",
+      "authorized_rows": 779,
+      "side_rows_recomputed": 1558,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 779
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 1558
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue29-evidence\\issue29-round3-20261023-c1\\neg-adjacent-lane-actor-F-left\\ego_trace.jsonl",
+      "authorized_rows": 1300,
+      "side_rows_recomputed": 2600,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 1300
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 2600
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue29-evidence\\issue29-round3-20261023-c1\\normal-F-left-run\\webots\\ego_trace.jsonl",
+      "authorized_rows": 779,
+      "side_rows_recomputed": 1558,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 779
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 1558
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue29-evidence\\issue29-round3-20261023-c1\\phase4-issue21-deny\\webots\\ego_trace.jsonl",
+      "authorized_rows": 779,
+      "side_rows_recomputed": 1558,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 779
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 1558
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue29-evidence\\issue29-round3-20261023-c1\\phase4-neg-adjacent-lane-actor-F-left\\ego_trace.jsonl",
+      "authorized_rows": 1300,
+      "side_rows_recomputed": 2600,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 1300
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 2600
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue29-evidence\\issue29-round3-20261023-c1\\phase4-normal-F-left-run\\webots\\ego_trace.jsonl",
+      "authorized_rows": 779,
+      "side_rows_recomputed": 1558,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 779
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 1558
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue29-evidence\\issue29-round4-20261023-d1\\approach-5mps\\ego_trace.jsonl",
+      "authorized_rows": 816,
+      "side_rows_recomputed": 1632,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('numeric', False, True, 'numeric'), ('none', True, True, 'none')]": 816
+      },
+      "raw_status_combinations": {
+        "('finite', 'numeric', 'numeric')": 816,
+        "('clear', 'none', 'none')": 816
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue29-evidence\\issue29-round4-20261023-d1\\approach-8mps\\ego_trace.jsonl",
+      "authorized_rows": 589,
+      "side_rows_recomputed": 1178,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('numeric', False, True, 'numeric'), ('none', True, True, 'none')]": 589
+      },
+      "raw_status_combinations": {
+        "('finite', 'numeric', 'numeric')": 589,
+        "('clear', 'none', 'none')": 589
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue29-evidence\\issue29-round4-20261023-d1\\phase4-issue21-deny\\webots\\ego_trace.jsonl",
+      "authorized_rows": 779,
+      "side_rows_recomputed": 1558,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 779
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 1558
+      },
+      "raw_status_inconsistent_rows": 0
+    },
+    {
+      "file": "docs\\issue29-evidence\\issue29-round4-20261023-d1\\phase4-normal-F-left-run\\webots\\ego_trace.jsonl",
+      "authorized_rows": 779,
+      "side_rows_recomputed": 1558,
+      "changed": 0,
+      "observation_constructed_absent_rows": 0,
+      "combos": {
+        "[('none', True, True, 'none'), ('none', True, True, 'none')]": 779
+      },
+      "raw_status_combinations": {
+        "('clear', 'none', 'none')": 1558
+      },
+      "raw_status_inconsistent_rows": 0
+    }
+  ],
+  "notes": [
+    "front_clear/rear_clear are derived from *_ttc_status because the trace does not store them.",
+    "front_coverage_valid/rear_coverage_valid are derived from observation_constructed and the status.",
+    "Rows with missing schema fields are listed in missing_or_changed_rows, not skipped silently.",
+    "Older traces without observation_constructed are still evaluated: an authorized row necessarily passed truth coverage, so the status columns define the combination. Their count is observation_constructed_absent_rows.",
+    "raw_status_combinations is an independent check of the raw status/gap/closing columns; it does not use the derive() mapping that feeds the clearance recomputation."
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "schema": "vision_navigation_analysis/v1",
+  "run_id": "vision-exit-h4de-explore-01",
+  "scenario": "original_exit_explore",
+  "destination_id": "EXIT_G_H_4_D_E",
+  "overall": "PASS",
+  "checks": [
+    {
+      "check": "provenance",
+      "status": "PASS",
+      "measured": {
+        "candidate_commit": "879a3a940d58764ecde483ec3d6c11dc2250ff55",
+        "criteria_sha256": "dae0aa9d016dd7bd67a8b974463ea34a799b1747cfb073897340a5c0b1151ef0",
+        "world_sha256": "05b3f60bb58c3565ca97b276611cfdc2ef331a9cb69cac31feedae63a6589a9a",
+        "records": 17960,
+        "t_last": 179.6,
+        "source_unchanged": true,
+        "controller_crash": false
+      },
+      "detail": []
+    },
+    {
+      "check": "entry_and_channels",
+      "status": "PASS",
+      "measured": {
+        "frame_modes": [
+          "vision_navigation"
+        ],
+        "channels": [
+          "lidar",
+          "lights",
+          "objects"
+        ],
+        "env": {
+          "GROUP2_VISION_NAV_AUTHORISED": "1",
+          "GROUP2_INTEGRATION_OBJECTS": "1",
+          "GROUP2_INTEGRATION_LIDAR": "1",
+          "GROUP2_INTEGRATION_LIGHTS": "1",
+          "GROUP2_INTEGRATION_SIGNS": "0",
+          "GROUP2_FRAME_TRACE": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-parking\\vision-exit-h4de-explore-01\\frames.jsonl",
+          "GROUP2_VISION_NAV_REQUEST": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-parking\\vision-exit-h4de-explore-01\\vision_navigation_request.json",
+          "GROUP2_CRASH_LOG": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-parking\\vision-exit-h4de-explore-01\\controller_crash.log",
+          "LANE_CHANGE_RUN_ID": "vision-exit-h4de-explore-01",
+          "GROUP2_VISION_NAV_START_PROFILE": "vision_default",
+          "GROUP2_VISION_NAV_TEST_FAULTS": "1",
+          "GROUP2_VISION_NAV_ALLOW_PLAN_ONLY": "1"
+        },
+        "traffic_observation_frames": 12120
+      },
+      "detail": []
+    },
+    {
+      "check": "hold_before_go",
+      "status": "PASS",
+      "measured": {
+        "cycles": 435,
+        "max_speed_mps": 0.014,
+        "max_target_mps": 0.0,
+        "first_state": "WAITING_FOR_DESTINATION"
+      },
+      "detail": []
+    },
+    {
+      "check": "control_ownership",
+      "status": "PASS",
+      "measured": {
+        "path_sources": [
+          "ego_corridor",
+          "junction_connector",
+          "junction_exit_lane",
+          "none",
+          "parking_approach",
+          "parking_trajectory"
+        ],
+        "connectors": [
+          "G_C2:C00073",
+          "G_C3:C00101",
+          "G_C4:C00126",
+          "G_D4:C00222"
+        ],
+        "parking_cycles": 2006,
+        "road_cycles": 7845,
+        "visual_road_cycles": 7785,
+        "map_on_road_cycles": 0,
+        "vision_loss_road_cycles": 60,
+        "vision_loss_over_cap": 0,
+        "map_cycles_outside_phases": 0
+      },
+      "detail": []
+    },
+    {
+      "check": "parking",
+      "status": "PASS",
+      "measured": {
+        "destination_id": "EXIT_G_H_4_D_E",
+        "bay_id": "PARK_G_H_4_D_E_L_04",
+        "final_state": "PARKED",
+        "final_phase": "PARK_COMPLETE",
+        "final_x": 236.533,
+        "final_y": 155.254,
+        "final_heading_deg": 4.86,
+        "takeover": {
+          "at_station_m": 29.269345674736684,
+          "entry_station_m": 47.255799999999994,
+          "takeover_station_m": 29.255799999999994,
+          "lateral_m": 0.022960178090499994,
+          "heading_deg": 0.04112148355089889,
+          "speed_mps": 4.920240380161655,
+          "approach_lane_id": "G_H_4_D_E:F0",
+          "bay_id": "PARK_G_H_4_D_E_L_04",
+          "source": "parking_approach"
+        },
+        "phases": [
+          "JUNCTION_APPROACH",
+          "JUNCTION_TRAVERSE",
+          "LANE_REACQUIRE",
+          "PARK_APPROACH",
+          "PARK_COMPLETE",
+          "PARK_CONFIRM",
+          "PARK_EXECUTE",
+          "ROAD_LANE_KEEP"
+        ],
+        "path_sources": [
+          "ego_corridor",
+          "junction_connector",
+          "junction_exit_lane",
+          "none",
+          "parking_approach",
+          "parking_trajectory"
+        ],
+        "road_cycles": 7898,
+        "parking_cycles": 2006,
+        "run_min_body_clearance_m": null
+      },
+      "detail": []
+    }
+  ],
+  "failed_checks": [],
+  "unverified_checks": [],
+  "records": 17960,
+  "monitor_reason": "parked"
+}

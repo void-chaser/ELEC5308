@@ -1,0 +1,20 @@
+{
+  "actor": "GRID_PARKED_001",
+  "blocking_reason_counts": {
+    "no_full_0.5s_history": 10
+  },
+  "first_in_window_sample": {
+    "ego_speed": 0.08608416555697328,
+    "gap": 30.6369592575773,
+    "reason": "no_full_0.5s_history",
+    "stable_detail_age": 0.49,
+    "t": 0.98
+  },
+  "gap_window_m": [
+    30.0,
+    31.0
+  ],
+  "stable_window_s": 0.5,
+  "ticks_inside_gap_window": 10,
+  "trigger_written": false
+}

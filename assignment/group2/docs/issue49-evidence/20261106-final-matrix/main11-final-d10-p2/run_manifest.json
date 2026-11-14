@@ -1,0 +1,47 @@
+{
+ "run_id": "main11-final-d10-p2",
+ "controller_file": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\examples\\webots_demo\\controllers\\group2_demo\\group2_demo.py",
+ "python_executable": "C:\\Users\\ziyan\\miniforge3\\envs\\elec5308\\python.exe",
+ "controller_arguments": [
+  "vision_navigation"
+ ],
+ "mode": "vision_navigation",
+ "road_only": false,
+ "vision_navigation": true,
+ "junction": null,
+ "integration": {
+  "schema": "issue49_integration_channels/v1",
+  "objects": true,
+  "lidar": true,
+  "traffic_lights": true,
+  "signs": false,
+  "enabled": true,
+  "builds_object_detector": true,
+  "obstacle_decisions": true,
+  "path_mode": "unchanged"
+ },
+ "lidar_enabled": true,
+ "city_light_matcher": true,
+ "sim_timed_green_fallback": false,
+ "sim_left_turn_exemption": false,
+ "junction_start": null,
+ "boundary_cap_wired": true,
+ "perception_age_limit_s": 0.2,
+ "reference_mode": "real_model",
+ "lane_calibration": {
+  "enabled": false,
+  "bias_m": null,
+  "source": null
+ },
+ "vision_loss_injection": {
+  "enabled": false,
+  "arm_after_s": 9.0,
+  "min_speed_mps": 4.5,
+  "min_front_remaining_m": 40.0
+ },
+ "heading_convention": {
+  "lane_heading_rad": 1.5707963267948966,
+  "heading_error": "wrap(vehicle_heading - lane_heading)",
+  "lateral_error": "+left of lane centre"
+ }
+}

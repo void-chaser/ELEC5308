@@ -1,0 +1,6 @@
+Model,Train Acc,Test Acc,CV-5 Mean,CV Std
+Logistic Regression,0.816,0.795,0.794,0.016
+Decision Tree,0.939,0.910,0.892,0.027
+Random Forest,1.000,0.910,0.890,0.026
+k-NN (k=5),0.889,0.846,0.821,0.034
+SVM (RBF),0.958,0.846,0.852,0.027

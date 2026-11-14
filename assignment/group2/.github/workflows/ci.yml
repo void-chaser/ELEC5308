@@ -1,0 +1,88 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lint-and-test:
+    name: Lint and unit tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+
+      - name: Install package and CI dependencies
+        run: |
+          python -m pip install --no-cache-dir --upgrade pip
+          # CPU wheels avoid downloading NVIDIA/CUDA packages on the hosted runner.
+          python -m pip install --no-cache-dir torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --no-cache-dir -e ".[dev,ml,highway]"
+          python -c "import torch; assert torch.version.cuda is None, 'CI requires CPU-only PyTorch'"
+
+      - name: Run Ruff
+        run: python -m ruff check .
+
+      - name: Run unit and Webots demo tests
+        timeout-minutes: 6
+        # testpaths in pyproject.toml covers tests/ and examples/webots_demo/tests/.
+        run: python -m pytest -vv --durations=20 -o faulthandler_timeout=60
+
+  documentation:
+    name: Documentation (HTML)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up documentation Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-docs.txt
+
+      - name: Install locked documentation dependencies
+        run: |
+          python -m pip install -r requirements-docs.txt
+          python -m pip install --no-deps -e .
+          python -m pip check
+
+      - name: Run worked example
+        run: python examples/docs/planning_control.py
+
+      - name: Generate API reference pages
+        run: python scripts/generate_api_docs.py
+
+      - name: Build strict HTML documentation
+        run: python -m mkdocs build --strict
+
+      - name: Check rendered documentation
+        run: python scripts/check_docs_html.py
+
+      - name: Prepare downloadable site
+        run: python scripts/package_docs_artifact.py
+
+      - name: Upload HTML documentation
+        uses: actions/upload-artifact@v7
+        with:
+          name: html-documentation
+          path: docs/_build/html/
+          if-no-files-found: error

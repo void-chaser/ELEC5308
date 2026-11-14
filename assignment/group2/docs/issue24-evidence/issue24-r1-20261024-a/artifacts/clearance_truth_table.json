@@ -1,0 +1,7116 @@
+{
+  "artifact": "clearance_truth_table",
+  "minimum_gap_m": 15.0,
+  "domain": {
+    "coverage": [
+      true,
+      false,
+      null,
+      1
+    ],
+    "clear": [
+      true,
+      false,
+      null,
+      1
+    ],
+    "gap": [
+      "None",
+      "NaN",
+      -1,
+      0,
+      14.99,
+      15,
+      30
+    ],
+    "closing": [
+      "None",
+      "NaN",
+      -1,
+      0,
+      4.99,
+      5,
+      20
+    ]
+  },
+  "rows": [
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": null,
+      "closing": null,
+      "current": null,
+      "expected": null,
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": null,
+      "closing": "NaN",
+      "current": null,
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": null,
+      "closing": -1,
+      "current": null,
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": null,
+      "closing": 0,
+      "current": null,
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": null,
+      "closing": 4.99,
+      "current": null,
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": null,
+      "closing": 5,
+      "current": null,
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": null,
+      "closing": 20,
+      "current": null,
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": "NaN",
+      "closing": null,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": "NaN",
+      "closing": "NaN",
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": "NaN",
+      "closing": -1,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": "NaN",
+      "closing": 0,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": "NaN",
+      "closing": 4.99,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": "NaN",
+      "closing": 5,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": "NaN",
+      "closing": 20,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": -1,
+      "closing": null,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": -1,
+      "closing": "NaN",
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": -1,
+      "closing": -1,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": -1,
+      "closing": 0,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": -1,
+      "closing": 4.99,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": -1,
+      "closing": 5,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": -1,
+      "closing": 20,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": 0,
+      "closing": null,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": 0,
+      "closing": "NaN",
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": 0,
+      "closing": -1,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": 0,
+      "closing": 0,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": 0,
+      "closing": 4.99,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": 0,
+      "closing": 5,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": 0,
+      "closing": 20,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": 14.99,
+      "closing": null,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": 14.99,
+      "closing": "NaN",
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": 14.99,
+      "closing": -1,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": 14.99,
+      "closing": 0,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": 14.99,
+      "closing": 4.99,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": 14.99,
+      "closing": 5,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": 14.99,
+      "closing": 20,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": 15,
+      "closing": null,
+      "current": "front_closing_speed_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": 15,
+      "closing": "NaN",
+      "current": "front_closing_speed_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": 15,
+      "closing": -1,
+      "current": "front_closing_speed_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": 15,
+      "closing": 0,
+      "current": null,
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": 15,
+      "closing": 4.99,
+      "current": null,
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": 15,
+      "closing": 5,
+      "current": null,
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": 15,
+      "closing": 20,
+      "current": "front_ttc_below_3s",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": 30,
+      "closing": null,
+      "current": "front_closing_speed_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": 30,
+      "closing": "NaN",
+      "current": "front_closing_speed_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": 30,
+      "closing": -1,
+      "current": "front_closing_speed_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": 30,
+      "closing": 0,
+      "current": null,
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": 30,
+      "closing": 4.99,
+      "current": null,
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": 30,
+      "closing": 5,
+      "current": null,
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": true,
+      "gap": 30,
+      "closing": 20,
+      "current": "front_ttc_below_3s",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": null,
+      "closing": null,
+      "current": "front_clearance_unproven",
+      "expected": "front_clearance_unproven",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": null,
+      "closing": "NaN",
+      "current": "front_clearance_unproven",
+      "expected": "front_clearance_unproven",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": null,
+      "closing": -1,
+      "current": "front_clearance_unproven",
+      "expected": "front_clearance_unproven",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": null,
+      "closing": 0,
+      "current": "front_clearance_unproven",
+      "expected": "front_clearance_unproven",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": null,
+      "closing": 4.99,
+      "current": "front_clearance_unproven",
+      "expected": "front_clearance_unproven",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": null,
+      "closing": 5,
+      "current": "front_clearance_unproven",
+      "expected": "front_clearance_unproven",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": null,
+      "closing": 20,
+      "current": "front_clearance_unproven",
+      "expected": "front_clearance_unproven",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": "NaN",
+      "closing": null,
+      "current": "front_gap_invalid",
+      "expected": "front_gap_invalid",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": "NaN",
+      "closing": "NaN",
+      "current": "front_gap_invalid",
+      "expected": "front_gap_invalid",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": "NaN",
+      "closing": -1,
+      "current": "front_gap_invalid",
+      "expected": "front_gap_invalid",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": "NaN",
+      "closing": 0,
+      "current": "front_gap_invalid",
+      "expected": "front_gap_invalid",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": "NaN",
+      "closing": 4.99,
+      "current": "front_gap_invalid",
+      "expected": "front_gap_invalid",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": "NaN",
+      "closing": 5,
+      "current": "front_gap_invalid",
+      "expected": "front_gap_invalid",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": "NaN",
+      "closing": 20,
+      "current": "front_gap_invalid",
+      "expected": "front_gap_invalid",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": -1,
+      "closing": null,
+      "current": "front_gap_invalid",
+      "expected": "front_gap_invalid",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": -1,
+      "closing": "NaN",
+      "current": "front_gap_invalid",
+      "expected": "front_gap_invalid",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": -1,
+      "closing": -1,
+      "current": "front_gap_invalid",
+      "expected": "front_gap_invalid",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": -1,
+      "closing": 0,
+      "current": "front_gap_invalid",
+      "expected": "front_gap_invalid",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": -1,
+      "closing": 4.99,
+      "current": "front_gap_invalid",
+      "expected": "front_gap_invalid",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": -1,
+      "closing": 5,
+      "current": "front_gap_invalid",
+      "expected": "front_gap_invalid",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": -1,
+      "closing": 20,
+      "current": "front_gap_invalid",
+      "expected": "front_gap_invalid",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": 0,
+      "closing": null,
+      "current": "front_gap_below_minimum",
+      "expected": "front_gap_below_minimum",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": 0,
+      "closing": "NaN",
+      "current": "front_gap_below_minimum",
+      "expected": "front_gap_below_minimum",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": 0,
+      "closing": -1,
+      "current": "front_gap_below_minimum",
+      "expected": "front_gap_below_minimum",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": 0,
+      "closing": 0,
+      "current": "front_gap_below_minimum",
+      "expected": "front_gap_below_minimum",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": 0,
+      "closing": 4.99,
+      "current": "front_gap_below_minimum",
+      "expected": "front_gap_below_minimum",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": 0,
+      "closing": 5,
+      "current": "front_gap_below_minimum",
+      "expected": "front_gap_below_minimum",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": 0,
+      "closing": 20,
+      "current": "front_gap_below_minimum",
+      "expected": "front_gap_below_minimum",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": 14.99,
+      "closing": null,
+      "current": "front_gap_below_minimum",
+      "expected": "front_gap_below_minimum",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": 14.99,
+      "closing": "NaN",
+      "current": "front_gap_below_minimum",
+      "expected": "front_gap_below_minimum",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": 14.99,
+      "closing": -1,
+      "current": "front_gap_below_minimum",
+      "expected": "front_gap_below_minimum",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": 14.99,
+      "closing": 0,
+      "current": "front_gap_below_minimum",
+      "expected": "front_gap_below_minimum",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": 14.99,
+      "closing": 4.99,
+      "current": "front_gap_below_minimum",
+      "expected": "front_gap_below_minimum",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": 14.99,
+      "closing": 5,
+      "current": "front_gap_below_minimum",
+      "expected": "front_gap_below_minimum",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": 14.99,
+      "closing": 20,
+      "current": "front_gap_below_minimum",
+      "expected": "front_gap_below_minimum",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": 15,
+      "closing": null,
+      "current": "front_closing_speed_invalid",
+      "expected": "front_closing_speed_invalid",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": 15,
+      "closing": "NaN",
+      "current": "front_closing_speed_invalid",
+      "expected": "front_closing_speed_invalid",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": 15,
+      "closing": -1,
+      "current": "front_closing_speed_invalid",
+      "expected": "front_closing_speed_invalid",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": 15,
+      "closing": 0,
+      "current": null,
+      "expected": null,
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": 15,
+      "closing": 4.99,
+      "current": null,
+      "expected": null,
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": 15,
+      "closing": 5,
+      "current": null,
+      "expected": null,
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": 15,
+      "closing": 20,
+      "current": "front_ttc_below_3s",
+      "expected": "front_ttc_below_3s",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": 30,
+      "closing": null,
+      "current": "front_closing_speed_invalid",
+      "expected": "front_closing_speed_invalid",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": 30,
+      "closing": "NaN",
+      "current": "front_closing_speed_invalid",
+      "expected": "front_closing_speed_invalid",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": 30,
+      "closing": -1,
+      "current": "front_closing_speed_invalid",
+      "expected": "front_closing_speed_invalid",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": 30,
+      "closing": 0,
+      "current": null,
+      "expected": null,
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": 30,
+      "closing": 4.99,
+      "current": null,
+      "expected": null,
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": 30,
+      "closing": 5,
+      "current": null,
+      "expected": null,
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": false,
+      "gap": 30,
+      "closing": 20,
+      "current": "front_ttc_below_3s",
+      "expected": "front_ttc_below_3s",
+      "differs": false
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": null,
+      "closing": null,
+      "current": "front_clearance_unproven",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": null,
+      "closing": "NaN",
+      "current": "front_clearance_unproven",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": null,
+      "closing": -1,
+      "current": "front_clearance_unproven",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": null,
+      "closing": 0,
+      "current": "front_clearance_unproven",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": null,
+      "closing": 4.99,
+      "current": "front_clearance_unproven",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": null,
+      "closing": 5,
+      "current": "front_clearance_unproven",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": null,
+      "closing": 20,
+      "current": "front_clearance_unproven",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": "NaN",
+      "closing": null,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": "NaN",
+      "closing": "NaN",
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": "NaN",
+      "closing": -1,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": "NaN",
+      "closing": 0,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": "NaN",
+      "closing": 4.99,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": "NaN",
+      "closing": 5,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": "NaN",
+      "closing": 20,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": -1,
+      "closing": null,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": -1,
+      "closing": "NaN",
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": -1,
+      "closing": -1,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": -1,
+      "closing": 0,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": -1,
+      "closing": 4.99,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": -1,
+      "closing": 5,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": -1,
+      "closing": 20,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": 0,
+      "closing": null,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": 0,
+      "closing": "NaN",
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": 0,
+      "closing": -1,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": 0,
+      "closing": 0,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": 0,
+      "closing": 4.99,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": 0,
+      "closing": 5,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": 0,
+      "closing": 20,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": 14.99,
+      "closing": null,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": 14.99,
+      "closing": "NaN",
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": 14.99,
+      "closing": -1,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": 14.99,
+      "closing": 0,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": 14.99,
+      "closing": 4.99,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": 14.99,
+      "closing": 5,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": 14.99,
+      "closing": 20,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": 15,
+      "closing": null,
+      "current": "front_closing_speed_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": 15,
+      "closing": "NaN",
+      "current": "front_closing_speed_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": 15,
+      "closing": -1,
+      "current": "front_closing_speed_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": 15,
+      "closing": 0,
+      "current": null,
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": 15,
+      "closing": 4.99,
+      "current": null,
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": 15,
+      "closing": 5,
+      "current": null,
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": 15,
+      "closing": 20,
+      "current": "front_ttc_below_3s",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": 30,
+      "closing": null,
+      "current": "front_closing_speed_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": 30,
+      "closing": "NaN",
+      "current": "front_closing_speed_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": 30,
+      "closing": -1,
+      "current": "front_closing_speed_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": 30,
+      "closing": 0,
+      "current": null,
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": 30,
+      "closing": 4.99,
+      "current": null,
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": 30,
+      "closing": 5,
+      "current": null,
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": null,
+      "gap": 30,
+      "closing": 20,
+      "current": "front_ttc_below_3s",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": null,
+      "closing": null,
+      "current": "front_clearance_unproven",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": null,
+      "closing": "NaN",
+      "current": "front_clearance_unproven",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": null,
+      "closing": -1,
+      "current": "front_clearance_unproven",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": null,
+      "closing": 0,
+      "current": "front_clearance_unproven",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": null,
+      "closing": 4.99,
+      "current": "front_clearance_unproven",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": null,
+      "closing": 5,
+      "current": "front_clearance_unproven",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": null,
+      "closing": 20,
+      "current": "front_clearance_unproven",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": "NaN",
+      "closing": null,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": "NaN",
+      "closing": "NaN",
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": "NaN",
+      "closing": -1,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": "NaN",
+      "closing": 0,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": "NaN",
+      "closing": 4.99,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": "NaN",
+      "closing": 5,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": "NaN",
+      "closing": 20,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": -1,
+      "closing": null,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": -1,
+      "closing": "NaN",
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": -1,
+      "closing": -1,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": -1,
+      "closing": 0,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": -1,
+      "closing": 4.99,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": -1,
+      "closing": 5,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": -1,
+      "closing": 20,
+      "current": "front_gap_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": 0,
+      "closing": null,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": 0,
+      "closing": "NaN",
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": 0,
+      "closing": -1,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": 0,
+      "closing": 0,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": 0,
+      "closing": 4.99,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": 0,
+      "closing": 5,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": 0,
+      "closing": 20,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": 14.99,
+      "closing": null,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": 14.99,
+      "closing": "NaN",
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": 14.99,
+      "closing": -1,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": 14.99,
+      "closing": 0,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": 14.99,
+      "closing": 4.99,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": 14.99,
+      "closing": 5,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": 14.99,
+      "closing": 20,
+      "current": "front_gap_below_minimum",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": 15,
+      "closing": null,
+      "current": "front_closing_speed_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": 15,
+      "closing": "NaN",
+      "current": "front_closing_speed_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": 15,
+      "closing": -1,
+      "current": "front_closing_speed_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": 15,
+      "closing": 0,
+      "current": null,
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": 15,
+      "closing": 4.99,
+      "current": null,
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": 15,
+      "closing": 5,
+      "current": null,
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": 15,
+      "closing": 20,
+      "current": "front_ttc_below_3s",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": 30,
+      "closing": null,
+      "current": "front_closing_speed_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": 30,
+      "closing": "NaN",
+      "current": "front_closing_speed_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": 30,
+      "closing": -1,
+      "current": "front_closing_speed_invalid",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": 30,
+      "closing": 0,
+      "current": null,
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": 30,
+      "closing": 4.99,
+      "current": null,
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": 30,
+      "closing": 5,
+      "current": null,
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": true,
+      "clear": 1,
+      "gap": 30,
+      "closing": 20,
+      "current": "front_ttc_below_3s",
+      "expected": "front_clearance_inconsistent",
+      "differs": true
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": null,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": null,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": null,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": null,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": null,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": null,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": null,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": "NaN",
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": "NaN",
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": "NaN",
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": "NaN",
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": "NaN",
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": "NaN",
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": "NaN",
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": -1,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": -1,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": -1,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": -1,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": -1,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": -1,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": -1,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": 0,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": 0,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": 0,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": 0,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": 0,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": 0,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": 0,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": 14.99,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": 14.99,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": 14.99,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": 14.99,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": 14.99,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": 14.99,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": 14.99,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": 15,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": 15,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": 15,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": 15,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": 15,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": 15,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": 15,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": 30,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": 30,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": 30,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": 30,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": 30,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": 30,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": true,
+      "gap": 30,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": null,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": null,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": null,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": null,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": null,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": null,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": null,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": "NaN",
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": "NaN",
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": "NaN",
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": "NaN",
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": "NaN",
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": "NaN",
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": "NaN",
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": -1,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": -1,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": -1,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": -1,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": -1,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": -1,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": -1,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": 0,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": 0,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": 0,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": 0,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": 0,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": 0,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": 0,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": 14.99,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": 14.99,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": 14.99,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": 14.99,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": 14.99,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": 14.99,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": 14.99,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": 15,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": 15,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": 15,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": 15,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": 15,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": 15,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": 15,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": 30,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": 30,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": 30,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": 30,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": 30,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": 30,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": false,
+      "gap": 30,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": null,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": null,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": null,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": null,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": null,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": null,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": null,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": "NaN",
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": "NaN",
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": "NaN",
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": "NaN",
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": "NaN",
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": "NaN",
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": "NaN",
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": -1,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": -1,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": -1,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": -1,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": -1,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": -1,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": -1,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": 0,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": 0,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": 0,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": 0,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": 0,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": 0,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": 0,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": 14.99,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": 14.99,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": 14.99,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": 14.99,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": 14.99,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": 14.99,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": 14.99,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": 15,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": 15,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": 15,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": 15,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": 15,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": 15,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": 15,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": 30,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": 30,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": 30,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": 30,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": 30,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": 30,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": null,
+      "gap": 30,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": null,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": null,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": null,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": null,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": null,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": null,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": null,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": "NaN",
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": "NaN",
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": "NaN",
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": "NaN",
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": "NaN",
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": "NaN",
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": "NaN",
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": -1,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": -1,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": -1,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": -1,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": -1,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": -1,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": -1,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": 0,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": 0,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": 0,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": 0,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": 0,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": 0,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": 0,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": 14.99,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": 14.99,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": 14.99,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": 14.99,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": 14.99,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": 14.99,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": 14.99,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": 15,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": 15,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": 15,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": 15,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": 15,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": 15,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": 15,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": 30,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": 30,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": 30,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": 30,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": 30,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": 30,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": false,
+      "clear": 1,
+      "gap": 30,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": null,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": null,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": null,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": null,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": null,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": null,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": null,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": "NaN",
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": "NaN",
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": "NaN",
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": "NaN",
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": "NaN",
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": "NaN",
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": "NaN",
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": -1,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": -1,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": -1,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": -1,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": -1,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": -1,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": -1,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": 0,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": 0,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": 0,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": 0,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": 0,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": 0,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": 0,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": 14.99,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": 14.99,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": 14.99,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": 14.99,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": 14.99,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": 14.99,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": 14.99,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": 15,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": 15,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": 15,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": 15,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": 15,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": 15,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": 15,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": 30,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": 30,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": 30,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": 30,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": 30,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": 30,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": true,
+      "gap": 30,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": null,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": null,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": null,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": null,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": null,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": null,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": null,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": "NaN",
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": "NaN",
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": "NaN",
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": "NaN",
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": "NaN",
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": "NaN",
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": "NaN",
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": -1,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": -1,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": -1,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": -1,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": -1,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": -1,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": -1,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": 0,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": 0,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": 0,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": 0,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": 0,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": 0,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": 0,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": 14.99,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": 14.99,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": 14.99,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": 14.99,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": 14.99,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": 14.99,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": 14.99,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": 15,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": 15,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": 15,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": 15,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": 15,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": 15,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": 15,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": 30,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": 30,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": 30,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": 30,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": 30,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": 30,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": false,
+      "gap": 30,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": null,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": null,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": null,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": null,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": null,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": null,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": null,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": "NaN",
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": "NaN",
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": "NaN",
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": "NaN",
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": "NaN",
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": "NaN",
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": "NaN",
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": -1,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": -1,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": -1,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": -1,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": -1,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": -1,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": -1,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": 0,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": 0,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": 0,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": 0,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": 0,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": 0,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": 0,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": 14.99,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": 14.99,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": 14.99,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": 14.99,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": 14.99,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": 14.99,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": 14.99,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": 15,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": 15,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": 15,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": 15,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": 15,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": 15,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": 15,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": 30,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": 30,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": 30,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": 30,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": 30,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": 30,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": null,
+      "gap": 30,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": null,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": null,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": null,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": null,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": null,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": null,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": null,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": "NaN",
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": "NaN",
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": "NaN",
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": "NaN",
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": "NaN",
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": "NaN",
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": "NaN",
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": -1,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": -1,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": -1,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": -1,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": -1,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": -1,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": -1,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": 0,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": 0,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": 0,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": 0,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": 0,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": 0,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": 0,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": 14.99,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": 14.99,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": 14.99,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": 14.99,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": 14.99,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": 14.99,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": 14.99,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": 15,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": 15,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": 15,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": 15,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": 15,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": 15,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": 15,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": 30,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": 30,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": 30,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": 30,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": 30,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": 30,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": null,
+      "clear": 1,
+      "gap": 30,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": null,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": null,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": null,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": null,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": null,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": null,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": null,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": "NaN",
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": "NaN",
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": "NaN",
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": "NaN",
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": "NaN",
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": "NaN",
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": "NaN",
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": -1,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": -1,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": -1,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": -1,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": -1,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": -1,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": -1,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": 0,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": 0,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": 0,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": 0,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": 0,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": 0,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": 0,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": 14.99,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": 14.99,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": 14.99,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": 14.99,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": 14.99,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": 14.99,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": 14.99,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": 15,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": 15,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": 15,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": 15,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": 15,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": 15,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": 15,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": 30,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": 30,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": 30,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": 30,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": 30,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": 30,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": true,
+      "gap": 30,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": null,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": null,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": null,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": null,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": null,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": null,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": null,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": "NaN",
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": "NaN",
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": "NaN",
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": "NaN",
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": "NaN",
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": "NaN",
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": "NaN",
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": -1,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": -1,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": -1,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": -1,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": -1,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": -1,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": -1,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": 0,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": 0,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": 0,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": 0,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": 0,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": 0,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": 0,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": 14.99,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": 14.99,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": 14.99,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": 14.99,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": 14.99,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": 14.99,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": 14.99,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": 15,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": 15,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": 15,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": 15,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": 15,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": 15,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": 15,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": 30,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": 30,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": 30,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": 30,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": 30,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": 30,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": false,
+      "gap": 30,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": null,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": null,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": null,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": null,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": null,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": null,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": null,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": "NaN",
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": "NaN",
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": "NaN",
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": "NaN",
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": "NaN",
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": "NaN",
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": "NaN",
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": -1,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": -1,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": -1,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": -1,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": -1,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": -1,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": -1,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": 0,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": 0,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": 0,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": 0,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": 0,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": 0,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": 0,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": 14.99,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": 14.99,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": 14.99,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": 14.99,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": 14.99,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": 14.99,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": 14.99,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": 15,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": 15,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": 15,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": 15,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": 15,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": 15,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": 15,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": 30,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": 30,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": 30,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": 30,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": 30,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": 30,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": null,
+      "gap": 30,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": null,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": null,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": null,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": null,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": null,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": null,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": null,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": "NaN",
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": "NaN",
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": "NaN",
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": "NaN",
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": "NaN",
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": "NaN",
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": "NaN",
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": -1,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": -1,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": -1,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": -1,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": -1,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": -1,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": -1,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": 0,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": 0,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": 0,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": 0,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": 0,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": 0,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": 0,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": 14.99,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": 14.99,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": 14.99,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": 14.99,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": 14.99,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": 14.99,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": 14.99,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": 15,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": 15,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": 15,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": 15,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": 15,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": 15,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": 15,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": 30,
+      "closing": null,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": 30,
+      "closing": "NaN",
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": 30,
+      "closing": -1,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": 30,
+      "closing": 0,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": 30,
+      "closing": 4.99,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": 30,
+      "closing": 5,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    },
+    {
+      "coverage": 1,
+      "clear": 1,
+      "gap": 30,
+      "closing": 20,
+      "current": "front_coverage_invalid",
+      "expected": "front_coverage_invalid",
+      "differs": false
+    }
+  ],
+  "row_count": 784,
+  "differing_rows": 146,
+  "current_semantics": "coverage must be True; gap=None is clear iff clear is True (closing ignored); numeric gap ignores clear entirely; then finite/non-negative gap, >=15 m, finite/non-negative closing, TTC>=3 s",
+  "proposed_semantics": "coverage must be True; clear must be a strict bool; gap=None requires clear=True AND closing=None; a numeric gap requires clear=False; then the existing floor, closing and TTC checks. Contradictions use {side}_clearance_inconsistent.",
+  "builder_output_combinations": "lane_change_observation._lane_clearance only emits (gap=None, closing=None, clear=True, coverage=True) when no actor is in the lane, or (gap=numeric, closing=numeric, clear=False, coverage=True) when an actor is. Ambiguity/projection failure returns before the observation is built. No existing builder path can produce a contradiction, so tightening cannot cause a false rejection of a builder-qualified observation.",
+  "observed_trace_combinations": [
+    {
+      "gap_is_none": false,
+      "front_ttc_status": "finite",
+      "count": 823
+    },
+    {
+      "gap_is_none": true,
+      "front_ttc_status": "clear",
+      "count": 1639
+    },
+    {
+      "gap_is_none": true,
+      "front_ttc_status": "coverage_invalid",
+      "count": 2839
+    }
+  ]
+}

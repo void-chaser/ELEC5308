@@ -1,0 +1,15 @@
+{
+  "vision_default": {
+    "EXIT_G_V_B_1_2": "docs/issue49-evidence/20261106-final-matrix/main11-final-d01-p2",
+    "EXIT_G_V_B_4_5": "docs/issue49-evidence/20261106-final-matrix/main11-final-d02-p2",
+    "EXIT_G_V_C_4_5": "docs/issue54-evidence/20261107-d3-late-lane/d3-late-lane-01",
+    "EXIT_G_V_D_1_2": "docs/issue49-evidence/20261106-final-matrix/main11-final-d04-p2",
+    "EXIT_G_V_D_4_5": "docs/issue49-evidence/20261106-final-matrix/main11-final-d05-p2",
+    "EXIT_G_H_2_A_B": "docs/issue49-evidence/20261106-final-matrix/main11-final-d06-p2",
+    "EXIT_G_H_2_D_E": "docs/issue49-evidence/20261106-final-matrix/main11-final-d07-p2",
+    "EXIT_G_H_3_A_B": "docs/issue49-evidence/20261106-final-matrix/main11-final-d08-p2",
+    "EXIT_G_H_3_D_E": "docs/issue49-evidence/20261106-final-matrix/main11-final-d09-p2",
+    "EXIT_G_H_4_A_B": "docs/issue49-evidence/20261106-final-matrix/main11-final-d10-p2",
+    "EXIT_G_H_4_D_E": "docs/issue54-evidence/20261107-lane-preference/run-d11-dynamic-p1"
+  }
+}

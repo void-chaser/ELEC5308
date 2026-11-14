@@ -1,0 +1,12 @@
+{
+ "trace": "docs/issue29-evidence/issue29-round3-20261023-c1/phase4-normal-F-left-run/webots/ego_trace.jsonl",
+ "cycles": 4499,
+ "model": "a = A*throttle - B*brake + C0 + C1*v",
+ "A_throttle_mps2": 3.8371240859927043,
+ "B_brake_mps2": 3.2274323533490663,
+ "C0_mps2": 0.39120887356697387,
+ "C1_per_s": -0.7515260600045566,
+ "residual_rms_mps2": 1.7008326018166897,
+ "residual_p95_mps2": 2.6564414085530466,
+ "full_brake_at_3mps_mps2": 2.5819458826792534
+}

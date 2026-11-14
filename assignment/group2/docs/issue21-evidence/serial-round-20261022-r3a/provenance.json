@@ -1,0 +1,250 @@
+{
+  "generated_utc": "2026-10-22T04:42:28.802454+00:00",
+  "git": {
+    "head": "e9bb67de029115ac0ad4755f27488c166f9ed9ed",
+    "branch": "fix/post-merge-pr18-followup",
+    "dirty_entry_count": 151
+  },
+  "interpreter": {
+    "executable": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe",
+    "version": "3.12.14 | packaged by Anaconda, Inc. | (main, Aug 27 2026, 14:37:13) [MSC v.1942 64 bit (AMD64)]",
+    "torch_version": "2.14.0+cu126",
+    "cuda_available": true,
+    "cuda_version": "12.6"
+  },
+  "source_sha256": {
+    "src/group2_autonomy/perf.py": "eaaa37ccd28da212776fcd42295983dfd5ce84b04788ead17960c16f9b05596f",
+    "src/group2_autonomy/core/types.py": "91753f3d62a07524b9f1e3f7cab156af44d69fd8b1828f4e62e61ef71d786560",
+    "src/group2_autonomy/perception/gating.py": "286a6a0ca4909de97d4e299e96234b82460fc184be76152eed3067cb46ee37a0",
+    "src/group2_autonomy/perception/pipeline.py": "6fba908564e998517a0ed3ab502b9a24f48ee702f8b4a128236f8dcd00e944f5",
+    "src/group2_autonomy/perception/unified_signs.py": "ad2203117382ad945e771bc835effcd7129181a5403da3298548b6fc631dc0d2",
+    "src/group2_autonomy/perception/runtime.py": "b48e3f226676933b0b2315f7ffbc2036de57c779504155cb0bd979f150ddf790",
+    "src/group2_autonomy/adapters/webots/adapter.py": "c2a43a5b5f4cc83fdd436d91389a1e9576833d04ab2df6ed9c2426fb1e8757e6",
+    "src/group2_autonomy/planning/basic_planner.py": "a0cd2958b1aa75a8939cbd4ce0cd9b2471865002275ae3ae0a578fd663208cbd",
+    "examples/webots_demo/controllers/group2_demo/group2_demo.py": "d0a1267aebc87979c7c001b5f673d4a807a1a2f527bd31c1dc7bfe0c4f93aeb9",
+    "examples/webots_demo/controllers/group2_demo/demo_pipeline.py": "e08414be56e774fcec7f60f82dfad9cde4bc3474879dbd08399c8c085b9731ec",
+    "examples/webots_demo/controllers/lane_change_truth/lane_change_truth.py": "5c45e4b2c9b51b5a22b8df0817c20763b5960798652e580db023caa340691fba",
+    "examples/webots_demo/controllers/group2_demo/lane_change_observation.py": "1a01f398db0d17585f7aba21e1200f7ad9d77aaebd8c4f4a3b55964622d85feb"
+  },
+  "scene_sha256": {
+    "examples/webots_demo/worlds/group2_city_demo.wbt": "a9de04d73d5b25c28fe3ced5e4c550bcea432b9e21955a278774e3d63671cf93",
+    "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json": "753648b7b36e66dd4aeb85ff6fe7e9f7adc2dd440f9fb1cc362fef4dcf3a4b84",
+    "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json": "e0165de2064c664d39ffd477e5afe8a185d37d1f2771cbefc0d19710d82ec065"
+  },
+  "runtime_ini_after_runs": {
+    "group2_demo": "[python]\nCOMMAND = C:/Users/ziyan/miniconda3/envs/elec5308/python.exe",
+    "lane_change_truth": "[python]\nCOMMAND = C:/Users/ziyan/miniconda3/envs/elec5308/python.exe",
+    "city_traffic_lights": "[python]\nCOMMAND = C:/Users/ziyan/miniconda3/envs/elec5308/python.exe"
+  },
+  "workstation_lock_present": false,
+  "runs": [
+    {
+      "run_dir": "docs\\issue21-evidence\\serial-round-20261022-r3a\\diag-run",
+      "command": {
+        "argv": [
+          "C:\\Users\\ziyan\\AppData\\Local\\Programs\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+          "--mode=fast",
+          "--batch",
+          "--stdout",
+          "--stderr",
+          "--heartbeat=1000",
+          "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\worlds\\group2_city_demo.wbt"
+        ],
+        "cwd": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo",
+        "controller_python": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe",
+        "launch_profile": {
+          "mode": "fast",
+          "batch": true,
+          "rendering_enabled": true,
+          "scenario_test_mode": true
+        },
+        "environment_overrides": {
+          "WEBOTS_HOME": "C:\\Users\\ziyan\\AppData\\Local\\Programs\\Webots",
+          "WEBOTS_CONTROLLER_PATH": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\controllers",
+          "PYTHONDONTWRITEBYTECODE": "1"
+        }
+      },
+      "process": {
+        "wall_time_s": 169.93722701072693,
+        "exit_code": 0,
+        "timed_out": false,
+        "rendering_enabled": true,
+        "lock_path": "D:\\Projects\\26-S2-Assignment2-Group2\\.webots_workstation.lock",
+        "lock_release": "released",
+        "lock_events": []
+      },
+      "manifest": {
+        "run_id": "8cf3845585384a77b0fc1ad3e943693b",
+        "scenario_id": "normal_F_left",
+        "webots_mode": "fast",
+        "batch": true,
+        "rendering_enabled": true,
+        "world_sha256": "a9de04d73d5b25c28fe3ced5e4c550bcea432b9e21955a278774e3d63671cf93",
+        "policy_sha256": "753648b7b36e66dd4aeb85ff6fe7e9f7adc2dd440f9fb1cc362fef4dcf3a4b84",
+        "waypoint_graph_sha256": "e0165de2064c664d39ffd477e5afe8a185d37d1f2771cbefc0d19710d82ec065",
+        "workspace_fingerprint_sha256": "126f01a911d6d33d777de66f3792479919cf2845937438ecc58ce6461c4bb79e",
+        "controller_python": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe"
+      }
+    },
+    {
+      "run_dir": "docs\\issue21-evidence\\serial-round-20261022-r3a\\check-only",
+      "command": null,
+      "manifest": {
+        "run_id": "4a6e52365f5646fa83d9a63eb630268e",
+        "scenario_id": "normal_F_left",
+        "webots_mode": "fast",
+        "batch": true,
+        "rendering_enabled": true,
+        "world_sha256": "a9de04d73d5b25c28fe3ced5e4c550bcea432b9e21955a278774e3d63671cf93",
+        "policy_sha256": "753648b7b36e66dd4aeb85ff6fe7e9f7adc2dd440f9fb1cc362fef4dcf3a4b84",
+        "waypoint_graph_sha256": "e0165de2064c664d39ffd477e5afe8a185d37d1f2771cbefc0d19710d82ec065",
+        "workspace_fingerprint_sha256": "08e3595393da89ba869bd26ba8697b741a9f03e6f91188a15f6b10d850488a25",
+        "controller_python": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe"
+      }
+    },
+    {
+      "run_dir": "docs\\issue21-evidence\\serial-round-20261022-r3a\\run-normal-F-left-r3",
+      "command": {
+        "argv": [
+          "C:\\Users\\ziyan\\AppData\\Local\\Programs\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+          "--mode=fast",
+          "--batch",
+          "--stdout",
+          "--stderr",
+          "--heartbeat=1000",
+          "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\worlds\\group2_city_demo.wbt"
+        ],
+        "cwd": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo",
+        "controller_python": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe",
+        "launch_profile": {
+          "mode": "fast",
+          "batch": true,
+          "rendering_enabled": true,
+          "scenario_test_mode": true
+        },
+        "environment_overrides": {
+          "WEBOTS_HOME": "C:\\Users\\ziyan\\AppData\\Local\\Programs\\Webots",
+          "WEBOTS_CONTROLLER_PATH": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\controllers",
+          "PYTHONDONTWRITEBYTECODE": "1"
+        }
+      },
+      "process": {
+        "wall_time_s": 233.32722067832947,
+        "exit_code": 0,
+        "timed_out": false,
+        "rendering_enabled": true,
+        "lock_path": "D:\\Projects\\26-S2-Assignment2-Group2\\.webots_workstation.lock",
+        "lock_release": "released",
+        "lock_events": []
+      },
+      "manifest": {
+        "run_id": "58f92aaa861f49ecb3cb68818e89f1d9",
+        "scenario_id": "normal_F_left",
+        "webots_mode": "fast",
+        "batch": true,
+        "rendering_enabled": true,
+        "world_sha256": "a9de04d73d5b25c28fe3ced5e4c550bcea432b9e21955a278774e3d63671cf93",
+        "policy_sha256": "753648b7b36e66dd4aeb85ff6fe7e9f7adc2dd440f9fb1cc362fef4dcf3a4b84",
+        "waypoint_graph_sha256": "e0165de2064c664d39ffd477e5afe8a185d37d1f2771cbefc0d19710d82ec065",
+        "workspace_fingerprint_sha256": "08e3595393da89ba869bd26ba8697b741a9f03e6f91188a15f6b10d850488a25",
+        "controller_python": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe"
+      }
+    },
+    {
+      "run_dir": "docs\\issue21-evidence\\serial-round-20261022-r3a\\run-normal-F-left-r3b",
+      "command": {
+        "argv": [
+          "C:\\Users\\ziyan\\AppData\\Local\\Programs\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+          "--mode=fast",
+          "--batch",
+          "--stdout",
+          "--stderr",
+          "--heartbeat=1000",
+          "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\worlds\\group2_city_demo.wbt"
+        ],
+        "cwd": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo",
+        "controller_python": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe",
+        "launch_profile": {
+          "mode": "fast",
+          "batch": true,
+          "rendering_enabled": true,
+          "scenario_test_mode": true
+        },
+        "environment_overrides": {
+          "WEBOTS_HOME": "C:\\Users\\ziyan\\AppData\\Local\\Programs\\Webots",
+          "WEBOTS_CONTROLLER_PATH": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\controllers",
+          "PYTHONDONTWRITEBYTECODE": "1"
+        }
+      },
+      "process": {
+        "wall_time_s": 230.06006169319153,
+        "exit_code": 0,
+        "timed_out": false,
+        "rendering_enabled": true,
+        "lock_path": "D:\\Projects\\26-S2-Assignment2-Group2\\.webots_workstation.lock",
+        "lock_release": "released",
+        "lock_events": []
+      },
+      "manifest": {
+        "run_id": "47777ae2070f47e8a51c16c1fff9b6a3",
+        "scenario_id": "normal_F_left",
+        "webots_mode": "fast",
+        "batch": true,
+        "rendering_enabled": true,
+        "world_sha256": "a9de04d73d5b25c28fe3ced5e4c550bcea432b9e21955a278774e3d63671cf93",
+        "policy_sha256": "753648b7b36e66dd4aeb85ff6fe7e9f7adc2dd440f9fb1cc362fef4dcf3a4b84",
+        "waypoint_graph_sha256": "e0165de2064c664d39ffd477e5afe8a185d37d1f2771cbefc0d19710d82ec065",
+        "workspace_fingerprint_sha256": "60bbb4e8ebdbafa5810b9928263206bfdf06d4376bcdbc628c8e09ade8e12b32",
+        "controller_python": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe"
+      }
+    },
+    {
+      "run_dir": "docs\\issue21-evidence\\serial-round-20261022-r3a\\run-normal-F-left-r3c",
+      "command": {
+        "argv": [
+          "C:\\Users\\ziyan\\AppData\\Local\\Programs\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+          "--mode=fast",
+          "--batch",
+          "--stdout",
+          "--stderr",
+          "--heartbeat=1000",
+          "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\worlds\\group2_city_demo.wbt"
+        ],
+        "cwd": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo",
+        "controller_python": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe",
+        "launch_profile": {
+          "mode": "fast",
+          "batch": true,
+          "rendering_enabled": true,
+          "scenario_test_mode": true
+        },
+        "environment_overrides": {
+          "WEBOTS_HOME": "C:\\Users\\ziyan\\AppData\\Local\\Programs\\Webots",
+          "WEBOTS_CONTROLLER_PATH": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\controllers",
+          "PYTHONDONTWRITEBYTECODE": "1"
+        }
+      },
+      "process": {
+        "wall_time_s": 160.21006226539612,
+        "exit_code": 0,
+        "timed_out": false,
+        "rendering_enabled": true,
+        "lock_path": "D:\\Projects\\26-S2-Assignment2-Group2\\.webots_workstation.lock",
+        "lock_release": "released",
+        "lock_events": []
+      },
+      "manifest": {
+        "run_id": "8a004a6c54ba48d2abdd757b07892734",
+        "scenario_id": "normal_F_left",
+        "webots_mode": "fast",
+        "batch": true,
+        "rendering_enabled": true,
+        "world_sha256": "a9de04d73d5b25c28fe3ced5e4c550bcea432b9e21955a278774e3d63671cf93",
+        "policy_sha256": "753648b7b36e66dd4aeb85ff6fe7e9f7adc2dd440f9fb1cc362fef4dcf3a4b84",
+        "waypoint_graph_sha256": "e0165de2064c664d39ffd477e5afe8a185d37d1f2771cbefc0d19710d82ec065",
+        "workspace_fingerprint_sha256": "60bbb4e8ebdbafa5810b9928263206bfdf06d4376bcdbc628c8e09ade8e12b32",
+        "controller_python": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe"
+      }
+    }
+  ]
+}

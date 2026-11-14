@@ -1,0 +1,24 @@
+{
+  "argv": [
+    "C:\\Users\\ziyan\\AppData\\Local\\Programs\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+    "--mode=fast",
+    "--batch",
+    "--stdout",
+    "--stderr",
+    "--heartbeat=1000",
+    "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\worlds\\group2_city_demo.wbt"
+  ],
+  "cwd": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo",
+  "controller_python": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe",
+  "launch_profile": {
+    "mode": "fast",
+    "batch": true,
+    "rendering_enabled": true,
+    "scenario_test_mode": true
+  },
+  "environment_overrides": {
+    "WEBOTS_HOME": "C:\\Users\\ziyan\\AppData\\Local\\Programs\\Webots",
+    "WEBOTS_CONTROLLER_PATH": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\controllers",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  }
+}

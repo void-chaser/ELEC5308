@@ -1,0 +1,65 @@
+{
+  "schema": "vision_navigation_tolerances/v1",
+  "purpose": "Frozen acceptance contract for the normal vision-navigation demo entry. Written before the first end-to-end run.",
+  "fixed_before_runs": true,
+  "speed_cap_mps": 5.0,
+  "stopped_speed_mps": 0.05,
+  "moving_speed_mps": 1.0,
+  "perception_age_limit_s": 0.2,
+  "arrival_station_margin_m": 6.5,
+  "arrival_hold_s": 1.0,
+  "idle_seconds": 12.0,
+  "channels": ["objects", "lidar", "lights"],
+  "forbidden_features": [
+    "synthetic_map_reference",
+    "vision_loss_injection",
+    "obstacle_release_stimulus",
+    "timed_green_fallback",
+    "left_turn_signal_exemption"
+  ],
+  "scenarios": {
+    "idle": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "request_at_s": null,
+      "max_sim_s": 20.0
+    },
+    "single_junction": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "C2_STRAIGHT",
+      "request_at_s": 4.0,
+      "max_sim_s": 120.0
+    },
+    "two_junctions": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "C3_RIGHT",
+      "request_at_s": 4.0,
+      "max_sim_s": 160.0
+    },
+    "phase_shift": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "C2_STRAIGHT",
+      "request_at_s": 11.0,
+      "max_sim_s": 140.0
+    },
+    "detour": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "LEFT_EXIT_DETOUR",
+      "request_at_s": 4.0,
+      "max_sim_s": 260.0
+    },
+    "stop": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "C3_RIGHT",
+      "request_at_s": 4.0,
+      "stop_at_s": 24.0,
+      "late_go_at_s": 26.0,
+      "max_sim_s": 60.0
+    },
+    "reject": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "PARK_01",
+      "request_at_s": 4.0,
+      "max_sim_s": 20.0
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+ "model": {
+  "control_dt_s": 0.01,
+  "scan_period_s": 0.05,
+  "accel_per_throttle_mps2": 2.32,
+  "decel_per_brake_mps2": 5.38,
+  "speed_gain": 0.5,
+  "front_overhang_m": 3.6775,
+  "stop_distance_m": 5.0,
+  "envelope_decel_mps2": 2.5,
+  "cruise_cap_mps": 8.0
+ },
+ "cases": [
+  {
+   "initial_speed_mps": 0.0,
+   "initial_gap_m": 40.0,
+   "max_speed_mps": 7.7553,
+   "brake_onset": {
+    "time_s": 5.0,
+    "gap_m": 17.66,
+    "speed_mps": 7.738
+   },
+   "final_gap_m": 4.154,
+   "minimum_gap_m": 4.154,
+   "stopped_at_s": 12.62,
+   "stationary_after_stop": true,
+   "gap_at_7mps_m": 26.23,
+   "samples_omitted": 2501
+  },
+  {
+   "initial_speed_mps": 5.0,
+   "initial_gap_m": 40.0,
+   "max_speed_mps": 7.9078,
+   "brake_onset": {
+    "time_s": 3.2,
+    "gap_m": 17.413,
+    "speed_mps": 7.908
+   },
+   "final_gap_m": 4.1573,
+   "minimum_gap_m": 4.1573,
+   "stopped_at_s": 10.78,
+   "stationary_after_stop": true,
+   "gap_at_7mps_m": 33.032,
+   "samples_omitted": 2501
+  }
+ ]
+}

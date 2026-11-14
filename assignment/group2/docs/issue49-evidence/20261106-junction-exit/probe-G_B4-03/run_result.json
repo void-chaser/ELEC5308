@@ -1,0 +1,279 @@
+{
+  "schema": "vision_navigation_run_result/v1",
+  "run_id": "probe-G_B4-03",
+  "scenario": "probe_G_B4_exit_right",
+  "destination_id": "PROBE:probe_G_B4_exit_right",
+  "exit_code": 1,
+  "monitor_reason": "arrived",
+  "wall_duration_s": 40.352,
+  "records": 3541,
+  "t_first": 0.01,
+  "t_last": 35.41,
+  "requests_written": [
+    "probe-G_B4-03-navigate-1"
+  ],
+  "controller_crash": false,
+  "lock_events": [],
+  "frames_path": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261106-junction-exit\\probe-G_B4-03\\frames.jsonl",
+  "post_files": [
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/group2_demo.py",
+      "sha256": "028269a7ba31b2d086355ba54621a4f6c5efe5bf6cf9682a95ea397743b14016",
+      "bytes": 164699,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/vision_navigation_config.py",
+      "sha256": "f901b2dc38c0bc143d8f7006d0f2a966af16cdd163a9f4c45edfe9621d1aa046",
+      "bytes": 5059,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/vision_navigation_runtime.py",
+      "sha256": "cfeba54d15225b05054ff9ea55786126fa2e1babe459b9a2a78e17dd87a75d9c",
+      "bytes": 45636,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/destination_routes.py",
+      "sha256": "ac12d2b1d4e736f9e90f2ec2be4a17dc1f903b7122d7a6c27072c659d90b7d1f",
+      "bytes": 31994,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/parking_destinations.py",
+      "sha256": "091c6764d82d8b12d84156bae2d82949948a7e31334edc718d7f0cfd2d7ecf75",
+      "bytes": 27109,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/parking_policy.py",
+      "sha256": "1140ae884217d9bc338aa92a491013676ab0b7d84324d1ff26fc83b51185b3c3",
+      "bytes": 33180,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/parking_observation.py",
+      "sha256": "6c5db0aa0b70969ddf8302bd18e819f4362d112234bbddbeca88be31260498cb",
+      "bytes": 17031,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/start_profiles.py",
+      "sha256": "16a588e3157069b0dc9ddab63702226873b27f46878f7418567527f8ce445a35",
+      "bytes": 5264,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/destination_coverage.py",
+      "sha256": "2fad8a52a47d2b4cfd9806ef326e4faa9293c39cfa5398e20e584f5369eb98b2",
+      "bytes": 2634,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/junction_exit_graph.py",
+      "sha256": "1a40b335f71534aee08b0b26aba2c7e686063804295f5b93af1e263148a57f84",
+      "bytes": 10620,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/tools/junction_connection_rules.py",
+      "sha256": "0f0086288460a495ba794b95fd2a70875f8ecf15fa2b3b7627fde2b148349453",
+      "bytes": 21235,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/tools/generate_junction_exit_selection.py",
+      "sha256": "c5d85327755f0a8a35aed5538104420499c17c5c2894b8b24de87c5272cb60f5",
+      "bytes": 15587,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/tools/prepare_exit_probe_worlds.py",
+      "sha256": "43bba1a8766dcc63342b7f7e6e2bcd042dced55295d5e4ccf06309f255452434",
+      "bytes": 4657,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/config/junction_exit_selection_v2.json",
+      "sha256": "09729472d1826f8e246750ee08c71f787dc82553ec4cb567c6208ae2ec641cd0",
+      "bytes": 218057,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/config/junction_exit_selection_release.json",
+      "sha256": "c3a301daf1bc8d9282584db1be508303e856d8cb192471f8abd1cc3ca541056e",
+      "bytes": 4268,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/waypoints/vision_navigation_coverage_v2.json",
+      "sha256": "3275f7b234f74fa76d542b3b7f530ffddb7c784d45beffdb4cf2a48a4ed8aa76",
+      "bytes": 45234,
+      "line_endings": "crlf"
+    },
+    {
+      "path": "examples/webots_demo/tools/build_destination_coverage.py",
+      "sha256": "10f91d1ee76e4c98c127f5acdd43ae8c8870dfc69b061d8a67076c764c8746b2",
+      "bytes": 10670,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/waypoints/vision_navigation_coverage.json",
+      "sha256": "a63ad3678cf6ba1e37a9460f5a9a63277200ebdf327c1f906c67499633f288ad",
+      "bytes": 48308,
+      "line_endings": "crlf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/integration_config.py",
+      "sha256": "e1fdbccd47550ab5c66d84e64217e2c502a164057d81e4d882c88e0b19884928",
+      "bytes": 7088,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/junction_config.py",
+      "sha256": "15faece632b55a1ba25e1ae60f2ba68b3ab496a68a0b6decf5a02c2f3cce2740",
+      "bytes": 14940,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/junction_plan.py",
+      "sha256": "6889c343b644d7c4f747ef92df4cb08efc9a73ab2e6e8560b36a28aad4f9a894",
+      "bytes": 15926,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/junction_policy.py",
+      "sha256": "d8c475e8239dc22461eea2d2846b705d18b31713e7ee8d68623e45d3ebd0775a",
+      "bytes": 57768,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/road_only_calibration.py",
+      "sha256": "200d2061b52e8631be176c6e9c4b1680fa29afb65a1ebe637c52701c787cbbc7",
+      "bytes": 3808,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/road_only_config.py",
+      "sha256": "ad1a9d35b761829258df83c76213daf22f7efd0d5c0a0b646c8dbf7bad20c974",
+      "bytes": 20387,
+      "line_endings": "crlf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/demo_pipeline.py",
+      "sha256": "efda211cb8c87aa069d8c7ed02c85ed461f10080c3dbe250f51057c420a10106",
+      "bytes": 7615,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/camera_geometry.py",
+      "sha256": "147ba9c151e3ccfdb70eff6454fd5fb068131af69324bda8b0e6302be169f122",
+      "bytes": 2573,
+      "line_endings": "crlf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/sensor_geometry.py",
+      "sha256": "205032f79b1fc39219b2f3eb6e6908cb714d53ef32ce3342441d1f88b6c6cc94",
+      "bytes": 2895,
+      "line_endings": "crlf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/vision_road_route.py",
+      "sha256": "fe16b3bea55c01082a909018ce42e6f9102d11d556b77dc72acffd38ef43c850",
+      "bytes": 20092,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/connector_geometry.py",
+      "sha256": "d4af938c4f669be74cee83e4e8e60890a1b2967ccbb6320bfb7719ad7d270374",
+      "bytes": 13043,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/navigation_route_planner.py",
+      "sha256": "cc9bf1698c6e5c0c74d6ad6e63446293cba3d5ea75762903ce79a52aaecde483",
+      "bytes": 19181,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/traffic_light_map.py",
+      "sha256": "edb45cfd428fd14483a146180a074fe745b6060004d75dfe68d9108ab317e471",
+      "bytes": 75861,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/webots_map_bridge.py",
+      "sha256": "3b3a53996bc3dfc7a975af6bab00286a5c0e68a078655c39bbbf7930b88d67ae",
+      "bytes": 8030,
+      "line_endings": "crlf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/city_traffic_lights/city_traffic_lights.py",
+      "sha256": "50834744eb1558fc9a96fa1e9931fe3c3e7844e89370638b2f4986678dadb787",
+      "bytes": 4247,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/city_traffic_lights/traffic_light_positions.json",
+      "sha256": "e33c54a939b4d0371cbfdd2e770abb59f0cd00eb6f4ef541e8cbf3b7ccede262",
+      "bytes": 29077,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/tools/route_cost_model.py",
+      "sha256": "70a0a03c8c39f4cc00014e4e3aab9d562ec5663a52e6b2faf41973ede3139f0d",
+      "bytes": 10398,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/tools/launch_vision_navigation.py",
+      "sha256": "de0ab8c8ee7ad5dd08058e4b5fa3d399c82dd8402a4b2e5977dc2ab3031b8c18",
+      "bytes": 4472,
+      "line_endings": "lf"
+    },
+    {
+      "path": "src/group2_autonomy/planning/basic_planner.py",
+      "sha256": "371eea27dac5dd79bf92c4215391d6ca8eb2e49941fbcd8916ca366b68fb3022",
+      "bytes": 185979,
+      "line_endings": "lf"
+    },
+    {
+      "path": "src/group2_autonomy/control/basic_controller.py",
+      "sha256": "b9d09455c4b506697a397e71852d2986582127f388ce58892de207609913d8fc",
+      "bytes": 11995,
+      "line_endings": "lf"
+    },
+    {
+      "path": "src/group2_autonomy/core/types.py",
+      "sha256": "8ae1bb7290d70ab753759449592a6267f1ea7769ac3930310c906c7f7c8544bf",
+      "bytes": 22282,
+      "line_endings": "lf"
+    },
+    {
+      "path": "src/group2_autonomy/perception/runtime.py",
+      "sha256": "ccaf16254cd5f2a28d89ae0f2c2e11e843fe99543ed1262241e57348d0eedb51",
+      "bytes": 8274,
+      "line_endings": "lf"
+    },
+    {
+      "path": "src/group2_autonomy/perception/pipeline.py",
+      "sha256": "14dcd7f5ccf2310c8b7603e133c98c189a1953a4dc35ae697145a822a178ba5e",
+      "bytes": 16960,
+      "line_endings": "lf"
+    },
+    {
+      "path": "src/group2_autonomy/perception/traffic_light.py",
+      "sha256": "dd41814dbbc1110dcd1393dec73e703655453b771557e75ad554145277bd5c72",
+      "bytes": 14312,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+      "sha256": "95b39c21b327bf7f1b027b6c6fdbd158ae0bdbd59f41ab1d69d242547ebfdabb",
+      "bytes": 11487501,
+      "line_endings": "crlf"
+    }
+  ],
+  "source_unchanged": true
+}

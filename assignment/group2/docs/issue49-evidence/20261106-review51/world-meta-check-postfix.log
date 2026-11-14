@@ -1,0 +1,140 @@
+{
+  "tool": "check_world_metas",
+  "worlds_dir": "examples\\webots_demo\\worlds",
+  "records": [
+    {
+      "meta": "group2_item5_combined_single.meta.json",
+      "schema": "integration_world/v1",
+      "classification": "derived_scene",
+      "note": "full byte, base, line-ending and text contract checked",
+      "detail": {
+        "generator": "reproduced",
+        "inserted_text": "reproduced"
+      },
+      "status": "PASS"
+    },
+    {
+      "meta": "group2_item5_combined_two_junction.meta.json",
+      "schema": "integration_world/v1",
+      "classification": "derived_scene",
+      "note": "full byte, base, line-ending and text contract checked",
+      "detail": {
+        "generator": "reproduced",
+        "inserted_text": "reproduced"
+      },
+      "status": "PASS"
+    },
+    {
+      "meta": "group2_item5_obstacle_adjacent.meta.json",
+      "schema": "integration_world/v1",
+      "classification": "derived_scene",
+      "note": "full byte, base, line-ending and text contract checked",
+      "detail": {
+        "generator": "reproduced",
+        "inserted_text": "reproduced"
+      },
+      "status": "PASS"
+    },
+    {
+      "meta": "group2_item5_obstacle_connector.meta.json",
+      "schema": "integration_world/v1",
+      "classification": "derived_scene",
+      "note": "full byte, base, line-ending and text contract checked",
+      "detail": {
+        "generator": "reproduced",
+        "inserted_text": "reproduced"
+      },
+      "status": "PASS"
+    },
+    {
+      "meta": "group2_item5_obstacle_path.meta.json",
+      "schema": "integration_world/v1",
+      "classification": "derived_scene",
+      "note": "full byte, base, line-ending and text contract checked",
+      "detail": {
+        "generator": "reproduced",
+        "inserted_text": "reproduced"
+      },
+      "status": "PASS"
+    },
+    {
+      "meta": "group2_item5_obstacle_release.meta.json",
+      "schema": "integration_world/v1",
+      "classification": "derived_scene",
+      "note": "full byte, base, line-ending and text contract checked",
+      "detail": {
+        "generator": "reproduced",
+        "inserted_text": "reproduced"
+      },
+      "status": "PASS"
+    },
+    {
+      "meta": "group2_junction_f0.meta.json",
+      "schema": "junction_world/v1",
+      "classification": "derived_scene",
+      "note": "full byte, base, line-ending and text contract checked",
+      "detail": {
+        "parent_child": "declared lines only"
+      },
+      "status": "PASS"
+    },
+    {
+      "meta": "group2_junction_f1.meta.json",
+      "schema": "junction_world/v1",
+      "classification": "derived_scene",
+      "note": "full byte, base, line-ending and text contract checked",
+      "detail": {
+        "parent_child": "declared lines only"
+      },
+      "status": "PASS"
+    },
+    {
+      "meta": "group2_road_only_test.meta.json",
+      "schema": "road_only_test_world/v1",
+      "classification": "prefix_digest_record",
+      "note": "records 16-hex prefixes by design; full-byte equality is not claimed for this schema",
+      "detail": {
+        "derived_prefix": "700b38ccd6d00a60",
+        "source_prefix": "0d0abc9255e97af9"
+      },
+      "status": "PASS"
+    },
+    {
+      "meta": "group2_vision_navigation.meta.json",
+      "schema": "integration_world/v1",
+      "classification": "derived_scene",
+      "note": "full byte, base, line-ending and text contract checked",
+      "detail": {
+        "generator": "reproduced",
+        "inserted_text": "reproduced"
+      },
+      "status": "PASS"
+    },
+    {
+      "meta": "group2_vision_navigation_city_start.meta.json",
+      "schema": "derived_world/v1",
+      "classification": "derived_scene",
+      "note": "full byte, base, line-ending and text contract checked",
+      "detail": {
+        "parent_child": "covered by the schema-specific derived-world tests"
+      },
+      "status": "PASS"
+    },
+    {
+      "meta": "group2_vision_navigation_parking_blocked.meta.json",
+      "schema": "derived_world/v1",
+      "classification": "derived_scene",
+      "note": "full byte, base, line-ending and text contract checked",
+      "detail": {
+        "parent_child": "covered by the schema-specific derived-world tests"
+      },
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "records": 12,
+    "passed": 12,
+    "failed": 0,
+    "verdict": "PASS"
+  }
+}

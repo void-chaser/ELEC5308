@@ -1,0 +1,91 @@
+{
+ "started_utc": "2026-10-23T02:41:19.0675890Z",
+ "head_start": "2567d936dbe8f10244558cd37d7b970596ed8fcb",
+ "matrix_sha256": "ff2f43e4c1b9a6d401654009413f32932e8fae576b967d9a00ae9a8312df7aa3",
+ "world_sha256": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+ "policy_sha256": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+ "graph_sha256": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+ "python": "3.12.14",
+ "cases": [
+  {
+   "case": "front_and_rear_far_F_left",
+   "check_exit": 0,
+   "check_status": "CHECKED",
+   "run_dir": "docs/issue22-evidence/issue22-r3-20261023-a/front_and_rear_far_F_left",
+   "run_exit": 0,
+   "status": "PASS",
+   "wall_time_s": 71.02639722824097,
+   "timed_out": false,
+   "retry_used": false,
+   "webots_processes_after": 0,
+   "lock_after": false
+  },
+  {
+   "case": "front_and_rear_far_B_right",
+   "check_exit": 0,
+   "check_status": "CHECKED",
+   "run_dir": "docs/issue22-evidence/issue22-r3-20261023-a/front_and_rear_far_B_right",
+   "run_exit": 0,
+   "status": "PASS",
+   "wall_time_s": 74.19544911384583,
+   "timed_out": false,
+   "retry_used": false,
+   "webots_processes_after": 0,
+   "lock_after": false
+  },
+  {
+   "case": "front_gap_below_15_B_right",
+   "check_exit": 0,
+   "check_status": "CHECKED",
+   "run_dir": "docs/issue22-evidence/issue22-r3-20261023-a/front_gap_below_15_B_right",
+   "run_exit": 0,
+   "status": "PASS",
+   "wall_time_s": 31.56156325340271,
+   "timed_out": false,
+   "retry_used": false,
+   "webots_processes_after": 0,
+   "lock_after": false
+  },
+  {
+   "case": "rear_gap_below_15_F_right",
+   "check_exit": 0,
+   "check_status": "CHECKED",
+   "run_dir": "docs/issue22-evidence/issue22-r3-20261023-a/rear_gap_below_15_F_right",
+   "run_exit": 0,
+   "status": "PASS",
+   "wall_time_s": 29.80748748779297,
+   "timed_out": false,
+   "retry_used": false,
+   "webots_processes_after": 0,
+   "lock_after": false
+  },
+  {
+   "case": "publisher_pause_during_execution_B_left",
+   "check_exit": 0,
+   "check_status": "CHECKED",
+   "run_dir": "docs/issue22-evidence/issue22-r3-20261023-a/publisher_pause_during_execution_B_left",
+   "run_exit": 0,
+   "status": "PASS",
+   "wall_time_s": 72.45605540275574,
+   "timed_out": false,
+   "retry_used": false,
+   "webots_processes_after": 0,
+   "lock_after": false
+  }
+ ],
+ "normal_F_left": {
+  "exit": 0,
+  "run_dir": "docs/issue22-evidence/issue22-r3-20261023-a/normal_F_left",
+  "status": "FINAL_PASS",
+  "wall_time_s": 239.58040523529053,
+  "timed_out": false,
+  "check_json": "docs/issue22-evidence/issue22-r3-20261023-a/normal_F_left_check.json",
+  "check_exit": 0
+ },
+ "scan_exit": 0,
+ "aborted": false,
+ "finished_utc": "2026-10-23T02:52:43.7604667Z",
+ "head_end": "2567d936dbe8f10244558cd37d7b970596ed8fcb",
+ "webots_processes_final": 0,
+ "lock_final": false
+}

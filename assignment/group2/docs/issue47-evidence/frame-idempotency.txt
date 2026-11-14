@@ -1,0 +1,85 @@
+Issue #47 same-frame confirmation round: check log
+
+Start commit: d4cb843
+Candidate: bce757a (6e6cba3 frame-idempotent fix, bce757a diagnostic trace)
+Interpreter: C:/Users/ziyan/miniforge3/envs/elec5308/python.exe (Python 3.12.16)
+PYTHONPATH: <worktree>/src;<worktree>
+  Required in this environment: the editable install points at a different
+  worktree, so an unqualified pytest run imports that worktree's planner.
+
+A. New tests against the pristine d4cb843 matcher
+   (selected tests that do not need the new read-only API)
+
+   pytest tests/unit/test_issue47_frame_idempotency.py::<selected> -q --tb=line
+   Result: 6 failed, 5 passed
+
+   FAILED test_diagnostic_query_after_apply_matches_the_undiagnosed_release_sequence
+   FAILED test_repeated_apply_does_not_inflate_the_learned_yellow_pair
+   FAILED test_two_trackers_on_one_physical_head_confirm_once_per_frame[order0]
+   FAILED test_two_trackers_on_one_physical_head_confirm_once_per_frame[order1]
+   FAILED test_same_track_green_confirmation_survives_diagnostic_queries
+   FAILED test_restarted_simulation_does_not_inherit_confirmation_votes
+          (fails because control_state_snapshot() is new)
+
+   Passed there as guards: repeated apply one frame, two physical heads,
+   rewind, observation gap, repeated RED/GREEN conflict.
+
+   The first diagnostic failure is the reproduced mechanism: at 50.6 s the
+   diagnosed run has count 1 with first_time 50.6, while the plain run has
+   count 2 with first_time 50.5.
+
+B. Fixed code with the old "same timestamp resets to 1" branch restored
+   (temporary one-branch change; the original file was restored afterwards
+   and its SHA-256 matched the fixed file)
+
+   Selected tests: 4 failed, 3 passed
+
+   FAILED test_diagnostic_query_after_apply_matches_the_undiagnosed_release_sequence
+   FAILED test_two_trackers_on_one_physical_head_confirm_once_per_frame[order0]
+   FAILED test_two_trackers_on_one_physical_head_confirm_once_per_frame[order1]
+   FAILED test_same_track_green_confirmation_survives_diagnostic_queries
+
+   The repeated-apply and pair-inflation tests pass under that reset patch
+   because it resets rather than increments; the pair inflation is proven
+   against d4cb843 in part A instead.
+
+C. Candidate bce757a, clean tracked tree
+
+   tests/unit/test_issue47_frame_idempotency.py            14 passed
+   the two issue47 files together                          78 passed
+   full pytest                                             2871 passed
+   ruff check .                                            All checks passed
+   git diff --check                                        clean
+   extract_traffic_light_layout.py                         36 signals / 54 heads / 18 extra
+   mkdocs build (existing ci27-docs-env, mkdocs 1.6.1)      exit 0
+
+D. Webots runs at bce757a (raw data outside the repository)
+
+   a20 _issue47-webots-a20, destination EXIT_G_V_D_1_2, start 100.0,-148.2,0
+   - latched 1026 from 12.3 s; 18.29-21.48 s: 320 frames <=0.05 m/s (max 0.0479)
+     all with 1026 / map_verified True
+   - primary TL_D2_W last seen 11.2 s; release 21.5 s from TL_D2_W(1) green
+     (0.820, map_verified) reason map_verified_same_signal_green
+   - 7 diagnostic queries (12.4 ... 21.4), all read_only=true; the 21.4 query
+     sits between same-track counts 2 and 3
+
+   a21 _issue47-webots-a21, destination EXIT_G_H_2_D_E, start 162.25,-60.0,-pi/2
+   - route B3:00012 -> PARK_G_H_2_D_E_L_04:016, 67 waypoints, 11 left edges
+     from G_V_D_2_3:B3 to G_H_2_D_E:F2, no lane-change edge
+   - TL_D2_N (1025) and TL_D2_N(1) both observed and map-verified
+   - latch 1025 from 5.3 to 14.49; near-stop 0.0582 m/s at 14.5
+     (0 frames <=0.05 m/s; not a full standstill)
+   - release 14.5 from TL_D2_N green (0.869, map_verified),
+     reason map_verified_same_signal_green; 14.4 diagnostic query read_only=true
+     between same-track counts 2 and 3
+   - left turn to heading 0.054 rad, destination reached at (236.128,-137.785);
+     after the turn 3529 east-heading frames, 0 latched, 0 releases
+
+   a22-a25 were start/phase tuning attempts; all released while creeping at
+   0.25 m/s, so they are not used as evidence.
+
+E. Not run
+
+   - Online CI: the course organisation's GitHub Actions quota is unavailable.
+     No Linux CI pass is claimed.
+   - Teammate review: not requested this round by the user's decision.

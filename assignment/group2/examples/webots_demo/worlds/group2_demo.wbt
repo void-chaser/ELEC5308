@@ -1,0 +1,416 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/road/protos/Road.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/road/protos/RoadLine.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/vehicles/protos/bmw/BmwX5.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/devices/sick/protos/SickLms291.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/SpeedLimitSign.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/OrderSign.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/OrderPanel.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/StopSign.proto"
+
+WorldInfo {
+  info [
+    "Group 2 rounded hexagon traffic-sign validation loop"
+    "The road is a regular rounded hexagon with six lanes: three lanes in each direction."
+    "All six corners have 120-degree interior angles. Corner radius is 60 m."
+    "The clockwise ego route encounters speed limits 80, 60, 50 and 30 around the hexagon."
+    "Mandatory keep-left and keep-right signs alternate around the loop."
+    "The stop sign is immediately behind the initial vehicle position, so it is encountered after one complete lap."
+  ]
+  title "Group 2 Six-Lane 120-Degree Hexagon Sign Loop"
+  ERP 0.6
+  basicTimeStep 10
+  lineScale 1
+  contactProperties [
+    ContactProperties {
+      coulombFriction [
+        8
+      ]
+      softCFM 1e-05
+      bumpSound ""
+      rollSound ""
+      slideSound ""
+    }
+  ]
+}
+Viewpoint {
+  orientation 0.06206556215826622 -0.07254188829721517 -0.9954323384521184 5.243787978906558
+  position -191.3182835806409 38.93593303923205 3.842464838752353
+  near 0.1
+  follow "vehicle"
+  followType "Mounted Shot"
+  followSmoothness 0
+}
+Background {
+  skyColor [
+    0.7 0.7 0.7
+  ]
+}
+TexturedBackgroundLight {
+}
+DEF GROUND Solid {
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.72 0.72 0.72
+        roughness 1
+        metalness 0
+      }
+      geometry DEF GROUND_PLANE Plane {
+        size 700 500
+      }
+    }
+  ]
+  boundingObject USE GROUND_PLANE
+  locked TRUE
+}
+Road {
+  translation 0 0 0.02
+  name "rounded regular hexagon six lane loop"
+  id "group2-six-lane-120deg-hexagon-sign-loop"
+  width 21.6
+  numberOfLanes 6
+  numberOfForwardLanes 3
+  lines [
+    RoadLine {
+      color 0.95 0.95 0.95
+    }
+    RoadLine {
+      color 0.95 0.95 0.95
+    }
+    RoadLine {
+      color 0.95 0.95 0.95
+      type "double"
+    }
+    RoadLine {
+      color 0.95 0.95 0.95
+    }
+    RoadLine {
+      color 0.95 0.95 0.95
+    }
+  ]
+  wayPoints [
+    75.358 -190.526 0, -75.358 -190.526 0, -85.778 -189.614 0, -95.88 -186.908 0, -105.358 -182.488 0, -113.926 -176.488 0, -121.322 -169.092 0, -127.32 -160.526 0, -202.68 -30 0, -207.1 -20.522 0, -209.806 -10.418 0, -210.718 0 0, -209.806 10.418 0, -207.1 20.522 0, -202.68 30 0, -127.32 160.526 0, -121.322 169.092 0, -113.926 176.488 0, -105.358 182.488 0, -95.88 186.908 0, -85.778 189.614 0, -75.358 190.526 0, 75.358 190.526 0, 85.778 189.614 0, 95.88 186.908 0, 105.358 182.488 0, 113.926 176.488 0, 121.322 169.092 0, 127.32 160.526 0, 202.68 30 0, 207.1 20.522 0, 209.806 10.418 0, 210.718 0 0, 209.806 -10.418 0, 207.1 -20.522 0, 202.68 -30 0, 127.32 -160.526 0, 121.322 -169.092 0, 113.926 -176.488 0, 105.358 -182.488 0, 95.88 -186.908 0, 85.778 -189.614 0, 75.358 -190.526 0
+  ]
+}
+BmwX5 {
+  translation -182.408 -61.2719 0.42
+  rotation 0 0 1 2.0944
+  name "vehicle(1)"
+  controller "<none>"
+  sensorsSlotCenter [
+    InertialUnit {
+      name "imu"
+    }
+    GPS {
+    }
+    Gyro {
+    }
+    Display {
+      width 200
+      height 150
+    }
+  ]
+}
+BmwX5 {
+  translation -112.172 183.855 0.47
+  rotation 0 0 1 -2.6179953071795863
+  name "vehicle(2)"
+  controller "<none>"
+  sensorsSlotCenter [
+    InertialUnit {
+      name "imu"
+    }
+    GPS {
+    }
+    Gyro {
+    }
+    Display {
+      width 200
+      height 150
+    }
+  ]
+}
+BmwX5 {
+  translation -32.3372 192.225 0.44
+  rotation 0 0 1 3.14159
+  name "vehicle(3)"
+  controller "<none>"
+  sensorsSlotCenter [
+    InertialUnit {
+      name "imu"
+    }
+    GPS {
+    }
+    Gyro {
+    }
+    Display {
+      width 200
+      height 150
+    }
+  ]
+}
+BmwX5 {
+  translation 69.0628 188.455 0.45
+  rotation 0 0 1 -5.307179586466759e-06
+  name "vehicle(4)"
+  controller "<none>"
+  sensorsSlotCenter [
+    InertialUnit {
+      name "imu"
+    }
+    GPS {
+    }
+    Gyro {
+    }
+    Display {
+      width 200
+      height 150
+    }
+  ]
+}
+BmwX5 {
+  translation 203.949 37.7035 0.49
+  rotation 0 0 1 2.09439
+  name "vehicle(5)"
+  controller "<none>"
+  sensorsSlotCenter [
+    InertialUnit {
+      name "imu"
+    }
+    GPS {
+    }
+    Gyro {
+    }
+    Display {
+      width 200
+      height 150
+    }
+  ]
+}
+BmwX5 {
+  translation 180.506 -49.8911 0.46
+  rotation 0 0 1 -2.094395307179586
+  name "vehicle(6)"
+  controller "<none>"
+  sensorsSlotCenter [
+    InertialUnit {
+      name "imu"
+    }
+    GPS {
+    }
+    Gyro {
+    }
+    Display {
+      width 200
+      height 150
+    }
+  ]
+}
+BmwX5 {
+  translation 103.002 -189.543 0.43
+  rotation 0 0 -1 -0.523595307179586
+  name "vehicle(7)"
+  controller "<none>"
+  sensorsSlotCenter [
+    InertialUnit {
+      name "imu"
+    }
+    GPS {
+    }
+    Gyro {
+    }
+    Display {
+      width 200
+      height 150
+    }
+  ]
+}
+StopSign {
+  translation 56.6269 -179.142 0
+  rotation 0 0 -1 -5.307179586466759e-06
+  name "lap completion stop"
+  height 2.4
+}
+SpeedLimitSign {
+  translation 161.703 -77.8862 0
+  rotation 0 0 1 1.0472
+  name "bottom side speed limit 30"
+  height 2.4
+  signBoards [
+    OrderPanel {
+      translation 0.026 0 -0.175
+      signImage [
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/textures/signs/eu/speed_limit_30.jpg"
+      ]
+    }
+  ]
+}
+OrderSign {
+  translation 30.1436 -179.156 0
+  name "bottom side mandatory keep left"
+  height 2.4
+  signBoards [
+    OrderPanel {
+      translation 0.026 0 -0.175
+      signImage [
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/textures/signs/eu/pass_left.jpg"
+      ]
+    }
+  ]
+}
+SpeedLimitSign {
+  translation 154.274 90.6546 0
+  rotation 0 0 1 2.0944
+  name "lower right side speed limit 50"
+  height 2.4
+  signBoards [
+    OrderPanel {
+      translation 0.026 0 -0.175
+      signImage [
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/textures/signs/eu/speed_limit_50.jpg"
+      ]
+    }
+  ]
+}
+OrderSign {
+  translation -151.873 -95.232 0
+  rotation 0 0 1 -1.047197551
+  name "lower left side mandatory keep right"
+  height 2.4
+  signBoards [
+    OrderPanel {
+      translation 0.026 0 -0.175
+      signImage [
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/textures/signs/eu/pass_right.jpg"
+      ]
+    }
+  ]
+}
+SpeedLimitSign {
+  translation -17.5344 178.988 0
+  rotation 0 0 1 3.14159
+  name "upper right side speed limit 60"
+  height 2.4
+  signBoards [
+    OrderPanel {
+      translation 0.026 0 -0.175
+      signImage [
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/textures/signs/eu/speed_limit_60.jpg"
+      ]
+    }
+  ]
+}
+OrderSign {
+  translation -30.1436 178.996 0
+  rotation 0 0 1 3.141592654
+  name "top side mandatory keep left"
+  height 2.4
+  signBoards [
+    OrderPanel {
+      translation 0.026 0 -0.175
+      signImage [
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/textures/signs/eu/pass_left.jpg"
+      ]
+    }
+  ]
+}
+SpeedLimitSign {
+  translation -150.176 97.9702 0
+  rotation 0 0 1 -2.094395102
+  name "upper left side speed limit 80"
+  height 2.4
+  signBoards [
+    OrderPanel {
+      translation 0.026 0 -0.175
+      signImage [
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/textures/signs/eu/speed_limit_80.jpg"
+      ]
+    }
+  ]
+}
+OrderSign {
+  translation 148.755 100.172 0
+  rotation 0 0 1 2.094395102
+  name "upper right side mandatory keep right"
+  height 2.4
+  signBoards [
+    OrderPanel {
+      translation 0.026 0 -0.175
+      signImage [
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/textures/signs/eu/pass_right.jpg"
+      ]
+    }
+  ]
+}
+BmwX5 {
+  translation -184.506 50.3205 0.44
+  rotation 0 0 1 1.047197551
+  controller "group2_demo"
+  sensorsSlotFront [
+    SickLms291 {
+      translation 0.06 0 0
+    }
+  ]
+  sensorsSlotTop [
+    Camera {
+      translation 0.72 0 -0.05
+      children [
+        Pose {
+          translation -0.05 0 0
+          rotation 0 -1 0 1.5708
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.8 0.8 0.8
+                roughness 1
+                metalness 0
+              }
+              geometry Cylinder {
+                height 0.1
+                radius 0.04
+              }
+            }
+          ]
+        }
+      ]
+      fieldOfView 1
+      width 1080
+      height 720
+    }
+  ]
+  sensorsSlotCenter [
+    InertialUnit {
+      name "imu"
+    }
+    GPS {
+    }
+    Gyro {
+    }
+    Display {
+      width 200
+      height 150
+    }
+  ]
+}
+BmwX5 {
+  translation 123.984 -154.719 0.41
+  rotation 0 0 1 -2.094395307179586
+  name "vehicle(8)"
+  controller "<none>"
+  sensorsSlotCenter [
+    InertialUnit {
+      name "imu"
+    }
+    GPS {
+    }
+    Gyro {
+    }
+    Display {
+      width 200
+      height 150
+    }
+  ]
+}

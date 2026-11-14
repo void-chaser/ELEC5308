@@ -1,0 +1,6666 @@
+{
+  "base_graph": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+  "base_graph_sha256": "95b39c21b327bf7f1b027b6c6fdbd158ae0bdbd59f41ab1d69d242547ebfdabb",
+  "config": "examples/webots_demo/config/junction_exit_selection_v2.json",
+  "config_sha256": "ee8821bf05411bd071814a7ac1e519c5b44a79b851d72116c2b0355bfa127b3d",
+  "connectors": [
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": false,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "shared_exit_connectors": [
+          "G_B2:C00013",
+          "G_B2:C00016"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_A_B:F1",
+          "G_H_2_B_C:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B2:C00013",
+          "G_B2:C00016"
+        ],
+        "yield_connectors": []
+      },
+      "connector_id": "G_B2:X00643327",
+      "entry_lane": "G_V_B_1_2:F0",
+      "evidence": "probe:G_B2",
+      "exit_lane": "G_V_B_2_3:F1",
+      "geometry": {
+        "connector_length_m": 46.1934,
+        "endpoint_continuity": true,
+        "min_radius_m": 102.617,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.029227,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B2",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": 1
+      },
+      "maneuver": "straight",
+      "status": "route_enabled"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.351,
+        "same_approach_merge_connectors": [
+          "G_B2:C00020"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_H_2_B_C:B2"
+        ],
+        "shared_exit_connectors": [
+          "G_B2:C00002",
+          "G_B2:C00008",
+          "G_B2:C00020"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_B_C:B2",
+          "G_V_B_1_2:F0",
+          "G_V_B_2_3:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B2:C00002",
+          "G_B2:C00008"
+        ],
+        "yield_connectors": [
+          "G_B2:C00020"
+        ]
+      },
+      "connector_id": "G_B2:X00937100",
+      "entry_lane": "G_H_2_B_C:B1",
+      "evidence": null,
+      "exit_lane": "G_H_2_A_B:B1",
+      "geometry": {
+        "connector_length_m": 46.0,
+        "endpoint_continuity": true,
+        "min_radius_m": 22279063.1311,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.0,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B2",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": 0
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [
+          "G_H_2_B_C:B1"
+        ],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.344,
+        "same_approach_merge_connectors": [
+          "G_B2:C00017",
+          "G_B2:C00018"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_H_2_B_C:B0",
+          "G_H_2_B_C:B1"
+        ],
+        "shared_exit_connectors": [
+          "G_B2:C00007",
+          "G_B2:C00017",
+          "G_B2:C00018"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_B_C:B0",
+          "G_H_2_B_C:B1",
+          "G_V_B_2_3:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B2:C00007"
+        ],
+        "yield_connectors": [
+          "G_B2:C00017",
+          "G_B2:C00018"
+        ]
+      },
+      "connector_id": "G_B2:X01585437",
+      "entry_lane": "G_H_2_B_C:B2",
+      "evidence": null,
+      "exit_lane": "G_H_2_A_B:B0",
+      "geometry": {
+        "connector_length_m": 46.7684,
+        "endpoint_continuity": true,
+        "min_radius_m": 53.1146,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.056422,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B2",
+      "lane_change_evidence": {
+        "crossed_lanes": [
+          "G_H_2_B_C:B1"
+        ],
+        "crossing_from_exit_m": [
+          23.26
+        ],
+        "lane_index_delta": -2
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_B2:C00007"
+        ],
+        "shared_exit_connectors": [
+          "G_B2:C00007",
+          "G_B2:C00017",
+          "G_B2:C00018"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_B_C:B0",
+          "G_H_2_B_C:B1",
+          "G_V_B_2_3:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B2:C00017",
+          "G_B2:C00018"
+        ],
+        "yield_connectors": [
+          "G_B2:C00007"
+        ]
+      },
+      "connector_id": "G_B2:X04898178",
+      "entry_lane": "G_V_B_1_2:F0",
+      "evidence": null,
+      "exit_lane": "G_H_2_A_B:B0",
+      "geometry": {
+        "connector_length_m": 35.1915,
+        "endpoint_continuity": true,
+        "min_radius_m": 12.0434,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 4.250305746205989,
+        "steering_needed_rad": 0.244131,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B2",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": 0
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_B2:C00003"
+        ],
+        "shared_exit_connectors": [
+          "G_B2:C00003",
+          "G_B2:C00012"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_A_B:F0",
+          "G_V_B_1_2:F0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B2:C00012"
+        ],
+        "yield_connectors": [
+          "G_B2:C00003"
+        ]
+      },
+      "connector_id": "G_B2:X05436432",
+      "entry_lane": "G_V_B_2_3:B1",
+      "evidence": null,
+      "exit_lane": "G_H_2_B_C:F0",
+      "geometry": {
+        "connector_length_m": 32.4329,
+        "endpoint_continuity": true,
+        "min_radius_m": 11.0475,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 4.070771317231609,
+        "steering_needed_rad": 0.265161,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B2",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_B2:C00015"
+        ],
+        "shared_exit_connectors": [
+          "G_B2:C00001",
+          "G_B2:C00015"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_B_C:B0",
+          "G_V_B_1_2:F0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B2:C00001"
+        ],
+        "yield_connectors": [
+          "G_B2:C00015"
+        ]
+      },
+      "connector_id": "G_B2:X07014597",
+      "entry_lane": "G_H_2_A_B:F1",
+      "evidence": null,
+      "exit_lane": "G_V_B_2_3:F0",
+      "geometry": {
+        "connector_length_m": 32.4329,
+        "endpoint_continuity": true,
+        "min_radius_m": 11.0475,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 4.070772106085914,
+        "steering_needed_rad": 0.265161,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B2",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.258,
+        "same_approach_merge_connectors": [
+          "G_B2:C00012"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_H_2_A_B:F0"
+        ],
+        "shared_exit_connectors": [
+          "G_B2:C00003",
+          "G_B2:C00012"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_A_B:F0",
+          "G_V_B_1_2:F0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B2:C00003"
+        ],
+        "yield_connectors": [
+          "G_B2:C00012"
+        ]
+      },
+      "connector_id": "G_B2:X07435400",
+      "entry_lane": "G_H_2_A_B:F1",
+      "evidence": null,
+      "exit_lane": "G_H_2_B_C:F0",
+      "geometry": {
+        "connector_length_m": 46.1934,
+        "endpoint_continuity": true,
+        "min_radius_m": 102.6174,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.029226,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B2",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [
+          "G_H_2_A_B:F1"
+        ],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.344,
+        "same_approach_merge_connectors": [
+          "G_B2:C00014"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_H_2_A_B:F1"
+        ],
+        "shared_exit_connectors": [
+          "G_B2:C00005",
+          "G_B2:C00010",
+          "G_B2:C00014"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_A_B:F1",
+          "G_V_B_1_2:F0",
+          "G_V_B_2_3:B1"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B2:C00005",
+          "G_B2:C00010"
+        ],
+        "yield_connectors": [
+          "G_B2:C00014"
+        ]
+      },
+      "connector_id": "G_B2:X08672213",
+      "entry_lane": "G_H_2_A_B:F0",
+      "evidence": null,
+      "exit_lane": "G_H_2_B_C:F2",
+      "geometry": {
+        "connector_length_m": 46.7684,
+        "endpoint_continuity": true,
+        "min_radius_m": 53.1147,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.056422,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B2",
+      "lane_change_evidence": {
+        "crossed_lanes": [
+          "G_H_2_A_B:F1",
+          "G_H_2_A_B:F1"
+        ],
+        "crossing_from_exit_m": [
+          23.26,
+          23.26
+        ],
+        "lane_index_delta": 2
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.351,
+        "same_approach_merge_connectors": [
+          "G_B3:C00021"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_B_2_3:F0"
+        ],
+        "shared_exit_connectors": [
+          "G_B3:C00021",
+          "G_B3:C00039"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_3_B_C:B0",
+          "G_V_B_2_3:F0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B3:C00039"
+        ],
+        "yield_connectors": [
+          "G_B3:C00021"
+        ]
+      },
+      "connector_id": "G_B3:X00634216",
+      "entry_lane": "G_V_B_2_3:F1",
+      "evidence": null,
+      "exit_lane": "G_V_B_3_4:F0",
+      "geometry": {
+        "connector_length_m": 46.1934,
+        "endpoint_continuity": true,
+        "min_radius_m": 102.6179,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.029226,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B3",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_B3:C00022"
+        ],
+        "shared_exit_connectors": [
+          "G_B3:C00022",
+          "G_B3:C00035",
+          "G_B3:C00036"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_3_A_B:F0",
+          "G_H_3_A_B:F1",
+          "G_V_B_2_3:F0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B3:C00035",
+          "G_B3:C00036"
+        ],
+        "yield_connectors": [
+          "G_B3:C00022"
+        ]
+      },
+      "connector_id": "G_B3:X01908214",
+      "entry_lane": "G_V_B_3_4:B2",
+      "evidence": null,
+      "exit_lane": "G_H_3_B_C:F0",
+      "geometry": {
+        "connector_length_m": 30.0069,
+        "endpoint_continuity": true,
+        "min_radius_m": 9.0534,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 3.6851241838438056,
+        "steering_needed_rad": 0.319979,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B3",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -2
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.351,
+        "same_approach_merge_connectors": [
+          "G_B3:C00042"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_H_3_B_C:B0"
+        ],
+        "shared_exit_connectors": [
+          "G_B3:C00027",
+          "G_B3:C00042"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_3_B_C:B0",
+          "G_V_B_3_4:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B3:C00027"
+        ],
+        "yield_connectors": [
+          "G_B3:C00042"
+        ]
+      },
+      "connector_id": "G_B3:X02058625",
+      "entry_lane": "G_H_3_B_C:B1",
+      "evidence": null,
+      "exit_lane": "G_H_3_A_B:B0",
+      "geometry": {
+        "connector_length_m": 46.1934,
+        "endpoint_continuity": true,
+        "min_radius_m": 102.617,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.029227,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B3",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [
+          "G_V_B_2_3:F1"
+        ],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.344,
+        "same_approach_merge_connectors": [
+          "G_B3:C00024"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_B_2_3:F1"
+        ],
+        "shared_exit_connectors": [
+          "G_B3:C00024",
+          "G_B3:C00037",
+          "G_B3:C00041"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_3_A_B:F2",
+          "G_H_3_B_C:B0",
+          "G_V_B_2_3:F1"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B3:C00037",
+          "G_B3:C00041"
+        ],
+        "yield_connectors": [
+          "G_B3:C00024"
+        ]
+      },
+      "connector_id": "G_B3:X02106187",
+      "entry_lane": "G_V_B_2_3:F0",
+      "evidence": null,
+      "exit_lane": "G_V_B_3_4:F2",
+      "geometry": {
+        "connector_length_m": 46.7684,
+        "endpoint_continuity": true,
+        "min_radius_m": 53.1146,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.056422,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B3",
+      "lane_change_evidence": {
+        "crossed_lanes": [
+          "G_V_B_2_3:F1"
+        ],
+        "crossing_from_exit_m": [
+          23.26
+        ],
+        "lane_index_delta": 2
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_B3:C00039"
+        ],
+        "shared_exit_connectors": [
+          "G_B3:C00021",
+          "G_B3:C00039"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_3_B_C:B0",
+          "G_V_B_2_3:F0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B3:C00021"
+        ],
+        "yield_connectors": [
+          "G_B3:C00039"
+        ]
+      },
+      "connector_id": "G_B3:X02108599",
+      "entry_lane": "G_H_3_A_B:F2",
+      "evidence": null,
+      "exit_lane": "G_V_B_3_4:F0",
+      "geometry": {
+        "connector_length_m": 30.0069,
+        "endpoint_continuity": true,
+        "min_radius_m": 9.0534,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 3.685124800198273,
+        "steering_needed_rad": 0.319979,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B3",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -2
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [
+          "G_V_B_3_4:B1"
+        ],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.344,
+        "same_approach_merge_connectors": [
+          "G_B3:C00026",
+          "G_B3:C00030"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_B_3_4:B0",
+          "G_V_B_3_4:B1"
+        ],
+        "shared_exit_connectors": [
+          "G_B3:C00026",
+          "G_B3:C00030",
+          "G_B3:C00033"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_3_A_B:F0",
+          "G_V_B_3_4:B0",
+          "G_V_B_3_4:B1"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B3:C00033"
+        ],
+        "yield_connectors": [
+          "G_B3:C00026",
+          "G_B3:C00030"
+        ]
+      },
+      "connector_id": "G_B3:X02354834",
+      "entry_lane": "G_V_B_3_4:B2",
+      "evidence": null,
+      "exit_lane": "G_V_B_2_3:B0",
+      "geometry": {
+        "connector_length_m": 46.7684,
+        "endpoint_continuity": true,
+        "min_radius_m": 53.1146,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.056422,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B3",
+      "lane_change_evidence": {
+        "crossed_lanes": [
+          "G_V_B_3_4:B1"
+        ],
+        "crossing_from_exit_m": [
+          23.26
+        ],
+        "lane_index_delta": -2
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [
+          "G_H_3_B_C:B1"
+        ],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.344,
+        "same_approach_merge_connectors": [
+          "G_B3:C00044"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_H_3_B_C:B1"
+        ],
+        "shared_exit_connectors": [
+          "G_B3:C00025",
+          "G_B3:C00029",
+          "G_B3:C00044"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_3_B_C:B1",
+          "G_V_B_2_3:F1",
+          "G_V_B_3_4:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B3:C00025",
+          "G_B3:C00029"
+        ],
+        "yield_connectors": [
+          "G_B3:C00044"
+        ]
+      },
+      "connector_id": "G_B3:X04772449",
+      "entry_lane": "G_H_3_B_C:B0",
+      "evidence": null,
+      "exit_lane": "G_H_3_A_B:B2",
+      "geometry": {
+        "connector_length_m": 46.7684,
+        "endpoint_continuity": true,
+        "min_radius_m": 53.1148,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.056421,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B3",
+      "lane_change_evidence": {
+        "crossed_lanes": [
+          "G_H_3_B_C:B1"
+        ],
+        "crossing_from_exit_m": [
+          23.26
+        ],
+        "lane_index_delta": 2
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [
+          "G_H_3_A_B:F1"
+        ],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.344,
+        "same_approach_merge_connectors": [
+          "G_B3:C00035",
+          "G_B3:C00036"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_H_3_A_B:F0",
+          "G_H_3_A_B:F1"
+        ],
+        "shared_exit_connectors": [
+          "G_B3:C00022",
+          "G_B3:C00035",
+          "G_B3:C00036"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_3_A_B:F0",
+          "G_H_3_A_B:F1",
+          "G_V_B_2_3:F0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B3:C00022"
+        ],
+        "yield_connectors": [
+          "G_B3:C00035",
+          "G_B3:C00036"
+        ]
+      },
+      "connector_id": "G_B3:X05913626",
+      "entry_lane": "G_H_3_A_B:F2",
+      "evidence": null,
+      "exit_lane": "G_H_3_B_C:F0",
+      "geometry": {
+        "connector_length_m": 46.7684,
+        "endpoint_continuity": true,
+        "min_radius_m": 53.1147,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.056422,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B3",
+      "lane_change_evidence": {
+        "crossed_lanes": [
+          "G_H_3_A_B:F1",
+          "G_H_3_A_B:F1"
+        ],
+        "crossing_from_exit_m": [
+          23.26,
+          23.26
+        ],
+        "lane_index_delta": -2
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_B3:C00033"
+        ],
+        "shared_exit_connectors": [
+          "G_B3:C00026",
+          "G_B3:C00030",
+          "G_B3:C00033"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_3_A_B:F0",
+          "G_V_B_3_4:B0",
+          "G_V_B_3_4:B1"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B3:C00026",
+          "G_B3:C00030"
+        ],
+        "yield_connectors": [
+          "G_B3:C00033"
+        ]
+      },
+      "connector_id": "G_B3:X06198433",
+      "entry_lane": "G_H_3_B_C:B1",
+      "evidence": "main11:D6",
+      "exit_lane": "G_V_B_2_3:B0",
+      "geometry": {
+        "connector_length_m": 32.4329,
+        "endpoint_continuity": true,
+        "min_radius_m": 11.0475,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 4.070770926077442,
+        "steering_needed_rad": 0.265161,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B3",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "left",
+      "status": "route_enabled"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.258,
+        "same_approach_merge_connectors": [
+          "G_B3:C00038"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_H_3_A_B:F2"
+        ],
+        "shared_exit_connectors": [
+          "G_B3:C00023",
+          "G_B3:C00032",
+          "G_B3:C00038"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_3_A_B:F2",
+          "G_V_B_2_3:F0",
+          "G_V_B_3_4:B2"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B3:C00023",
+          "G_B3:C00032"
+        ],
+        "yield_connectors": [
+          "G_B3:C00038"
+        ]
+      },
+      "connector_id": "G_B3:X07619733",
+      "entry_lane": "G_H_3_A_B:F1",
+      "evidence": null,
+      "exit_lane": "G_H_3_B_C:F1",
+      "geometry": {
+        "connector_length_m": 46.0,
+        "endpoint_continuity": true,
+        "min_radius_m": null,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.0,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B3",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": 0
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_B3:C00027"
+        ],
+        "shared_exit_connectors": [
+          "G_B3:C00027",
+          "G_B3:C00042"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_3_B_C:B0",
+          "G_V_B_3_4:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B3:C00042"
+        ],
+        "yield_connectors": [
+          "G_B3:C00027"
+        ]
+      },
+      "connector_id": "G_B3:X09278982",
+      "entry_lane": "G_V_B_2_3:F1",
+      "evidence": null,
+      "exit_lane": "G_H_3_A_B:B0",
+      "geometry": {
+        "connector_length_m": 32.4329,
+        "endpoint_continuity": true,
+        "min_radius_m": 11.0475,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 4.070771775707373,
+        "steering_needed_rad": 0.265161,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B3",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.351,
+        "same_approach_merge_connectors": [
+          "G_B3:C00031"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_B_3_4:B2"
+        ],
+        "shared_exit_connectors": [
+          "G_B3:C00031",
+          "G_B3:C00034",
+          "G_B3:C00043"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_3_A_B:F0",
+          "G_H_3_B_C:B1",
+          "G_V_B_3_4:B2"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B3:C00034",
+          "G_B3:C00043"
+        ],
+        "yield_connectors": [
+          "G_B3:C00031"
+        ]
+      },
+      "connector_id": "G_B3:X09324864",
+      "entry_lane": "G_V_B_3_4:B1",
+      "evidence": "probe:G_B3",
+      "exit_lane": "G_V_B_2_3:B1",
+      "geometry": {
+        "connector_length_m": 46.0,
+        "endpoint_continuity": true,
+        "min_radius_m": 23616302.4823,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.0,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B3",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": 0
+      },
+      "maneuver": "straight",
+      "status": "route_enabled"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [
+          "G_V_B_3_4:F1"
+        ],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.344,
+        "same_approach_merge_connectors": [
+          "G_B4:C00045",
+          "G_B4:C00049"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_B_3_4:F0",
+          "G_V_B_3_4:F1"
+        ],
+        "shared_exit_connectors": [
+          "G_B4:C00045",
+          "G_B4:C00049",
+          "G_B4:C00067"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_B_C:B0",
+          "G_V_B_3_4:F0",
+          "G_V_B_3_4:F1"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B4:C00067"
+        ],
+        "yield_connectors": [
+          "G_B4:C00045",
+          "G_B4:C00049"
+        ]
+      },
+      "connector_id": "G_B4:X00159692",
+      "entry_lane": "G_V_B_3_4:F2",
+      "evidence": null,
+      "exit_lane": "G_V_B_4_5:F0",
+      "geometry": {
+        "connector_length_m": 46.7684,
+        "endpoint_continuity": true,
+        "min_radius_m": 53.1148,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.056422,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B4",
+      "lane_change_evidence": {
+        "crossed_lanes": [
+          "G_V_B_3_4:F1"
+        ],
+        "crossing_from_exit_m": [
+          23.26
+        ],
+        "lane_index_delta": -2
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.351,
+        "same_approach_merge_connectors": [
+          "G_B4:C00069"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_H_4_B_C:B0"
+        ],
+        "shared_exit_connectors": [
+          "G_B4:C00053",
+          "G_B4:C00069"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_B_C:B0",
+          "G_V_B_4_5:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B4:C00053"
+        ],
+        "yield_connectors": [
+          "G_B4:C00069"
+        ]
+      },
+      "connector_id": "G_B4:X00924964",
+      "entry_lane": "G_H_4_B_C:B1",
+      "evidence": null,
+      "exit_lane": "G_H_4_A_B:B0",
+      "geometry": {
+        "connector_length_m": 46.1934,
+        "endpoint_continuity": true,
+        "min_radius_m": 102.617,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.029227,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B4",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.351,
+        "same_approach_merge_connectors": [
+          "G_B4:C00050"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_B_3_4:F2"
+        ],
+        "shared_exit_connectors": [
+          "G_B4:C00050",
+          "G_B4:C00065",
+          "G_B4:C00068"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_A_B:F3",
+          "G_H_4_B_C:B0",
+          "G_V_B_3_4:F2"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B4:C00065",
+          "G_B4:C00068"
+        ],
+        "yield_connectors": [
+          "G_B4:C00050"
+        ]
+      },
+      "connector_id": "G_B4:X01114762",
+      "entry_lane": "G_V_B_3_4:F1",
+      "evidence": null,
+      "exit_lane": "G_V_B_4_5:F1",
+      "geometry": {
+        "connector_length_m": 46.0,
+        "endpoint_continuity": true,
+        "min_radius_m": 23616311.1123,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.0,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B4",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": 0
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.258,
+        "same_approach_merge_connectors": [
+          "G_B4:C00066"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_H_4_A_B:F3"
+        ],
+        "shared_exit_connectors": [
+          "G_B4:C00048",
+          "G_B4:C00058",
+          "G_B4:C00066"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_A_B:F3",
+          "G_V_B_3_4:F0",
+          "G_V_B_4_5:B1"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B4:C00048",
+          "G_B4:C00058"
+        ],
+        "yield_connectors": [
+          "G_B4:C00066"
+        ]
+      },
+      "connector_id": "G_B4:X02151832",
+      "entry_lane": "G_H_4_A_B:F2",
+      "evidence": "probe:G_B4",
+      "exit_lane": "G_H_4_B_C:F2",
+      "geometry": {
+        "connector_length_m": 46.0,
+        "endpoint_continuity": true,
+        "min_radius_m": null,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.0,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B4",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": 0
+      },
+      "maneuver": "straight",
+      "status": "route_enabled"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_B4:C00046"
+        ],
+        "shared_exit_connectors": [
+          "G_B4:C00046",
+          "G_B4:C00062"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_A_B:F0",
+          "G_V_B_3_4:F0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B4:C00062"
+        ],
+        "yield_connectors": [
+          "G_B4:C00046"
+        ]
+      },
+      "connector_id": "G_B4:X02393606",
+      "entry_lane": "G_V_B_4_5:B1",
+      "evidence": null,
+      "exit_lane": "G_H_4_B_C:F0",
+      "geometry": {
+        "connector_length_m": 32.4329,
+        "endpoint_continuity": true,
+        "min_radius_m": 11.0475,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 4.0707713172320235,
+        "steering_needed_rad": 0.265161,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B4",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_B4:C00053"
+        ],
+        "shared_exit_connectors": [
+          "G_B4:C00053",
+          "G_B4:C00069"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_B_C:B0",
+          "G_V_B_4_5:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B4:C00069"
+        ],
+        "yield_connectors": [
+          "G_B4:C00053"
+        ]
+      },
+      "connector_id": "G_B4:X02524023",
+      "entry_lane": "G_V_B_3_4:F2",
+      "evidence": null,
+      "exit_lane": "G_H_4_A_B:B0",
+      "geometry": {
+        "connector_length_m": 30.0069,
+        "endpoint_continuity": true,
+        "min_radius_m": 9.0534,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 3.685124567279439,
+        "steering_needed_rad": 0.319979,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B4",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -2
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [
+          "G_V_B_4_5:B1"
+        ],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.344,
+        "same_approach_merge_connectors": [
+          "G_B4:C00057"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_B_4_5:B1"
+        ],
+        "shared_exit_connectors": [
+          "G_B4:C00057",
+          "G_B4:C00061",
+          "G_B4:C00071"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_A_B:F0",
+          "G_H_4_B_C:B2",
+          "G_V_B_4_5:B1"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B4:C00061",
+          "G_B4:C00071"
+        ],
+        "yield_connectors": [
+          "G_B4:C00057"
+        ]
+      },
+      "connector_id": "G_B4:X03780598",
+      "entry_lane": "G_V_B_4_5:B0",
+      "evidence": null,
+      "exit_lane": "G_V_B_3_4:B2",
+      "geometry": {
+        "connector_length_m": 46.7684,
+        "endpoint_continuity": true,
+        "min_radius_m": 53.1148,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.056422,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B4",
+      "lane_change_evidence": {
+        "crossed_lanes": [
+          "G_V_B_4_5:B1"
+        ],
+        "crossing_from_exit_m": [
+          23.26
+        ],
+        "lane_index_delta": 2
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.351,
+        "same_approach_merge_connectors": [
+          "G_B4:C00052"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_B_4_5:B0"
+        ],
+        "shared_exit_connectors": [
+          "G_B4:C00052",
+          "G_B4:C00059"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_A_B:F0",
+          "G_V_B_4_5:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B4:C00059"
+        ],
+        "yield_connectors": [
+          "G_B4:C00052"
+        ]
+      },
+      "connector_id": "G_B4:X05354676",
+      "entry_lane": "G_V_B_4_5:B1",
+      "evidence": null,
+      "exit_lane": "G_V_B_3_4:B0",
+      "geometry": {
+        "connector_length_m": 46.1934,
+        "endpoint_continuity": true,
+        "min_radius_m": 102.617,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.029227,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B4",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.258,
+        "same_approach_merge_connectors": [
+          "G_B4:C00062"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_H_4_A_B:F0"
+        ],
+        "shared_exit_connectors": [
+          "G_B4:C00046",
+          "G_B4:C00062"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_A_B:F0",
+          "G_V_B_3_4:F0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B4:C00046"
+        ],
+        "yield_connectors": [
+          "G_B4:C00062"
+        ]
+      },
+      "connector_id": "G_B4:X06825087",
+      "entry_lane": "G_H_4_A_B:F1",
+      "evidence": null,
+      "exit_lane": "G_H_4_B_C:F0",
+      "geometry": {
+        "connector_length_m": 46.1934,
+        "endpoint_continuity": true,
+        "min_radius_m": 102.6174,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.029226,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B4",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [
+          "G_H_4_B_C:B2"
+        ],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.344,
+        "same_approach_merge_connectors": [
+          "G_B4:C00072"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_H_4_B_C:B2"
+        ],
+        "shared_exit_connectors": [
+          "G_B4:C00051",
+          "G_B4:C00056",
+          "G_B4:C00072"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_B_C:B2",
+          "G_V_B_3_4:F2",
+          "G_V_B_4_5:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B4:C00051",
+          "G_B4:C00056"
+        ],
+        "yield_connectors": [
+          "G_B4:C00072"
+        ]
+      },
+      "connector_id": "G_B4:X08001120",
+      "entry_lane": "G_H_4_B_C:B1",
+      "evidence": null,
+      "exit_lane": "G_H_4_A_B:B3",
+      "geometry": {
+        "connector_length_m": 46.7684,
+        "endpoint_continuity": true,
+        "min_radius_m": 53.1148,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.056421,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B4",
+      "lane_change_evidence": {
+        "crossed_lanes": [
+          "G_H_4_B_C:B2"
+        ],
+        "crossing_from_exit_m": [
+          23.26
+        ],
+        "lane_index_delta": 2
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_B4:C00067"
+        ],
+        "shared_exit_connectors": [
+          "G_B4:C00045",
+          "G_B4:C00049",
+          "G_B4:C00067"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_B_C:B0",
+          "G_V_B_3_4:F0",
+          "G_V_B_3_4:F1"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B4:C00045",
+          "G_B4:C00049"
+        ],
+        "yield_connectors": [
+          "G_B4:C00067"
+        ]
+      },
+      "connector_id": "G_B4:X08347307",
+      "entry_lane": "G_H_4_A_B:F3",
+      "evidence": null,
+      "exit_lane": "G_V_B_4_5:F0",
+      "geometry": {
+        "connector_length_m": 27.9998,
+        "endpoint_continuity": true,
+        "min_radius_m": 6.9487,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 3.2284857986178643,
+        "steering_needed_rad": 0.407559,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B4",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -3
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_B4:C00059"
+        ],
+        "shared_exit_connectors": [
+          "G_B4:C00052",
+          "G_B4:C00059"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_A_B:F0",
+          "G_V_B_4_5:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_B4:C00052"
+        ],
+        "yield_connectors": [
+          "G_B4:C00059"
+        ]
+      },
+      "connector_id": "G_B4:X09399586",
+      "entry_lane": "G_H_4_B_C:B2",
+      "evidence": null,
+      "exit_lane": "G_V_B_3_4:B0",
+      "geometry": {
+        "connector_length_m": 30.0069,
+        "endpoint_continuity": true,
+        "min_radius_m": 9.0534,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 3.685123885969364,
+        "steering_needed_rad": 0.319979,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_B4",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -2
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_C2:C00087"
+        ],
+        "shared_exit_connectors": [
+          "G_C2:C00080",
+          "G_C2:C00084",
+          "G_C2:C00087"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_B_C:F0",
+          "G_V_C_2_3:B0",
+          "G_V_C_2_3:B1"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C2:C00080",
+          "G_C2:C00084"
+        ],
+        "yield_connectors": [
+          "G_C2:C00087"
+        ]
+      },
+      "connector_id": "G_C2:X01136375",
+      "entry_lane": "G_H_2_C_D:B3",
+      "evidence": null,
+      "exit_lane": "G_V_C_1_2:B0",
+      "geometry": {
+        "connector_length_m": 27.9998,
+        "endpoint_continuity": true,
+        "min_radius_m": 6.9487,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 3.2284845053757403,
+        "steering_needed_rad": 0.40756,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C2",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -3
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [
+          "G_V_C_2_3:B1"
+        ],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.344,
+        "same_approach_merge_connectors": [
+          "G_C2:C00080",
+          "G_C2:C00084"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_C_2_3:B0",
+          "G_V_C_2_3:B1"
+        ],
+        "shared_exit_connectors": [
+          "G_C2:C00080",
+          "G_C2:C00084",
+          "G_C2:C00087"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_B_C:F0",
+          "G_V_C_2_3:B0",
+          "G_V_C_2_3:B1"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C2:C00087"
+        ],
+        "yield_connectors": [
+          "G_C2:C00080",
+          "G_C2:C00084"
+        ]
+      },
+      "connector_id": "G_C2:X01248881",
+      "entry_lane": "G_V_C_2_3:B2",
+      "evidence": null,
+      "exit_lane": "G_V_C_1_2:B0",
+      "geometry": {
+        "connector_length_m": 46.7684,
+        "endpoint_continuity": true,
+        "min_radius_m": 53.1146,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.056422,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C2",
+      "lane_change_evidence": {
+        "crossed_lanes": [
+          "G_V_C_2_3:B1"
+        ],
+        "crossing_from_exit_m": [
+          23.26
+        ],
+        "lane_index_delta": -2
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [
+          "G_H_2_B_C:F2"
+        ],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.344,
+        "same_approach_merge_connectors": [
+          "G_C2:C00092"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_H_2_B_C:F2"
+        ],
+        "shared_exit_connectors": [
+          "G_C2:C00077",
+          "G_C2:C00086",
+          "G_C2:C00092"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_B_C:F2",
+          "G_V_C_1_2:F0",
+          "G_V_C_2_3:B2"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C2:C00077",
+          "G_C2:C00086"
+        ],
+        "yield_connectors": [
+          "G_C2:C00092"
+        ]
+      },
+      "connector_id": "G_C2:X01878697",
+      "entry_lane": "G_H_2_B_C:F1",
+      "evidence": null,
+      "exit_lane": "G_H_2_C_D:F3",
+      "geometry": {
+        "connector_length_m": 46.7684,
+        "endpoint_continuity": true,
+        "min_radius_m": 53.1147,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.056422,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C2",
+      "lane_change_evidence": {
+        "crossed_lanes": [
+          "G_H_2_B_C:F2",
+          "G_H_2_B_C:F2"
+        ],
+        "crossing_from_exit_m": [
+          23.26,
+          23.26
+        ],
+        "lane_index_delta": 2
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_C2:C00093"
+        ],
+        "shared_exit_connectors": [
+          "G_C2:C00073",
+          "G_C2:C00093"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_C_D:B0",
+          "G_V_C_1_2:F0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C2:C00073"
+        ],
+        "yield_connectors": [
+          "G_C2:C00093"
+        ]
+      },
+      "connector_id": "G_C2:X01989065",
+      "entry_lane": "G_H_2_B_C:F2",
+      "evidence": null,
+      "exit_lane": "G_V_C_2_3:F0",
+      "geometry": {
+        "connector_length_m": 30.0069,
+        "endpoint_continuity": true,
+        "min_radius_m": 9.0534,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 3.6851248001981265,
+        "steering_needed_rad": 0.319979,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C2",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -2
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": false,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "shared_exit_connectors": [
+          "G_C2:C00094"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_C_D:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C2:C00094"
+        ],
+        "yield_connectors": []
+      },
+      "connector_id": "G_C2:X02727882",
+      "entry_lane": "G_V_C_1_2:F0",
+      "evidence": "main11:D3",
+      "exit_lane": "G_V_C_2_3:F1",
+      "geometry": {
+        "connector_length_m": 46.1934,
+        "endpoint_continuity": true,
+        "min_radius_m": 102.617,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.029227,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C2",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": 1
+      },
+      "maneuver": "straight",
+      "status": "route_enabled"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.351,
+        "same_approach_merge_connectors": [
+          "G_C2:C00100"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_H_2_C_D:B3"
+        ],
+        "shared_exit_connectors": [
+          "G_C2:C00079",
+          "G_C2:C00083",
+          "G_C2:C00100"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_C_D:B3",
+          "G_V_C_1_2:F1",
+          "G_V_C_2_3:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C2:C00079",
+          "G_C2:C00083"
+        ],
+        "yield_connectors": [
+          "G_C2:C00100"
+        ]
+      },
+      "connector_id": "G_C2:X02869381",
+      "entry_lane": "G_H_2_C_D:B2",
+      "evidence": null,
+      "exit_lane": "G_H_2_B_C:B2",
+      "geometry": {
+        "connector_length_m": 46.0,
+        "endpoint_continuity": true,
+        "min_radius_m": 22279063.1311,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.0,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C2",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": 0
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.351,
+        "same_approach_merge_connectors": [
+          "G_C2:C00096"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_H_2_C_D:B0"
+        ],
+        "shared_exit_connectors": [
+          "G_C2:C00081",
+          "G_C2:C00096"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_C_D:B0",
+          "G_V_C_2_3:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C2:C00081"
+        ],
+        "yield_connectors": [
+          "G_C2:C00096"
+        ]
+      },
+      "connector_id": "G_C2:X04381691",
+      "entry_lane": "G_H_2_C_D:B1",
+      "evidence": null,
+      "exit_lane": "G_H_2_B_C:B0",
+      "geometry": {
+        "connector_length_m": 46.1934,
+        "endpoint_continuity": true,
+        "min_radius_m": 102.617,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.029227,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C2",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.351,
+        "same_approach_merge_connectors": [
+          "G_C2:C00073"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_C_1_2:F0"
+        ],
+        "shared_exit_connectors": [
+          "G_C2:C00073",
+          "G_C2:C00093"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_C_D:B0",
+          "G_V_C_1_2:F0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C2:C00093"
+        ],
+        "yield_connectors": [
+          "G_C2:C00073"
+        ]
+      },
+      "connector_id": "G_C2:X05252321",
+      "entry_lane": "G_V_C_1_2:F1",
+      "evidence": null,
+      "exit_lane": "G_V_C_2_3:F0",
+      "geometry": {
+        "connector_length_m": 46.1934,
+        "endpoint_continuity": true,
+        "min_radius_m": 102.6179,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.029226,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C2",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.258,
+        "same_approach_merge_connectors": [
+          "G_C2:C00089"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_H_2_B_C:F0"
+        ],
+        "shared_exit_connectors": [
+          "G_C2:C00074",
+          "G_C2:C00089"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_B_C:F0",
+          "G_V_C_1_2:F0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C2:C00074"
+        ],
+        "yield_connectors": [
+          "G_C2:C00089"
+        ]
+      },
+      "connector_id": "G_C2:X05784653",
+      "entry_lane": "G_H_2_B_C:F1",
+      "evidence": null,
+      "exit_lane": "G_H_2_C_D:F0",
+      "geometry": {
+        "connector_length_m": 46.1934,
+        "endpoint_continuity": true,
+        "min_radius_m": 102.6174,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.029226,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C2",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_C2:C00081"
+        ],
+        "shared_exit_connectors": [
+          "G_C2:C00081",
+          "G_C2:C00096"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_C_D:B0",
+          "G_V_C_2_3:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C2:C00096"
+        ],
+        "yield_connectors": [
+          "G_C2:C00081"
+        ]
+      },
+      "connector_id": "G_C2:X06058489",
+      "entry_lane": "G_V_C_1_2:F1",
+      "evidence": null,
+      "exit_lane": "G_H_2_B_C:B0",
+      "geometry": {
+        "connector_length_m": 32.4329,
+        "endpoint_continuity": true,
+        "min_radius_m": 11.0475,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 4.070771775707156,
+        "steering_needed_rad": 0.265161,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C2",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_C2:C00074"
+        ],
+        "shared_exit_connectors": [
+          "G_C2:C00074",
+          "G_C2:C00089"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_B_C:F0",
+          "G_V_C_1_2:F0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C2:C00089"
+        ],
+        "yield_connectors": [
+          "G_C2:C00074"
+        ]
+      },
+      "connector_id": "G_C2:X06163325",
+      "entry_lane": "G_V_C_2_3:B2",
+      "evidence": null,
+      "exit_lane": "G_H_2_C_D:F0",
+      "geometry": {
+        "connector_length_m": 30.0069,
+        "endpoint_continuity": true,
+        "min_radius_m": 9.0534,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 3.6851241838437176,
+        "steering_needed_rad": 0.319979,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C2",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -2
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.351,
+        "same_approach_merge_connectors": [
+          "G_C2:C00085"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_C_2_3:B2"
+        ],
+        "shared_exit_connectors": [
+          "G_C2:C00085",
+          "G_C2:C00088",
+          "G_C2:C00099"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_B_C:F0",
+          "G_H_2_C_D:B3",
+          "G_V_C_2_3:B2"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C2:C00088",
+          "G_C2:C00099"
+        ],
+        "yield_connectors": [
+          "G_C2:C00085"
+        ]
+      },
+      "connector_id": "G_C2:X08666569",
+      "entry_lane": "G_V_C_2_3:B1",
+      "evidence": null,
+      "exit_lane": "G_V_C_1_2:B1",
+      "geometry": {
+        "connector_length_m": 46.0,
+        "endpoint_continuity": true,
+        "min_radius_m": 23616320.012,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.0,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C2",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": 0
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [
+          "G_V_C_1_2:F1"
+        ],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.344,
+        "same_approach_merge_connectors": [
+          "G_C2:C00078"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_C_1_2:F1"
+        ],
+        "shared_exit_connectors": [
+          "G_C2:C00078",
+          "G_C2:C00091",
+          "G_C2:C00095"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_B_C:F2",
+          "G_H_2_C_D:B0",
+          "G_V_C_1_2:F1"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C2:C00091",
+          "G_C2:C00095"
+        ],
+        "yield_connectors": [
+          "G_C2:C00078"
+        ]
+      },
+      "connector_id": "G_C2:X08763026",
+      "entry_lane": "G_V_C_1_2:F0",
+      "evidence": "main11:D1/D3/D8/D10",
+      "exit_lane": "G_V_C_2_3:F2",
+      "geometry": {
+        "connector_length_m": 46.7684,
+        "endpoint_continuity": true,
+        "min_radius_m": 53.1146,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.056422,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C2",
+      "lane_change_evidence": {
+        "crossed_lanes": [
+          "G_V_C_1_2:F1"
+        ],
+        "crossing_from_exit_m": [
+          23.26
+        ],
+        "lane_index_delta": 2
+      },
+      "maneuver": "straight",
+      "status": "route_enabled"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [
+          "G_V_C_2_3:F2"
+        ],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.344,
+        "same_approach_merge_connectors": [
+          "G_C3:C00104"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_C_2_3:F2"
+        ],
+        "shared_exit_connectors": [
+          "G_C3:C00104",
+          "G_C3:C00117",
+          "G_C3:C00123"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_3_B_C:F1",
+          "G_H_3_C_D:B0",
+          "G_V_C_2_3:F2"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C3:C00117",
+          "G_C3:C00123"
+        ],
+        "yield_connectors": [
+          "G_C3:C00104"
+        ]
+      },
+      "connector_id": "G_C3:X01361585",
+      "entry_lane": "G_V_C_2_3:F1",
+      "evidence": null,
+      "exit_lane": "G_V_C_3_4:F3",
+      "geometry": {
+        "connector_length_m": 46.7684,
+        "endpoint_continuity": true,
+        "min_radius_m": 53.1146,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.056422,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C3",
+      "lane_change_evidence": {
+        "crossed_lanes": [
+          "G_V_C_2_3:F2"
+        ],
+        "crossing_from_exit_m": [
+          23.26
+        ],
+        "lane_index_delta": 2
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_C3:C00113"
+        ],
+        "shared_exit_connectors": [
+          "G_C3:C00106",
+          "G_C3:C00113"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_3_B_C:F0",
+          "G_V_C_3_4:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C3:C00106"
+        ],
+        "yield_connectors": [
+          "G_C3:C00113"
+        ]
+      },
+      "connector_id": "G_C3:X01690128",
+      "entry_lane": "G_H_3_C_D:B0",
+      "evidence": null,
+      "exit_lane": "G_V_C_2_3:B0",
+      "geometry": {
+        "connector_length_m": 35.1915,
+        "endpoint_continuity": true,
+        "min_radius_m": 12.0434,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 4.250306360184234,
+        "steering_needed_rad": 0.244131,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C3",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": 0
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": false,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "shared_exit_connectors": [
+          "G_C3:C00105",
+          "G_C3:C00108"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_V_C_2_3:F2",
+          "G_V_C_3_4:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C3:C00105",
+          "G_C3:C00108"
+        ],
+        "yield_connectors": []
+      },
+      "connector_id": "G_C3:X01782878",
+      "entry_lane": "G_H_3_C_D:B0",
+      "evidence": null,
+      "exit_lane": "G_H_3_B_C:B1",
+      "geometry": {
+        "connector_length_m": 46.1934,
+        "endpoint_continuity": true,
+        "min_radius_m": 102.6179,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.029226,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C3",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": 1
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_C3:C00107"
+        ],
+        "shared_exit_connectors": [
+          "G_C3:C00107",
+          "G_C3:C00124"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_3_C_D:B0",
+          "G_V_C_3_4:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C3:C00124"
+        ],
+        "yield_connectors": [
+          "G_C3:C00107"
+        ]
+      },
+      "connector_id": "G_C3:X03760562",
+      "entry_lane": "G_V_C_2_3:F2",
+      "evidence": "main11:D2; native:D2",
+      "exit_lane": "G_H_3_B_C:B0",
+      "geometry": {
+        "connector_length_m": 30.0069,
+        "endpoint_continuity": true,
+        "min_radius_m": 9.0534,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 3.6851245672795008,
+        "steering_needed_rad": 0.319979,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C3",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -2
+      },
+      "maneuver": "left",
+      "status": "route_enabled"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_C3:C00120"
+        ],
+        "shared_exit_connectors": [
+          "G_C3:C00101",
+          "G_C3:C00120"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_3_C_D:B0",
+          "G_V_C_2_3:F0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C3:C00101"
+        ],
+        "yield_connectors": [
+          "G_C3:C00120"
+        ]
+      },
+      "connector_id": "G_C3:X03992563",
+      "entry_lane": "G_H_3_B_C:F1",
+      "evidence": null,
+      "exit_lane": "G_V_C_3_4:F0",
+      "geometry": {
+        "connector_length_m": 32.4329,
+        "endpoint_continuity": true,
+        "min_radius_m": 11.0475,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 4.07077210608591,
+        "steering_needed_rad": 0.265161,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C3",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.351,
+        "same_approach_merge_connectors": [
+          "G_C3:C00106"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_C_3_4:B0"
+        ],
+        "shared_exit_connectors": [
+          "G_C3:C00106",
+          "G_C3:C00113"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_3_B_C:F0",
+          "G_V_C_3_4:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C3:C00113"
+        ],
+        "yield_connectors": [
+          "G_C3:C00106"
+        ]
+      },
+      "connector_id": "G_C3:X05988386",
+      "entry_lane": "G_V_C_3_4:B1",
+      "evidence": null,
+      "exit_lane": "G_V_C_2_3:B0",
+      "geometry": {
+        "connector_length_m": 46.1934,
+        "endpoint_continuity": true,
+        "min_radius_m": 102.617,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.029227,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C3",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.351,
+        "same_approach_merge_connectors": [
+          "G_C3:C00111"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_C_3_4:B3"
+        ],
+        "shared_exit_connectors": [
+          "G_C3:C00111",
+          "G_C3:C00115",
+          "G_C3:C00119"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_3_B_C:F0",
+          "G_H_3_C_D:B0",
+          "G_V_C_3_4:B3"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C3:C00115",
+          "G_C3:C00119"
+        ],
+        "yield_connectors": [
+          "G_C3:C00111"
+        ]
+      },
+      "connector_id": "G_C3:X07260887",
+      "entry_lane": "G_V_C_3_4:B2",
+      "evidence": null,
+      "exit_lane": "G_V_C_2_3:B2",
+      "geometry": {
+        "connector_length_m": 46.0,
+        "endpoint_continuity": true,
+        "min_radius_m": 23616319.4726,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.0,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C3",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": 0
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.351,
+        "same_approach_merge_connectors": [
+          "G_C3:C00101"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_C_2_3:F0"
+        ],
+        "shared_exit_connectors": [
+          "G_C3:C00101",
+          "G_C3:C00120"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_3_C_D:B0",
+          "G_V_C_2_3:F0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C3:C00120"
+        ],
+        "yield_connectors": [
+          "G_C3:C00101"
+        ]
+      },
+      "connector_id": "G_C3:X09252230",
+      "entry_lane": "G_V_C_2_3:F1",
+      "evidence": "probe:G_C3",
+      "exit_lane": "G_V_C_3_4:F0",
+      "geometry": {
+        "connector_length_m": 46.1934,
+        "endpoint_continuity": true,
+        "min_radius_m": 102.6179,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.029226,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C3",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "straight",
+      "status": "route_enabled"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [
+          "G_H_4_C_D:B1"
+        ],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.344,
+        "same_approach_merge_connectors": [
+          "G_C4:C00152"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_H_4_C_D:B1"
+        ],
+        "shared_exit_connectors": [
+          "G_C4:C00131",
+          "G_C4:C00135",
+          "G_C4:C00152"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_C_D:B1",
+          "G_V_C_3_4:F3",
+          "G_V_C_4_5:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C4:C00131",
+          "G_C4:C00135"
+        ],
+        "yield_connectors": [
+          "G_C4:C00152"
+        ]
+      },
+      "connector_id": "G_C4:X00601798",
+      "entry_lane": "G_H_4_C_D:B0",
+      "evidence": null,
+      "exit_lane": "G_H_4_B_C:B2",
+      "geometry": {
+        "connector_length_m": 46.7684,
+        "endpoint_continuity": true,
+        "min_radius_m": 53.1148,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.056421,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C4",
+      "lane_change_evidence": {
+        "crossed_lanes": [
+          "G_H_4_C_D:B1"
+        ],
+        "crossing_from_exit_m": [
+          23.26
+        ],
+        "lane_index_delta": 2
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.351,
+        "same_approach_merge_connectors": [
+          "G_C4:C00150"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_H_4_C_D:B0"
+        ],
+        "shared_exit_connectors": [
+          "G_C4:C00133",
+          "G_C4:C00150"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_C_D:B0",
+          "G_V_C_4_5:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C4:C00133"
+        ],
+        "yield_connectors": [
+          "G_C4:C00150"
+        ]
+      },
+      "connector_id": "G_C4:X00864575",
+      "entry_lane": "G_H_4_C_D:B1",
+      "evidence": null,
+      "exit_lane": "G_H_4_B_C:B0",
+      "geometry": {
+        "connector_length_m": 46.1934,
+        "endpoint_continuity": true,
+        "min_radius_m": 102.617,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.029227,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C4",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.351,
+        "same_approach_merge_connectors": [
+          "G_C4:C00125"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_C_3_4:F0"
+        ],
+        "shared_exit_connectors": [
+          "G_C4:C00125",
+          "G_C4:C00147"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_C_D:B0",
+          "G_V_C_3_4:F0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C4:C00147"
+        ],
+        "yield_connectors": [
+          "G_C4:C00125"
+        ]
+      },
+      "connector_id": "G_C4:X01044800",
+      "entry_lane": "G_V_C_3_4:F1",
+      "evidence": null,
+      "exit_lane": "G_V_C_4_5:F0",
+      "geometry": {
+        "connector_length_m": 46.1934,
+        "endpoint_continuity": true,
+        "min_radius_m": 102.6179,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.029226,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C4",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.351,
+        "same_approach_merge_connectors": [
+          "G_C4:C00132"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_C_4_5:B0"
+        ],
+        "shared_exit_connectors": [
+          "G_C4:C00132",
+          "G_C4:C00139"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_B_C:F0",
+          "G_V_C_4_5:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C4:C00139"
+        ],
+        "yield_connectors": [
+          "G_C4:C00132"
+        ]
+      },
+      "connector_id": "G_C4:X01147897",
+      "entry_lane": "G_V_C_4_5:B1",
+      "evidence": "probe:G_C4",
+      "exit_lane": "G_V_C_3_4:B0",
+      "geometry": {
+        "connector_length_m": 46.1934,
+        "endpoint_continuity": true,
+        "min_radius_m": 102.617,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.029227,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C4",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "straight",
+      "status": "route_enabled"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [
+          "G_H_4_B_C:F1"
+        ],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.344,
+        "same_approach_merge_connectors": [
+          "G_C4:C00143",
+          "G_C4:C00144"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_H_4_B_C:F0",
+          "G_H_4_B_C:F1"
+        ],
+        "shared_exit_connectors": [
+          "G_C4:C00126",
+          "G_C4:C00143",
+          "G_C4:C00144"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_B_C:F0",
+          "G_H_4_B_C:F1",
+          "G_V_C_3_4:F0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C4:C00126"
+        ],
+        "yield_connectors": [
+          "G_C4:C00143",
+          "G_C4:C00144"
+        ]
+      },
+      "connector_id": "G_C4:X01406989",
+      "entry_lane": "G_H_4_B_C:F2",
+      "evidence": null,
+      "exit_lane": "G_H_4_C_D:F0",
+      "geometry": {
+        "connector_length_m": 46.7684,
+        "endpoint_continuity": true,
+        "min_radius_m": 53.1147,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.056422,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C4",
+      "lane_change_evidence": {
+        "crossed_lanes": [
+          "G_H_4_B_C:F1",
+          "G_H_4_B_C:F1"
+        ],
+        "crossing_from_exit_m": [
+          23.26,
+          23.26
+        ],
+        "lane_index_delta": -2
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_C4:C00133"
+        ],
+        "shared_exit_connectors": [
+          "G_C4:C00133",
+          "G_C4:C00150"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_C_D:B0",
+          "G_V_C_4_5:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C4:C00150"
+        ],
+        "yield_connectors": [
+          "G_C4:C00133"
+        ]
+      },
+      "connector_id": "G_C4:X02171827",
+      "entry_lane": "G_V_C_3_4:F3",
+      "evidence": null,
+      "exit_lane": "G_H_4_B_C:B0",
+      "geometry": {
+        "connector_length_m": 27.9998,
+        "endpoint_continuity": true,
+        "min_radius_m": 6.9487,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 3.228485320741406,
+        "steering_needed_rad": 0.407559,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C4",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -3
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.351,
+        "same_approach_merge_connectors": [
+          "G_C4:C00130"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_C_3_4:F3"
+        ],
+        "shared_exit_connectors": [
+          "G_C4:C00130",
+          "G_C4:C00145",
+          "G_C4:C00149"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_B_C:F2",
+          "G_H_4_C_D:B0",
+          "G_V_C_3_4:F3"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C4:C00145",
+          "G_C4:C00149"
+        ],
+        "yield_connectors": [
+          "G_C4:C00130"
+        ]
+      },
+      "connector_id": "G_C4:X03283745",
+      "entry_lane": "G_V_C_3_4:F2",
+      "evidence": "main11:D3",
+      "exit_lane": "G_V_C_4_5:F2",
+      "geometry": {
+        "connector_length_m": 46.0,
+        "endpoint_continuity": true,
+        "min_radius_m": 23616319.7423,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.0,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C4",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": 0
+      },
+      "maneuver": "straight",
+      "status": "route_enabled"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.258,
+        "same_approach_merge_connectors": [
+          "G_C4:C00146"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_H_4_B_C:F2"
+        ],
+        "shared_exit_connectors": [
+          "G_C4:C00127",
+          "G_C4:C00138",
+          "G_C4:C00146"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_B_C:F2",
+          "G_V_C_3_4:F0",
+          "G_V_C_4_5:B2"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C4:C00127",
+          "G_C4:C00138"
+        ],
+        "yield_connectors": [
+          "G_C4:C00146"
+        ]
+      },
+      "connector_id": "G_C4:X03621067",
+      "entry_lane": "G_H_4_B_C:F1",
+      "evidence": null,
+      "exit_lane": "G_H_4_C_D:F1",
+      "geometry": {
+        "connector_length_m": 46.0,
+        "endpoint_continuity": true,
+        "min_radius_m": null,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.0,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C4",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": 0
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_C4:C00126"
+        ],
+        "shared_exit_connectors": [
+          "G_C4:C00126",
+          "G_C4:C00143",
+          "G_C4:C00144"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_B_C:F0",
+          "G_H_4_B_C:F1",
+          "G_V_C_3_4:F0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C4:C00143",
+          "G_C4:C00144"
+        ],
+        "yield_connectors": [
+          "G_C4:C00126"
+        ]
+      },
+      "connector_id": "G_C4:X04171755",
+      "entry_lane": "G_V_C_4_5:B2",
+      "evidence": null,
+      "exit_lane": "G_H_4_C_D:F0",
+      "geometry": {
+        "connector_length_m": 30.0069,
+        "endpoint_continuity": true,
+        "min_radius_m": 9.0534,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 3.685124183844045,
+        "steering_needed_rad": 0.319979,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C4",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -2
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [
+          "G_V_C_4_5:B2"
+        ],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.344,
+        "same_approach_merge_connectors": [
+          "G_C4:C00137"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_C_4_5:B2"
+        ],
+        "shared_exit_connectors": [
+          "G_C4:C00137",
+          "G_C4:C00142",
+          "G_C4:C00151"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_B_C:F0",
+          "G_H_4_C_D:B1",
+          "G_V_C_4_5:B2"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C4:C00142",
+          "G_C4:C00151"
+        ],
+        "yield_connectors": [
+          "G_C4:C00137"
+        ]
+      },
+      "connector_id": "G_C4:X05642334",
+      "entry_lane": "G_V_C_4_5:B1",
+      "evidence": null,
+      "exit_lane": "G_V_C_3_4:B3",
+      "geometry": {
+        "connector_length_m": 46.7684,
+        "endpoint_continuity": true,
+        "min_radius_m": 53.1148,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.056422,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C4",
+      "lane_change_evidence": {
+        "crossed_lanes": [
+          "G_V_C_4_5:B2"
+        ],
+        "crossing_from_exit_m": [
+          23.26
+        ],
+        "lane_index_delta": 2
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_C4:C00147"
+        ],
+        "shared_exit_connectors": [
+          "G_C4:C00125",
+          "G_C4:C00147"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_C_D:B0",
+          "G_V_C_3_4:F0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C4:C00125"
+        ],
+        "yield_connectors": [
+          "G_C4:C00147"
+        ]
+      },
+      "connector_id": "G_C4:X06550538",
+      "entry_lane": "G_H_4_B_C:F2",
+      "evidence": null,
+      "exit_lane": "G_V_C_4_5:F0",
+      "geometry": {
+        "connector_length_m": 30.0069,
+        "endpoint_continuity": true,
+        "min_radius_m": 9.0534,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 3.6851248001981203,
+        "steering_needed_rad": 0.319979,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C4",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -2
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_C4:C00139"
+        ],
+        "shared_exit_connectors": [
+          "G_C4:C00132",
+          "G_C4:C00139"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_B_C:F0",
+          "G_V_C_4_5:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_C4:C00132"
+        ],
+        "yield_connectors": [
+          "G_C4:C00139"
+        ]
+      },
+      "connector_id": "G_C4:X07015427",
+      "entry_lane": "G_H_4_C_D:B1",
+      "evidence": null,
+      "exit_lane": "G_V_C_3_4:B0",
+      "geometry": {
+        "connector_length_m": 32.4329,
+        "endpoint_continuity": true,
+        "min_radius_m": 11.0475,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 4.070770926077412,
+        "steering_needed_rad": 0.265161,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_C4",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [
+          "G_V_D_1_2:F2"
+        ],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.344,
+        "same_approach_merge_connectors": [
+          "G_D2:C00158"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_D_1_2:F2"
+        ],
+        "shared_exit_connectors": [
+          "G_D2:C00158",
+          "G_D2:C00175",
+          "G_D2:C00180"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_C_D:F3",
+          "G_H_2_D_E:B0",
+          "G_V_D_1_2:F2"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_D2:C00175",
+          "G_D2:C00180"
+        ],
+        "yield_connectors": [
+          "G_D2:C00158"
+        ]
+      },
+      "connector_id": "G_D2:X01386012",
+      "entry_lane": "G_V_D_1_2:F1",
+      "evidence": null,
+      "exit_lane": "G_V_D_2_3:F3",
+      "geometry": {
+        "connector_length_m": 46.7684,
+        "endpoint_continuity": true,
+        "min_radius_m": 53.1146,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.056422,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_D2",
+      "lane_change_evidence": {
+        "crossed_lanes": [
+          "G_V_D_1_2:F2"
+        ],
+        "crossing_from_exit_m": [
+          23.26
+        ],
+        "lane_index_delta": 2
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_D2:C00169"
+        ],
+        "shared_exit_connectors": [
+          "G_D2:C00160",
+          "G_D2:C00169"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_C_D:F0",
+          "G_V_D_2_3:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_D2:C00160"
+        ],
+        "yield_connectors": [
+          "G_D2:C00169"
+        ]
+      },
+      "connector_id": "G_D2:X01393298",
+      "entry_lane": "G_H_2_D_E:B2",
+      "evidence": null,
+      "exit_lane": "G_V_D_1_2:B0",
+      "geometry": {
+        "connector_length_m": 30.0069,
+        "endpoint_continuity": true,
+        "min_radius_m": 9.0534,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 3.685123885969963,
+        "steering_needed_rad": 0.319979,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_D2",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -2
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_D2:C00161"
+        ],
+        "shared_exit_connectors": [
+          "G_D2:C00161",
+          "G_D2:C00181"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_D_E:B0",
+          "G_V_D_2_3:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_D2:C00181"
+        ],
+        "yield_connectors": [
+          "G_D2:C00161"
+        ]
+      },
+      "connector_id": "G_D2:X02424726",
+      "entry_lane": "G_V_D_1_2:F2",
+      "evidence": null,
+      "exit_lane": "G_H_2_C_D:B0",
+      "geometry": {
+        "connector_length_m": 30.0069,
+        "endpoint_continuity": true,
+        "min_radius_m": 9.0534,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 3.685124567279328,
+        "steering_needed_rad": 0.319979,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_D2",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -2
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.258,
+        "same_approach_merge_connectors": [
+          "G_D2:C00176"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_H_2_C_D:F3"
+        ],
+        "shared_exit_connectors": [
+          "G_D2:C00156",
+          "G_D2:C00168",
+          "G_D2:C00176"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_C_D:F3",
+          "G_V_D_1_2:F0",
+          "G_V_D_2_3:B3"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_D2:C00156",
+          "G_D2:C00168"
+        ],
+        "yield_connectors": [
+          "G_D2:C00176"
+        ]
+      },
+      "connector_id": "G_D2:X02541151",
+      "entry_lane": "G_H_2_C_D:F2",
+      "evidence": null,
+      "exit_lane": "G_H_2_D_E:F2",
+      "geometry": {
+        "connector_length_m": 46.0,
+        "endpoint_continuity": true,
+        "min_radius_m": null,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.0,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_D2",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": 0
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [
+          "G_H_2_D_E:B2"
+        ],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.344,
+        "same_approach_merge_connectors": [
+          "G_D2:C00184"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_H_2_D_E:B2"
+        ],
+        "shared_exit_connectors": [
+          "G_D2:C00159",
+          "G_D2:C00164",
+          "G_D2:C00184"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_D_E:B2",
+          "G_V_D_1_2:F2",
+          "G_V_D_2_3:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_D2:C00159",
+          "G_D2:C00164"
+        ],
+        "yield_connectors": [
+          "G_D2:C00184"
+        ]
+      },
+      "connector_id": "G_D2:X02824095",
+      "entry_lane": "G_H_2_D_E:B1",
+      "evidence": null,
+      "exit_lane": "G_H_2_C_D:B3",
+      "geometry": {
+        "connector_length_m": 46.7684,
+        "endpoint_continuity": true,
+        "min_radius_m": 53.1148,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.056421,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_D2",
+      "lane_change_evidence": {
+        "crossed_lanes": [
+          "G_H_2_D_E:B2"
+        ],
+        "crossing_from_exit_m": [
+          23.26
+        ],
+        "lane_index_delta": 2
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.351,
+        "same_approach_merge_connectors": [
+          "G_D2:C00160"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_D_2_3:B0"
+        ],
+        "shared_exit_connectors": [
+          "G_D2:C00160",
+          "G_D2:C00169"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_C_D:F0",
+          "G_V_D_2_3:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_D2:C00169"
+        ],
+        "yield_connectors": [
+          "G_D2:C00160"
+        ]
+      },
+      "connector_id": "G_D2:X02916480",
+      "entry_lane": "G_V_D_2_3:B1",
+      "evidence": null,
+      "exit_lane": "G_V_D_1_2:B0",
+      "geometry": {
+        "connector_length_m": 46.1934,
+        "endpoint_continuity": true,
+        "min_radius_m": 102.617,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.029227,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_D2",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_D2:C00154"
+        ],
+        "shared_exit_connectors": [
+          "G_D2:C00154",
+          "G_D2:C00172"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_C_D:F0",
+          "G_V_D_1_2:F0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_D2:C00172"
+        ],
+        "yield_connectors": [
+          "G_D2:C00154"
+        ]
+      },
+      "connector_id": "G_D2:X04597012",
+      "entry_lane": "G_V_D_2_3:B3",
+      "evidence": null,
+      "exit_lane": "G_H_2_D_E:F0",
+      "geometry": {
+        "connector_length_m": 27.9998,
+        "endpoint_continuity": true,
+        "min_radius_m": 6.9487,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 3.2284849600819228,
+        "steering_needed_rad": 0.407559,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_D2",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -3
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.351,
+        "same_approach_merge_connectors": [
+          "G_D2:C00167"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_D_2_3:B3"
+        ],
+        "shared_exit_connectors": [
+          "G_D2:C00167",
+          "G_D2:C00171",
+          "G_D2:C00183"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_C_D:F0",
+          "G_H_2_D_E:B2",
+          "G_V_D_2_3:B3"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_D2:C00171",
+          "G_D2:C00183"
+        ],
+        "yield_connectors": [
+          "G_D2:C00167"
+        ]
+      },
+      "connector_id": "G_D2:X04618024",
+      "entry_lane": "G_V_D_2_3:B2",
+      "evidence": null,
+      "exit_lane": "G_V_D_1_2:B2",
+      "geometry": {
+        "connector_length_m": 46.0,
+        "endpoint_continuity": true,
+        "min_radius_m": 23616319.7423,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.0,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_D2",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": 0
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.351,
+        "same_approach_merge_connectors": [
+          "G_D2:C00181"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_H_2_D_E:B0"
+        ],
+        "shared_exit_connectors": [
+          "G_D2:C00161",
+          "G_D2:C00181"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_D_E:B0",
+          "G_V_D_2_3:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_D2:C00161"
+        ],
+        "yield_connectors": [
+          "G_D2:C00181"
+        ]
+      },
+      "connector_id": "G_D2:X07731556",
+      "entry_lane": "G_H_2_D_E:B1",
+      "evidence": null,
+      "exit_lane": "G_H_2_C_D:B0",
+      "geometry": {
+        "connector_length_m": 46.1934,
+        "endpoint_continuity": true,
+        "min_radius_m": 102.617,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.029227,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_D2",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_D2:C00177"
+        ],
+        "shared_exit_connectors": [
+          "G_D2:C00153",
+          "G_D2:C00177"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_D_E:B0",
+          "G_V_D_1_2:F0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_D2:C00153"
+        ],
+        "yield_connectors": [
+          "G_D2:C00177"
+        ]
+      },
+      "connector_id": "G_D2:X09100905",
+      "entry_lane": "G_H_2_C_D:F3",
+      "evidence": null,
+      "exit_lane": "G_V_D_2_3:F0",
+      "geometry": {
+        "connector_length_m": 27.9998,
+        "endpoint_continuity": true,
+        "min_radius_m": 6.9487,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 3.2284857986179767,
+        "steering_needed_rad": 0.407559,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_D2",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -3
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.351,
+        "same_approach_merge_connectors": [
+          "G_D2:C00153"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_D_1_2:F0"
+        ],
+        "shared_exit_connectors": [
+          "G_D2:C00153",
+          "G_D2:C00177"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_D_E:B0",
+          "G_V_D_1_2:F0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_D2:C00177"
+        ],
+        "yield_connectors": [
+          "G_D2:C00153"
+        ]
+      },
+      "connector_id": "G_D2:X09125403",
+      "entry_lane": "G_V_D_1_2:F1",
+      "evidence": "probe:G_D2",
+      "exit_lane": "G_V_D_2_3:F0",
+      "geometry": {
+        "connector_length_m": 46.1934,
+        "endpoint_continuity": true,
+        "min_radius_m": 102.6179,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.029226,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_D2",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "straight",
+      "status": "route_enabled"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.258,
+        "same_approach_merge_connectors": [
+          "G_D2:C00172"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_H_2_C_D:F0"
+        ],
+        "shared_exit_connectors": [
+          "G_D2:C00154",
+          "G_D2:C00172"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_2_C_D:F0",
+          "G_V_D_1_2:F0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_D2:C00154"
+        ],
+        "yield_connectors": [
+          "G_D2:C00172"
+        ]
+      },
+      "connector_id": "G_D2:X09828780",
+      "entry_lane": "G_H_2_C_D:F1",
+      "evidence": null,
+      "exit_lane": "G_H_2_D_E:F0",
+      "geometry": {
+        "connector_length_m": 46.1934,
+        "endpoint_continuity": true,
+        "min_radius_m": 102.6174,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.029226,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_D2",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_D3:C00203"
+        ],
+        "shared_exit_connectors": [
+          "G_D3:C00185",
+          "G_D3:C00203"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_3_D_E:B0",
+          "G_V_D_2_3:F0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_D3:C00185"
+        ],
+        "yield_connectors": [
+          "G_D3:C00203"
+        ]
+      },
+      "connector_id": "G_D3:X00802551",
+      "entry_lane": "G_H_3_C_D:F0",
+      "evidence": null,
+      "exit_lane": "G_V_D_3_4:F0",
+      "geometry": {
+        "connector_length_m": 35.1914,
+        "endpoint_continuity": true,
+        "min_radius_m": 12.0434,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 4.250305975703449,
+        "steering_needed_rad": 0.244131,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_D3",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": 0
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": false,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "shared_exit_connectors": [
+          "G_D3:C00187",
+          "G_D3:C00196"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_V_D_2_3:F0",
+          "G_V_D_3_4:B2"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_D3:C00187",
+          "G_D3:C00196"
+        ],
+        "yield_connectors": []
+      },
+      "connector_id": "G_D3:X01647385",
+      "entry_lane": "G_H_3_C_D:F0",
+      "evidence": "main11:D9",
+      "exit_lane": "G_H_3_D_E:F1",
+      "geometry": {
+        "connector_length_m": 46.1934,
+        "endpoint_continuity": true,
+        "min_radius_m": 102.6174,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.029226,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_D3",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": 1
+      },
+      "maneuver": "straight",
+      "status": "route_enabled"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [
+          "G_V_D_3_4:B2"
+        ],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.344,
+        "same_approach_merge_connectors": [
+          "G_D3:C00195"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_D_3_4:B2"
+        ],
+        "shared_exit_connectors": [
+          "G_D3:C00195",
+          "G_D3:C00200",
+          "G_D3:C00207"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_3_C_D:F0",
+          "G_H_3_D_E:B1",
+          "G_V_D_3_4:B2"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_D3:C00200",
+          "G_D3:C00207"
+        ],
+        "yield_connectors": [
+          "G_D3:C00195"
+        ]
+      },
+      "connector_id": "G_D3:X02275418",
+      "entry_lane": "G_V_D_3_4:B1",
+      "evidence": null,
+      "exit_lane": "G_V_D_2_3:B3",
+      "geometry": {
+        "connector_length_m": 46.7684,
+        "endpoint_continuity": true,
+        "min_radius_m": 53.1148,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.056422,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_D3",
+      "lane_change_evidence": {
+        "crossed_lanes": [
+          "G_V_D_3_4:B2"
+        ],
+        "crossing_from_exit_m": [
+          23.26
+        ],
+        "lane_index_delta": 2
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.351,
+        "same_approach_merge_connectors": [
+          "G_D3:C00192"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_D_3_4:B0"
+        ],
+        "shared_exit_connectors": [
+          "G_D3:C00192",
+          "G_D3:C00197"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_3_C_D:F0",
+          "G_V_D_3_4:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_D3:C00197"
+        ],
+        "yield_connectors": [
+          "G_D3:C00192"
+        ]
+      },
+      "connector_id": "G_D3:X03461151",
+      "entry_lane": "G_V_D_3_4:B1",
+      "evidence": null,
+      "exit_lane": "G_V_D_2_3:B0",
+      "geometry": {
+        "connector_length_m": 46.1934,
+        "endpoint_continuity": true,
+        "min_radius_m": 102.617,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.029227,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_D3",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_D3:C00186"
+        ],
+        "shared_exit_connectors": [
+          "G_D3:C00186",
+          "G_D3:C00202"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_3_C_D:F0",
+          "G_V_D_2_3:F0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_D3:C00202"
+        ],
+        "yield_connectors": [
+          "G_D3:C00186"
+        ]
+      },
+      "connector_id": "G_D3:X04125462",
+      "entry_lane": "G_V_D_3_4:B2",
+      "evidence": null,
+      "exit_lane": "G_H_3_D_E:F0",
+      "geometry": {
+        "connector_length_m": 30.0069,
+        "endpoint_continuity": true,
+        "min_radius_m": 9.0534,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 3.685124183843985,
+        "steering_needed_rad": 0.319979,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_D3",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -2
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.351,
+        "same_approach_merge_connectors": [
+          "G_D3:C00185"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_D_2_3:F0"
+        ],
+        "shared_exit_connectors": [
+          "G_D3:C00185",
+          "G_D3:C00203"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_3_D_E:B0",
+          "G_V_D_2_3:F0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_D3:C00203"
+        ],
+        "yield_connectors": [
+          "G_D3:C00185"
+        ]
+      },
+      "connector_id": "G_D3:X05648775",
+      "entry_lane": "G_V_D_2_3:F1",
+      "evidence": "probe:G_D3",
+      "exit_lane": "G_V_D_3_4:F0",
+      "geometry": {
+        "connector_length_m": 46.1934,
+        "endpoint_continuity": true,
+        "min_radius_m": 102.6179,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.029226,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_D3",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "straight",
+      "status": "route_enabled"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_D3:C00197"
+        ],
+        "shared_exit_connectors": [
+          "G_D3:C00192",
+          "G_D3:C00197"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_3_C_D:F0",
+          "G_V_D_3_4:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_D3:C00192"
+        ],
+        "yield_connectors": [
+          "G_D3:C00197"
+        ]
+      },
+      "connector_id": "G_D3:X06167848",
+      "entry_lane": "G_H_3_D_E:B1",
+      "evidence": null,
+      "exit_lane": "G_V_D_2_3:B0",
+      "geometry": {
+        "connector_length_m": 32.4329,
+        "endpoint_continuity": true,
+        "min_radius_m": 11.0475,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 4.070770926077753,
+        "steering_needed_rad": 0.265161,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_D3",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.351,
+        "same_approach_merge_connectors": [
+          "G_D3:C00190"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_D_2_3:F3"
+        ],
+        "shared_exit_connectors": [
+          "G_D3:C00190",
+          "G_D3:C00201",
+          "G_D3:C00205"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_3_C_D:F0",
+          "G_H_3_D_E:B0",
+          "G_V_D_2_3:F3"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_D3:C00201",
+          "G_D3:C00205"
+        ],
+        "yield_connectors": [
+          "G_D3:C00190"
+        ]
+      },
+      "connector_id": "G_D3:X09878187",
+      "entry_lane": "G_V_D_2_3:F2",
+      "evidence": null,
+      "exit_lane": "G_V_D_3_4:F2",
+      "geometry": {
+        "connector_length_m": 46.0,
+        "endpoint_continuity": true,
+        "min_radius_m": 23616319.7423,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.0,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_D3",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": 0
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.351,
+        "same_approach_merge_connectors": [
+          "G_D4:C00214"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_D_4_5:B0"
+        ],
+        "shared_exit_connectors": [
+          "G_D4:C00214",
+          "G_D4:C00219"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_C_D:F0",
+          "G_V_D_4_5:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_D4:C00219"
+        ],
+        "yield_connectors": [
+          "G_D4:C00214"
+        ]
+      },
+      "connector_id": "G_D4:X02093941",
+      "entry_lane": "G_V_D_4_5:B1",
+      "evidence": null,
+      "exit_lane": "G_V_D_3_4:B0",
+      "geometry": {
+        "connector_length_m": 46.1934,
+        "endpoint_continuity": true,
+        "min_radius_m": 102.617,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.029227,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_D4",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_D4:C00215"
+        ],
+        "shared_exit_connectors": [
+          "G_D4:C00215",
+          "G_D4:C00228"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_D_E:B0",
+          "G_V_D_4_5:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_D4:C00228"
+        ],
+        "yield_connectors": [
+          "G_D4:C00215"
+        ]
+      },
+      "connector_id": "G_D4:X02204761",
+      "entry_lane": "G_V_D_3_4:F2",
+      "evidence": null,
+      "exit_lane": "G_H_4_C_D:B0",
+      "geometry": {
+        "connector_length_m": 30.0069,
+        "endpoint_continuity": true,
+        "min_radius_m": 9.0534,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 3.6851245672795145,
+        "steering_needed_rad": 0.319979,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_D4",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -2
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [
+          "G_V_D_3_4:F1"
+        ],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.344,
+        "same_approach_merge_connectors": [
+          "G_D4:C00209",
+          "G_D4:C00211"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_D_3_4:F0",
+          "G_V_D_3_4:F1"
+        ],
+        "shared_exit_connectors": [
+          "G_D4:C00209",
+          "G_D4:C00211",
+          "G_D4:C00226"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_D_E:B0",
+          "G_V_D_3_4:F0",
+          "G_V_D_3_4:F1"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_D4:C00226"
+        ],
+        "yield_connectors": [
+          "G_D4:C00209",
+          "G_D4:C00211"
+        ]
+      },
+      "connector_id": "G_D4:X02561271",
+      "entry_lane": "G_V_D_3_4:F2",
+      "evidence": null,
+      "exit_lane": "G_V_D_4_5:F0",
+      "geometry": {
+        "connector_length_m": 46.7684,
+        "endpoint_continuity": true,
+        "min_radius_m": 53.1148,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.056422,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_D4",
+      "lane_change_evidence": {
+        "crossed_lanes": [
+          "G_V_D_3_4:F1"
+        ],
+        "crossing_from_exit_m": [
+          23.26
+        ],
+        "lane_index_delta": -2
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.351,
+        "same_approach_merge_connectors": [
+          "G_D4:C00212"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_D_3_4:F2"
+        ],
+        "shared_exit_connectors": [
+          "G_D4:C00212",
+          "G_D4:C00223",
+          "G_D4:C00227"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_C_D:F1",
+          "G_H_4_D_E:B0",
+          "G_V_D_3_4:F2"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_D4:C00223",
+          "G_D4:C00227"
+        ],
+        "yield_connectors": [
+          "G_D4:C00212"
+        ]
+      },
+      "connector_id": "G_D4:X02927298",
+      "entry_lane": "G_V_D_3_4:F1",
+      "evidence": "probe:G_D4",
+      "exit_lane": "G_V_D_4_5:F1",
+      "geometry": {
+        "connector_length_m": 46.0,
+        "endpoint_continuity": true,
+        "min_radius_m": 23616319.7423,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.0,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_D4",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": 0
+      },
+      "maneuver": "straight",
+      "status": "route_enabled"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_D4:C00219"
+        ],
+        "shared_exit_connectors": [
+          "G_D4:C00214",
+          "G_D4:C00219"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_C_D:F0",
+          "G_V_D_4_5:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_D4:C00214"
+        ],
+        "yield_connectors": [
+          "G_D4:C00219"
+        ]
+      },
+      "connector_id": "G_D4:X03893061",
+      "entry_lane": "G_H_4_D_E:B0",
+      "evidence": null,
+      "exit_lane": "G_V_D_3_4:B0",
+      "geometry": {
+        "connector_length_m": 35.1915,
+        "endpoint_continuity": true,
+        "min_radius_m": 12.0434,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 4.250306360184138,
+        "steering_needed_rad": 0.244131,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_D4",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": 0
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [
+          "G_V_D_4_5:B1"
+        ],
+        "merge_yield": true,
+        "merge_zone_distance_m": 0.344,
+        "same_approach_merge_connectors": [
+          "G_D4:C00217"
+        ],
+        "same_approach_merge_entry_lanes": [
+          "G_V_D_4_5:B1"
+        ],
+        "shared_exit_connectors": [
+          "G_D4:C00217",
+          "G_D4:C00221",
+          "G_D4:C00225"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_C_D:F0",
+          "G_H_4_D_E:B0",
+          "G_V_D_4_5:B1"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_D4:C00221",
+          "G_D4:C00225"
+        ],
+        "yield_connectors": [
+          "G_D4:C00217"
+        ]
+      },
+      "connector_id": "G_D4:X04549056",
+      "entry_lane": "G_V_D_4_5:B0",
+      "evidence": null,
+      "exit_lane": "G_V_D_3_4:B2",
+      "geometry": {
+        "connector_length_m": 46.7684,
+        "endpoint_continuity": true,
+        "min_radius_m": 53.1148,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.056422,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_D4",
+      "lane_change_evidence": {
+        "crossed_lanes": [
+          "G_V_D_4_5:B1"
+        ],
+        "crossing_from_exit_m": [
+          23.26
+        ],
+        "lane_index_delta": 2
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "left_exit_selection": true,
+        "merge_yield": true,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "same_axis_merge_connectors": [
+          "G_D4:C00226"
+        ],
+        "shared_exit_connectors": [
+          "G_D4:C00209",
+          "G_D4:C00211",
+          "G_D4:C00226"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_H_4_D_E:B0",
+          "G_V_D_3_4:F0",
+          "G_V_D_3_4:F1"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_D4:C00209",
+          "G_D4:C00211"
+        ],
+        "yield_connectors": [
+          "G_D4:C00226"
+        ]
+      },
+      "connector_id": "G_D4:X06721294",
+      "entry_lane": "G_H_4_C_D:F1",
+      "evidence": null,
+      "exit_lane": "G_V_D_4_5:F0",
+      "geometry": {
+        "connector_length_m": 32.4329,
+        "endpoint_continuity": true,
+        "min_radius_m": 11.0475,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 4.070772106085611,
+        "steering_needed_rad": 0.265161,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_D4",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": -1
+      },
+      "maneuver": "left",
+      "status": "candidate_unverified"
+    },
+    {
+      "conditions": {
+        "crossed_lanes": [],
+        "merge_yield": false,
+        "merge_zone_distance_m": null,
+        "same_approach_merge_connectors": [],
+        "same_approach_merge_entry_lanes": [],
+        "shared_exit_connectors": [
+          "G_D4:C00213",
+          "G_D4:C00216"
+        ],
+        "shared_exit_entry_lanes": [
+          "G_V_D_3_4:F2",
+          "G_V_D_4_5:B0"
+        ],
+        "signal_separated_merge_connectors": [
+          "G_D4:C00213",
+          "G_D4:C00216"
+        ],
+        "yield_connectors": []
+      },
+      "connector_id": "G_D4:X07513432",
+      "entry_lane": "G_H_4_D_E:B0",
+      "evidence": null,
+      "exit_lane": "G_H_4_C_D:B1",
+      "geometry": {
+        "connector_length_m": 46.1934,
+        "endpoint_continuity": true,
+        "min_radius_m": 102.6179,
+        "passed": true,
+        "reasons": [],
+        "speed_cap_mps": 5.0,
+        "steering_needed_rad": 0.029226,
+        "steering_within_limit": true,
+        "swept_body_off_tarmac_points": 0
+      },
+      "junction": "G_D4",
+      "lane_change_evidence": {
+        "crossed_lanes": [],
+        "crossing_from_exit_m": [],
+        "lane_index_delta": 1
+      },
+      "maneuver": "straight",
+      "status": "candidate_unverified"
+    }
+  ],
+  "probes": [
+    {
+      "connector_id": "G_B2:X00643327",
+      "goal_lane_id": "G_V_B_2_3:F1",
+      "goal_offset_after_lane_start_m": 25.0,
+      "goal_waypoint_id": "G_V_B_2_3:F1:00009",
+      "id": "probe_G_B2_exit_left",
+      "junction_id": "G_B2",
+      "release_id": "B2_F0_to_F1",
+      "start_lane_id": "G_V_B_1_2:F0",
+      "start_offset_before_lane_end_m": 35.0,
+      "start_pose": [
+        -151.75,
+        -208.4419,
+        1.570796
+      ],
+      "start_road_id": "G_V_B_1_2",
+      "start_waypoint_id": "G_V_B_1_2:F0:00031"
+    },
+    {
+      "connector_id": "G_B3:X09324864",
+      "goal_lane_id": "G_V_B_2_3:B1",
+      "goal_offset_after_lane_start_m": 25.0,
+      "goal_waypoint_id": "G_V_B_2_3:B1:00009",
+      "id": "probe_G_B3_exit_left",
+      "junction_id": "G_B3",
+      "release_id": "B3_B1_to_B1",
+      "start_lane_id": "G_V_B_3_4:B1",
+      "start_offset_before_lane_end_m": 35.0,
+      "start_pose": [
+        -144.75,
+        58.6571,
+        -1.570796
+      ],
+      "start_road_id": "G_V_B_3_4",
+      "start_waypoint_id": "G_V_B_3_4:B1:00023"
+    },
+    {
+      "connector_id": "G_B4:X02151832",
+      "goal_lane_id": "G_H_4_B_C:F2",
+      "goal_offset_after_lane_start_m": 25.0,
+      "goal_waypoint_id": "G_H_4_B_C:F2:00009",
+      "id": "probe_G_B4_exit_right",
+      "junction_id": "G_B4",
+      "release_id": "B4_F2_to_F2",
+      "start_lane_id": "G_H_4_A_B:F2",
+      "start_offset_before_lane_end_m": 35.0,
+      "start_pose": [
+        -208.4419,
+        158.75,
+        0.0
+      ],
+      "start_road_id": "G_H_4_A_B",
+      "start_waypoint_id": "G_H_4_A_B:F2:00031"
+    },
+    {
+      "connector_id": "G_C3:X09252230",
+      "goal_lane_id": "G_V_C_3_4:F0",
+      "goal_offset_after_lane_start_m": 25.0,
+      "goal_waypoint_id": "G_V_C_3_4:F0:00009",
+      "id": "probe_G_C3_exit_right",
+      "junction_id": "G_C3",
+      "release_id": "C3_F1_to_F0",
+      "start_lane_id": "G_V_C_2_3:F1",
+      "start_offset_before_lane_end_m": 35.0,
+      "start_pose": [
+        -5.25,
+        -58.6571,
+        1.570796
+      ],
+      "start_road_id": "G_V_C_2_3",
+      "start_waypoint_id": "G_V_C_2_3:F1:00023"
+    },
+    {
+      "connector_id": "G_C4:X01147897",
+      "goal_lane_id": "G_V_C_3_4:B0",
+      "goal_offset_after_lane_start_m": 25.0,
+      "goal_waypoint_id": "G_V_C_3_4:B0:00009",
+      "id": "probe_G_C4_exit_right",
+      "junction_id": "G_C4",
+      "release_id": "C4_B1_to_B0",
+      "start_lane_id": "G_V_C_4_5:B1",
+      "start_offset_before_lane_end_m": 35.0,
+      "start_pose": [
+        5.25,
+        208.4419,
+        -1.570796
+      ],
+      "start_road_id": "G_V_C_4_5",
+      "start_waypoint_id": "G_V_C_4_5:B1:00031"
+    },
+    {
+      "connector_id": "G_D2:X09125403",
+      "goal_lane_id": "G_V_D_2_3:F0",
+      "goal_offset_after_lane_start_m": 25.0,
+      "goal_waypoint_id": "G_V_D_2_3:F0:00009",
+      "id": "probe_G_D2_exit_right",
+      "junction_id": "G_D2",
+      "release_id": "D2_F1_to_F0",
+      "start_lane_id": "G_V_D_1_2:F1",
+      "start_offset_before_lane_end_m": 35.0,
+      "start_pose": [
+        144.75,
+        -208.4419,
+        1.570796
+      ],
+      "start_road_id": "G_V_D_1_2",
+      "start_waypoint_id": "G_V_D_1_2:F1:00031"
+    },
+    {
+      "connector_id": "G_D3:X05648775",
+      "goal_lane_id": "G_V_D_3_4:F0",
+      "goal_offset_after_lane_start_m": 25.0,
+      "goal_waypoint_id": "G_V_D_3_4:F0:00009",
+      "id": "probe_G_D3_exit_right",
+      "junction_id": "G_D3",
+      "release_id": "D3_F1_to_F0",
+      "start_lane_id": "G_V_D_2_3:F1",
+      "start_offset_before_lane_end_m": 35.0,
+      "start_pose": [
+        144.75,
+        -58.6571,
+        1.570796
+      ],
+      "start_road_id": "G_V_D_2_3",
+      "start_waypoint_id": "G_V_D_2_3:F1:00023"
+    },
+    {
+      "connector_id": "G_D4:X02927298",
+      "goal_lane_id": "G_V_D_4_5:F1",
+      "goal_offset_after_lane_start_m": 25.0,
+      "goal_waypoint_id": "G_V_D_4_5:F1:00009",
+      "id": "probe_G_D4_exit_left",
+      "junction_id": "G_D4",
+      "release_id": "D4_F1_to_F1",
+      "start_lane_id": "G_V_D_3_4:F1",
+      "start_offset_before_lane_end_m": 35.0,
+      "start_pose": [
+        144.75,
+        91.3429,
+        1.570796
+      ],
+      "start_road_id": "G_V_D_3_4",
+      "start_waypoint_id": "G_V_D_3_4:F1:00023"
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "entry_lane": "G_V_B_2_3:B1",
+      "exit_lane": "G_H_2_B_C:F1",
+      "geometry_passed": true,
+      "junction": "G_B2",
+      "maneuver": "left",
+      "min_radius_m": 10.5896,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_A_B:F0",
+      "exit_lane": "G_H_2_B_C:F1",
+      "geometry_passed": true,
+      "junction": "G_B2",
+      "maneuver": "straight",
+      "min_radius_m": 102.6174,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_A_B:F1",
+      "exit_lane": "G_H_2_B_C:F1",
+      "geometry_passed": true,
+      "junction": "G_B2",
+      "maneuver": "straight",
+      "min_radius_m": null,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_B_C:B0",
+      "exit_lane": "G_H_2_A_B:B1",
+      "geometry_passed": true,
+      "junction": "G_B2",
+      "maneuver": "straight",
+      "min_radius_m": 102.6179,
+      "reasons": [
+        "conflict_with:G_B2:C00018"
+      ]
+    },
+    {
+      "entry_lane": "G_V_B_2_3:F0",
+      "exit_lane": "G_V_B_3_4:F1",
+      "geometry_passed": true,
+      "junction": "G_B3",
+      "maneuver": "straight",
+      "min_radius_m": 102.617,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_B_2_3:F1",
+      "exit_lane": "G_V_B_3_4:F1",
+      "geometry_passed": true,
+      "junction": "G_B3",
+      "maneuver": "straight",
+      "min_radius_m": 23616311.1123,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_B_2_3:F1",
+      "exit_lane": "G_H_3_A_B:B1",
+      "geometry_passed": true,
+      "junction": "G_B3",
+      "maneuver": "left",
+      "min_radius_m": 10.5896,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_B_3_4:B0",
+      "exit_lane": "G_V_B_2_3:B1",
+      "geometry_passed": true,
+      "junction": "G_B3",
+      "maneuver": "straight",
+      "min_radius_m": 102.6179,
+      "reasons": [
+        "conflict_with:G_B3:C00030"
+      ]
+    },
+    {
+      "entry_lane": "G_H_3_A_B:F0",
+      "exit_lane": "G_H_3_B_C:F1",
+      "geometry_passed": true,
+      "junction": "G_B3",
+      "maneuver": "straight",
+      "min_radius_m": 102.6174,
+      "reasons": [
+        "conflict_with:G_B3:C00036"
+      ]
+    },
+    {
+      "entry_lane": "G_H_3_A_B:F2",
+      "exit_lane": "G_V_B_3_4:F1",
+      "geometry_passed": true,
+      "junction": "G_B3",
+      "maneuver": "left",
+      "min_radius_m": 8.9698,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_3_B_C:B0",
+      "exit_lane": "G_H_3_A_B:B1",
+      "geometry_passed": true,
+      "junction": "G_B3",
+      "maneuver": "straight",
+      "min_radius_m": 102.6179,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_3_B_C:B1",
+      "exit_lane": "G_H_3_A_B:B1",
+      "geometry_passed": true,
+      "junction": "G_B3",
+      "maneuver": "straight",
+      "min_radius_m": 22279057.2508,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_B_3_4:F0",
+      "exit_lane": "G_V_B_4_5:F1",
+      "geometry_passed": true,
+      "junction": "G_B4",
+      "maneuver": "straight",
+      "min_radius_m": 102.617,
+      "reasons": [
+        "conflict_with:G_B4:C00049"
+      ]
+    },
+    {
+      "entry_lane": "G_V_B_3_4:F2",
+      "exit_lane": "G_H_4_A_B:B1",
+      "geometry_passed": true,
+      "junction": "G_B4",
+      "maneuver": "left",
+      "min_radius_m": 8.9698,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_B_3_4:F2",
+      "exit_lane": "G_H_4_A_B:B2",
+      "geometry_passed": true,
+      "junction": "G_B4",
+      "maneuver": "left",
+      "min_radius_m": 8.3377,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_B_4_5:B0",
+      "exit_lane": "G_V_B_3_4:B1",
+      "geometry_passed": true,
+      "junction": "G_B4",
+      "maneuver": "straight",
+      "min_radius_m": 102.6179,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_B_4_5:B1",
+      "exit_lane": "G_V_B_3_4:B1",
+      "geometry_passed": true,
+      "junction": "G_B4",
+      "maneuver": "straight",
+      "min_radius_m": 23616302.4823,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_B_4_5:B1",
+      "exit_lane": "G_H_4_B_C:F1",
+      "geometry_passed": true,
+      "junction": "G_B4",
+      "maneuver": "left",
+      "min_radius_m": 10.5896,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_4_A_B:F0",
+      "exit_lane": "G_H_4_B_C:F1",
+      "geometry_passed": true,
+      "junction": "G_B4",
+      "maneuver": "straight",
+      "min_radius_m": 102.6174,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_4_A_B:F0",
+      "exit_lane": "G_H_4_B_C:F2",
+      "geometry_passed": true,
+      "junction": "G_B4",
+      "maneuver": "straight",
+      "min_radius_m": 53.1147,
+      "reasons": [
+        "crosses_owned_lane:G_H_4_A_B:F1",
+        "conflict_with:G_B4:C00063",
+        "conflict_with:G_B4:C00064"
+      ]
+    },
+    {
+      "entry_lane": "G_H_4_A_B:F1",
+      "exit_lane": "G_H_4_B_C:F2",
+      "geometry_passed": true,
+      "junction": "G_B4",
+      "maneuver": "straight",
+      "min_radius_m": 102.6174,
+      "reasons": [
+        "conflict_with:G_B4:C00064"
+      ]
+    },
+    {
+      "entry_lane": "G_H_4_A_B:F2",
+      "exit_lane": "G_H_4_B_C:F0",
+      "geometry_passed": true,
+      "junction": "G_B4",
+      "maneuver": "straight",
+      "min_radius_m": 53.1147,
+      "reasons": [
+        "crosses_owned_lane:G_H_4_A_B:F1",
+        "conflict_with:G_B4:C00063"
+      ]
+    },
+    {
+      "entry_lane": "G_H_4_A_B:F3",
+      "exit_lane": "G_H_4_B_C:F0",
+      "geometry_passed": true,
+      "junction": "G_B4",
+      "maneuver": "straight",
+      "min_radius_m": 37.2948,
+      "reasons": [
+        "crosses_owned_lane:G_H_4_A_B:F1",
+        "crosses_owned_lane:G_H_4_A_B:F2",
+        "conflict_with:G_B4:C00063",
+        "conflict_with:G_B4:C00064"
+      ]
+    },
+    {
+      "entry_lane": "G_H_4_A_B:F3",
+      "exit_lane": "G_H_4_B_C:F1",
+      "geometry_passed": true,
+      "junction": "G_B4",
+      "maneuver": "straight",
+      "min_radius_m": 53.1147,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_4_B_C:B0",
+      "exit_lane": "G_H_4_A_B:B1",
+      "geometry_passed": true,
+      "junction": "G_B4",
+      "maneuver": "straight",
+      "min_radius_m": 102.6179,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_4_B_C:B0",
+      "exit_lane": "G_H_4_A_B:B2",
+      "geometry_passed": true,
+      "junction": "G_B4",
+      "maneuver": "straight",
+      "min_radius_m": 53.1148,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_4_B_C:B0",
+      "exit_lane": "G_H_4_A_B:B3",
+      "geometry_passed": true,
+      "junction": "G_B4",
+      "maneuver": "straight",
+      "min_radius_m": 37.2948,
+      "reasons": [
+        "crosses_owned_lane:G_H_4_B_C:B1",
+        "conflict_with:G_B4:C00070"
+      ]
+    },
+    {
+      "entry_lane": "G_H_4_B_C:B1",
+      "exit_lane": "G_H_4_A_B:B1",
+      "geometry_passed": true,
+      "junction": "G_B4",
+      "maneuver": "straight",
+      "min_radius_m": 22279055.4508,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_4_B_C:B2",
+      "exit_lane": "G_V_B_3_4:B1",
+      "geometry_passed": true,
+      "junction": "G_B4",
+      "maneuver": "left",
+      "min_radius_m": 8.9698,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_4_B_C:B2",
+      "exit_lane": "G_H_4_A_B:B0",
+      "geometry_passed": true,
+      "junction": "G_B4",
+      "maneuver": "straight",
+      "min_radius_m": 53.1146,
+      "reasons": [
+        "crosses_owned_lane:G_H_4_B_C:B1",
+        "conflict_with:G_B4:C00070"
+      ]
+    },
+    {
+      "entry_lane": "G_H_4_B_C:B2",
+      "exit_lane": "G_H_4_A_B:B1",
+      "geometry_passed": true,
+      "junction": "G_B4",
+      "maneuver": "straight",
+      "min_radius_m": 102.617,
+      "reasons": [
+        "exit_not_turn_ready",
+        "conflict_with:G_B4:C00070"
+      ]
+    },
+    {
+      "entry_lane": "G_H_4_B_C:B2",
+      "exit_lane": "G_H_4_A_B:B2",
+      "geometry_passed": true,
+      "junction": "G_B4",
+      "maneuver": "straight",
+      "min_radius_m": 22279051.6106,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_1_2:F1",
+      "exit_lane": "G_V_C_2_3:F1",
+      "geometry_passed": true,
+      "junction": "G_C2",
+      "maneuver": "straight",
+      "min_radius_m": 23616319.8771,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_1_2:F1",
+      "exit_lane": "G_H_2_B_C:B1",
+      "geometry_passed": true,
+      "junction": "G_C2",
+      "maneuver": "left",
+      "min_radius_m": 10.5896,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_2_3:B0",
+      "exit_lane": "G_V_C_1_2:B1",
+      "geometry_passed": true,
+      "junction": "G_C2",
+      "maneuver": "straight",
+      "min_radius_m": 102.6179,
+      "reasons": [
+        "conflict_with:G_C2:C00084"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_2_3:B2",
+      "exit_lane": "G_H_2_C_D:F1",
+      "geometry_passed": true,
+      "junction": "G_C2",
+      "maneuver": "left",
+      "min_radius_m": 8.9698,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_2_3:B2",
+      "exit_lane": "G_H_2_C_D:F2",
+      "geometry_passed": true,
+      "junction": "G_C2",
+      "maneuver": "left",
+      "min_radius_m": 8.3377,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_B_C:F0",
+      "exit_lane": "G_H_2_C_D:F1",
+      "geometry_passed": true,
+      "junction": "G_C2",
+      "maneuver": "straight",
+      "min_radius_m": 102.6174,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_B_C:F0",
+      "exit_lane": "G_H_2_C_D:F2",
+      "geometry_passed": true,
+      "junction": "G_C2",
+      "maneuver": "straight",
+      "min_radius_m": 53.1147,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_B_C:F0",
+      "exit_lane": "G_H_2_C_D:F3",
+      "geometry_passed": true,
+      "junction": "G_C2",
+      "maneuver": "straight",
+      "min_radius_m": 37.2948,
+      "reasons": [
+        "crosses_owned_lane:G_H_2_B_C:F1",
+        "conflict_with:G_C2:C00090"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_B_C:F1",
+      "exit_lane": "G_H_2_C_D:F1",
+      "geometry_passed": true,
+      "junction": "G_C2",
+      "maneuver": "straight",
+      "min_radius_m": null,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_B_C:F2",
+      "exit_lane": "G_V_C_2_3:F1",
+      "geometry_passed": true,
+      "junction": "G_C2",
+      "maneuver": "left",
+      "min_radius_m": 8.9698,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_B_C:F2",
+      "exit_lane": "G_H_2_C_D:F0",
+      "geometry_passed": true,
+      "junction": "G_C2",
+      "maneuver": "straight",
+      "min_radius_m": 53.1147,
+      "reasons": [
+        "crosses_owned_lane:G_H_2_B_C:F1",
+        "conflict_with:G_C2:C00090"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_B_C:F2",
+      "exit_lane": "G_H_2_C_D:F1",
+      "geometry_passed": true,
+      "junction": "G_C2",
+      "maneuver": "straight",
+      "min_radius_m": 102.6174,
+      "reasons": [
+        "exit_not_turn_ready",
+        "conflict_with:G_C2:C00090"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_B_C:F2",
+      "exit_lane": "G_H_2_C_D:F2",
+      "geometry_passed": true,
+      "junction": "G_C2",
+      "maneuver": "straight",
+      "min_radius_m": null,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_C_D:B0",
+      "exit_lane": "G_H_2_B_C:B1",
+      "geometry_passed": true,
+      "junction": "G_C2",
+      "maneuver": "straight",
+      "min_radius_m": 102.6179,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_C_D:B0",
+      "exit_lane": "G_H_2_B_C:B2",
+      "geometry_passed": true,
+      "junction": "G_C2",
+      "maneuver": "straight",
+      "min_radius_m": 53.1148,
+      "reasons": [
+        "crosses_owned_lane:G_H_2_C_D:B1",
+        "conflict_with:G_C2:C00097",
+        "conflict_with:G_C2:C00098"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_C_D:B1",
+      "exit_lane": "G_H_2_B_C:B2",
+      "geometry_passed": true,
+      "junction": "G_C2",
+      "maneuver": "straight",
+      "min_radius_m": 102.6179,
+      "reasons": [
+        "conflict_with:G_C2:C00098"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_C_D:B2",
+      "exit_lane": "G_H_2_B_C:B0",
+      "geometry_passed": true,
+      "junction": "G_C2",
+      "maneuver": "straight",
+      "min_radius_m": 53.1146,
+      "reasons": [
+        "crosses_owned_lane:G_H_2_C_D:B1",
+        "conflict_with:G_C2:C00097"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_C_D:B3",
+      "exit_lane": "G_H_2_B_C:B0",
+      "geometry_passed": true,
+      "junction": "G_C2",
+      "maneuver": "straight",
+      "min_radius_m": 37.2947,
+      "reasons": [
+        "crosses_owned_lane:G_H_2_C_D:B1",
+        "crosses_owned_lane:G_H_2_C_D:B2",
+        "conflict_with:G_C2:C00097",
+        "conflict_with:G_C2:C00098"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_C_D:B3",
+      "exit_lane": "G_H_2_B_C:B1",
+      "geometry_passed": true,
+      "junction": "G_C2",
+      "maneuver": "straight",
+      "min_radius_m": 53.1146,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_2_3:F0",
+      "exit_lane": "G_V_C_3_4:F1",
+      "geometry_passed": true,
+      "junction": "G_C3",
+      "maneuver": "straight",
+      "min_radius_m": 102.617,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_2_3:F0",
+      "exit_lane": "G_V_C_3_4:F2",
+      "geometry_passed": true,
+      "junction": "G_C3",
+      "maneuver": "straight",
+      "min_radius_m": 53.1146,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_2_3:F0",
+      "exit_lane": "G_V_C_3_4:F3",
+      "geometry_passed": true,
+      "junction": "G_C3",
+      "maneuver": "straight",
+      "min_radius_m": 37.2947,
+      "reasons": [
+        "crosses_owned_lane:G_V_C_2_3:F1",
+        "conflict_with:G_C3:C00103"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_2_3:F1",
+      "exit_lane": "G_V_C_3_4:F1",
+      "geometry_passed": true,
+      "junction": "G_C3",
+      "maneuver": "straight",
+      "min_radius_m": 23616319.8771,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_2_3:F2",
+      "exit_lane": "G_V_C_3_4:F0",
+      "geometry_passed": true,
+      "junction": "G_C3",
+      "maneuver": "straight",
+      "min_radius_m": 53.1148,
+      "reasons": [
+        "crosses_owned_lane:G_V_C_2_3:F1",
+        "conflict_with:G_C3:C00103"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_2_3:F2",
+      "exit_lane": "G_V_C_3_4:F1",
+      "geometry_passed": true,
+      "junction": "G_C3",
+      "maneuver": "straight",
+      "min_radius_m": 102.6179,
+      "reasons": [
+        "exit_not_turn_ready",
+        "conflict_with:G_C3:C00103"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_2_3:F2",
+      "exit_lane": "G_V_C_3_4:F2",
+      "geometry_passed": true,
+      "junction": "G_C3",
+      "maneuver": "straight",
+      "min_radius_m": 23616319.7423,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_3_4:B0",
+      "exit_lane": "G_V_C_2_3:B1",
+      "geometry_passed": true,
+      "junction": "G_C3",
+      "maneuver": "straight",
+      "min_radius_m": 102.6179,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_3_4:B0",
+      "exit_lane": "G_V_C_2_3:B2",
+      "geometry_passed": true,
+      "junction": "G_C3",
+      "maneuver": "straight",
+      "min_radius_m": 53.1148,
+      "reasons": [
+        "crosses_owned_lane:G_V_C_3_4:B1",
+        "conflict_with:G_C3:C00109",
+        "conflict_with:G_C3:C00110"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_3_4:B1",
+      "exit_lane": "G_V_C_2_3:B2",
+      "geometry_passed": true,
+      "junction": "G_C3",
+      "maneuver": "straight",
+      "min_radius_m": 102.6179,
+      "reasons": [
+        "conflict_with:G_C3:C00110"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_3_4:B2",
+      "exit_lane": "G_V_C_2_3:B0",
+      "geometry_passed": true,
+      "junction": "G_C3",
+      "maneuver": "straight",
+      "min_radius_m": 53.1146,
+      "reasons": [
+        "crosses_owned_lane:G_V_C_3_4:B1",
+        "conflict_with:G_C3:C00109"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_3_4:B3",
+      "exit_lane": "G_V_C_2_3:B0",
+      "geometry_passed": true,
+      "junction": "G_C3",
+      "maneuver": "straight",
+      "min_radius_m": 37.2947,
+      "reasons": [
+        "crosses_owned_lane:G_V_C_3_4:B1",
+        "crosses_owned_lane:G_V_C_3_4:B2",
+        "conflict_with:G_C3:C00109",
+        "conflict_with:G_C3:C00110"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_3_4:B3",
+      "exit_lane": "G_V_C_2_3:B1",
+      "geometry_passed": true,
+      "junction": "G_C3",
+      "maneuver": "straight",
+      "min_radius_m": 53.1146,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_3_B_C:F1",
+      "exit_lane": "G_V_C_3_4:F1",
+      "geometry_passed": true,
+      "junction": "G_C3",
+      "maneuver": "left",
+      "min_radius_m": 10.5896,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_3_B_C:F1",
+      "exit_lane": "G_V_C_3_4:F2",
+      "geometry_passed": true,
+      "junction": "G_C3",
+      "maneuver": "left",
+      "min_radius_m": 8.9698,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_3_C_D:B0",
+      "exit_lane": "G_V_C_2_3:B1",
+      "geometry_passed": true,
+      "junction": "G_C3",
+      "maneuver": "left",
+      "min_radius_m": 11.0475,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_3_4:F0",
+      "exit_lane": "G_V_C_4_5:F1",
+      "geometry_passed": true,
+      "junction": "G_C4",
+      "maneuver": "straight",
+      "min_radius_m": 102.617,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_3_4:F0",
+      "exit_lane": "G_V_C_4_5:F2",
+      "geometry_passed": true,
+      "junction": "G_C4",
+      "maneuver": "straight",
+      "min_radius_m": 53.1146,
+      "reasons": [
+        "crosses_owned_lane:G_V_C_3_4:F1",
+        "conflict_with:G_C4:C00128",
+        "conflict_with:G_C4:C00129"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_3_4:F1",
+      "exit_lane": "G_V_C_4_5:F2",
+      "geometry_passed": true,
+      "junction": "G_C4",
+      "maneuver": "straight",
+      "min_radius_m": 102.617,
+      "reasons": [
+        "conflict_with:G_C4:C00129"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_3_4:F2",
+      "exit_lane": "G_V_C_4_5:F0",
+      "geometry_passed": true,
+      "junction": "G_C4",
+      "maneuver": "straight",
+      "min_radius_m": 53.1148,
+      "reasons": [
+        "crosses_owned_lane:G_V_C_3_4:F1",
+        "conflict_with:G_C4:C00128"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_3_4:F3",
+      "exit_lane": "G_V_C_4_5:F0",
+      "geometry_passed": true,
+      "junction": "G_C4",
+      "maneuver": "straight",
+      "min_radius_m": 37.2948,
+      "reasons": [
+        "crosses_owned_lane:G_V_C_3_4:F1",
+        "crosses_owned_lane:G_V_C_3_4:F2",
+        "conflict_with:G_C4:C00128",
+        "conflict_with:G_C4:C00129"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_3_4:F3",
+      "exit_lane": "G_V_C_4_5:F1",
+      "geometry_passed": true,
+      "junction": "G_C4",
+      "maneuver": "straight",
+      "min_radius_m": 53.1148,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_3_4:F3",
+      "exit_lane": "G_H_4_B_C:B1",
+      "geometry_passed": true,
+      "junction": "G_C4",
+      "maneuver": "left",
+      "min_radius_m": 7.0008,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_4_5:B0",
+      "exit_lane": "G_V_C_3_4:B1",
+      "geometry_passed": true,
+      "junction": "G_C4",
+      "maneuver": "straight",
+      "min_radius_m": 102.6179,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_4_5:B0",
+      "exit_lane": "G_V_C_3_4:B2",
+      "geometry_passed": true,
+      "junction": "G_C4",
+      "maneuver": "straight",
+      "min_radius_m": 53.1148,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_4_5:B0",
+      "exit_lane": "G_V_C_3_4:B3",
+      "geometry_passed": true,
+      "junction": "G_C4",
+      "maneuver": "straight",
+      "min_radius_m": 37.2948,
+      "reasons": [
+        "crosses_owned_lane:G_V_C_4_5:B1",
+        "conflict_with:G_C4:C00136"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_4_5:B1",
+      "exit_lane": "G_V_C_3_4:B1",
+      "geometry_passed": true,
+      "junction": "G_C4",
+      "maneuver": "straight",
+      "min_radius_m": 23616320.012,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_4_5:B2",
+      "exit_lane": "G_V_C_3_4:B0",
+      "geometry_passed": true,
+      "junction": "G_C4",
+      "maneuver": "straight",
+      "min_radius_m": 53.1146,
+      "reasons": [
+        "crosses_owned_lane:G_V_C_4_5:B1",
+        "conflict_with:G_C4:C00136"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_4_5:B2",
+      "exit_lane": "G_V_C_3_4:B1",
+      "geometry_passed": true,
+      "junction": "G_C4",
+      "maneuver": "straight",
+      "min_radius_m": 102.617,
+      "reasons": [
+        "exit_not_turn_ready",
+        "conflict_with:G_C4:C00136"
+      ]
+    },
+    {
+      "entry_lane": "G_V_C_4_5:B2",
+      "exit_lane": "G_V_C_3_4:B2",
+      "geometry_passed": true,
+      "junction": "G_C4",
+      "maneuver": "straight",
+      "min_radius_m": 23616319.4726,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_4_B_C:F0",
+      "exit_lane": "G_H_4_C_D:F1",
+      "geometry_passed": true,
+      "junction": "G_C4",
+      "maneuver": "straight",
+      "min_radius_m": 102.6174,
+      "reasons": [
+        "conflict_with:G_C4:C00144"
+      ]
+    },
+    {
+      "entry_lane": "G_H_4_B_C:F2",
+      "exit_lane": "G_V_C_4_5:F1",
+      "geometry_passed": true,
+      "junction": "G_C4",
+      "maneuver": "left",
+      "min_radius_m": 8.9698,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_4_C_D:B0",
+      "exit_lane": "G_H_4_B_C:B1",
+      "geometry_passed": true,
+      "junction": "G_C4",
+      "maneuver": "straight",
+      "min_radius_m": 102.6179,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_4_C_D:B1",
+      "exit_lane": "G_V_C_3_4:B1",
+      "geometry_passed": true,
+      "junction": "G_C4",
+      "maneuver": "left",
+      "min_radius_m": 10.5896,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_4_C_D:B1",
+      "exit_lane": "G_V_C_3_4:B2",
+      "geometry_passed": true,
+      "junction": "G_C4",
+      "maneuver": "left",
+      "min_radius_m": 8.9698,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_4_C_D:B1",
+      "exit_lane": "G_H_4_B_C:B1",
+      "geometry_passed": true,
+      "junction": "G_C4",
+      "maneuver": "straight",
+      "min_radius_m": 22279055.4508,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_1_2:F0",
+      "exit_lane": "G_V_D_2_3:F1",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "straight",
+      "min_radius_m": 102.617,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_1_2:F0",
+      "exit_lane": "G_V_D_2_3:F2",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "straight",
+      "min_radius_m": 53.1146,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_1_2:F0",
+      "exit_lane": "G_V_D_2_3:F3",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "straight",
+      "min_radius_m": 37.2947,
+      "reasons": [
+        "crosses_owned_lane:G_V_D_1_2:F1",
+        "conflict_with:G_D2:C00157"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_1_2:F1",
+      "exit_lane": "G_V_D_2_3:F1",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "straight",
+      "min_radius_m": 23616319.7423,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_1_2:F2",
+      "exit_lane": "G_V_D_2_3:F0",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "straight",
+      "min_radius_m": 53.1148,
+      "reasons": [
+        "crosses_owned_lane:G_V_D_1_2:F1",
+        "conflict_with:G_D2:C00157"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_1_2:F2",
+      "exit_lane": "G_V_D_2_3:F1",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "straight",
+      "min_radius_m": 102.6179,
+      "reasons": [
+        "exit_not_turn_ready",
+        "conflict_with:G_D2:C00157"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_1_2:F2",
+      "exit_lane": "G_V_D_2_3:F2",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "straight",
+      "min_radius_m": 23616319.7423,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_1_2:F2",
+      "exit_lane": "G_H_2_C_D:B1",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "left",
+      "min_radius_m": 8.9698,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_1_2:F2",
+      "exit_lane": "G_H_2_C_D:B2",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "left",
+      "min_radius_m": 8.3377,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_2_3:B0",
+      "exit_lane": "G_V_D_1_2:B1",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "straight",
+      "min_radius_m": 102.6179,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_2_3:B0",
+      "exit_lane": "G_V_D_1_2:B2",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "straight",
+      "min_radius_m": 53.1148,
+      "reasons": [
+        "crosses_owned_lane:G_V_D_2_3:B1",
+        "conflict_with:G_D2:C00165",
+        "conflict_with:G_D2:C00166"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_2_3:B1",
+      "exit_lane": "G_V_D_1_2:B2",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "straight",
+      "min_radius_m": 102.6179,
+      "reasons": [
+        "conflict_with:G_D2:C00166"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_2_3:B2",
+      "exit_lane": "G_V_D_1_2:B0",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "straight",
+      "min_radius_m": 53.1146,
+      "reasons": [
+        "crosses_owned_lane:G_V_D_2_3:B1",
+        "conflict_with:G_D2:C00165"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_2_3:B3",
+      "exit_lane": "G_V_D_1_2:B0",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "straight",
+      "min_radius_m": 37.2947,
+      "reasons": [
+        "crosses_owned_lane:G_V_D_2_3:B1",
+        "crosses_owned_lane:G_V_D_2_3:B2",
+        "conflict_with:G_D2:C00165",
+        "conflict_with:G_D2:C00166"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_2_3:B3",
+      "exit_lane": "G_V_D_1_2:B1",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "straight",
+      "min_radius_m": 53.1146,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_2_3:B3",
+      "exit_lane": "G_H_2_D_E:F1",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "left",
+      "min_radius_m": 7.0008,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_C_D:F0",
+      "exit_lane": "G_H_2_D_E:F1",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "straight",
+      "min_radius_m": 102.6174,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_C_D:F0",
+      "exit_lane": "G_H_2_D_E:F2",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "straight",
+      "min_radius_m": 53.1147,
+      "reasons": [
+        "crosses_owned_lane:G_H_2_C_D:F1",
+        "conflict_with:G_D2:C00173",
+        "conflict_with:G_D2:C00174"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_C_D:F1",
+      "exit_lane": "G_H_2_D_E:F2",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "straight",
+      "min_radius_m": 102.6174,
+      "reasons": [
+        "conflict_with:G_D2:C00174"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_C_D:F2",
+      "exit_lane": "G_H_2_D_E:F0",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "straight",
+      "min_radius_m": 53.1147,
+      "reasons": [
+        "crosses_owned_lane:G_H_2_C_D:F1",
+        "conflict_with:G_D2:C00173"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_C_D:F3",
+      "exit_lane": "G_V_D_2_3:F1",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "left",
+      "min_radius_m": 7.0008,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_C_D:F3",
+      "exit_lane": "G_V_D_2_3:F2",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "left",
+      "min_radius_m": 7.0042,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_C_D:F3",
+      "exit_lane": "G_H_2_D_E:F0",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "straight",
+      "min_radius_m": 37.2948,
+      "reasons": [
+        "crosses_owned_lane:G_H_2_C_D:F1",
+        "crosses_owned_lane:G_H_2_C_D:F2",
+        "conflict_with:G_D2:C00173",
+        "conflict_with:G_D2:C00174"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_C_D:F3",
+      "exit_lane": "G_H_2_D_E:F1",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "straight",
+      "min_radius_m": 53.1147,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_D_E:B0",
+      "exit_lane": "G_H_2_C_D:B1",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "straight",
+      "min_radius_m": 102.6179,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_D_E:B0",
+      "exit_lane": "G_H_2_C_D:B2",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "straight",
+      "min_radius_m": 53.1148,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_D_E:B0",
+      "exit_lane": "G_H_2_C_D:B3",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "straight",
+      "min_radius_m": 37.2948,
+      "reasons": [
+        "crosses_owned_lane:G_H_2_D_E:B1",
+        "conflict_with:G_D2:C00182"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_D_E:B1",
+      "exit_lane": "G_H_2_C_D:B1",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "straight",
+      "min_radius_m": 22279063.1311,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_D_E:B2",
+      "exit_lane": "G_V_D_1_2:B1",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "left",
+      "min_radius_m": 8.9698,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_D_E:B2",
+      "exit_lane": "G_H_2_C_D:B0",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "straight",
+      "min_radius_m": 53.1146,
+      "reasons": [
+        "crosses_owned_lane:G_H_2_D_E:B1",
+        "conflict_with:G_D2:C00182"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_D_E:B2",
+      "exit_lane": "G_H_2_C_D:B1",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "straight",
+      "min_radius_m": 102.617,
+      "reasons": [
+        "exit_not_turn_ready",
+        "conflict_with:G_D2:C00182"
+      ]
+    },
+    {
+      "entry_lane": "G_H_2_D_E:B2",
+      "exit_lane": "G_H_2_C_D:B2",
+      "geometry_passed": true,
+      "junction": "G_D2",
+      "maneuver": "straight",
+      "min_radius_m": 22279063.1311,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_2_3:F0",
+      "exit_lane": "G_V_D_3_4:F1",
+      "geometry_passed": true,
+      "junction": "G_D3",
+      "maneuver": "straight",
+      "min_radius_m": 102.617,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_2_3:F0",
+      "exit_lane": "G_V_D_3_4:F2",
+      "geometry_passed": true,
+      "junction": "G_D3",
+      "maneuver": "straight",
+      "min_radius_m": 53.1146,
+      "reasons": [
+        "crosses_owned_lane:G_V_D_2_3:F1",
+        "conflict_with:G_D3:C00188",
+        "conflict_with:G_D3:C00189"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_2_3:F1",
+      "exit_lane": "G_V_D_3_4:F2",
+      "geometry_passed": true,
+      "junction": "G_D3",
+      "maneuver": "straight",
+      "min_radius_m": 102.617,
+      "reasons": [
+        "conflict_with:G_D3:C00189"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_2_3:F2",
+      "exit_lane": "G_V_D_3_4:F0",
+      "geometry_passed": true,
+      "junction": "G_D3",
+      "maneuver": "straight",
+      "min_radius_m": 53.1148,
+      "reasons": [
+        "crosses_owned_lane:G_V_D_2_3:F1",
+        "conflict_with:G_D3:C00188"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_2_3:F3",
+      "exit_lane": "G_V_D_3_4:F0",
+      "geometry_passed": true,
+      "junction": "G_D3",
+      "maneuver": "straight",
+      "min_radius_m": 37.2948,
+      "reasons": [
+        "crosses_owned_lane:G_V_D_2_3:F1",
+        "crosses_owned_lane:G_V_D_2_3:F2",
+        "conflict_with:G_D3:C00188",
+        "conflict_with:G_D3:C00189"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_2_3:F3",
+      "exit_lane": "G_V_D_3_4:F1",
+      "geometry_passed": true,
+      "junction": "G_D3",
+      "maneuver": "straight",
+      "min_radius_m": 53.1148,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_3_4:B0",
+      "exit_lane": "G_V_D_2_3:B1",
+      "geometry_passed": true,
+      "junction": "G_D3",
+      "maneuver": "straight",
+      "min_radius_m": 102.6179,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_3_4:B0",
+      "exit_lane": "G_V_D_2_3:B2",
+      "geometry_passed": true,
+      "junction": "G_D3",
+      "maneuver": "straight",
+      "min_radius_m": 53.1148,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_3_4:B0",
+      "exit_lane": "G_V_D_2_3:B3",
+      "geometry_passed": true,
+      "junction": "G_D3",
+      "maneuver": "straight",
+      "min_radius_m": 37.2948,
+      "reasons": [
+        "crosses_owned_lane:G_V_D_3_4:B1",
+        "conflict_with:G_D3:C00194"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_3_4:B1",
+      "exit_lane": "G_V_D_2_3:B1",
+      "geometry_passed": true,
+      "junction": "G_D3",
+      "maneuver": "straight",
+      "min_radius_m": 23616315.4273,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_3_4:B2",
+      "exit_lane": "G_V_D_2_3:B0",
+      "geometry_passed": true,
+      "junction": "G_D3",
+      "maneuver": "straight",
+      "min_radius_m": 53.1146,
+      "reasons": [
+        "crosses_owned_lane:G_V_D_3_4:B1",
+        "conflict_with:G_D3:C00194"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_3_4:B2",
+      "exit_lane": "G_V_D_2_3:B1",
+      "geometry_passed": true,
+      "junction": "G_D3",
+      "maneuver": "straight",
+      "min_radius_m": 102.617,
+      "reasons": [
+        "exit_not_turn_ready",
+        "conflict_with:G_D3:C00194"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_3_4:B2",
+      "exit_lane": "G_V_D_2_3:B2",
+      "geometry_passed": true,
+      "junction": "G_D3",
+      "maneuver": "straight",
+      "min_radius_m": 23616319.7423,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_3_C_D:F0",
+      "exit_lane": "G_V_D_3_4:F1",
+      "geometry_passed": true,
+      "junction": "G_D3",
+      "maneuver": "left",
+      "min_radius_m": 11.0475,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_3_D_E:B1",
+      "exit_lane": "G_V_D_2_3:B1",
+      "geometry_passed": true,
+      "junction": "G_D3",
+      "maneuver": "left",
+      "min_radius_m": 10.5896,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_3_D_E:B1",
+      "exit_lane": "G_V_D_2_3:B2",
+      "geometry_passed": true,
+      "junction": "G_D3",
+      "maneuver": "left",
+      "min_radius_m": 8.9698,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_3_4:F0",
+      "exit_lane": "G_V_D_4_5:F1",
+      "geometry_passed": true,
+      "junction": "G_D4",
+      "maneuver": "straight",
+      "min_radius_m": 102.617,
+      "reasons": [
+        "conflict_with:G_D4:C00211"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_4_5:B0",
+      "exit_lane": "G_V_D_3_4:B1",
+      "geometry_passed": true,
+      "junction": "G_D4",
+      "maneuver": "straight",
+      "min_radius_m": 102.6179,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_V_D_4_5:B1",
+      "exit_lane": "G_V_D_3_4:B1",
+      "geometry_passed": true,
+      "junction": "G_D4",
+      "maneuver": "straight",
+      "min_radius_m": 23616315.4273,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    },
+    {
+      "entry_lane": "G_H_4_D_E:B0",
+      "exit_lane": "G_V_D_3_4:B1",
+      "geometry_passed": true,
+      "junction": "G_D4",
+      "maneuver": "left",
+      "min_radius_m": 11.0475,
+      "reasons": [
+        "exit_not_turn_ready"
+      ]
+    }
+  ],
+  "release_manifest_sha256": "f7d166a5342a4c42b6e7482589cc5dc3a5b968d227f5fde2aea614fa8caff93a",
+  "rule_version": "junction_exit_select_v2",
+  "schema": "junction_exit_connection_matrix/v1",
+  "statistics": {
+    "candidate_unverified": 79,
+    "candidates": 232,
+    "per_junction_enabled": {
+      "G_B2": 1,
+      "G_B3": 2,
+      "G_B4": 1,
+      "G_C2": 2,
+      "G_C3": 2,
+      "G_C4": 2,
+      "G_D2": 1,
+      "G_D3": 2,
+      "G_D4": 1
+    },
+    "present_connectors": 228,
+    "rejected": 139,
+    "route_enabled": 14,
+    "statically_accepted": 93
+  }
+}

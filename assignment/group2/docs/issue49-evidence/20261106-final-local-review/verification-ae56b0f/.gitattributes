@@ -1,0 +1,3 @@
+# verification.json records digests of the UTF-8/LF log and JSON artifacts.
+# Preserve those storage bytes on every platform without changing older evidence.
+* text eol=lf

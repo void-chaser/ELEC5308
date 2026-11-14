@@ -1,0 +1,18 @@
+{
+  "channels": [
+    "objects",
+    "lidar",
+    "lights"
+  ],
+  "idle_seconds": 2.0,
+  "scenarios": {
+    "merge_b3_obstacle": {
+      "destination_id": "PROBE:probe_G_B3_exit_left",
+      "max_sim_s": 120.0,
+      "request_at_s": 4.0
+    }
+  },
+  "schema": "vision_navigation_probe_criteria/v1",
+  "speed_cap_mps": 5.0,
+  "stopped_speed_mps": 0.05
+}

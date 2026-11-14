@@ -1,0 +1,215 @@
+{
+  "schema": "issue49_ui_manifest/v2",
+  "sessions": [
+    {
+      "schema": "issue49_robot_window_session/v2",
+      "session": "ui-d10-01",
+      "run_id": "ui-final-d10-01",
+      "launcher": "docs/issue49-evidence/20261106-final-local-review/launch_ui_realtime.py",
+      "mode": "normal vision_navigation entry, GUI, --mode=realtime",
+      "request_source": "Robot Window buttons only (ui-* request ids)",
+      "frames": 47529,
+      "t_first": 0.01,
+      "t_last": 475.29,
+      "final_state": "PARKED",
+      "final_phase": "PARK_COMPLETE",
+      "final_x": -236.526,
+      "final_y": 134.248,
+      "final_heading_rad": -3.05578,
+      "requests": [
+        {
+          "request_id": "ui-1",
+          "action": "navigate",
+          "accepted": true,
+          "reason": null,
+          "route_epoch": 1,
+          "kind": "parking",
+          "at_s": 163.70000000000002
+        }
+      ],
+      "first_stopped_t": null,
+      "max_speed_after_stop_mps": null,
+      "screenshots": [
+        {
+          "file": "01-main-11-map.png",
+          "shows": "fixed S and 11 exit markers before GO"
+        },
+        {
+          "file": "02-d10-selected.png",
+          "shows": "D10 selected in the main menu"
+        },
+        {
+          "file": "03-d10-go-route.png",
+          "shows": "GO accepted; planned route drawn"
+        },
+        {
+          "file": "04-d10-parked.png",
+          "shows": "PARKED / PARK_COMPLETE in PARK_G_H_4_A_B_R_04"
+        }
+      ],
+      "files": [
+        {
+          "path": "examples/webots_demo/controllers/group2_demo/group2_demo.py",
+          "sha256": "3e5aca0802983fd3b33374714f9753ae5462f1d1365a31044fb12c0fc0a169d0",
+          "bytes": 162980
+        },
+        {
+          "path": "examples/webots_demo/controllers/group2_demo/vision_navigation_runtime.py",
+          "sha256": "8700111957bfed6dbcc41b4e52408cfd2c941ac21ea8140289c4670eea84dfcb",
+          "bytes": 45196
+        },
+        {
+          "path": "examples/webots_demo/controllers/group2_demo/destination_routes.py",
+          "sha256": "5bf22428a058a6a139d4a7d605954ed0bd1791657c7312ad119057e88393486c",
+          "bytes": 30237
+        },
+        {
+          "path": "examples/webots_demo/controllers/group2_demo/vision_road_route.py",
+          "sha256": "bdebcc5f7a78ffa2429f7e4826212cb2816e1436d7469e54e690b1f475fb730a",
+          "bytes": 18388
+        },
+        {
+          "path": "examples/webots_demo/controllers/group2_demo/connector_geometry.py",
+          "sha256": "d4af938c4f669be74cee83e4e8e60890a1b2967ccbb6320bfb7719ad7d270374",
+          "bytes": 13043
+        },
+        {
+          "path": "examples/webots_demo/controllers/group2_demo/junction_plan.py",
+          "sha256": "eaf40ffb9c8150acbf33fe06550612ac2ea5fba120a493c2cabe0a54e81e13eb",
+          "bytes": 14804
+        },
+        {
+          "path": "examples/webots_demo/tools/route_cost_model.py",
+          "sha256": "d4bc884d16f759cef291eb529b7b5a092d2387747249a729f5c35cfbf2e2507c",
+          "bytes": 10366
+        },
+        {
+          "path": "examples/webots_demo/waypoints/vision_navigation_coverage.json",
+          "sha256": "a63ad3678cf6ba1e37a9460f5a9a63277200ebdf327c1f906c67499633f288ad",
+          "bytes": 48308
+        },
+        {
+          "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+          "sha256": "95b39c21b327bf7f1b027b6c6fdbd158ae0bdbd59f41ab1d69d242547ebfdabb",
+          "bytes": 11487501
+        },
+        {
+          "path": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+          "sha256": "05b3f60bb58c3565ca97b276611cfdc2ef331a9cb69cac31feedae63a6589a9a",
+          "bytes": 2629482
+        }
+      ],
+      "workspace_note": "The workspace is intentionally uncommitted this round; source_clean is not claimed."
+    },
+    {
+      "schema": "issue49_robot_window_session/v2",
+      "session": "ui-stop-01",
+      "run_id": "ui-final-stop-01",
+      "launcher": "docs/issue49-evidence/20261106-final-local-review/launch_ui_realtime.py",
+      "mode": "normal vision_navigation entry, GUI, --mode=realtime",
+      "request_source": "Robot Window buttons only (ui-* request ids)",
+      "frames": 11919,
+      "t_first": 0.01,
+      "t_last": 119.19,
+      "final_state": "STOPPED",
+      "final_phase": "STOP",
+      "final_x": 31.942,
+      "final_y": -137.653,
+      "final_heading_rad": -0.03083,
+      "requests": [
+        {
+          "request_id": "ui-1",
+          "action": "navigate",
+          "accepted": true,
+          "reason": null,
+          "route_epoch": 1,
+          "kind": "parking",
+          "at_s": 32.8
+        },
+        {
+          "request_id": "ui-2",
+          "action": "stop",
+          "accepted": true,
+          "reason": "operator_stop",
+          "at_s": 73.04
+        },
+        {
+          "request_id": "ui-3",
+          "action": "navigate",
+          "accepted": false,
+          "reason": "restart_requires_reset",
+          "at_s": 81.37
+        }
+      ],
+      "first_stopped_t": 73.05,
+      "max_speed_after_stop_mps": 4.748,
+      "screenshots": [
+        {
+          "file": "01-d10-go-accepted.png",
+          "shows": "GO accepted; DRIVING on the D10 route"
+        },
+        {
+          "file": "02-stop-during-drive.png",
+          "shows": "STOP accepted while moving; STOPPED / operator_stop"
+        },
+        {
+          "file": "03-late-go-refused.png",
+          "shows": "GO pressed again; refused, still STOPPED"
+        }
+      ],
+      "files": [
+        {
+          "path": "examples/webots_demo/controllers/group2_demo/group2_demo.py",
+          "sha256": "3e5aca0802983fd3b33374714f9753ae5462f1d1365a31044fb12c0fc0a169d0",
+          "bytes": 162980
+        },
+        {
+          "path": "examples/webots_demo/controllers/group2_demo/vision_navigation_runtime.py",
+          "sha256": "8700111957bfed6dbcc41b4e52408cfd2c941ac21ea8140289c4670eea84dfcb",
+          "bytes": 45196
+        },
+        {
+          "path": "examples/webots_demo/controllers/group2_demo/destination_routes.py",
+          "sha256": "5bf22428a058a6a139d4a7d605954ed0bd1791657c7312ad119057e88393486c",
+          "bytes": 30237
+        },
+        {
+          "path": "examples/webots_demo/controllers/group2_demo/vision_road_route.py",
+          "sha256": "bdebcc5f7a78ffa2429f7e4826212cb2816e1436d7469e54e690b1f475fb730a",
+          "bytes": 18388
+        },
+        {
+          "path": "examples/webots_demo/controllers/group2_demo/connector_geometry.py",
+          "sha256": "d4af938c4f669be74cee83e4e8e60890a1b2967ccbb6320bfb7719ad7d270374",
+          "bytes": 13043
+        },
+        {
+          "path": "examples/webots_demo/controllers/group2_demo/junction_plan.py",
+          "sha256": "eaf40ffb9c8150acbf33fe06550612ac2ea5fba120a493c2cabe0a54e81e13eb",
+          "bytes": 14804
+        },
+        {
+          "path": "examples/webots_demo/tools/route_cost_model.py",
+          "sha256": "d4bc884d16f759cef291eb529b7b5a092d2387747249a729f5c35cfbf2e2507c",
+          "bytes": 10366
+        },
+        {
+          "path": "examples/webots_demo/waypoints/vision_navigation_coverage.json",
+          "sha256": "a63ad3678cf6ba1e37a9460f5a9a63277200ebdf327c1f906c67499633f288ad",
+          "bytes": 48308
+        },
+        {
+          "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+          "sha256": "95b39c21b327bf7f1b027b6c6fdbd158ae0bdbd59f41ab1d69d242547ebfdabb",
+          "bytes": 11487501
+        },
+        {
+          "path": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+          "sha256": "05b3f60bb58c3565ca97b276611cfdc2ef331a9cb69cac31feedae63a6589a9a",
+          "bytes": 2629482
+        }
+      ],
+      "workspace_note": "The workspace is intentionally uncommitted this round; source_clean is not claimed."
+    }
+  ]
+}

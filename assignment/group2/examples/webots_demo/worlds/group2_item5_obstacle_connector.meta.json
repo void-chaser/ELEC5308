@@ -1,0 +1,33 @@
+{
+  "schema": "integration_world/v1",
+  "base_world": "examples/webots_demo/worlds/group2_junction_f0.wbt",
+  "base_world_sha256": "f783ceff5548680d2fc67da04f4e793afb07f3dc0cdc21685414c6e52de64dad",
+  "derived_world_sha256": "62ce02ec500640d6543bf36f790327f69aa82b6c224bf53c15717360f77bb76f",
+  "derived_world_text_sha256": "f93094a4cbfc175287309f248db0408da3c50e66b68f63a2a02bbad63bbbc8d3",
+  "previous_derived_world_sha256": "2aa616125c41695a78c848bc9da632638fc65473cca0e1a0c508fb42074da1eb",
+  "line_endings": "crlf",
+  "previous_line_endings": "crlf except the inserted scene lines, which ended with a bare lf",
+  "previous_bare_lf_lines": [
+    9116,
+    9117,
+    9118,
+    9119,
+    9120,
+    9121
+  ],
+  "line_ending_note": "The world text is unchanged. The previous file wrote the inserted scene block with LF line endings, so its bytes and sha256 depended on how the edit was made. Converting exactly the listed lines back to LF reproduces the previous digest.",
+  "inserted_at_line": 9116,
+  "inserted_text": "DEF INTEGRATION_OBSTACLE ToyotaPriusSimple {\r\n  translation -1.75 -150.0 0.4\r\n  rotation 0 0 1 1.5707963267948966\r\n  color 0.75 0.15 0.18\r\n  name \"integration_obstacle\"\r\n}\r\n",
+  "controller_argument": "junction_test",
+  "obstacles": [
+    {
+      "name": "INTEGRATION_OBSTACLE",
+      "x_m": -1.75,
+      "y_m": -150.0,
+      "yaw_rad": 1.5707963267948966
+    }
+  ],
+  "supervisor": null,
+  "unchanged": "every other byte of the base world is preserved",
+  "derived_world": "examples/webots_demo/worlds/group2_item5_obstacle_connector.wbt"
+}

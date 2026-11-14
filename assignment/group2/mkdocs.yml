@@ -1,0 +1,91 @@
+site_name: ELEC5308 Group 2 Autonomy
+site_description: Python API and usage documentation for Assignment 2
+repo_url: https://github.com/USYD-ELEC5308/26-S2-Assignment2-Group2
+edit_uri: ''
+docs_dir: docs/guide
+site_dir: docs/_build/html
+use_directory_urls: false
+strict: true
+theme:
+  name: mkdocs
+nav:
+- Home: index.md
+- Getting started: getting-started.md
+- Worked example: worked-example.md
+- API Reference:
+  - Overview: api/core.md
+  - Core:
+    - interfaces: api/core/interfaces.md
+    - types: api/core/types.md
+  - Perception:
+    - deep_lane: api/perception/deep_lane.md
+    - detection: api/perception/detection.md
+    - distance: api/perception/distance.md
+    - evaluation: api/perception/evaluation.md
+    - gating: api/perception/gating.md
+    - hazard: api/perception/hazard.md
+    - lane: api/perception/lane.md
+    - lane_backend: api/perception/lane_backend.md
+    - lane_offset: api/perception/lane_offset.md
+    - lane_postprocessing: api/perception/lane_postprocessing.md
+    - lane_segmentation: api/perception/lane_segmentation.md
+    - multitask_road: api/perception/multitask_road.md
+    - pipeline: api/perception/pipeline.md
+    - range_obstacles: api/perception/range_obstacles.md
+    - runtime: api/perception/runtime.md
+    - segmentation: api/perception/segmentation.md
+    - sign_geometry: api/perception/sign_geometry.md
+    - sign_tracking: api/perception/sign_tracking.md
+    - stop_line: api/perception/stop_line.md
+    - target_lane_gaps: api/perception/target_lane_gaps.md
+    - tracking: api/perception/tracking.md
+    - traffic_light: api/perception/traffic_light.md
+    - traffic_sign: api/perception/traffic_sign.md
+    - traffic_sign_distance: api/perception/traffic_sign_distance.md
+    - traffic_sign_model: api/perception/traffic_sign_model.md
+    - traffic_sign_weights: api/perception/traffic_sign_weights.md
+    - unified_signs: api/perception/unified_signs.md
+    - yolo_detection: api/perception/yolo_detection.md
+  - Navigation:
+    - coordinates: api/navigation/coordinates.md
+  - Planning:
+    - basic_planner: api/planning/basic_planner.md
+    - lane_change: api/planning/lane_change.md
+    - overtaking: api/planning/overtaking.md
+    - overtaking_navigation_request: api/planning/overtaking_navigation_request.md
+    - overtaking_route_coordinator: api/planning/overtaking_route_coordinator.md
+  - Control:
+    - basic_controller: api/control/basic_controller.md
+  - Simulator adapters:
+    - carla/adapter: api/adapters/carla/adapter.md
+    - highway_env/adapter: api/adapters/highway_env/adapter.md
+    - webots/adapter: api/adapters/webots/adapter.md
+plugins:
+- search
+- mkdocstrings:
+    handlers:
+      python:
+        paths:
+        - src
+        options:
+          allow_inspection: false
+          docstring_style: google
+          show_source: true
+          show_root_heading: true
+          show_signature_annotations: true
+          show_if_no_docstring: true
+          show_signature: true
+          separate_signature: true
+          merge_init_into_class: true
+          members_order: source
+          filters:
+          - '!^_'
+markdown_extensions:
+- admonition
+- tables
+- toc:
+    permalink: true
+- pymdownx.snippets:
+    base_path:
+    - examples/docs
+    check_paths: true

@@ -1,0 +1,121 @@
+{
+  "recording": "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\perf-evidence\\perf-recording-20261022-a\\frames",
+  "frames": 121,
+  "iou_threshold": 0.5,
+  "baseline_size": 320,
+  "model": "yolo26n.pt",
+  "sizes": {
+    "320": {
+      "detections_total": 3,
+      "detections_per_class": {
+        "pedestrian": 1,
+        "vehicle": 2
+      },
+      "latency_ms": {
+        "mean": 21.542038844055536,
+        "p95": 9.124099975451827,
+        "max": 1645.7863000105135
+      },
+      "traffic_conditions": {
+        "total": 0,
+        "by_key": {}
+      }
+    },
+    "640": {
+      "detections_total": 21,
+      "detections_per_class": {
+        "vehicle": 21
+      },
+      "latency_ms": {
+        "mean": 9.156152891757136,
+        "p95": 9.579000005032867,
+        "max": 102.88549994584173
+      },
+      "traffic_conditions": {
+        "total": 0,
+        "by_key": {}
+      },
+      "vs_baseline": {
+        "frames": 121,
+        "frames_with_different_count_or_match": 24,
+        "per_class": {
+          "pedestrian": {
+            "matched": 0,
+            "only_other": 0,
+            "only_base": 1
+          },
+          "vehicle": {
+            "matched": 0,
+            "only_other": 21,
+            "only_base": 2
+          }
+        },
+        "from": 320,
+        "to": 640
+      },
+      "conditions_vs_baseline": {
+        "frames_identical": 121,
+        "frames_different": 0,
+        "conditions_missing": 0,
+        "conditions_extra": 0
+      }
+    },
+    "1280": {
+      "detections_total": 8,
+      "detections_per_class": {
+        "vehicle": 8
+      },
+      "latency_ms": {
+        "mean": 11.194995867592583,
+        "p95": 13.105700025334954,
+        "max": 108.44410001300275
+      },
+      "traffic_conditions": {
+        "total": 0,
+        "by_key": {}
+      },
+      "vs_baseline": {
+        "frames": 121,
+        "frames_with_different_count_or_match": 11,
+        "per_class": {
+          "pedestrian": {
+            "matched": 0,
+            "only_other": 0,
+            "only_base": 1
+          },
+          "vehicle": {
+            "matched": 0,
+            "only_other": 8,
+            "only_base": 2
+          }
+        },
+        "from": 320,
+        "to": 1280
+      },
+      "conditions_vs_baseline": {
+        "frames_identical": 121,
+        "frames_different": 0,
+        "conditions_missing": 0,
+        "conditions_extra": 0
+      }
+    }
+  },
+  "recorded_predictions_vs_baseline": {
+    "frames": 121,
+    "frames_with_different_count_or_match": 3,
+    "per_class": {
+      "pedestrian": {
+        "matched": 0,
+        "only_other": 1,
+        "only_base": 0
+      },
+      "vehicle": {
+        "matched": 0,
+        "only_other": 2,
+        "only_base": 0
+      }
+    },
+    "from": "recorded",
+    "to": 320
+  }
+}

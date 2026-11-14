@@ -1,0 +1,54 @@
+{
+  "schema": "integration_world/v1",
+  "base_world": "examples/webots_demo/worlds/group2_junction_f0.wbt",
+  "base_world_sha256": "f783ceff5548680d2fc67da04f4e793afb07f3dc0cdc21685414c6e52de64dad",
+  "derived_world_sha256": "bbc994a187c6964dd967a280928452a9f9d6a6cb1d0223a365333d9011981ac7",
+  "derived_world_text_sha256": "36b06afa0ab61ab20fc45c92b2c3fdc8d4f295a932b65c1a5df8360aa47fe4cc",
+  "previous_derived_world_sha256": "1826acdac211c4f90ffab4b602e516470f650f7e016e1393fcc26bf7eb66527a",
+  "line_endings": "crlf",
+  "previous_line_endings": "crlf except the inserted scene lines, which ended with a bare lf",
+  "previous_bare_lf_lines": [
+    9116,
+    9117,
+    9118,
+    9119,
+    9120,
+    9121,
+    9122,
+    9123,
+    9124,
+    9125,
+    9126,
+    9127,
+    9128,
+    9129,
+    9130,
+    9131,
+    9132,
+    9133,
+    9134
+  ],
+  "line_ending_note": "The world text is unchanged. The previous file wrote the inserted scene block with LF line endings, so its bytes and sha256 depended on how the edit was made. Converting exactly the listed lines back to LF reproduces the previous digest.",
+  "inserted_at_line": 9116,
+  "inserted_text": "DEF INTEGRATION_OBSTACLE ToyotaPriusSimple {\r\n  translation -1.75 -95.0 0.4\r\n  rotation 0 0 1 1.5707963267948966\r\n  color 0.75 0.15 0.18\r\n  name \"integration_obstacle\"\r\n}\r\nDEF INTEGRATION_STIMULUS Robot {\r\n  translation 0 0 0\r\n  name \"integration_stimulus\"\r\n  controller \"integration_stimulus\"\r\n  controllerArgs [\r\n    \"release_def=INTEGRATION_OBSTACLE\"\r\n    \"release_at_s=50.0\"\r\n    \"release_translation=-40.0 -95.0 0.4\"\r\n  ]\r\n  supervisor TRUE\r\n  children [\r\n  ]\r\n}\r\n",
+  "controller_argument": "junction_test",
+  "obstacles": [
+    {
+      "name": "INTEGRATION_OBSTACLE",
+      "x_m": -1.75,
+      "y_m": -95.0,
+      "yaw_rad": 1.5707963267948966
+    }
+  ],
+  "supervisor": {
+    "release_def": "INTEGRATION_OBSTACLE",
+    "release_at_s": 50.0,
+    "release_translation": [
+      -40.0,
+      -95.0,
+      0.4
+    ]
+  },
+  "unchanged": "every other byte of the base world is preserved",
+  "derived_world": "examples/webots_demo/worlds/group2_item5_combined_two_junction.wbt"
+}

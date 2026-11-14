@@ -1,0 +1,242 @@
+{
+  "schema": "junction_analysis/v2",
+  "analyzer_version": "junction_analysis/v2",
+  "run_id": "merge-baseline-junction-two",
+  "scenario": "two_junction",
+  "route_id": "j-two-junction",
+  "candidate_commit": "d6a140a86e372e8e0e869a7cad6534beee15a0f7",
+  "criteria_schema": "junction_closed_loop_tolerances/v2",
+  "criteria_sha256": "3a5bcf064d77370b2a704a5e1780313be3b372265b12b70595c6d109964aa108",
+  "run_criteria_sha256": "3a5bcf064d77370b2a704a5e1780313be3b372265b12b70595c6d109964aa108",
+  "analysis_basis": "pre_frozen_run_criteria",
+  "passed": true,
+  "failed_checks": [],
+  "unverified_checks": [],
+  "checks": {
+    "connector_sequence_matches_plan": true,
+    "observed_connectors": [
+      "G_C2:C00073",
+      "G_C3:C00102"
+    ],
+    "expected_connectors": [
+      "G_C2:C00073",
+      "G_C3:C00102"
+    ],
+    "route_epoch_constant": true,
+    "connector_actions": [
+      "straight"
+    ],
+    "handovers": [
+      {
+        "connector_id": "G_C2:C00073",
+        "trigger": "vision_expired_in_approach",
+        "lateral_m": 0.019,
+        "heading_deg": -0.064,
+        "vision_valid": false
+      },
+      {
+        "connector_id": "G_C3:C00102",
+        "trigger": "vision_expired_in_approach",
+        "lateral_m": 0.2165,
+        "heading_deg": 0.138,
+        "vision_valid": false
+      }
+    ],
+    "handover_geometry_ok": true,
+    "reacquisitions": [
+      {
+        "connector_id": "G_C2:C00073",
+        "exit_lane_id": "G_V_C_2_3:F0",
+        "stable_frames": 5
+      },
+      {
+        "connector_id": "G_C3:C00102",
+        "exit_lane_id": "G_H_3_C_D:F0",
+        "stable_frames": 5
+      }
+    ],
+    "reacquire_stability": {
+      "status": "verified",
+      "reason": "all handbacks meet the frames/time contract",
+      "contract": {
+        "frames_min": 3,
+        "hold_s": 0.3,
+        "max_age_s": 0.2
+      },
+      "missing_fields": [],
+      "handovers": [
+        {
+          "connector_id": "G_C2:C00073",
+          "exit_lane_id": "G_V_C_2_3:F0",
+          "status": "verified",
+          "reason": "verified",
+          "frames_required": 3,
+          "hold_required_s": 0.3,
+          "frames_observed": 5,
+          "duration_s": 0.31,
+          "stability_start_t": 37.57,
+          "handover_t": 37.88,
+          "distinct_observation_times": 4,
+          "max_observation_age_s": 0.09,
+          "checks": {
+            "frames_ok": true,
+            "duration_ok": true,
+            "freshness_ok": true,
+            "alignment_ok": true,
+            "identity_ok": true,
+            "count_consistent": true,
+            "observation_times_ok": true
+          },
+          "missing_fields": [],
+          "frames_from_counter": 5
+        },
+        {
+          "connector_id": "G_C3:C00102",
+          "exit_lane_id": "G_H_3_C_D:F0",
+          "status": "verified",
+          "reason": "verified",
+          "frames_required": 3,
+          "hold_required_s": 0.3,
+          "frames_observed": 5,
+          "duration_s": 0.31,
+          "stability_start_t": 68.92,
+          "handover_t": 69.23,
+          "distinct_observation_times": 4,
+          "max_observation_age_s": 0.09,
+          "checks": {
+            "frames_ok": true,
+            "duration_ok": true,
+            "freshness_ok": true,
+            "alignment_ok": true,
+            "identity_ok": true,
+            "count_consistent": true,
+            "observation_times_ok": true
+          },
+          "missing_fields": [],
+          "frames_from_counter": 5
+        }
+      ]
+    },
+    "reacquire_completed": true,
+    "reacquire_stability_ok": true,
+    "road_lateral_max_m": 0.024526025145230168,
+    "road_lateral_p95_m": 0.024289145721689834,
+    "exit_lateral_max_m": 0.25427679606983133,
+    "traverse_lateral_max_m": 0.5108579252177586,
+    "road_lateral_ok": true,
+    "exit_lateral_ok": true,
+    "traverse_lateral_ok": true,
+    "connector_speeds": [
+      {
+        "connector_id": "G_C2:C00073",
+        "speed_cap_mps": 5.0,
+        "target_max_mps": 5.0,
+        "speed_max_after_2s_mps": 4.92,
+        "target_within_cap": true,
+        "settled_within_cap": true
+      },
+      {
+        "connector_id": "G_C3:C00102",
+        "speed_cap_mps": 4.63976702343555,
+        "target_max_mps": 4.6398,
+        "speed_max_after_2s_mps": 4.569,
+        "target_within_cap": true,
+        "settled_within_cap": true
+      }
+    ],
+    "connector_speed_ok": true,
+    "map_frames_outside_region": 0,
+    "map_control_confined": true,
+    "map_source_frames": 2751,
+    "vision_source_frames": 5929,
+    "ordinary_road_vision_only": true,
+    "final_target_mps": 0.0,
+    "final_speed_mps": 0.0,
+    "final_phase": "ROAD_LANE_KEEP",
+    "final_stop_reason": null,
+    "final_emergency": false,
+    "stop_reason_is_route_end": true,
+    "final_at_rest": true,
+    "no_failure": true,
+    "rest_hold_s": 2.75,
+    "rest_hold_ok": true,
+    "final_front_remaining_m": 1.947,
+    "final_front_margin_ok": true,
+    "route_complete": true,
+    "phase_runs": [
+      {
+        "phase": "ROAD_LANE_KEEP",
+        "start_t": 0.01,
+        "end_t": 23.74,
+        "frames": 2374
+      },
+      {
+        "phase": "JUNCTION_APPROACH",
+        "start_t": 23.75,
+        "end_t": 23.89,
+        "frames": 15
+      },
+      {
+        "phase": "JUNCTION_TRAVERSE",
+        "start_t": 23.9,
+        "end_t": 37.56,
+        "frames": 1367
+      },
+      {
+        "phase": "LANE_REACQUIRE",
+        "start_t": 37.57,
+        "end_t": 37.87,
+        "frames": 31
+      },
+      {
+        "phase": "ROAD_LANE_KEEP",
+        "start_t": 37.88,
+        "end_t": 55.03,
+        "frames": 1716
+      },
+      {
+        "phase": "JUNCTION_APPROACH",
+        "start_t": 55.04,
+        "end_t": 55.69,
+        "frames": 66
+      },
+      {
+        "phase": "JUNCTION_TRAVERSE",
+        "start_t": 55.7,
+        "end_t": 68.91,
+        "frames": 1322
+      },
+      {
+        "phase": "LANE_REACQUIRE",
+        "start_t": 68.92,
+        "end_t": 69.22,
+        "frames": 31
+      },
+      {
+        "phase": "ROAD_LANE_KEEP",
+        "start_t": 69.23,
+        "end_t": 87.99,
+        "frames": 1877
+      }
+    ],
+    "phase_counts": {
+      "ROAD_LANE_KEEP": 5967,
+      "JUNCTION_APPROACH": 81,
+      "JUNCTION_TRAVERSE": 2689,
+      "LANE_REACQUIRE": 62
+    },
+    "source_counts": {
+      "none": 119,
+      "ego_corridor": 5929,
+      "junction_connector": 2689,
+      "junction_exit_lane": 62
+    },
+    "calibration_profiles": [
+      "None",
+      "issue49_static_approach_20261105"
+    ],
+    "records": 8799,
+    "t_first": 0.01,
+    "t_last": 87.99
+  }
+}

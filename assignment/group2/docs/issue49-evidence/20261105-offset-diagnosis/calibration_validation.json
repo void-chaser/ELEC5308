@@ -1,0 +1,100 @@
+{
+  "schema": "corridor_calibration_validation/v1",
+  "bias_m": 0.099206,
+  "source": "static_perception_20261105_6cal_3validation",
+  "rows": [
+    {
+      "pose": "static_centre_y280",
+      "group": "calibration",
+      "true_lateral_m": -6.96465551897063e-10,
+      "model_lateral_m": 0.0938671541544913,
+      "raw_error_m": 0.09386715485095685,
+      "calibrated_lateral_m": -0.0053388458455086996,
+      "calibrated_error_m": -0.005338845149043148
+    },
+    {
+      "pose": "static_centre_y300",
+      "group": "calibration",
+      "true_lateral_m": -6.96465551897063e-10,
+      "model_lateral_m": 0.09344796485954364,
+      "raw_error_m": 0.09344796555600919,
+      "calibrated_lateral_m": -0.0057580351404563634,
+      "calibrated_error_m": -0.0057580344439908115
+    },
+    {
+      "pose": "static_left_y280",
+      "group": "calibration",
+      "true_lateral_m": -0.5000000006965468,
+      "model_lateral_m": -0.3779415593514159,
+      "raw_error_m": 0.12205844134513094,
+      "calibrated_lateral_m": -0.4771475593514159,
+      "calibrated_error_m": 0.022852441345130925
+    },
+    {
+      "pose": "static_left_y300",
+      "group": "calibration",
+      "true_lateral_m": -0.5000000006965468,
+      "model_lateral_m": -0.37699502397039997,
+      "raw_error_m": 0.12300497672614685,
+      "calibrated_lateral_m": -0.4762010239704,
+      "calibrated_error_m": 0.023798976726146837
+    },
+    {
+      "pose": "static_right_y280",
+      "group": "calibration",
+      "true_lateral_m": 0.499999999303518,
+      "model_lateral_m": 0.5821607570772489,
+      "raw_error_m": 0.08216075777373089,
+      "calibrated_lateral_m": 0.4829547570772489,
+      "calibrated_error_m": -0.01704524222626913
+    },
+    {
+      "pose": "static_right_y300",
+      "group": "calibration",
+      "true_lateral_m": 0.499999999303518,
+      "model_lateral_m": 0.5806975423449816,
+      "raw_error_m": 0.08069754304146359,
+      "calibrated_lateral_m": 0.4814915423449816,
+      "calibrated_error_m": -0.018508456958536423
+    },
+    {
+      "pose": "static_val_centre_y260",
+      "group": "validation",
+      "true_lateral_m": -6.96465551897063e-10,
+      "model_lateral_m": 0.09529054048762767,
+      "raw_error_m": 0.09529054118409322,
+      "calibrated_lateral_m": -0.003915459512372335,
+      "calibrated_error_m": -0.003915458815906783
+    },
+    {
+      "pose": "static_val_left25_y260",
+      "group": "validation",
+      "true_lateral_m": -0.25000000069648154,
+      "model_lateral_m": -0.15858817729679334,
+      "raw_error_m": 0.0914118233996882,
+      "calibrated_lateral_m": -0.2577941772967933,
+      "calibrated_error_m": -0.007794176600311786
+    },
+    {
+      "pose": "static_val_right25_y260",
+      "group": "validation",
+      "true_lateral_m": 0.24999999930353378,
+      "model_lateral_m": 0.3622152949258472,
+      "raw_error_m": 0.11221529562231342,
+      "calibrated_lateral_m": 0.2630092949258472,
+      "calibrated_error_m": 0.0130092956223134
+    }
+  ],
+  "calibration_summary": {
+    "poses": 6,
+    "max_raw_error_m": 0.12300497672614685,
+    "max_calibrated_error_m": 0.023798976726146837,
+    "mean_calibrated_error_m": 0.015550332808186212
+  },
+  "validation_summary": {
+    "poses": 3,
+    "max_raw_error_m": 0.11221529562231342,
+    "max_calibrated_error_m": 0.0130092956223134,
+    "mean_calibrated_error_m": 0.008239643679510656
+  }
+}

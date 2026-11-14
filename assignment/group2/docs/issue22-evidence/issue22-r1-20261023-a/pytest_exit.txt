@@ -1,0 +1,2 @@
+command: python .pytest-workaround/run_pytest.py -q -p no:cacheprovider -p exitcode_plugin
+pytest_session_exitstatus=0

@@ -1,0 +1,59 @@
+{
+  "output": "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\issue29-evidence\\issue29-round3-20261023-c1\\phase4-neg-adjacent-lane-actor-F-left",
+  "process": {
+    "argv": [
+      "C:\\Users\\ziyan\\AppData\\Local\\Programs\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+      "--mode=fast",
+      "--batch",
+      "--stdout",
+      "--stderr",
+      "--heartbeat=1000",
+      "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\worlds\\group2_city_demo.wbt"
+    ],
+    "cwd": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo",
+    "started_at_utc": "2026-10-22T18:45:11.368185+00:00",
+    "wall_time_s": 88.7097237110138,
+    "wall_time_limit_s": 400,
+    "rendering_enabled": true,
+    "timed_out": false,
+    "exit_code": 0,
+    "root_pid": 28588,
+    "controller_pid_handshakes": [
+      20940,
+      33580
+    ],
+    "only_owned_process_tree_terminated": false,
+    "workstation_lock": {
+      "path": "D:\\Projects\\26-S2-Assignment2-Group2\\.webots_workstation.lock",
+      "owner": {
+        "schema": 1,
+        "issue": 22,
+        "run_id": "41759a21d7cf40cbb4a56677916ea564",
+        "pid": 4464,
+        "process_start_token": "134371682980380272",
+        "host": "Jackal-TX-AIR-2024",
+        "launcher": "run_issue22_scenario",
+        "argv": [
+          "examples/webots_demo/tools/run_issue22_scenario.py",
+          "--scenario",
+          "docs/issue29-evidence/issue29-round3-20261023-c1/neg_matrix.json",
+          "--case",
+          "adjacent_lane_actor_F_left",
+          "--output",
+          "docs/issue29-evidence/issue29-round3-20261023-c1/phase4-neg-adjacent-lane-actor-F-left",
+          "--mode",
+          "fast",
+          "--batch",
+          "--rendering"
+        ],
+        "cwd": "D:\\Projects\\26-S2-Assignment2-Group2",
+        "acquired_utc": "2026-10-22T18:45:10.262459+00:00",
+        "preexisting_webots_processes": []
+      },
+      "release": "released",
+      "events": []
+    }
+  },
+  "verifier_exit_code": 2,
+  "verifier_summary": "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\issue29-evidence\\issue29-round3-20261023-c1\\phase4-neg-adjacent-lane-actor-F-left\\acceptance_summary.json"
+}

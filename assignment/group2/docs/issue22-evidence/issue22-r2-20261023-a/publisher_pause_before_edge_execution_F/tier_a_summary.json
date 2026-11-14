@@ -1,0 +1,56 @@
+{
+  "exit_code": 0,
+  "expected_gate_branch_observed": true,
+  "fault": {
+    "authorized_rows_during_fault": 0,
+    "coverage_invalid_rows": 317,
+    "during_fault_rows": 61,
+    "emergency_stop_rows": 61,
+    "first_executing_time_s": 2.41,
+    "first_fresh_packet_after_recovery_s": 2.41,
+    "hold_span_s": 0.5999999999999999,
+    "recovered_time_s": 2.4,
+    "registry_mismatch_rows": 0,
+    "started_time_s": 1.8
+  },
+  "first_denied": {
+    "builder_denial_reason": "truth_snapshot_stale_or_future",
+    "coverage_valid": false,
+    "final_gate_reason": "observation_timestamp_invalid",
+    "front_closing_speed_mps": null,
+    "front_gap_m": null,
+    "front_ttc_s": null,
+    "observation_timestamp_s": null,
+    "packet_age_s": 0.2200000000000002,
+    "packet_timestamp_s": 1.79,
+    "rear_closing_speed_mps": null,
+    "rear_gap_m": null,
+    "rear_ttc_s": null,
+    "simulation_time_s": 2.0100000000000002
+  },
+  "oracles": {
+    "communication_smoke": null,
+    "dynamic_actor_motion_oracle": "NOT_APPLICABLE",
+    "independent_traffic_geometry_oracle": null,
+    "lane_change_completion_oracle": null,
+    "publisher_packet_oracle": null,
+    "receiver_publisher_correlation": "PASS",
+    "rejection_measurement_gate_oracle": null
+  },
+  "runtime_status": "RUN",
+  "scenario_id": "publisher_pause_before_edge_execution_F",
+  "simulation_time_s": 11.34,
+  "status": "PASS",
+  "timed_out": false,
+  "trace_rows": 1134,
+  "traffic": {
+    "expected_actor_roles_observed": {
+      "front": [],
+      "rear": []
+    },
+    "expected_adjacent_actor_excluded_from_target_lane": false,
+    "expected_front_and_rear_ids_observed": false,
+    "sample_count": 0
+  },
+  "wall_time_s": 77.50570774078369
+}

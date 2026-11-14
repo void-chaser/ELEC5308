@@ -1,0 +1,154 @@
+{
+  "generated_utc": "2026-10-22T03:54:36.614450+00:00",
+  "git": {
+    "head": "e9bb67de029115ac0ad4755f27488c166f9ed9ed",
+    "branch": "fix/post-merge-pr18-followup",
+    "dirty_entry_count": 147
+  },
+  "interpreter": {
+    "executable": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe",
+    "version": "3.12.14 | packaged by Anaconda, Inc. | (main, Aug 27 2026, 14:37:13) [MSC v.1942 64 bit (AMD64)]",
+    "torch_version": "2.14.0+cu126",
+    "cuda_available": true,
+    "cuda_version": "12.6"
+  },
+  "source_sha256": {
+    "src/group2_autonomy/perf.py": "eaaa37ccd28da212776fcd42295983dfd5ce84b04788ead17960c16f9b05596f",
+    "src/group2_autonomy/core/types.py": "91753f3d62a07524b9f1e3f7cab156af44d69fd8b1828f4e62e61ef71d786560",
+    "src/group2_autonomy/perception/gating.py": "286a6a0ca4909de97d4e299e96234b82460fc184be76152eed3067cb46ee37a0",
+    "src/group2_autonomy/perception/pipeline.py": "6fba908564e998517a0ed3ab502b9a24f48ee702f8b4a128236f8dcd00e944f5",
+    "src/group2_autonomy/perception/unified_signs.py": "ad2203117382ad945e771bc835effcd7129181a5403da3298548b6fc631dc0d2",
+    "src/group2_autonomy/perception/runtime.py": "b48e3f226676933b0b2315f7ffbc2036de57c779504155cb0bd979f150ddf790",
+    "src/group2_autonomy/adapters/webots/adapter.py": "c2a43a5b5f4cc83fdd436d91389a1e9576833d04ab2df6ed9c2426fb1e8757e6",
+    "src/group2_autonomy/planning/basic_planner.py": "c5147e18a4d2c16764b854e0d6d2153699699495f5246fc09e89fc9bfbca1b50",
+    "examples/webots_demo/controllers/group2_demo/group2_demo.py": "74a7cdfcde914e00045811881901b0e27188f1a08a3e2cc41ae8486b2a768d15",
+    "examples/webots_demo/controllers/group2_demo/demo_pipeline.py": "e08414be56e774fcec7f60f82dfad9cde4bc3474879dbd08399c8c085b9731ec",
+    "examples/webots_demo/controllers/lane_change_truth/lane_change_truth.py": "5c45e4b2c9b51b5a22b8df0817c20763b5960798652e580db023caa340691fba",
+    "examples/webots_demo/controllers/group2_demo/lane_change_observation.py": "3217a9a3f8ca6f4d2f7d5ad261ba08072612202a4cbd091f90cb48e1e8b8e8aa"
+  },
+  "scene_sha256": {
+    "examples/webots_demo/worlds/group2_city_demo.wbt": "a9de04d73d5b25c28fe3ced5e4c550bcea432b9e21955a278774e3d63671cf93",
+    "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json": "753648b7b36e66dd4aeb85ff6fe7e9f7adc2dd440f9fb1cc362fef4dcf3a4b84",
+    "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json": "e0165de2064c664d39ffd477e5afe8a185d37d1f2771cbefc0d19710d82ec065"
+  },
+  "runtime_ini_after_runs": {
+    "group2_demo": "[python]\nCOMMAND = C:/Users/ziyan/miniconda3/envs/elec5308/python.exe",
+    "lane_change_truth": "[python]\nCOMMAND = C:/Users/ziyan/miniconda3/envs/elec5308/python.exe",
+    "city_traffic_lights": "[python]\nCOMMAND = C:/Users/ziyan/miniconda3/envs/elec5308/python.exe"
+  },
+  "workstation_lock_present": false,
+  "runs": [
+    {
+      "run_dir": "docs\\issue21-evidence\\serial-round-20261022-r2a\\run-normal-F-left",
+      "command": {
+        "argv": [
+          "C:\\Users\\ziyan\\AppData\\Local\\Programs\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+          "--mode=fast",
+          "--batch",
+          "--stdout",
+          "--stderr",
+          "--heartbeat=1000",
+          "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\worlds\\group2_city_demo.wbt"
+        ],
+        "cwd": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo",
+        "controller_python": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe",
+        "launch_profile": {
+          "mode": "fast",
+          "batch": true,
+          "rendering_enabled": true,
+          "scenario_test_mode": true
+        },
+        "environment_overrides": {
+          "WEBOTS_HOME": "C:\\Users\\ziyan\\AppData\\Local\\Programs\\Webots",
+          "WEBOTS_CONTROLLER_PATH": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\controllers",
+          "PYTHONDONTWRITEBYTECODE": "1"
+        }
+      },
+      "process": {
+        "wall_time_s": 158.50514888763428,
+        "exit_code": 0,
+        "timed_out": false,
+        "rendering_enabled": true,
+        "lock_path": "D:\\Projects\\26-S2-Assignment2-Group2\\.webots_workstation.lock",
+        "lock_release": "released",
+        "lock_events": []
+      },
+      "manifest": {
+        "run_id": "7049572f80364976bb0e360bb4ea94f1",
+        "scenario_id": "normal_F_left",
+        "webots_mode": "fast",
+        "batch": true,
+        "rendering_enabled": true,
+        "world_sha256": "a9de04d73d5b25c28fe3ced5e4c550bcea432b9e21955a278774e3d63671cf93",
+        "policy_sha256": "753648b7b36e66dd4aeb85ff6fe7e9f7adc2dd440f9fb1cc362fef4dcf3a4b84",
+        "waypoint_graph_sha256": "e0165de2064c664d39ffd477e5afe8a185d37d1f2771cbefc0d19710d82ec065",
+        "workspace_fingerprint_sha256": "6101c65f6795edcd60033eb28ff99c92a9092a9a2f39f64429a4b69ba785954e",
+        "controller_python": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe"
+      }
+    },
+    {
+      "run_dir": "docs\\issue21-evidence\\serial-round-20261022-r2a\\run-normal-F-left-r2",
+      "command": {
+        "argv": [
+          "C:\\Users\\ziyan\\AppData\\Local\\Programs\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+          "--mode=fast",
+          "--batch",
+          "--stdout",
+          "--stderr",
+          "--heartbeat=1000",
+          "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\worlds\\group2_city_demo.wbt"
+        ],
+        "cwd": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo",
+        "controller_python": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe",
+        "launch_profile": {
+          "mode": "fast",
+          "batch": true,
+          "rendering_enabled": true,
+          "scenario_test_mode": true
+        },
+        "environment_overrides": {
+          "WEBOTS_HOME": "C:\\Users\\ziyan\\AppData\\Local\\Programs\\Webots",
+          "WEBOTS_CONTROLLER_PATH": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\controllers",
+          "PYTHONDONTWRITEBYTECODE": "1"
+        }
+      },
+      "process": {
+        "wall_time_s": 243.32722759246826,
+        "exit_code": 0,
+        "timed_out": false,
+        "rendering_enabled": true,
+        "lock_path": "D:\\Projects\\26-S2-Assignment2-Group2\\.webots_workstation.lock",
+        "lock_release": "released",
+        "lock_events": []
+      },
+      "manifest": {
+        "run_id": "e260a6b1d6ac425cba06cabb6b7a01d7",
+        "scenario_id": "normal_F_left",
+        "webots_mode": "fast",
+        "batch": true,
+        "rendering_enabled": true,
+        "world_sha256": "a9de04d73d5b25c28fe3ced5e4c550bcea432b9e21955a278774e3d63671cf93",
+        "policy_sha256": "753648b7b36e66dd4aeb85ff6fe7e9f7adc2dd440f9fb1cc362fef4dcf3a4b84",
+        "waypoint_graph_sha256": "e0165de2064c664d39ffd477e5afe8a185d37d1f2771cbefc0d19710d82ec065",
+        "workspace_fingerprint_sha256": "6101c65f6795edcd60033eb28ff99c92a9092a9a2f39f64429a4b69ba785954e",
+        "controller_python": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe"
+      }
+    },
+    {
+      "run_dir": "docs\\issue21-evidence\\serial-round-20261022-r2a\\check-only",
+      "command": null,
+      "manifest": {
+        "run_id": "8b58986676124277be689245083b2fdb",
+        "scenario_id": "normal_F_left",
+        "webots_mode": "fast",
+        "batch": true,
+        "rendering_enabled": true,
+        "world_sha256": "a9de04d73d5b25c28fe3ced5e4c550bcea432b9e21955a278774e3d63671cf93",
+        "policy_sha256": "753648b7b36e66dd4aeb85ff6fe7e9f7adc2dd440f9fb1cc362fef4dcf3a4b84",
+        "waypoint_graph_sha256": "e0165de2064c664d39ffd477e5afe8a185d37d1f2771cbefc0d19710d82ec065",
+        "workspace_fingerprint_sha256": "6101c65f6795edcd60033eb28ff99c92a9092a9a2f39f64429a4b69ba785954e",
+        "controller_python": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe"
+      }
+    }
+  ]
+}

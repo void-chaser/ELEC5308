@@ -1,0 +1,613 @@
+{
+  "overall": "PASS",
+  "runs": [
+    {
+      "scenario": "idle",
+      "run_id": "vn-idle-final",
+      "status": "PASS",
+      "destination_id": null,
+      "candidate_commit": "4a8502d899d46362e6f0d37638ce1638b50591e6",
+      "world_sha256": "05b3f60bb58c3565ca97b276611cfdc2ef331a9cb69cac31feedae63a6589a9a",
+      "criteria_sha256": "15e717ecc842a1de271214cc6d2db7cb07b4093099565c4ac251f6db162253ae",
+      "records": 1240,
+      "t_last": 12.4,
+      "wall_duration_s": 27.553,
+      "source_unchanged": true,
+      "cpu_crash": false,
+      "checks": {
+        "provenance": "PASS",
+        "entry_and_channels": "PASS",
+        "hold_before_go": "PASS",
+        "idle": "PASS"
+      },
+      "measured": {
+        "provenance": {
+          "candidate_commit": "4a8502d899d46362e6f0d37638ce1638b50591e6",
+          "criteria_sha256": "15e717ecc842a1de271214cc6d2db7cb07b4093099565c4ac251f6db162253ae",
+          "world_sha256": "05b3f60bb58c3565ca97b276611cfdc2ef331a9cb69cac31feedae63a6589a9a",
+          "records": 1240,
+          "t_last": 12.4,
+          "source_unchanged": true,
+          "controller_crash": false
+        },
+        "entry_and_channels": {
+          "frame_modes": [
+            "vision_navigation"
+          ],
+          "channels": [
+            "lidar",
+            "lights",
+            "objects"
+          ],
+          "env": {
+            "GROUP2_VISION_NAV_AUTHORISED": "1",
+            "GROUP2_INTEGRATION_OBJECTS": "1",
+            "GROUP2_INTEGRATION_LIDAR": "1",
+            "GROUP2_INTEGRATION_LIGHTS": "1",
+            "GROUP2_INTEGRATION_SIGNS": "0",
+            "GROUP2_FRAME_TRACE": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-vision-navigation\\acceptance-final\\idle\\frames.jsonl",
+            "GROUP2_VISION_NAV_REQUEST": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-vision-navigation\\acceptance-final\\idle\\vision_navigation_request.json",
+            "GROUP2_CRASH_LOG": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-vision-navigation\\acceptance-final\\idle\\controller_crash.log",
+            "LANE_CHANGE_RUN_ID": "vn-idle-final"
+          },
+          "traffic_observation_frames": 541
+        },
+        "hold_before_go": {
+          "cycles": 1240,
+          "max_speed_mps": 0.014,
+          "max_target_mps": 0.0,
+          "first_state": "WAITING_FOR_DESTINATION"
+        },
+        "idle": {
+          "max_speed_mps": 0.014,
+          "cycles": 1240
+        }
+      },
+      "failed_checks": []
+    },
+    {
+      "scenario": "single_junction",
+      "run_id": "vn-single_junction-final",
+      "status": "PASS",
+      "destination_id": "C2_STRAIGHT",
+      "candidate_commit": "4a8502d899d46362e6f0d37638ce1638b50591e6",
+      "world_sha256": "05b3f60bb58c3565ca97b276611cfdc2ef331a9cb69cac31feedae63a6589a9a",
+      "criteria_sha256": "15e717ecc842a1de271214cc6d2db7cb07b4093099565c4ac251f6db162253ae",
+      "records": 5659,
+      "t_last": 56.59,
+      "wall_duration_s": 85.057,
+      "source_unchanged": true,
+      "cpu_crash": false,
+      "checks": {
+        "provenance": "PASS",
+        "entry_and_channels": "PASS",
+        "hold_before_go": "PASS",
+        "control_ownership": "PASS",
+        "go_and_arrival": "PASS"
+      },
+      "measured": {
+        "provenance": {
+          "candidate_commit": "4a8502d899d46362e6f0d37638ce1638b50591e6",
+          "criteria_sha256": "15e717ecc842a1de271214cc6d2db7cb07b4093099565c4ac251f6db162253ae",
+          "world_sha256": "05b3f60bb58c3565ca97b276611cfdc2ef331a9cb69cac31feedae63a6589a9a",
+          "records": 5659,
+          "t_last": 56.59,
+          "source_unchanged": true,
+          "controller_crash": false
+        },
+        "entry_and_channels": {
+          "frame_modes": [
+            "vision_navigation"
+          ],
+          "channels": [
+            "lidar",
+            "lights",
+            "objects"
+          ],
+          "env": {
+            "GROUP2_VISION_NAV_AUTHORISED": "1",
+            "GROUP2_INTEGRATION_OBJECTS": "1",
+            "GROUP2_INTEGRATION_LIDAR": "1",
+            "GROUP2_INTEGRATION_LIGHTS": "1",
+            "GROUP2_INTEGRATION_SIGNS": "0",
+            "GROUP2_FRAME_TRACE": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-vision-navigation\\acceptance-final\\single_junction\\frames.jsonl",
+            "GROUP2_VISION_NAV_REQUEST": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-vision-navigation\\acceptance-final\\single_junction\\vision_navigation_request.json",
+            "GROUP2_CRASH_LOG": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-vision-navigation\\acceptance-final\\single_junction\\controller_crash.log",
+            "LANE_CHANGE_RUN_ID": "vn-single_junction-final"
+          },
+          "traffic_observation_frames": 4580
+        },
+        "hold_before_go": {
+          "cycles": 414,
+          "max_speed_mps": 0.014,
+          "max_target_mps": 0.0,
+          "first_state": "WAITING_FOR_DESTINATION"
+        },
+        "control_ownership": {
+          "path_sources": [
+            "ego_corridor",
+            "junction_connector",
+            "junction_exit_lane",
+            "none"
+          ],
+          "connectors": [
+            "G_C2:C00073"
+          ],
+          "road_cycles": 3410,
+          "visual_road_cycles": 3410,
+          "map_on_road_cycles": 0,
+          "vision_loss_road_cycles": 0,
+          "vision_loss_over_cap": 0,
+          "map_cycles_outside_phases": 0
+        },
+        "go_and_arrival": {
+          "go_requests": 1,
+          "final_state": "ARRIVED",
+          "station_m": 226.804,
+          "goal_station_m": 232.42860000000002,
+          "arrival_hold_s": 1.65,
+          "route_epoch": 1,
+          "classification": "direct_legal"
+        }
+      },
+      "failed_checks": []
+    },
+    {
+      "scenario": "two_junctions",
+      "run_id": "vn-two_junctions-final",
+      "status": "PASS",
+      "destination_id": "C3_RIGHT",
+      "candidate_commit": "4a8502d899d46362e6f0d37638ce1638b50591e6",
+      "world_sha256": "05b3f60bb58c3565ca97b276611cfdc2ef331a9cb69cac31feedae63a6589a9a",
+      "criteria_sha256": "15e717ecc842a1de271214cc6d2db7cb07b4093099565c4ac251f6db162253ae",
+      "records": 9899,
+      "t_last": 98.99,
+      "wall_duration_s": 141.602,
+      "source_unchanged": true,
+      "cpu_crash": false,
+      "checks": {
+        "provenance": "PASS",
+        "entry_and_channels": "PASS",
+        "hold_before_go": "PASS",
+        "control_ownership": "PASS",
+        "go_and_arrival": "PASS"
+      },
+      "measured": {
+        "provenance": {
+          "candidate_commit": "4a8502d899d46362e6f0d37638ce1638b50591e6",
+          "criteria_sha256": "15e717ecc842a1de271214cc6d2db7cb07b4093099565c4ac251f6db162253ae",
+          "world_sha256": "05b3f60bb58c3565ca97b276611cfdc2ef331a9cb69cac31feedae63a6589a9a",
+          "records": 9899,
+          "t_last": 98.99,
+          "source_unchanged": true,
+          "controller_crash": false
+        },
+        "entry_and_channels": {
+          "frame_modes": [
+            "vision_navigation"
+          ],
+          "channels": [
+            "lidar",
+            "lights",
+            "objects"
+          ],
+          "env": {
+            "GROUP2_VISION_NAV_AUTHORISED": "1",
+            "GROUP2_INTEGRATION_OBJECTS": "1",
+            "GROUP2_INTEGRATION_LIDAR": "1",
+            "GROUP2_INTEGRATION_LIGHTS": "1",
+            "GROUP2_INTEGRATION_SIGNS": "0",
+            "GROUP2_FRAME_TRACE": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-vision-navigation\\acceptance-final\\two_junctions\\frames.jsonl",
+            "GROUP2_VISION_NAV_REQUEST": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-vision-navigation\\acceptance-final\\two_junctions\\vision_navigation_request.json",
+            "GROUP2_CRASH_LOG": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-vision-navigation\\acceptance-final\\two_junctions\\controller_crash.log",
+            "LANE_CHANGE_RUN_ID": "vn-two_junctions-final"
+          },
+          "traffic_observation_frames": 8410
+        },
+        "hold_before_go": {
+          "cycles": 435,
+          "max_speed_mps": 0.014,
+          "max_target_mps": 0.0,
+          "first_state": "WAITING_FOR_DESTINATION"
+        },
+        "control_ownership": {
+          "path_sources": [
+            "ego_corridor",
+            "junction_connector",
+            "junction_exit_lane",
+            "none"
+          ],
+          "connectors": [
+            "G_C2:C00073",
+            "G_C3:C00102"
+          ],
+          "road_cycles": 5497,
+          "visual_road_cycles": 5437,
+          "map_on_road_cycles": 0,
+          "vision_loss_road_cycles": 60,
+          "vision_loss_over_cap": 0,
+          "map_cycles_outside_phases": 0
+        },
+        "go_and_arrival": {
+          "go_requests": 1,
+          "final_state": "ARRIVED",
+          "station_m": 389.625,
+          "goal_station_m": 395.2494621091149,
+          "arrival_hold_s": 1.78,
+          "route_epoch": 1,
+          "classification": "direct_legal"
+        }
+      },
+      "failed_checks": []
+    },
+    {
+      "scenario": "phase_shift",
+      "run_id": "vn-phase_shift-final",
+      "status": "PASS",
+      "destination_id": "C2_STRAIGHT",
+      "candidate_commit": "4a8502d899d46362e6f0d37638ce1638b50591e6",
+      "world_sha256": "05b3f60bb58c3565ca97b276611cfdc2ef331a9cb69cac31feedae63a6589a9a",
+      "criteria_sha256": "15e717ecc842a1de271214cc6d2db7cb07b4093099565c4ac251f6db162253ae",
+      "records": 7079,
+      "t_last": 70.79,
+      "wall_duration_s": 101.03,
+      "source_unchanged": true,
+      "cpu_crash": false,
+      "checks": {
+        "provenance": "PASS",
+        "entry_and_channels": "PASS",
+        "hold_before_go": "PASS",
+        "control_ownership": "PASS",
+        "go_and_arrival": "PASS"
+      },
+      "measured": {
+        "provenance": {
+          "candidate_commit": "4a8502d899d46362e6f0d37638ce1638b50591e6",
+          "criteria_sha256": "15e717ecc842a1de271214cc6d2db7cb07b4093099565c4ac251f6db162253ae",
+          "world_sha256": "05b3f60bb58c3565ca97b276611cfdc2ef331a9cb69cac31feedae63a6589a9a",
+          "records": 7079,
+          "t_last": 70.79,
+          "source_unchanged": true,
+          "controller_crash": false
+        },
+        "entry_and_channels": {
+          "frame_modes": [
+            "vision_navigation"
+          ],
+          "channels": [
+            "lidar",
+            "lights",
+            "objects"
+          ],
+          "env": {
+            "GROUP2_VISION_NAV_AUTHORISED": "1",
+            "GROUP2_INTEGRATION_OBJECTS": "1",
+            "GROUP2_INTEGRATION_LIDAR": "1",
+            "GROUP2_INTEGRATION_LIGHTS": "1",
+            "GROUP2_INTEGRATION_SIGNS": "0",
+            "GROUP2_FRAME_TRACE": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-vision-navigation\\acceptance-final\\phase_shift\\frames.jsonl",
+            "GROUP2_VISION_NAV_REQUEST": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-vision-navigation\\acceptance-final\\phase_shift\\vision_navigation_request.json",
+            "GROUP2_CRASH_LOG": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-vision-navigation\\acceptance-final\\phase_shift\\controller_crash.log",
+            "LANE_CHANGE_RUN_ID": "vn-phase_shift-final"
+          },
+          "traffic_observation_frames": 5460
+        },
+        "hold_before_go": {
+          "cycles": 1120,
+          "max_speed_mps": 0.014,
+          "max_target_mps": 0.0,
+          "first_state": "WAITING_FOR_DESTINATION"
+        },
+        "control_ownership": {
+          "path_sources": [
+            "ego_corridor",
+            "junction_connector",
+            "junction_exit_lane",
+            "none"
+          ],
+          "connectors": [
+            "G_C2:C00073"
+          ],
+          "road_cycles": 3410,
+          "visual_road_cycles": 3410,
+          "map_on_road_cycles": 0,
+          "vision_loss_road_cycles": 0,
+          "vision_loss_over_cap": 0,
+          "map_cycles_outside_phases": 0
+        },
+        "go_and_arrival": {
+          "go_requests": 1,
+          "final_state": "ARRIVED",
+          "station_m": 226.804,
+          "goal_station_m": 232.42860000000002,
+          "arrival_hold_s": 1.23,
+          "route_epoch": 1,
+          "classification": "direct_legal"
+        }
+      },
+      "failed_checks": []
+    },
+    {
+      "scenario": "detour",
+      "run_id": "vn-detour-final",
+      "status": "PASS",
+      "destination_id": "LEFT_EXIT_DETOUR",
+      "candidate_commit": "4a8502d899d46362e6f0d37638ce1638b50591e6",
+      "world_sha256": "05b3f60bb58c3565ca97b276611cfdc2ef331a9cb69cac31feedae63a6589a9a",
+      "criteria_sha256": "15e717ecc842a1de271214cc6d2db7cb07b4093099565c4ac251f6db162253ae",
+      "records": 20720,
+      "t_last": 207.2,
+      "wall_duration_s": 291.772,
+      "source_unchanged": true,
+      "cpu_crash": false,
+      "checks": {
+        "provenance": "PASS",
+        "entry_and_channels": "PASS",
+        "hold_before_go": "PASS",
+        "control_ownership": "PASS",
+        "go_and_arrival": "PASS",
+        "detour": "PASS"
+      },
+      "measured": {
+        "provenance": {
+          "candidate_commit": "4a8502d899d46362e6f0d37638ce1638b50591e6",
+          "criteria_sha256": "15e717ecc842a1de271214cc6d2db7cb07b4093099565c4ac251f6db162253ae",
+          "world_sha256": "05b3f60bb58c3565ca97b276611cfdc2ef331a9cb69cac31feedae63a6589a9a",
+          "records": 20720,
+          "t_last": 207.2,
+          "source_unchanged": true,
+          "controller_crash": false
+        },
+        "entry_and_channels": {
+          "frame_modes": [
+            "vision_navigation"
+          ],
+          "channels": [
+            "lidar",
+            "lights",
+            "objects"
+          ],
+          "env": {
+            "GROUP2_VISION_NAV_AUTHORISED": "1",
+            "GROUP2_INTEGRATION_OBJECTS": "1",
+            "GROUP2_INTEGRATION_LIDAR": "1",
+            "GROUP2_INTEGRATION_LIGHTS": "1",
+            "GROUP2_INTEGRATION_SIGNS": "0",
+            "GROUP2_FRAME_TRACE": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-vision-navigation\\acceptance-final\\detour\\frames.jsonl",
+            "GROUP2_VISION_NAV_REQUEST": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-vision-navigation\\acceptance-final\\detour\\vision_navigation_request.json",
+            "GROUP2_CRASH_LOG": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-vision-navigation\\acceptance-final\\detour\\controller_crash.log",
+            "LANE_CHANGE_RUN_ID": "vn-detour-final"
+          },
+          "traffic_observation_frames": 17421
+        },
+        "hold_before_go": {
+          "cycles": 435,
+          "max_speed_mps": 0.014,
+          "max_target_mps": 0.0,
+          "first_state": "WAITING_FOR_DESTINATION"
+        },
+        "control_ownership": {
+          "path_sources": [
+            "ego_corridor",
+            "junction_connector",
+            "junction_exit_lane",
+            "none"
+          ],
+          "connectors": [
+            "G_C2:C00073",
+            "G_C2:C00100",
+            "G_C3:C00102",
+            "G_D2:C00164",
+            "G_D3:C00197"
+          ],
+          "road_cycles": 10529,
+          "visual_road_cycles": 10379,
+          "map_on_road_cycles": 0,
+          "vision_loss_road_cycles": 150,
+          "vision_loss_over_cap": 0,
+          "map_cycles_outside_phases": 0
+        },
+        "go_and_arrival": {
+          "go_requests": 1,
+          "final_state": "ARRIVED",
+          "station_m": 839.325,
+          "goal_station_m": 844.9491546870614,
+          "arrival_hold_s": 1.57,
+          "route_epoch": 1,
+          "classification": "legal_detour"
+        },
+        "detour": {
+          "classification": "legal_detour",
+          "occurrences": [
+            {
+              "index": 0,
+              "junction_id": "G_C2",
+              "occurrence": 1,
+              "connector_id": "G_C2:C00073",
+              "action": "straight",
+              "entry_station_m": 127.0,
+              "exit_station_m": 173.0
+            },
+            {
+              "index": 1,
+              "junction_id": "G_C3",
+              "occurrence": 1,
+              "connector_id": "G_C3:C00102",
+              "action": "right",
+              "entry_station_m": 277.00000000000006,
+              "exit_station_m": 317.9923621091147
+            },
+            {
+              "index": 2,
+              "junction_id": "G_D3",
+              "occurrence": 1,
+              "connector_id": "G_D3:C00197",
+              "action": "right",
+              "entry_station_m": 421.992362109115,
+              "exit_station_m": 462.98472421822964
+            },
+            {
+              "index": 3,
+              "junction_id": "G_D2",
+              "occurrence": 1,
+              "connector_id": "G_D2:C00164",
+              "action": "right",
+              "entry_station_m": 566.98472421823,
+              "exit_station_m": 617.4986406167236
+            },
+            {
+              "index": 4,
+              "junction_id": "G_C2",
+              "occurrence": 2,
+              "connector_id": "G_C2:C00100",
+              "action": "straight",
+              "entry_station_m": 721.498640616724,
+              "exit_station_m": 767.6920546870612
+            }
+          ],
+          "executed_connectors": [
+            "G_C2:C00073",
+            "G_C2:C00100",
+            "G_C3:C00102",
+            "G_D2:C00164",
+            "G_D3:C00197"
+          ]
+        }
+      },
+      "failed_checks": []
+    },
+    {
+      "scenario": "stop",
+      "run_id": "vn-stop-final",
+      "status": "PASS",
+      "destination_id": "C3_RIGHT",
+      "candidate_commit": "4a8502d899d46362e6f0d37638ce1638b50591e6",
+      "world_sha256": "05b3f60bb58c3565ca97b276611cfdc2ef331a9cb69cac31feedae63a6589a9a",
+      "criteria_sha256": "15e717ecc842a1de271214cc6d2db7cb07b4093099565c4ac251f6db162253ae",
+      "records": 6059,
+      "t_last": 60.59,
+      "wall_duration_s": 85.117,
+      "source_unchanged": true,
+      "cpu_crash": false,
+      "checks": {
+        "provenance": "PASS",
+        "entry_and_channels": "PASS",
+        "hold_before_go": "PASS",
+        "stop": "PASS"
+      },
+      "measured": {
+        "provenance": {
+          "candidate_commit": "4a8502d899d46362e6f0d37638ce1638b50591e6",
+          "criteria_sha256": "15e717ecc842a1de271214cc6d2db7cb07b4093099565c4ac251f6db162253ae",
+          "world_sha256": "05b3f60bb58c3565ca97b276611cfdc2ef331a9cb69cac31feedae63a6589a9a",
+          "records": 6059,
+          "t_last": 60.59,
+          "source_unchanged": true,
+          "controller_crash": false
+        },
+        "entry_and_channels": {
+          "frame_modes": [
+            "vision_navigation"
+          ],
+          "channels": [
+            "lidar",
+            "lights",
+            "objects"
+          ],
+          "env": {
+            "GROUP2_VISION_NAV_AUTHORISED": "1",
+            "GROUP2_INTEGRATION_OBJECTS": "1",
+            "GROUP2_INTEGRATION_LIDAR": "1",
+            "GROUP2_INTEGRATION_LIGHTS": "1",
+            "GROUP2_INTEGRATION_SIGNS": "0",
+            "GROUP2_FRAME_TRACE": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-vision-navigation\\acceptance-final\\stop\\frames.jsonl",
+            "GROUP2_VISION_NAV_REQUEST": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-vision-navigation\\acceptance-final\\stop\\vision_navigation_request.json",
+            "GROUP2_CRASH_LOG": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-vision-navigation\\acceptance-final\\stop\\controller_crash.log",
+            "LANE_CHANGE_RUN_ID": "vn-stop-final"
+          },
+          "traffic_observation_frames": 5330
+        },
+        "hold_before_go": {
+          "cycles": 456,
+          "max_speed_mps": 0.014,
+          "max_target_mps": 0.0,
+          "first_state": "WAITING_FOR_DESTINATION"
+        },
+        "stop": {
+          "stopped_at_s": 24.28,
+          "late_go_accepted": 0,
+          "stopping_time_s": 0.59,
+          "moved_after_rest_cycles": 0,
+          "final_state": "STOPPED"
+        }
+      },
+      "failed_checks": []
+    },
+    {
+      "scenario": "reject",
+      "run_id": "vn-reject-final",
+      "status": "PASS",
+      "destination_id": "PARK_01",
+      "candidate_commit": "4a8502d899d46362e6f0d37638ce1638b50591e6",
+      "world_sha256": "05b3f60bb58c3565ca97b276611cfdc2ef331a9cb69cac31feedae63a6589a9a",
+      "criteria_sha256": "15e717ecc842a1de271214cc6d2db7cb07b4093099565c4ac251f6db162253ae",
+      "records": 780,
+      "t_last": 7.8,
+      "wall_duration_s": 19.863,
+      "source_unchanged": true,
+      "cpu_crash": false,
+      "checks": {
+        "provenance": "PASS",
+        "entry_and_channels": "PASS",
+        "hold_before_go": "PASS",
+        "reject": "PASS"
+      },
+      "measured": {
+        "provenance": {
+          "candidate_commit": "4a8502d899d46362e6f0d37638ce1638b50591e6",
+          "criteria_sha256": "15e717ecc842a1de271214cc6d2db7cb07b4093099565c4ac251f6db162253ae",
+          "world_sha256": "05b3f60bb58c3565ca97b276611cfdc2ef331a9cb69cac31feedae63a6589a9a",
+          "records": 780,
+          "t_last": 7.8,
+          "source_unchanged": true,
+          "controller_crash": false
+        },
+        "entry_and_channels": {
+          "frame_modes": [
+            "vision_navigation"
+          ],
+          "channels": [
+            "lidar",
+            "lights",
+            "objects"
+          ],
+          "env": {
+            "GROUP2_VISION_NAV_AUTHORISED": "1",
+            "GROUP2_INTEGRATION_OBJECTS": "1",
+            "GROUP2_INTEGRATION_LIDAR": "1",
+            "GROUP2_INTEGRATION_LIGHTS": "1",
+            "GROUP2_INTEGRATION_SIGNS": "0",
+            "GROUP2_FRAME_TRACE": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-vision-navigation\\acceptance-final\\reject\\frames.jsonl",
+            "GROUP2_VISION_NAV_REQUEST": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-vision-navigation\\acceptance-final\\reject\\vision_navigation_request.json",
+            "GROUP2_CRASH_LOG": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-vision-navigation\\acceptance-final\\reject\\controller_crash.log",
+            "LANE_CHANGE_RUN_ID": "vn-reject-final"
+          },
+          "traffic_observation_frames": 81
+        },
+        "hold_before_go": {
+          "cycles": 456,
+          "max_speed_mps": 0.014,
+          "max_target_mps": 0.0,
+          "first_state": "WAITING_FOR_DESTINATION"
+        },
+        "reject": {
+          "final_state": "ERROR",
+          "reason": "parking into a PARK bay is outside this delivery",
+          "accepted_requests": 0,
+          "moving_cycles": 0
+        }
+      },
+      "failed_checks": []
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+runs scanned: 6 total unsafe: 0
+front_and_rear_far_F_left PASS rows 1107 auth 809 unsafe 0
+front_and_rear_far_B_right PASS rows 1100 auth 801 unsafe 0
+front_gap_below_15_B_right PASS rows 277 auth 0 unsafe 0
+rear_gap_below_15_F_right PASS rows 277 auth 0 unsafe 0
+publisher_pause_during_execution_B_left PASS rows 1140 auth 85 unsafe 0
+normal_F_left PASS rows 4500 auth 779 unsafe 0

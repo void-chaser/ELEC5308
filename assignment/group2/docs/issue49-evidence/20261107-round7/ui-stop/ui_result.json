@@ -1,0 +1,22 @@
+{
+  "url": "http://localhost:1234/robot_windows/group2_navigation_map/group2_navigation_map.html?name=vehicle",
+  "dest": "EXIT_G_V_B_1_2",
+  "mode": "stop",
+  "ready": "WAITING_FOR_DESTINATION",
+  "finalStatus": "STOPPED",
+  "stoppedDetail": "Destination EXIT_G_V_B_1_2 · Phase STOP · Path none — operator_stop",
+  "lateGo": {
+    "status": "STOPPED",
+    "detail": "Destination EXIT_G_V_B_1_2 · Phase STOP · Path none — operator_stop"
+  },
+  "transitions": [
+    {
+      "at": "2026-11-07T00:55:02.596Z",
+      "status": "DRIVING"
+    },
+    {
+      "at": "2026-11-07T00:55:03.005Z",
+      "status": "STOPPED"
+    }
+  ]
+}

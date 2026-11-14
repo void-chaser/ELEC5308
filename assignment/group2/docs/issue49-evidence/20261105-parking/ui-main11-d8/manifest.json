@@ -1,0 +1,40 @@
+{
+  "schema": "robot_window_session/v1",
+  "session": "ui-main11-d8",
+  "profile": "vision_default",
+  "destination_id": "EXIT_G_H_3_A_B",
+  "main_index": 8,
+  "exit_number": 9,
+  "parking_space_id": "PARK_G_H_3_A_B_R_04",
+  "screenshots": [
+    {
+      "file": "01-main-11-map.png",
+      "shows": "fixed S and 11 E markers on the full map"
+    },
+    {
+      "file": "02-d8-selected.png",
+      "shows": "D8 selected in the main dropdown"
+    },
+    {
+      "file": "03-d8-go.png",
+      "shows": "accepted route after GO"
+    },
+    {
+      "file": "04-d8-parked.png",
+      "shows": "PARKED / PARK_COMPLETE in the associated bay"
+    }
+  ],
+  "final_status": "PARKED",
+  "final_phase": "PARK_COMPLETE",
+  "status_text": [
+    "Robot Window session",
+    "URL: http://localhost:1234/robot_windows/group2_navigation_map/group2_navigation_map.html?name=vehicle",
+    "Start profile: vision_default (G_V_C_1_2:F0)",
+    "Main menu: fixed S + 11 original EXIT destinations D1-D11 (C12 excluded)",
+    "Selected: D8 · EXIT_G_H_3_A_B (old Exit 9)",
+    "Associated bay: PARK_G_H_3_A_B_R_04",
+    "Final status: PARKED",
+    "Final phase: PARK_COMPLETE",
+    "Final detail: Destination EXIT_G_H_3_A_B · Phase PARK_COMPLETE · Path none — parked in the declared bay; restart requires a simulator reset"
+  ]
+}

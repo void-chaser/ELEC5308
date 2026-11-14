@@ -1,0 +1,90 @@
+=== python ===
+Python 3.12.16
+=== install docs requirements ===
+Requirement already satisfied: click==8.5.0 in D:\Projects\ELEC5308_Assignment2\_ci-docs-20261106\Lib\site-packages (from -r requirements-docs.txt (line 1)) (8.5.0)
+Requirement already satisfied: colorama==0.4.6 in D:\Projects\ELEC5308_Assignment2\_ci-docs-20261106\Lib\site-packages (from -r requirements-docs.txt (line 2)) (0.4.6)
+Requirement already satisfied: ghp-import==2.1.0 in D:\Projects\ELEC5308_Assignment2\_ci-docs-20261106\Lib\site-packages (from -r requirements-docs.txt (line 3)) (2.1.0)
+Requirement already satisfied: griffelib==2.3.2 in D:\Projects\ELEC5308_Assignment2\_ci-docs-20261106\Lib\site-packages (from -r requirements-docs.txt (line 4)) (2.3.2)
+Requirement already satisfied: Jinja2==3.1.6 in D:\Projects\ELEC5308_Assignment2\_ci-docs-20261106\Lib\site-packages (from -r requirements-docs.txt (line 5)) (3.1.6)
+Requirement already satisfied: Markdown==3.11.1 in D:\Projects\ELEC5308_Assignment2\_ci-docs-20261106\Lib\site-packages (from -r requirements-docs.txt (line 6)) (3.11.1)
+Requirement already satisfied: MarkupSafe==3.0.4 in D:\Projects\ELEC5308_Assignment2\_ci-docs-20261106\Lib\site-packages (from -r requirements-docs.txt (line 7)) (3.0.4)
+Requirement already satisfied: mergedeep==1.3.4 in D:\Projects\ELEC5308_Assignment2\_ci-docs-20261106\Lib\site-packages (from -r requirements-docs.txt (line 8)) (1.3.4)
+Requirement already satisfied: mkdocs==1.6.1 in D:\Projects\ELEC5308_Assignment2\_ci-docs-20261106\Lib\site-packages (from -r requirements-docs.txt (line 9)) (1.6.1)
+Requirement already satisfied: mkdocs-autorefs==1.4.4 in D:\Projects\ELEC5308_Assignment2\_ci-docs-20261106\Lib\site-packages (from -r requirements-docs.txt (line 10)) (1.4.4)
+Requirement already satisfied: mkdocs-get-deps==0.2.2 in D:\Projects\ELEC5308_Assignment2\_ci-docs-20261106\Lib\site-packages (from -r requirements-docs.txt (line 11)) (0.2.2)
+Requirement already satisfied: mkdocstrings==1.0.7 in D:\Projects\ELEC5308_Assignment2\_ci-docs-20261106\Lib\site-packages (from -r requirements-docs.txt (line 12)) (1.0.7)
+Requirement already satisfied: mkdocstrings-python==2.0.9 in D:\Projects\ELEC5308_Assignment2\_ci-docs-20261106\Lib\site-packages (from -r requirements-docs.txt (line 13)) (2.0.9)
+Requirement already satisfied: numpy==2.5.4 in D:\Projects\ELEC5308_Assignment2\_ci-docs-20261106\Lib\site-packages (from -r requirements-docs.txt (line 14)) (2.5.4)
+Requirement already satisfied: packaging==26.3 in D:\Projects\ELEC5308_Assignment2\_ci-docs-20261106\Lib\site-packages (from -r requirements-docs.txt (line 15)) (26.3)
+Requirement already satisfied: pathspec==1.1.1 in D:\Projects\ELEC5308_Assignment2\_ci-docs-20261106\Lib\site-packages (from -r requirements-docs.txt (line 16)) (1.1.1)
+Requirement already satisfied: platformdirs==4.13.4 in D:\Projects\ELEC5308_Assignment2\_ci-docs-20261106\Lib\site-packages (from -r requirements-docs.txt (line 17)) (4.13.4)
+Requirement already satisfied: pymdown-extensions==12.3 in D:\Projects\ELEC5308_Assignment2\_ci-docs-20261106\Lib\site-packages (from -r requirements-docs.txt (line 18)) (12.3)
+Requirement already satisfied: python-dateutil==2.9.0.post0 in D:\Projects\ELEC5308_Assignment2\_ci-docs-20261106\Lib\site-packages (from -r requirements-docs.txt (line 19)) (2.9.0.post0)
+Requirement already satisfied: PyYAML==6.0.3 in D:\Projects\ELEC5308_Assignment2\_ci-docs-20261106\Lib\site-packages (from -r requirements-docs.txt (line 20)) (6.0.3)
+Requirement already satisfied: pyyaml_env_tag==1.1 in D:\Projects\ELEC5308_Assignment2\_ci-docs-20261106\Lib\site-packages (from -r requirements-docs.txt (line 21)) (1.1)
+Requirement already satisfied: six==1.17.0 in D:\Projects\ELEC5308_Assignment2\_ci-docs-20261106\Lib\site-packages (from -r requirements-docs.txt (line 22)) (1.17.0)
+Requirement already satisfied: watchdog==6.0.0 in D:\Projects\ELEC5308_Assignment2\_ci-docs-20261106\Lib\site-packages (from -r requirements-docs.txt (line 23)) (6.0.0)
+requirements exit=0
+=== install project (no deps) ===
+Obtaining file:///D:/Projects/ELEC5308_Assignment2/_ci-snapshot-20261106
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: elec5308-group2-autonomy
+  Building editable for elec5308-group2-autonomy (pyproject.toml): started
+  Building editable for elec5308-group2-autonomy (pyproject.toml): finished with status 'done'
+  Created wheel for elec5308-group2-autonomy: filename=elec5308_group2_autonomy-0.1.0-0.editable-py3-none-any.whl size=13731 sha256=daf6655a8a4a27789f8e2e28c43b65d0331124a6667cdc61a8b546c1b9543184
+  Stored in directory: C:\Users\ziyan\AppData\Local\Temp\pip-ephem-wheel-cache-qip1w2in\wheels\e5\b4\46\7de0427304b3dbd45d956cfe4d434a709413f4f5624cf4a2f0
+Successfully built elec5308-group2-autonomy
+Installing collected packages: elec5308-group2-autonomy
+  Attempting uninstall: elec5308-group2-autonomy
+    Found existing installation: elec5308-group2-autonomy 0.1.0
+    Uninstalling elec5308-group2-autonomy-0.1.0:
+      Successfully uninstalled elec5308-group2-autonomy-0.1.0
+Successfully installed elec5308-group2-autonomy-0.1.0
+editable exit=0
+=== pip check ===
+No broken requirements found.
+pip check exit=0
+=== worked example ===
+target_speed_mps=5.00
+steering=0.00
+throttle=0.36
+brake=0.00
+example exit=0
+=== generate api docs ===
+Generated 39 module pages covering 148 declarations.
+api exit=0
+=== mkdocs build --strict ===
+python.exe : INFO    -  Cleaning site directory
+所在位置 D:\Projects\ELEC5308_Assignment2\_issue49_scratch\ci_job_b.ps1:25 字符: 1
++ & $py -m mkdocs build --strict
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (INFO    -  Cleaning site directory:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+INFO    -  Building documentation to directory: D:\Projects\ELEC5308_Assignment2\_ci-snapshot-20261106\docs\_build\html
+INFO    -  mkdocstrings_handlers: Formatting signatures requires either Black or Ruff to be installed.
+INFO    -  Documentation built in 1.27 seconds
+mkdocs exit=0
+=== check html ===
+[PASS] Homepage no longer claims selected core/control coverage
+[PASS] Homepage body links to getting-started.html
+[PASS] Homepage body links to worked-example.html
+[PASS] Homepage body links to api/core.html
+[PASS] Dataclass field anchors: 72/72
+[PASS] Rendered field signature: speed_mps: float
+[PASS] Rendered field signature: confidence: float = 0.0
+[PASS] Rendered field signature: hazard_detections: tuple[Detection, ...] | None = None
+
+Result: 0 failed checks.
+check exit=0
+=== package artifact ===
+Artifact ready: 44 HTML pages.
+package exit=0
+=== artifact ===

@@ -1,0 +1,62 @@
+{
+  "studentId": "Tianyu-Lin1",
+  "groupId": "2",
+  "taskId": "Assignment 2 - Evidence-based driving scorecard",
+  "tool": "ChatGPT (Codex)",
+  "isPaid": false,
+  "modelVersion": "GPT-6 (Codex)",
+  "language": "Chinese (Simplified) and English",
+  "interactions": [
+    {
+      "prompt": "Define a team scoring system for the existing perception, planning and control modules, including the future waypoint navigation work. Add scoring only, without using scores to change driving behaviour.",
+      "response": "Designed a versioned 100-point internal rubric with 60 points for module evidence and 40 for closed-loop driving. Implemented an observer-only scorer, passive Webots trace recorder, labelled-perception and independent-run evidence inputs, and a safety gate. Missing evidence stays pending instead of being scored as success or failure.",
+      "intent": "Design and implementation",
+      "aiAccuracy": "Mostly Correct",
+      "verificationMethod": "Code review, unit tests and real Webots trace",
+      "evaluationConfidence": 4
+    },
+    {
+      "prompt": "Test the scorecard in Webots, including a normal map and the teammate's PR #11 waypoint branch, and determine whether the observed turn failure is just because local main lacks waypoint code.",
+      "response": "Recorded and scored real Webots runs. The existing main branch completed two large bends in its own demo world. An isolated snapshot of PR #11 head f7cf83b generated a city route but drove straight past the expected right turn and then stopped off route. The two worlds and code versions were kept distinct; incomplete remote traffic assets prevented claims about object-detection or collision accuracy.",
+      "intent": "Testing and debugging",
+      "aiAccuracy": "Mostly Correct",
+      "verificationMethod": "Webots GPS trace, saved route and source inspection",
+      "evaluationConfidence": 4
+    },
+    {
+      "prompt": "Make waypoint scoring directly usable after a teammate fixes the navigation code, and explain how teammates run it locally.",
+      "response": "Added a frozen city-map case with entry and exit checkpoints, heading checks, destination stop area and reference path. The scorer now derives checkpoint, correct-turn, arrival and lateral-error results from the actual ego trace instead of the generated route. The old PR #11 trace passed one of two checkpoints and failed the turn and arrival checks. This measures 13 additional points; the complete 100-point verdict still needs the other independent evidence.",
+      "intent": "Implementation and evaluation",
+      "aiAccuracy": "Mostly Correct",
+      "verificationMethod": "Four targeted tests, 632 repository tests and end-to-end scoring of the saved city trace",
+      "evaluationConfidence": 4
+    },
+    {
+      "prompt": "Write the usage instructions in English, add an AI log, and prepare a reviewable GitHub pull request.",
+      "response": "Prepared an English quick start covering Webots Python setup, new trace files, the one-command city waypoint score, output interpretation and evidence limitations. Documented this AI assistance and retained the scorer as an independent change from the teammate's unfinished waypoint fix.",
+      "intent": "Documentation and contribution preparation",
+      "aiAccuracy": "Mostly Correct",
+      "verificationMethod": "Manual documentation and diff review",
+      "evaluationConfidence": 4
+    },
+    {
+      "prompt": "Address PR #13 review: reject invalid per-run safety-event counts before aggregation, make optional scoring traces resilient to serialization errors, resolve the latest main-branch conflicts, and update the pull request.",
+      "response": "Validated each present safety-event count in every run as a non-negative JSON integer before summation, preserving the aggregate gate check and pending state for missing evidence. Added CLI regression tests for cancellation and invalid types. Converted trace telemetry to JSON-native floats, rejected non-finite output, and disabled only the optional scoring recorder after recording errors. Integrated the current upstream controller and ignore rules, and updated the scoring instructions.",
+      "intent": "Review remediation and integration",
+      "aiAccuracy": "Mostly Correct",
+      "verificationMethod": "Targeted scoring tests, PyTorch-free repository tests, Ruff, Python compilation, and Git diff review; full Webots execution and PyTorch-dependent tests were unavailable in this local environment",
+      "evaluationConfidence": 4
+    }
+  ],
+  "metaReflection": {
+    "utilityScore": 4,
+    "processEvolution": "The team first needed a stable way to compare the complete autonomy pipeline without altering its controller. The initial passive trace could verify only a small part of the rubric. A fixed world-space scenario was then added so the teammate can rerun the same waypoint test after a bug fix and get comparable turn and arrival results.",
+    "criticalMoment": "The city run showed why planned route generation and successful navigation must be scored separately: a route existed, but the vehicle continued along the detected lane instead of taking the requested right turn. The scoring case therefore checks actual vehicle pose against frozen map checkpoints rather than treating the planner's route as truth.",
+    "skillDependency": "AI assisted with repository inspection, metric definitions, code and test drafting, Webots trace analysis and documentation. Team members still need to verify the scenario geometry, review the implementation, supply independent perception and safety truth, and decide when the waypoint branch is ready to merge.",
+    "synthesis": "The scoring code and one fixed city-right-turn case are implemented and validated by 632 passing tests and a saved real Webots trace. The old PR #11 run fails the measured waypoint behaviour, while its final 100-point score remains unavailable because most metrics and the safety gate lack evidence. The new teammate version must be tested again after integration."
+  },
+  "tags": ["Assignment2", "scoring", "Webots", "waypoint", "navigation", "evaluation"],
+  "status": "complete",
+  "id": "fc32b65f-db98-46d0-92e4-95f9cd36723c",
+  "createdAt": "2026-10-18T09:24:18Z"
+}

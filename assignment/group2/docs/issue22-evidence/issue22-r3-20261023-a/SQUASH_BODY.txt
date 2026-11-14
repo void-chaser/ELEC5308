@@ -1,0 +1,5 @@
+Publish measured truth velocity before issuing motion commands; protect the actual publish order with negative controls. Repair the full stability-history window and verify actor restoration, including the required IMPORTABLE EXTERNPROTO declaration. Make dynamic TTC, adjacent-lane and pre-edge fault scenarios reachable and synchronise final-world assets.
+
+1090 local tests pass; Ruff passes. Final-world evidence: Tier A 9/9, Tier B 6/6 plus normal adapter regression; 16 nonempty traces, 0 recorded unsafe authorisations. Include the verbatim four-root-session AI Journal and provenance (16 interactions, 54 text blocks; all 12 subsessions excluded). Retain process evidence and branch; require actual merge-SHA smoke tests before manual issue closure.
+
+Refs #22 #20 #31

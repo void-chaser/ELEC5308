@@ -1,0 +1,56 @@
+{
+  "argv": [
+    "C:\\Users\\ziyan\\AppData\\Local\\Programs\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+    "--mode=fast",
+    "--batch",
+    "--stdout",
+    "--stderr",
+    "--heartbeat=1000",
+    "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\worlds\\group2_city_demo.wbt"
+  ],
+  "cwd": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo",
+  "started_at_utc": "2026-10-22T23:35:41.372869+00:00",
+  "wall_time_s": 72.98431587219238,
+  "wall_time_limit_s": 420.0,
+  "rendering_enabled": true,
+  "timed_out": false,
+  "exit_code": 0,
+  "root_pid": 29944,
+  "controller_pid_handshakes": [
+    46376,
+    46808
+  ],
+  "only_owned_process_tree_terminated": false,
+  "workstation_lock": {
+    "path": "D:\\Projects\\26-S2-Assignment2-Group2\\.webots_workstation.lock",
+    "owner": {
+      "schema": 1,
+      "issue": 22,
+      "run_id": "a3969681ac8b4aa8b25ce20630ffe635",
+      "pid": 10520,
+      "process_start_token": "134371857284082214",
+      "host": "Jackal-TX-AIR-2024",
+      "launcher": "run_issue22_scenario",
+      "argv": [
+        "examples/webots_demo/tools/run_issue22_scenario.py",
+        "--scenario",
+        "examples/webots_demo/scenarios/issue22_city_matrix.json",
+        "--case",
+        "front_and_rear_far_B_right",
+        "--output",
+        "docs/issue22-evidence/issue22-r1-20261023-c/front_and_rear_far_B_right",
+        "--mode",
+        "fast",
+        "--batch",
+        "--rendering",
+        "--controller-python",
+        "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe"
+      ],
+      "cwd": "D:\\Projects\\26-S2-Assignment2-Group2",
+      "acquired_utc": "2026-10-22T23:35:40.106356+00:00",
+      "preexisting_webots_processes": []
+    },
+    "release": "released",
+    "events": []
+  }
+}

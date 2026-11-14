@@ -1,0 +1,110 @@
+{
+  "group2_item5_obstacle_path": {
+    "base_world_sha256": "700b38ccd6d00a60195b354de85d9acf051cfd69b5e7353420ae74b4821b6437",
+    "derived_world_sha256": "0f9b057d90fa155003600e778f5a2b8a9c0500ff34c6734f7ba1c80f16b6678f",
+    "controller_argument": "road_only_test",
+    "obstacles": [
+      {
+        "name": "INTEGRATION_OBSTACLE",
+        "x_m": -1.75,
+        "y_m": -270.0,
+        "yaw_rad": 1.5707963267948966
+      }
+    ],
+    "supervisor": null
+  },
+  "group2_item5_obstacle_adjacent": {
+    "base_world_sha256": "700b38ccd6d00a60195b354de85d9acf051cfd69b5e7353420ae74b4821b6437",
+    "derived_world_sha256": "c5c7cec98b9f95cb2dfced0bf682d67011477eb04a11a0cc98ee268b8fb2e8e2",
+    "controller_argument": "road_only_test",
+    "obstacles": [
+      {
+        "name": "INTEGRATION_OBSTACLE",
+        "x_m": -5.25,
+        "y_m": -270.0,
+        "yaw_rad": 1.5707963267948966
+      }
+    ],
+    "supervisor": null
+  },
+  "group2_item5_obstacle_connector": {
+    "base_world_sha256": "f783ceff5548680d2fc67da04f4e793afb07f3dc0cdc21685414c6e52de64dad",
+    "derived_world_sha256": "2aa616125c41695a78c848bc9da632638fc65473cca0e1a0c508fb42074da1eb",
+    "controller_argument": "junction_test",
+    "obstacles": [
+      {
+        "name": "INTEGRATION_OBSTACLE",
+        "x_m": -1.75,
+        "y_m": -150.0,
+        "yaw_rad": 1.5707963267948966
+      }
+    ],
+    "supervisor": null
+  },
+  "group2_item5_obstacle_release": {
+    "base_world_sha256": "700b38ccd6d00a60195b354de85d9acf051cfd69b5e7353420ae74b4821b6437",
+    "derived_world_sha256": "ea0c149cc74a83773acd978831287945ba10ec0e7fdaeac2cc230cca746eb051",
+    "controller_argument": "road_only_test",
+    "obstacles": [
+      {
+        "name": "INTEGRATION_OBSTACLE",
+        "x_m": -1.75,
+        "y_m": -270.0,
+        "yaw_rad": 1.5707963267948966
+      }
+    ],
+    "supervisor": {
+      "release_def": "INTEGRATION_OBSTACLE",
+      "release_at_s": 12.0,
+      "release_translation": [
+        -40.0,
+        -270.0,
+        0.4
+      ]
+    }
+  },
+  "group2_item5_combined_single": {
+    "base_world_sha256": "f783ceff5548680d2fc67da04f4e793afb07f3dc0cdc21685414c6e52de64dad",
+    "derived_world_sha256": "85b891b5e2cfd29e7f790aa25cb8db8c2c7e3d7a359afe5f10a467f5e65f13c5",
+    "controller_argument": "junction_test",
+    "obstacles": [
+      {
+        "name": "INTEGRATION_OBSTACLE",
+        "x_m": -1.75,
+        "y_m": -200.0,
+        "yaw_rad": 1.5707963267948966
+      }
+    ],
+    "supervisor": {
+      "release_def": "INTEGRATION_OBSTACLE",
+      "release_at_s": 50.0,
+      "release_translation": [
+        -40.0,
+        -200.0,
+        0.4
+      ]
+    }
+  },
+  "group2_item5_combined_two_junction": {
+    "base_world_sha256": "f783ceff5548680d2fc67da04f4e793afb07f3dc0cdc21685414c6e52de64dad",
+    "derived_world_sha256": "1826acdac211c4f90ffab4b602e516470f650f7e016e1393fcc26bf7eb66527a",
+    "controller_argument": "junction_test",
+    "obstacles": [
+      {
+        "name": "INTEGRATION_OBSTACLE",
+        "x_m": -1.75,
+        "y_m": -95.0,
+        "yaw_rad": 1.5707963267948966
+      }
+    ],
+    "supervisor": {
+      "release_def": "INTEGRATION_OBSTACLE",
+      "release_at_s": 50.0,
+      "release_translation": [
+        -40.0,
+        -95.0,
+        0.4
+      ]
+    }
+  }
+}

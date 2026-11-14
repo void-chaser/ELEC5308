@@ -1,0 +1,1036 @@
+{
+  "scenario_id": "normal_F_left",
+  "static_route_status": "PASS_STATIC",
+  "runtime_status": "SUPPORTED_PENDING_RUNTIME",
+  "unsupported_reasons": [],
+  "manifest_fields_consumed": [
+    "ego.start_offset_m",
+    "ego.speed_mps",
+    "route_selection",
+    "request_trigger",
+    "fault_windows",
+    "actions",
+    "assertions"
+  ],
+  "assertion_mapping": [
+    {
+      "assertion": "expected_edge_in_a_star_route",
+      "checker": "preflight_and_actual_route:exact_edge_identity",
+      "status": "PENDING_RUNTIME"
+    },
+    {
+      "assertion": "exact_permission_identity",
+      "checker": "actual_route+map+trace:permission_record_hash_and_scope",
+      "status": "PENDING_RUNTIME"
+    },
+    {
+      "assertion": "lane_change_complete",
+      "checker": "ego_trace:matching_completion_feedback",
+      "status": "PENDING_RUNTIME"
+    }
+  ],
+  "expected_route": {
+    "destination_id": "ISSUE21:G_V_B_2_3:F1:00029",
+    "start_id": "G_V_B_2_3:F0:00002",
+    "goal_id": "G_V_B_2_3:F1:00029",
+    "waypoints": [
+      {
+        "id": "G_V_B_2_3:F0:00002",
+        "x": -151.75,
+        "y": -121.0571,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F0",
+        "lane_index": 0,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 5.9429,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F0:00003",
+          "G_V_B_2_3:F1:00004"
+        ],
+        "previous": [
+          "G_V_B_2_3:F0:00001"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F0:00003",
+        "x": -151.75,
+        "y": -118.0857,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F0",
+        "lane_index": 0,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 8.9143,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F0:00004",
+          "G_V_B_2_3:F1:00005"
+        ],
+        "previous": [
+          "G_V_B_2_3:F0:00002"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F0:00004",
+        "x": -151.75,
+        "y": -115.1143,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F0",
+        "lane_index": 0,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 11.8857,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F0:00005",
+          "G_V_B_2_3:F1:00006"
+        ],
+        "previous": [
+          "G_V_B_2_3:F0:00003",
+          "G_V_B_2_3:F1:00002"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F0:00005",
+        "x": -151.75,
+        "y": -112.1429,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F0",
+        "lane_index": 0,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 14.8571,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F0:00006",
+          "G_V_B_2_3:F1:00007"
+        ],
+        "previous": [
+          "G_V_B_2_3:F0:00004",
+          "G_V_B_2_3:F1:00003"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F0:00006",
+        "x": -151.75,
+        "y": -109.1714,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F0",
+        "lane_index": 0,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 17.8286,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F0:00007",
+          "G_V_B_2_3:F1:00008"
+        ],
+        "previous": [
+          "G_V_B_2_3:F0:00005",
+          "G_V_B_2_3:F1:00004"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F0:00007",
+        "x": -151.75,
+        "y": -106.2,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F0",
+        "lane_index": 0,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 20.8,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F0:00008",
+          "G_V_B_2_3:F1:00009"
+        ],
+        "previous": [
+          "G_V_B_2_3:F0:00006",
+          "G_V_B_2_3:F1:00005"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F0:00008",
+        "x": -151.75,
+        "y": -103.2286,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F0",
+        "lane_index": 0,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 23.7714,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F0:00009",
+          "G_V_B_2_3:F1:00010"
+        ],
+        "previous": [
+          "G_V_B_2_3:F0:00007",
+          "G_V_B_2_3:F1:00006"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F0:00009",
+        "x": -151.75,
+        "y": -100.2571,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F0",
+        "lane_index": 0,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 26.7429,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F0:00010",
+          "G_V_B_2_3:F1:00011"
+        ],
+        "previous": [
+          "G_V_B_2_3:F0:00008",
+          "G_V_B_2_3:F1:00007"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F0:00010",
+        "x": -151.75,
+        "y": -97.2857,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F0",
+        "lane_index": 0,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 29.7143,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F0:00011",
+          "G_V_B_2_3:F1:00012"
+        ],
+        "previous": [
+          "G_V_B_2_3:F0:00009",
+          "G_V_B_2_3:F1:00008"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F0:00011",
+        "x": -151.75,
+        "y": -94.3143,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F0",
+        "lane_index": 0,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 32.6857,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F0:00012",
+          "G_V_B_2_3:F1:00013"
+        ],
+        "previous": [
+          "G_V_B_2_3:F0:00010",
+          "G_V_B_2_3:F1:00009"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F0:00012",
+        "x": -151.75,
+        "y": -91.3429,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F0",
+        "lane_index": 0,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 35.6571,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F0:00013",
+          "G_V_B_2_3:F1:00014"
+        ],
+        "previous": [
+          "G_V_B_2_3:F0:00011",
+          "G_V_B_2_3:F1:00010"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F0:00013",
+        "x": -151.75,
+        "y": -88.3714,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F0",
+        "lane_index": 0,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 38.6286,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F0:00014",
+          "G_V_B_2_3:F1:00015"
+        ],
+        "previous": [
+          "G_V_B_2_3:F0:00012",
+          "G_V_B_2_3:F1:00011"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F0:00014",
+        "x": -151.75,
+        "y": -85.4,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F0",
+        "lane_index": 0,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 41.6,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F0:00015",
+          "G_V_B_2_3:F1:00016"
+        ],
+        "previous": [
+          "G_V_B_2_3:F0:00013",
+          "G_V_B_2_3:F1:00012"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F0:00015",
+        "x": -151.75,
+        "y": -82.4286,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F0",
+        "lane_index": 0,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 44.5714,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F0:00016",
+          "G_V_B_2_3:F1:00017"
+        ],
+        "previous": [
+          "G_V_B_2_3:F0:00014",
+          "G_V_B_2_3:F1:00013"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F1:00017",
+        "x": -155.25,
+        "y": -76.4857,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F1",
+        "lane_index": 1,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 50.5143,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F1:00018",
+          "G_V_B_2_3:F0:00019"
+        ],
+        "previous": [
+          "G_V_B_2_3:F1:00016",
+          "G_V_B_2_3:F0:00015"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F1:00018",
+        "x": -155.25,
+        "y": -73.5143,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F1",
+        "lane_index": 1,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 53.4857,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F1:00019",
+          "G_V_B_2_3:F0:00020"
+        ],
+        "previous": [
+          "G_V_B_2_3:F1:00017",
+          "G_V_B_2_3:F0:00016"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F1:00019",
+        "x": -155.25,
+        "y": -70.5429,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F1",
+        "lane_index": 1,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 56.4571,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F1:00020",
+          "G_V_B_2_3:F0:00021"
+        ],
+        "previous": [
+          "G_V_B_2_3:F1:00018",
+          "G_V_B_2_3:F0:00017"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F1:00020",
+        "x": -155.25,
+        "y": -67.5714,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F1",
+        "lane_index": 1,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 59.4286,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F1:00021",
+          "G_V_B_2_3:F0:00022"
+        ],
+        "previous": [
+          "G_V_B_2_3:F1:00019",
+          "G_V_B_2_3:F0:00018"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F1:00021",
+        "x": -155.25,
+        "y": -64.6,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F1",
+        "lane_index": 1,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 62.4,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F1:00022",
+          "G_V_B_2_3:F0:00023"
+        ],
+        "previous": [
+          "G_V_B_2_3:F1:00020",
+          "G_V_B_2_3:F0:00019"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F1:00022",
+        "x": -155.25,
+        "y": -61.6286,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F1",
+        "lane_index": 1,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 65.3714,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F1:00023",
+          "G_V_B_2_3:F0:00024"
+        ],
+        "previous": [
+          "G_V_B_2_3:F1:00021",
+          "G_V_B_2_3:F0:00020"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F1:00023",
+        "x": -155.25,
+        "y": -58.6571,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F1",
+        "lane_index": 1,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 68.3429,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F1:00024",
+          "G_V_B_2_3:F0:00025"
+        ],
+        "previous": [
+          "G_V_B_2_3:F1:00022",
+          "G_V_B_2_3:F0:00021"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F1:00024",
+        "x": -155.25,
+        "y": -55.6857,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F1",
+        "lane_index": 1,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 71.3143,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F1:00025",
+          "G_V_B_2_3:F0:00026"
+        ],
+        "previous": [
+          "G_V_B_2_3:F1:00023",
+          "G_V_B_2_3:F0:00022"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F1:00025",
+        "x": -155.25,
+        "y": -52.7143,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F1",
+        "lane_index": 1,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 74.2857,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F1:00026",
+          "G_V_B_2_3:F0:00027"
+        ],
+        "previous": [
+          "G_V_B_2_3:F1:00024",
+          "G_V_B_2_3:F0:00023"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F1:00026",
+        "x": -155.25,
+        "y": -49.7429,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F1",
+        "lane_index": 1,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 77.2571,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F1:00027",
+          "G_V_B_2_3:F0:00028"
+        ],
+        "previous": [
+          "G_V_B_2_3:F1:00025",
+          "G_V_B_2_3:F0:00024"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F1:00027",
+        "x": -155.25,
+        "y": -46.7714,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F1",
+        "lane_index": 1,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 80.2286,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F1:00028",
+          "G_V_B_2_3:F0:00029"
+        ],
+        "previous": [
+          "G_V_B_2_3:F1:00026",
+          "G_V_B_2_3:F0:00025"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F1:00028",
+        "x": -155.25,
+        "y": -43.8,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F1",
+        "lane_index": 1,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 83.2,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F1:00029",
+          "G_V_B_2_3:F0:00030"
+        ],
+        "previous": [
+          "G_V_B_2_3:F1:00027",
+          "G_V_B_2_3:F0:00026"
+        ]
+      },
+      {
+        "id": "G_V_B_2_3:F1:00029",
+        "x": -155.25,
+        "y": -40.8286,
+        "z": 0.016,
+        "heading_rad": 1.570796,
+        "heading_deg": 90.0,
+        "kind": "straight",
+        "road_id": "G_V_B_2_3",
+        "lane_id": "G_V_B_2_3:F1",
+        "lane_index": 1,
+        "direction": "F",
+        "speed_mps": 13.888888889,
+        "speed_kmh": 50.0,
+        "road_s_m": 86.1714,
+        "junction_id": null,
+        "maneuver": null,
+        "type": "straight",
+        "next": [
+          "G_V_B_2_3:F1:00030",
+          "G_V_B_2_3:F0:00031"
+        ],
+        "previous": [
+          "G_V_B_2_3:F1:00028",
+          "G_V_B_2_3:F0:00027"
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "from": "G_V_B_2_3:F0:00002",
+        "to": "G_V_B_2_3:F0:00003",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F0:00003",
+        "to": "G_V_B_2_3:F0:00004",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F0:00004",
+        "to": "G_V_B_2_3:F0:00005",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F0:00005",
+        "to": "G_V_B_2_3:F0:00006",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F0:00006",
+        "to": "G_V_B_2_3:F0:00007",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F0:00007",
+        "to": "G_V_B_2_3:F0:00008",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F0:00008",
+        "to": "G_V_B_2_3:F0:00009",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F0:00009",
+        "to": "G_V_B_2_3:F0:00010",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F0:00010",
+        "to": "G_V_B_2_3:F0:00011",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F0:00011",
+        "to": "G_V_B_2_3:F0:00012",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F0:00012",
+        "to": "G_V_B_2_3:F0:00013",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F0:00013",
+        "to": "G_V_B_2_3:F0:00014",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F0:00014",
+        "to": "G_V_B_2_3:F0:00015",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F0:00015",
+        "to": "G_V_B_2_3:F1:00017",
+        "type": "change_left",
+        "speed_mps": 13.8889,
+        "candidate": true,
+        "from_lane_id": "G_V_B_2_3:F0",
+        "to_lane_id": "G_V_B_2_3:F1",
+        "crossing_side": "left"
+      },
+      {
+        "from": "G_V_B_2_3:F1:00017",
+        "to": "G_V_B_2_3:F1:00018",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F1:00018",
+        "to": "G_V_B_2_3:F1:00019",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F1:00019",
+        "to": "G_V_B_2_3:F1:00020",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F1:00020",
+        "to": "G_V_B_2_3:F1:00021",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F1:00021",
+        "to": "G_V_B_2_3:F1:00022",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F1:00022",
+        "to": "G_V_B_2_3:F1:00023",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F1:00023",
+        "to": "G_V_B_2_3:F1:00024",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F1:00024",
+        "to": "G_V_B_2_3:F1:00025",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F1:00025",
+        "to": "G_V_B_2_3:F1:00026",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F1:00026",
+        "to": "G_V_B_2_3:F1:00027",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F1:00027",
+        "to": "G_V_B_2_3:F1:00028",
+        "type": "follow",
+        "speed_mps": 13.8889
+      },
+      {
+        "from": "G_V_B_2_3:F1:00028",
+        "to": "G_V_B_2_3:F1:00029",
+        "type": "follow",
+        "speed_mps": 13.8889
+      }
+    ],
+    "estimated_travel_time_s": 5.348558921152863,
+    "lane_change_map_valid": true,
+    "route_uses_lane_change_edge": true
+  },
+  "route_selection_details": {
+    "scenario_id": "normal_F_left",
+    "status": "PASS_A_STAR_ROUTE_VERIFIED",
+    "runtime_status": "SUPPORTED_PENDING_RUNTIME",
+    "start": {
+      "waypoint_id": "G_V_B_2_3:F0:00002",
+      "offset_m": 38.628499999999995,
+      "position_xy_m": [
+        -151.75,
+        -121.0571
+      ],
+      "heading_rad": 1.570796,
+      "road_s_m": 5.9429
+    },
+    "goal": {
+      "waypoint_id": "G_V_B_2_3:F1:00029",
+      "offset_m": 35.65710000000001,
+      "position_xy_m": [
+        -155.25,
+        -40.8286
+      ]
+    },
+    "expected_change_edges": [
+      {
+        "from_waypoint_id": "G_V_B_2_3:F0:00015",
+        "to_waypoint_id": "G_V_B_2_3:F1:00017",
+        "edge_type": "change_left",
+        "direction": "F",
+        "side": "left",
+        "boundary_permission_key": "G_V_B_2_3:F0->G_V_B_2_3:F1:left",
+        "source_road_s_m": 44.5714
+      }
+    ],
+    "edge_selections": [
+      {
+        "requested_hint": 45,
+        "selected_station": 44.5714,
+        "selected_from_waypoint_id": "G_V_B_2_3:F0:00015",
+        "selected_to_waypoint_id": "G_V_B_2_3:F1:00017",
+        "selected_edge_type": "change_left",
+        "candidate_min": 29.7143,
+        "candidate_max": 56.4571,
+        "candidate_start_interval_m": [
+          27.0,
+          59.0
+        ],
+        "theoretical_boundary_station": null,
+        "distance_to_theoretical_boundary_m": null
+      }
+    ],
+    "turn_before_change": false,
+    "runtime_assertions": [
+      {
+        "assertion": "expected_edge_in_a_star_route",
+        "checker": "trace:expected_edge_in_a_star_route",
+        "status": "PENDING_RUNTIME"
+      },
+      {
+        "assertion": "exact_permission_identity",
+        "checker": "trace:exact_permission_identity",
+        "status": "PENDING_RUNTIME"
+      },
+      {
+        "assertion": "lane_change_complete",
+        "checker": "trace:lane_change_complete",
+        "status": "PENDING_RUNTIME"
+      }
+    ],
+    "route_edge_count": 26,
+    "route_uses_lane_change_edge": true
+  },
+  "converted_request": {
+    "from_waypoint_id": "G_V_B_2_3:F0:00015",
+    "to_waypoint_id": "G_V_B_2_3:F1:00017",
+    "goal_waypoint_id": "G_V_B_2_3:F1:00029"
+  },
+  "converted_ego": {
+    "initial_pose": {
+      "x_m": -151.75,
+      "y_m": -121.0571,
+      "z_m": 0.65,
+      "heading_rad": 1.570796
+    },
+    "initial_speed_mps": 5.0,
+    "target_speed_mps": 5.0
+  },
+  "run_budget": {
+    "limits": {
+      "simulation_time_s": 120.0,
+      "wall_time_s": 180.0
+    },
+    "stop_condition": {
+      "type": "simulation_time",
+      "at_s": 120.0
+    },
+    "overridden": false
+  },
+  "bounded_runner_summary": {},
+  "bounded_runner_exit_code": 0,
+  "status": "PREFLIGHT_ONLY",
+  "final_analysis": {
+    "status": "NOT_RUN",
+    "reason": "check_only_did_not_collect_runtime_evidence"
+  },
+  "actual_route_candidates": []
+}

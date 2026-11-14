@@ -1,0 +1,286 @@
+{
+  "run_dir": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-item5\\acceptance\\light_straight_capture",
+  "picks": {
+    "red_latched": {
+      "requested_timestamp_s": 10.9,
+      "image": "red_latched.jpg",
+      "image_timestamp_s": 10.9,
+      "evidence": {
+        "t": 10.9,
+        "y": -256.191,
+        "speed_mps": 4.92,
+        "final_target_mps": 5.0,
+        "path_source": "ego_corridor",
+        "driving_phase": "ROAD_LANE_KEEP",
+        "traffic_conditions": [
+          {
+            "condition_type": "traffic_light",
+            "state": "unknown",
+            "confidence": 0.0,
+            "distance_m": null,
+            "signal_track_id": null,
+            "signal_head_id": null,
+            "signal_map_verified": false,
+            "signal_candidate_id": null,
+            "is_fresh": true,
+            "observed_at": 10.9
+          },
+          {
+            "condition_type": "traffic_light",
+            "state": "unknown",
+            "confidence": 0.0,
+            "distance_m": null,
+            "signal_track_id": null,
+            "signal_head_id": null,
+            "signal_map_verified": false,
+            "signal_candidate_id": null,
+            "is_fresh": true,
+            "observed_at": 10.9
+          },
+          {
+            "condition_type": "traffic_light",
+            "state": "unknown",
+            "confidence": 0.0,
+            "distance_m": null,
+            "signal_track_id": null,
+            "signal_head_id": null,
+            "signal_map_verified": false,
+            "signal_candidate_id": null,
+            "is_fresh": true,
+            "observed_at": 10.9
+          },
+          {
+            "condition_type": "traffic_light",
+            "state": "yellow",
+            "confidence": 0.4311,
+            "distance_m": 73.772,
+            "signal_track_id": 1012,
+            "signal_head_id": "TL_C2_S",
+            "signal_map_verified": true,
+            "signal_candidate_id": null,
+            "is_fresh": true,
+            "observed_at": 10.9
+          }
+        ],
+        "red_light": {
+          "latched": true,
+          "track_id": 1012,
+          "candidate_id": null,
+          "map_verified": true,
+          "age_s": 0.0,
+          "remaining_m": 70.0941977561629,
+          "release": null
+        },
+        "green_confirmation": {
+          "mapped_head": {},
+          "same_track": {},
+          "paired": {},
+          "paired_approach": {},
+          "competing": {}
+        },
+        "perception_age_s": 0.0
+      }
+    },
+    "before_release": {
+      "requested_timestamp_s": 32.5,
+      "image": "before_release.jpg",
+      "image_timestamp_s": 32.5,
+      "evidence": {
+        "t": 32.5,
+        "y": -188.942,
+        "speed_mps": 0.0,
+        "final_target_mps": 0.0,
+        "path_source": "ego_corridor",
+        "driving_phase": "JUNCTION_APPROACH",
+        "traffic_conditions": [
+          {
+            "condition_type": "traffic_light",
+            "state": "red",
+            "confidence": 0.8774,
+            "distance_m": 6.489,
+            "signal_track_id": 1012,
+            "signal_head_id": "TL_C2_S",
+            "signal_map_verified": true,
+            "signal_candidate_id": null,
+            "is_fresh": true,
+            "observed_at": 32.5
+          },
+          {
+            "condition_type": "traffic_light",
+            "state": "unknown",
+            "confidence": 0.0,
+            "distance_m": null,
+            "signal_track_id": null,
+            "signal_head_id": null,
+            "signal_map_verified": false,
+            "signal_candidate_id": null,
+            "is_fresh": true,
+            "observed_at": 32.5
+          }
+        ],
+        "red_light": {
+          "latched": true,
+          "track_id": 1012,
+          "candidate_id": null,
+          "map_verified": true,
+          "age_s": 0.0,
+          "remaining_m": 2.8116795484195856,
+          "release": null
+        },
+        "green_confirmation": {
+          "mapped_head": {},
+          "same_track": {},
+          "paired": {},
+          "paired_approach": {},
+          "competing": {}
+        },
+        "perception_age_s": 0.0
+      }
+    },
+    "release": {
+      "requested_timestamp_s": 34.5,
+      "image": "release.jpg",
+      "image_timestamp_s": 34.5,
+      "evidence": {
+        "t": 34.5,
+        "y": -188.942,
+        "speed_mps": 0.0,
+        "final_target_mps": 5.0,
+        "path_source": "ego_corridor",
+        "driving_phase": "JUNCTION_APPROACH",
+        "traffic_conditions": [
+          {
+            "condition_type": "traffic_light",
+            "state": "green",
+            "confidence": 0.8775,
+            "distance_m": 6.489,
+            "signal_track_id": 1012,
+            "signal_head_id": "TL_C2_S",
+            "signal_map_verified": true,
+            "signal_candidate_id": null,
+            "is_fresh": true,
+            "observed_at": 34.5
+          },
+          {
+            "condition_type": "traffic_light",
+            "state": "unknown",
+            "confidence": 0.0,
+            "distance_m": null,
+            "signal_track_id": null,
+            "signal_head_id": null,
+            "signal_map_verified": false,
+            "signal_candidate_id": null,
+            "is_fresh": true,
+            "observed_at": 34.5
+          },
+          {
+            "condition_type": "traffic_light",
+            "state": "unknown",
+            "confidence": 0.0,
+            "distance_m": null,
+            "signal_track_id": null,
+            "signal_head_id": null,
+            "signal_map_verified": false,
+            "signal_candidate_id": null,
+            "is_fresh": true,
+            "observed_at": 34.5
+          },
+          {
+            "condition_type": "traffic_light",
+            "state": "unknown",
+            "confidence": 0.0,
+            "distance_m": null,
+            "signal_track_id": null,
+            "signal_head_id": null,
+            "signal_map_verified": false,
+            "signal_candidate_id": null,
+            "is_fresh": true,
+            "observed_at": 34.5
+          }
+        ],
+        "red_light": {
+          "latched": false,
+          "track_id": null,
+          "candidate_id": null,
+          "map_verified": false,
+          "age_s": null,
+          "remaining_m": null,
+          "release": {
+            "reason": "map_verified_same_signal_green",
+            "signal_id": 1012,
+            "cached_remaining_m": 2.81,
+            "observed_green_distance_m": 2.81
+          }
+        },
+        "green_confirmation": {
+          "mapped_head": {},
+          "same_track": {
+            "23": {
+              "map_id": 1012,
+              "head_id": "TL_C2_S",
+              "first_time": 34.300000000000004,
+              "last_time": 34.5,
+              "count": 3
+            }
+          },
+          "paired": {},
+          "paired_approach": {},
+          "competing": {}
+        },
+        "perception_age_s": 0.0
+      }
+    },
+    "after_release": {
+      "requested_timestamp_s": 36.5,
+      "image": "after_release.jpg",
+      "image_timestamp_s": 36.5,
+      "evidence": {
+        "t": 36.5,
+        "y": -185.196,
+        "speed_mps": 3.706,
+        "final_target_mps": 5.0,
+        "path_source": "junction_connector",
+        "driving_phase": "JUNCTION_TRAVERSE",
+        "traffic_conditions": [
+          {
+            "condition_type": "traffic_light",
+            "state": "green",
+            "confidence": 0.9043,
+            "distance_m": 2.739,
+            "signal_track_id": 1012,
+            "signal_head_id": "TL_C2_S",
+            "signal_map_verified": true,
+            "signal_candidate_id": null,
+            "is_fresh": true,
+            "observed_at": 36.5
+          }
+        ],
+        "red_light": {
+          "latched": false,
+          "track_id": null,
+          "candidate_id": null,
+          "map_verified": false,
+          "age_s": null,
+          "remaining_m": null,
+          "release": null
+        },
+        "green_confirmation": {
+          "mapped_head": {},
+          "same_track": {
+            "23": {
+              "map_id": 1012,
+              "head_id": "TL_C2_S",
+              "first_time": 34.300000000000004,
+              "last_time": 36.5,
+              "count": 23
+            }
+          },
+          "paired": {},
+          "paired_approach": {},
+          "competing": {}
+        },
+        "perception_age_s": 0.0
+      }
+    }
+  }
+}

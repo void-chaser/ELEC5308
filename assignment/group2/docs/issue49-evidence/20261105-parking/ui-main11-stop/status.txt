@@ -1,0 +1,9 @@
+Robot Window session
+URL: http://localhost:1234/robot_windows/group2_navigation_map/group2_navigation_map.html?name=vehicle
+Start profile: vision_default (G_V_C_1_2:F0)
+Selected: D4 · EXIT_G_V_D_1_2 (old Exit 5)
+STOP pressed while DRIVING / ROAD_LANE_KEEP
+Final status: STOPPED
+Final phase: STOP
+Final detail: Destination EXIT_G_V_D_1_2 · Phase STOP · Path none — operator_stop
+Late GO after STOP: refused; state remains STOPPED / operator_stop (restart requires a simulator reset)

@@ -1,0 +1,54 @@
+{
+  "argv": [
+    "C:\\Users\\ziyan\\AppData\\Local\\Programs\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+    "--mode=fast",
+    "--batch",
+    "--stdout",
+    "--stderr",
+    "--heartbeat=1000",
+    "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\worlds\\group2_city_demo.wbt"
+  ],
+  "cwd": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo",
+  "started_at_utc": "2026-10-22T18:26:13.195474+00:00",
+  "wall_time_s": 74.74491429328918,
+  "wall_time_limit_s": 400,
+  "rendering_enabled": true,
+  "timed_out": false,
+  "exit_code": 0,
+  "root_pid": 36068,
+  "controller_pid_handshakes": [
+    37572,
+    47568
+  ],
+  "only_owned_process_tree_terminated": false,
+  "workstation_lock": {
+    "path": "D:\\Projects\\26-S2-Assignment2-Group2\\.webots_workstation.lock",
+    "owner": {
+      "schema": 1,
+      "issue": 22,
+      "run_id": "492e1abb01b54a36a4b1c3ac9513c596",
+      "pid": 30872,
+      "process_start_token": "134371671596374599",
+      "host": "Jackal-TX-AIR-2024",
+      "launcher": "run_issue22_scenario",
+      "argv": [
+        "examples/webots_demo/tools/run_issue22_scenario.py",
+        "--scenario",
+        "docs/issue29-evidence/issue29-round3-20261023-c1/neg_matrix.json",
+        "--case",
+        "adjacent_lane_actor_F_left",
+        "--output",
+        "docs/issue29-evidence/issue29-round3-20261023-c1/neg-adjacent-lane-actor-F-left",
+        "--mode",
+        "fast",
+        "--batch",
+        "--rendering"
+      ],
+      "cwd": "D:\\Projects\\26-S2-Assignment2-Group2",
+      "acquired_utc": "2026-10-22T18:26:11.893378+00:00",
+      "preexisting_webots_processes": []
+    },
+    "release": "released",
+    "events": []
+  }
+}

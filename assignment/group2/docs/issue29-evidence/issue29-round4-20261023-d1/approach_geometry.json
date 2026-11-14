@@ -1,0 +1,65 @@
+{
+ "road": "G_V_B_2_3",
+ "station_mapping": "y = s - 127.0 (from waypoint F0:00016)",
+ "lanes": {
+  "source": {
+   "id": "G_V_B_2_3:F0",
+   "x_m": -151.75
+  },
+  "target": {
+   "id": "G_V_B_2_3:F1",
+   "x_m": -155.25
+  }
+ },
+ "lane_change_edge": {
+  "from_waypoint": "G_V_B_2_3:F0:00016",
+  "to_waypoint": "G_V_B_2_3:F1:00018",
+  "start_s_m": 47.5429,
+  "end_s_m": 53.4857,
+  "map_kink_degrees": 30.496
+ },
+ "inputs": {
+  "run_up_before_edge_m": 3.5,
+  "lane_change_length_m": 25.0,
+  "design_completion_gap_m": 12.0,
+  "front_overhang_m": 3.6775,
+  "actor_rear_m": 0.7,
+  "stop_distance_m": 5.0
+ },
+ "stations_m": {
+  "ego_start": 44.0429,
+  "accept": 44.0429,
+  "completion": 69.0429,
+  "actor": 85.4204,
+  "stop": 76.0429,
+  "template_goal": 83.2,
+  "extended_goal": 104.0
+ },
+ "y_m": {
+  "ego_start": -82.9571,
+  "actor": -41.5796,
+  "stop": -50.9571
+ },
+ "derived": {
+  "bumper_gap_at_completion_m": 12.0,
+  "stop_after_completion_m": 7.0,
+  "centre_gap_at_request_m": 41.525263469964884,
+  "stop_before_template_goal_m": 7.1571,
+  "stop_before_extended_goal_m": 27.957099999999997,
+  "bumper_gap_at_stop_m": 5.0
+ },
+ "checks": {
+  "gate_centre_gap_at_request_gt_15": true,
+  "bumper_gap_at_completion_ge_8": true,
+  "stop_happens_after_completion": true,
+  "stop_before_template_goal": true,
+  "stop_behind_extended_goal_min_m": true
+ },
+ "all_checks_pass": true,
+ "goal": {
+  "template_waypoint": "G_V_B_2_3:F1:00028",
+  "extended_waypoint": "G_V_B_2_3:F1:00035",
+  "reason": "the stop point is only 7.2 m before the template goal, so the route is extended to the end of the target lane; the lane-change edge and its goal waypoint are unchanged"
+ },
+ "note": "completion is modelled at the accept station + the 25 m lane-change path, which is the worst case: the round-3 path completed after 23.68 m."
+}

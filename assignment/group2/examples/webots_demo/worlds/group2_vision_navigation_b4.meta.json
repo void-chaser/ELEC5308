@@ -1,0 +1,51 @@
+{
+  "base_world": "examples/webots_demo/worlds/group2_road_only_test.wbt",
+  "base_world_sha256": "700b38ccd6d00a60195b354de85d9acf051cfd69b5e7353420ae74b4821b6437",
+  "controller_argument": "vision_navigation",
+  "derived_world": "examples/webots_demo/worlds/group2_vision_navigation_b4.wbt",
+  "derived_world_sha256": "fb883c50bc45397aaa135982d7643d116435271c34e79f0a8b5341b07d64a084",
+  "derived_world_text_sha256": "a331980dd5687736b7c26d8c54bf7b08931941112754ecbb9d4f9486be403bba",
+  "extra_signal_heads": [
+    {
+      "facing_rad": -3.14159,
+      "head_suffix": "(1)",
+      "logical_signal": "TL_B4_W",
+      "position": [
+        -172.038,
+        150.0,
+        0.158
+      ],
+      "reason": "Far-side repeater on the B4 west approach centreline, inside the camera field from the F1 stop pose. It keeps the TL_B4_W DEF and LED names, so the real city controller drives it on the same logical phase."
+    }
+  ],
+  "inserted_at_line": 9116,
+  "inserted_signal_heads": [
+    {
+      "facing_rad": -3.14159,
+      "head_id": "TL_B4_W(1)",
+      "inserted": true,
+      "logical_signal": "TL_B4_W",
+      "physical_heads_on_signal": 2,
+      "position": [
+        -172.038,
+        150.0,
+        0.158
+      ],
+      "reason": "Far-side repeater on the B4 west approach centreline, inside the camera field from the F1 stop pose. It keeps the TL_B4_W DEF and LED names, so the real city controller drives it on the same logical phase."
+    }
+  ],
+  "inserted_text": "",
+  "line_endings": "crlf",
+  "obstacles": [],
+  "schema": "integration_world/v1",
+  "signal_heads": {
+    "logical_signals": 36,
+    "physical_heads": 55
+  },
+  "signal_heads_config": "examples/webots_demo/config/vision_navigation_signal_heads.json",
+  "signal_heads_config_sha256": "334e391001e8cdc638790773850c340e3611420391652380e88316ec56e00339",
+  "supervisor": null,
+  "traffic_light_layout": "examples/webots_demo/controllers/city_traffic_lights/traffic_light_positions_vision_navigation.json",
+  "traffic_light_layout_sha256": "50cfe6afe051d11f05b12bd4e7e660b90bdde47dfb91305ff69cf22ad08854bd",
+  "unchanged": "every other byte of the base world is preserved"
+}

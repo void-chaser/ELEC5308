@@ -1,0 +1,104 @@
+{
+  "artifact": "issue24_case5_null_semantics",
+  "cases": {
+    "open_lane_F_right": {
+      "rows": 1861,
+      "station_finite": 782,
+      "station_finite_offset_null": 0,
+      "station_null_offset_finite": 0,
+      "offset_zero_rows": 0,
+      "denied_with_finite_offset": 0,
+      "denied_and_authorized": 0,
+      "authorized_rows": 781,
+      "authorized_with_null_offset": 0,
+      "constructed_true_offset_null": 0,
+      "constructed_false_offset_finite": 0
+    },
+    "open_lane_F_left": {
+      "rows": 1861,
+      "station_finite": 782,
+      "station_finite_offset_null": 0,
+      "station_null_offset_finite": 0,
+      "offset_zero_rows": 0,
+      "denied_with_finite_offset": 0,
+      "denied_and_authorized": 0,
+      "authorized_rows": 781,
+      "authorized_with_null_offset": 0,
+      "constructed_true_offset_null": 0,
+      "constructed_false_offset_finite": 0
+    },
+    "open_lane_B_left": {
+      "rows": 1938,
+      "station_finite": 859,
+      "station_finite_offset_null": 0,
+      "station_null_offset_finite": 0,
+      "offset_zero_rows": 0,
+      "denied_with_finite_offset": 3,
+      "denied_and_authorized": 0,
+      "authorized_rows": 845,
+      "authorized_with_null_offset": 0,
+      "constructed_true_offset_null": 0,
+      "constructed_false_offset_finite": 0
+    },
+    "open_lane_B_right": {
+      "rows": 1844,
+      "station_finite": 765,
+      "station_finite_offset_null": 0,
+      "station_null_offset_finite": 0,
+      "offset_zero_rows": 0,
+      "denied_with_finite_offset": 0,
+      "denied_and_authorized": 0,
+      "authorized_rows": 764,
+      "authorized_with_null_offset": 0,
+      "constructed_true_offset_null": 0,
+      "constructed_false_offset_finite": 0
+    },
+    "publisher_pause_before_edge_execution_F": {
+      "rows": 1134,
+      "station_finite": 857,
+      "station_finite_offset_null": 0,
+      "station_null_offset_finite": 0,
+      "offset_zero_rows": 0,
+      "denied_with_finite_offset": 40,
+      "denied_and_authorized": 0,
+      "authorized_rows": 816,
+      "authorized_with_null_offset": 0,
+      "constructed_true_offset_null": 0,
+      "constructed_false_offset_finite": 40
+    },
+    "publisher_pause_during_execution_B_left": {
+      "rows": 1140,
+      "station_finite": 138,
+      "station_finite_offset_null": 0,
+      "station_null_offset_finite": 0,
+      "offset_zero_rows": 0,
+      "denied_with_finite_offset": 47,
+      "denied_and_authorized": 0,
+      "authorized_rows": 85,
+      "authorized_with_null_offset": 0,
+      "constructed_true_offset_null": 0,
+      "constructed_false_offset_finite": 47
+    }
+  },
+  "window": {
+    "case": "publisher_pause_before_edge_execution_F",
+    "window_s": [
+      1.8,
+      2.4
+    ],
+    "rows": 60,
+    "finite_offset_rows": 39,
+    "null_offset_rows": 21,
+    "zero_offset_rows": 0,
+    "authorized_rows": 0,
+    "finite_station_rows": 39,
+    "offset_range_m": [
+      3.4999990182861893,
+      3.4999990183366663
+    ],
+    "breakdown": {
+      "False | None | null | not_requested": 21,
+      "False | truth_snapshot_stale_or_future | finite | denied": 39
+    }
+  }
+}

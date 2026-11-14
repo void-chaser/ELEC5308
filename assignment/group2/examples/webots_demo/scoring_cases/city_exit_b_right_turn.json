@@ -1,0 +1,46 @@
+{
+  "scenario_id": "city_exit_b_right_turn",
+  "world": "examples/webots_demo/worlds/group2_city_demo.wbt",
+  "destination_id": "EXIT_G_V_B_1_2",
+  "initial_pose_m": [-301.68, -148.2],
+  "initial_pose_radius_m": 5.0,
+  "start_time_s": 0.0,
+  "deadline_s": 100.0,
+  "checkpoints": [
+    {
+      "name": "eastbound_turn_entry",
+      "position_m": [-173.0, -148.25],
+      "radius_m": 3.5,
+      "heading_rad": 0.0,
+      "heading_tolerance_rad": 0.5
+    },
+    {
+      "name": "southbound_turn_exit",
+      "position_m": [-148.25, -180.0],
+      "radius_m": 3.5,
+      "heading_rad": -1.5707963268,
+      "heading_tolerance_rad": 0.5
+    }
+  ],
+  "turn_exit_checkpoint_indices": [1],
+  "goal": {
+    "position_m": [-147.79999, -237.9767],
+    "radius_m": 3.0,
+    "heading_rad": -1.5707963268,
+    "heading_tolerance_rad": 0.5,
+    "max_speed_mps": 0.5
+  },
+  "reference_path_m": [
+    [-301.68, -148.25],
+    [-173.0, -148.25],
+    [-168.17, -148.73],
+    [-163.53, -150.13],
+    [-159.28, -152.44],
+    [-155.5, -155.5],
+    [-152.44, -159.28],
+    [-150.13, -163.53],
+    [-148.73, -168.17],
+    [-148.25, -173.0],
+    [-148.25, -237.9767]
+  ]
+}

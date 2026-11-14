@@ -1,0 +1,30 @@
+{
+  "output": "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\issue29-evidence\\issue29-round2-20261022-b1\\normal-F-left-check\\webots",
+  "check_result": "CHECKED",
+  "runtime_result": "NOT_RUN",
+  "errors": []
+}
+{
+  "output": "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\issue29-evidence\\issue29-round2-20261022-b1\\normal-F-left-check",
+  "status": "PREFLIGHT_ONLY",
+  "scenario_id": "normal_F_left",
+  "bounded_runner_exit_code": 0,
+  "final_analysis_status": "NOT_RUN",
+  "assertions": [
+    {
+      "assertion": "expected_edge_in_a_star_route",
+      "checker": "preflight_and_actual_route:exact_edge_identity",
+      "status": "PENDING_RUNTIME"
+    },
+    {
+      "assertion": "exact_permission_identity",
+      "checker": "actual_route+map+trace:permission_record_hash_and_scope",
+      "status": "PENDING_RUNTIME"
+    },
+    {
+      "assertion": "lane_change_complete",
+      "checker": "ego_trace:matching_completion_feedback",
+      "status": "PENDING_RUNTIME"
+    }
+  ]
+}

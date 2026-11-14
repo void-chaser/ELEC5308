@@ -1,0 +1,74 @@
+{
+  "page": "http://localhost:1234/robot_windows/group2_navigation_map/group2_navigation_map.html?name=vehicle",
+  "destination": "EXIT_G_H_4_A_B",
+  "world": "examples/webots_demo/worlds/group2_city_demo.wbt",
+  "world_sha256": "febf6dc7024939754cd5e8f2d62329131fc9f9221553de3bd0c0ba9f17edbdfa",
+  "config_sha256": "ee8821bf05411bd071814a7ac1e519c5b44a79b851d72116c2b0355bfa127b3d",
+  "graph_sha256": "d33a31a438249126f935ca76434002a1e102bff63f7d5b523d0dce197d34fa0c",
+  "ready": {
+    "status": "WAITING_FOR_DESTINATION",
+    "detail": "Path none",
+    "select": ""
+  },
+  "go_wall_time": "2026-11-07T12:18:54.293Z",
+  "selected": "EXIT_G_H_4_A_B",
+  "timeline": [
+    {
+      "wall_time": "2026-11-07T12:18:55.536Z",
+      "elapsed_s": 0,
+      "status": "DRIVING",
+      "detail": "Destination EXIT_G_H_4_A_B · Phase ROAD_LANE_KEEP · Path ego_corridor",
+      "select": "EXIT_G_H_4_A_B"
+    },
+    {
+      "wall_time": "2026-11-07T12:20:30.063Z",
+      "elapsed_s": 95,
+      "status": "TRAFFIC_WAIT",
+      "detail": "Destination EXIT_G_H_4_A_B · Phase JUNCTION_TRAVERSE · Path junction_connector",
+      "select": "EXIT_G_H_4_A_B"
+    },
+    {
+      "wall_time": "2026-11-07T12:20:36.261Z",
+      "elapsed_s": 101,
+      "status": "DRIVING",
+      "detail": "Destination EXIT_G_H_4_A_B · Phase JUNCTION_TRAVERSE · Path junction_connector",
+      "select": "EXIT_G_H_4_A_B"
+    },
+    {
+      "wall_time": "2026-11-07T12:20:54.486Z",
+      "elapsed_s": 119,
+      "status": "PARKING_APPROACH",
+      "detail": "Destination EXIT_G_H_4_A_B · Phase PARK_APPROACH · Path parking_approach",
+      "select": "EXIT_G_H_4_A_B"
+    },
+    {
+      "wall_time": "2026-11-07T12:20:58.601Z",
+      "elapsed_s": 123,
+      "status": "PARKING_EXECUTE",
+      "detail": "Destination EXIT_G_H_4_A_B · Phase PARK_EXECUTE · Path parking_trajectory",
+      "select": "EXIT_G_H_4_A_B"
+    },
+    {
+      "wall_time": "2026-11-07T12:21:14.830Z",
+      "elapsed_s": 139,
+      "status": "PARKED",
+      "detail": "Destination EXIT_G_H_4_A_B · Phase PARK_COMPLETE · Path none — parked in the declared bay; restart requires a simulator reset",
+      "select": "EXIT_G_H_4_A_B"
+    }
+  ],
+  "final": {
+    "status": "PARKED",
+    "detail": "Destination EXIT_G_H_4_A_B · Phase PARK_COMPLETE · Path none — parked in the declared bay; restart requires a simulator reset",
+    "select": "EXIT_G_H_4_A_B"
+  },
+  "parked": true,
+  "screenshots": [
+    "03-driving.png",
+    "04-traffic-wait.png",
+    "05-parking-approach.png",
+    "07-parking-execute.png",
+    "08-parked.png",
+    "09-final.png"
+  ],
+  "final_wall_time": "2026-11-07T12:21:14.948Z"
+}

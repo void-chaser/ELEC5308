@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+src/elec5308_detection/__init__.py
+src/elec5308_detection/geometry.py
+src/elec5308_detection/postprocess.py
+src/elec5308_detection/visualisation.py
+src/elec5308_detection_lab.egg-info/PKG-INFO
+src/elec5308_detection_lab.egg-info/SOURCES.txt
+src/elec5308_detection_lab.egg-info/dependency_links.txt
+src/elec5308_detection_lab.egg-info/requires.txt
+src/elec5308_detection_lab.egg-info/top_level.txt
+tests/test_student_visible.py

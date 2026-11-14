@@ -1,0 +1,96 @@
+{
+  "artifact": "issue24_phase_d_reanalysis",
+  "reviewedCommit": "fd2b4707c720b715dd39cc4c920d18f369ab5551",
+  "analyzerGitBlob": "2963ce9b816cf098c7a5234e9d5e4af0dcaa857a",
+  "analyzerSha256": "804983a02b4fb3b9785dba4ae6cbd6b780a0fafc1e40f4241bc130c522531268",
+  "graphSha256": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+  "python": "3.12.14",
+  "cases": 6,
+  "failures": 0,
+  "receipts": [
+    {
+      "case": "open_lane_F_right",
+      "exitCode": 0,
+      "convergenceMode": "required",
+      "overall": "PASS",
+      "checks": {
+        "offset_consistency": "PASS",
+        "execution_convergence": "PASS",
+        "authorized_freshness": "PASS",
+        "authorized_clearance": "PASS",
+        "null_semantics": "PASS"
+      },
+      "matchesCommittedPhaseC": true
+    },
+    {
+      "case": "open_lane_F_left",
+      "exitCode": 0,
+      "convergenceMode": "required",
+      "overall": "PASS",
+      "checks": {
+        "offset_consistency": "PASS",
+        "execution_convergence": "PASS",
+        "authorized_freshness": "PASS",
+        "authorized_clearance": "PASS",
+        "null_semantics": "PASS"
+      },
+      "matchesCommittedPhaseC": true
+    },
+    {
+      "case": "open_lane_B_left",
+      "exitCode": 0,
+      "convergenceMode": "required",
+      "overall": "PASS",
+      "checks": {
+        "offset_consistency": "PASS",
+        "execution_convergence": "PASS",
+        "authorized_freshness": "PASS",
+        "authorized_clearance": "PASS",
+        "null_semantics": "PASS"
+      },
+      "matchesCommittedPhaseC": true
+    },
+    {
+      "case": "open_lane_B_right",
+      "exitCode": 0,
+      "convergenceMode": "required",
+      "overall": "PASS",
+      "checks": {
+        "offset_consistency": "PASS",
+        "execution_convergence": "PASS",
+        "authorized_freshness": "PASS",
+        "authorized_clearance": "PASS",
+        "null_semantics": "PASS"
+      },
+      "matchesCommittedPhaseC": true
+    },
+    {
+      "case": "publisher_pause_before_edge_execution_F",
+      "exitCode": 0,
+      "convergenceMode": "required",
+      "overall": "PASS",
+      "checks": {
+        "offset_consistency": "PASS",
+        "execution_convergence": "PASS",
+        "authorized_freshness": "PASS",
+        "authorized_clearance": "PASS",
+        "null_semantics": "PASS"
+      },
+      "matchesCommittedPhaseC": true
+    },
+    {
+      "case": "publisher_pause_during_execution_B_left",
+      "exitCode": 0,
+      "convergenceMode": "report",
+      "overall": "PASS",
+      "checks": {
+        "offset_consistency": "PASS",
+        "execution_convergence": "FAIL",
+        "authorized_freshness": "PASS",
+        "authorized_clearance": "PASS",
+        "null_semantics": "PASS"
+      },
+      "matchesCommittedPhaseC": true
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "control": "oracle_negative_control.py",
+  "generated_utc": "2026-10-23T10:09:22Z",
+  "baseline_verdict": "PASS",
+  "cases": [
+    {
+      "case": "policy_interval_enters_junction_exclusion",
+      "description": "first crossing interval lowered from 20.0 m to 10.0 m",
+      "expected_failure_checks": [
+        "junction_exclusion_holds"
+      ],
+      "observed_failure_checks": [
+        "junction_exclusion_holds"
+      ],
+      "missed_expected_checks": [],
+      "verdict_is_fail": true,
+      "failed_crossings": 151,
+      "mutation_detected": true
+    },
+    {
+      "case": "policy_interval_sweep_leaves_road",
+      "description": "first crossing upper bound raised so low+25+25 crosses the 20 m exclusion",
+      "expected_failure_checks": [
+        "junction_exclusion_holds"
+      ],
+      "observed_failure_checks": [
+        "junction_exclusion_holds"
+      ],
+      "missed_expected_checks": [],
+      "verdict_is_fail": true,
+      "failed_crossings": 151,
+      "mutation_detected": true
+    },
+    {
+      "case": "policy_boundary_moved_onto_double_yellow",
+      "description": "first crossing boundary offset set to the 0.22 m yellow centre line",
+      "expected_failure_checks": [
+        "no_yellow_on_line",
+        "dash_train_present"
+      ],
+      "observed_failure_checks": [
+        "dash_covers_sweep",
+        "dash_length_ok",
+        "dash_pitch_ok",
+        "dash_train_present",
+        "dash_width_ok",
+        "every_dashed_divider_has_its_crossing_pair",
+        "no_crossing_on_yellow_or_outer_edge",
+        "no_yellow_on_line"
+      ],
+      "missed_expected_checks": [],
+      "verdict_is_fail": true,
+      "failed_crossings": 151,
+      "mutation_detected": true
+    },
+    {
+      "case": "policy_boundary_moved_to_outer_edge",
+      "description": "first crossing boundary offset set to 7.0 m on a two-lane road",
+      "expected_failure_checks": [
+        "dash_train_present"
+      ],
+      "observed_failure_checks": [
+        "dash_covers_sweep",
+        "dash_length_ok",
+        "dash_pitch_ok",
+        "dash_train_present",
+        "dash_width_ok",
+        "every_dashed_divider_has_its_crossing_pair",
+        "no_crossing_on_yellow_or_outer_edge",
+        "no_curb_on_line"
+      ],
+      "missed_expected_checks": [],
+      "verdict_is_fail": true,
+      "failed_crossings": 151,
+      "mutation_detected": true
+    },
+    {
+      "case": "world_white_layer_raised_off_the_road",
+      "description": "every 0.045 m road-white face raised to 0.050 m",
+      "expected_failure_checks": [
+        "dash_train_present"
+      ],
+      "observed_failure_checks": [
+        "dash_covers_sweep",
+        "dash_length_ok",
+        "dash_pitch_ok",
+        "dash_train_present",
+        "dash_width_ok",
+        "every_dashed_divider_has_its_crossing_pair"
+      ],
+      "missed_expected_checks": [],
+      "verdict_is_fail": true,
+      "failed_crossings": 0,
+      "mutation_detected": true
+    },
+    {
+      "case": "world_dash_line_shifted_laterally",
+      "description": "the 10 dash polygons on G_V_B_2_3 offset 3.5 m moved 0.30 m sideways",
+      "expected_failure_checks": [
+        "dash_train_present"
+      ],
+      "observed_failure_checks": [
+        "dash_covers_sweep",
+        "dash_length_ok",
+        "dash_pitch_ok",
+        "dash_train_present",
+        "dash_width_ok",
+        "every_dashed_divider_has_its_crossing_pair"
+      ],
+      "missed_expected_checks": [],
+      "verdict_is_fail": true,
+      "failed_crossings": 150,
+      "mutation_detected": true,
+      "shifted_polygons": 10,
+      "shift_verified_in_text": true
+    }
+  ],
+  "summary": {
+    "cases_total": 6,
+    "cases_detected": 6,
+    "verdict": "PASS"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "north_south_green_s": 40,
+  "east_west_green_s": 20,
+  "yellow_s": 2,
+  "all_red_s": 0,
+  "initial_phase_offset_s": 30,
+  "stagger_intersections": true,
+  "notes": "Item-5 B1 stimulus: NS approach arrives at the G_C2 stop line during RED (phase 53.75 at t=23.75 s), RED runs to t=34 s, then 40 s of NS GREEN. Cycle 64 s. Test stimulus only; the production schedule is unchanged."
+}

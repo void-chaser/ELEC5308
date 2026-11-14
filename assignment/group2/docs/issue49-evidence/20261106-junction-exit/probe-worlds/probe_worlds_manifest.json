@@ -1,0 +1,112 @@
+{
+  "base_world": "examples/webots_demo/worlds/group2_road_only_test.wbt",
+  "base_world_sha256": "700b38ccd6d00a60195b354de85d9acf051cfd69b5e7353420ae74b4821b6437",
+  "criteria": "docs/issue49-evidence/20261106-junction-exit/probe-worlds/exit_probe_criteria.json",
+  "probes": [
+    {
+      "connector_id": "G_B2:X00643327",
+      "goal_waypoint_id": "G_V_B_2_3:F1:00009",
+      "id": "probe_G_B2_exit_left",
+      "start_pose": [
+        -151.75,
+        -208.4419,
+        1.570796
+      ],
+      "start_profile": "probe_G_B2_exit_left",
+      "world": "examples\\webots_demo\\worlds\\group2_exit_probe_probe_G_B2_exit_left.wbt",
+      "world_sha256": "0ff4b84d518f30b49c6d62cd6ff3b331f3f759f4e5d65a2f08da684ab351e916"
+    },
+    {
+      "connector_id": "G_B3:X09324864",
+      "goal_waypoint_id": "G_V_B_2_3:B1:00009",
+      "id": "probe_G_B3_exit_left",
+      "start_pose": [
+        -144.75,
+        58.6571,
+        -1.570796
+      ],
+      "start_profile": "probe_G_B3_exit_left",
+      "world": "examples\\webots_demo\\worlds\\group2_exit_probe_probe_G_B3_exit_left.wbt",
+      "world_sha256": "af84af481b32f0573aa4ce9b881da871c388dee33283e77f37ca1723e5663dc0"
+    },
+    {
+      "connector_id": "G_B4:X02151832",
+      "goal_waypoint_id": "G_H_4_B_C:F2:00009",
+      "id": "probe_G_B4_exit_right",
+      "start_pose": [
+        -208.4419,
+        158.75,
+        0.0
+      ],
+      "start_profile": "probe_G_B4_exit_right",
+      "world": "examples\\webots_demo\\worlds\\group2_exit_probe_probe_G_B4_exit_right.wbt",
+      "world_sha256": "61327986cf4bc1634dd218e57b8e898bcb64d035e89e8f355bc198dc4a3a2f3c"
+    },
+    {
+      "connector_id": "G_C3:X09252230",
+      "goal_waypoint_id": "G_V_C_3_4:F0:00009",
+      "id": "probe_G_C3_exit_right",
+      "start_pose": [
+        -5.25,
+        -58.6571,
+        1.570796
+      ],
+      "start_profile": "probe_G_C3_exit_right",
+      "world": "examples\\webots_demo\\worlds\\group2_exit_probe_probe_G_C3_exit_right.wbt",
+      "world_sha256": "5738cf038796ca5e548ddd51bace6f05e8ced80e5a0d905751b996b9545e9ab1"
+    },
+    {
+      "connector_id": "G_C4:X01147897",
+      "goal_waypoint_id": "G_V_C_3_4:B0:00009",
+      "id": "probe_G_C4_exit_right",
+      "start_pose": [
+        5.25,
+        208.4419,
+        -1.570796
+      ],
+      "start_profile": "probe_G_C4_exit_right",
+      "world": "examples\\webots_demo\\worlds\\group2_exit_probe_probe_G_C4_exit_right.wbt",
+      "world_sha256": "f295aaaf331ba89649fa996cdb3912c7dd25f8a7d1584e6a7db5a561f1870085"
+    },
+    {
+      "connector_id": "G_D2:X09125403",
+      "goal_waypoint_id": "G_V_D_2_3:F0:00009",
+      "id": "probe_G_D2_exit_right",
+      "start_pose": [
+        144.75,
+        -208.4419,
+        1.570796
+      ],
+      "start_profile": "probe_G_D2_exit_right",
+      "world": "examples\\webots_demo\\worlds\\group2_exit_probe_probe_G_D2_exit_right.wbt",
+      "world_sha256": "09f056d74f4bebd35c4ab9b9f6d7008f90e98ee58de5bf84e1e07f7e2ee277d2"
+    },
+    {
+      "connector_id": "G_D3:X05648775",
+      "goal_waypoint_id": "G_V_D_3_4:F0:00009",
+      "id": "probe_G_D3_exit_right",
+      "start_pose": [
+        144.75,
+        -58.6571,
+        1.570796
+      ],
+      "start_profile": "probe_G_D3_exit_right",
+      "world": "examples\\webots_demo\\worlds\\group2_exit_probe_probe_G_D3_exit_right.wbt",
+      "world_sha256": "aa9ac0dadb1da6376d04e0d77f31d910e4708b76b40e5fdcf7df207dddd36e5a"
+    },
+    {
+      "connector_id": "G_D4:X02927298",
+      "goal_waypoint_id": "G_V_D_4_5:F1:00009",
+      "id": "probe_G_D4_exit_left",
+      "start_pose": [
+        144.75,
+        91.3429,
+        1.570796
+      ],
+      "start_profile": "probe_G_D4_exit_left",
+      "world": "examples\\webots_demo\\worlds\\group2_exit_probe_probe_G_D4_exit_left.wbt",
+      "world_sha256": "dda193c9f7f556664bf18ff13e444b82ddc1d987fd9bbddf37c120bbe94efc4e"
+    }
+  ],
+  "schema": "junction_exit_probe_worlds/v1"
+}

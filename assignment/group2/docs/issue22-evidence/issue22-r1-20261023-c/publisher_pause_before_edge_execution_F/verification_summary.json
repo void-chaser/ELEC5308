@@ -1,0 +1,344 @@
+{
+  "status": "FAIL",
+  "runtime_status": "RUN",
+  "scenario_id": "publisher_pause_before_edge_execution_F",
+  "webots_process": {
+    "argv": [
+      "C:\\Users\\ziyan\\AppData\\Local\\Programs\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+      "--mode=fast",
+      "--batch",
+      "--stdout",
+      "--stderr",
+      "--heartbeat=1000",
+      "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\worlds\\group2_city_demo.wbt"
+    ],
+    "cwd": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo",
+    "started_at_utc": "2026-10-22T23:39:47.380319+00:00",
+    "wall_time_s": 23.642455577850342,
+    "wall_time_limit_s": 240.0,
+    "rendering_enabled": true,
+    "timed_out": false,
+    "exit_code": 0,
+    "root_pid": 38860,
+    "controller_pid_handshakes": [
+      42956,
+      43784
+    ],
+    "only_owned_process_tree_terminated": false,
+    "workstation_lock": {
+      "path": "D:\\Projects\\26-S2-Assignment2-Group2\\.webots_workstation.lock",
+      "owner": {
+        "schema": 1,
+        "issue": 22,
+        "run_id": "40360e6c273a48f781f3980f4bc6d6e7",
+        "pid": 48096,
+        "process_start_token": "134371859743399030",
+        "host": "Jackal-TX-AIR-2024",
+        "launcher": "run_issue22_scenario",
+        "argv": [
+          "examples/webots_demo/tools/run_issue22_scenario.py",
+          "--scenario",
+          "examples/webots_demo/scenarios/issue22_city_matrix.json",
+          "--case",
+          "publisher_pause_before_edge_execution_F",
+          "--output",
+          "docs/issue22-evidence/issue22-r1-20261023-c/publisher_pause_before_edge_execution_F",
+          "--mode",
+          "fast",
+          "--batch",
+          "--rendering",
+          "--controller-python",
+          "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe"
+        ],
+        "cwd": "D:\\Projects\\26-S2-Assignment2-Group2",
+        "acquired_utc": "2026-10-22T23:39:46.131608+00:00",
+        "preexisting_webots_processes": []
+      },
+      "release": "released",
+      "events": []
+    }
+  },
+  "publisher_packet_oracle": {
+    "valid_channel_42_coverage_packets": 127,
+    "longest_contiguous_rows": 78,
+    "span_s": 0.7699999999999999,
+    "source_timestamps_s": [
+      0.9,
+      1.67
+    ],
+    "sequence_range": [
+      89,
+      166
+    ],
+    "session_id": "4955a43e156d4628bbc983fb8d681c2f"
+  },
+  "receiver_publisher_correlation": {
+    "correlated_observation_rows": 131,
+    "longest_contiguous_correlated_rows": 78,
+    "span_s": 0.7699999999999999,
+    "session_id": "4955a43e156d4628bbc983fb8d681c2f",
+    "sequence_range": [
+      89,
+      166
+    ],
+    "source_timestamp_range_s": [
+      0.9,
+      1.67
+    ],
+    "age_min_s": 0.009999999999999787,
+    "age_max_s": 0.010000000000000009,
+    "correlation_failures": [
+      {
+        "trace_index": 63,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 64,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 65,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 66,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 67,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 68,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 69,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 70,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 71,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 72,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 73,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 74,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 75,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 76,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 77,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 78,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 79,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 80,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 81,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 82,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 83,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 84,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 85,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 86,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 87,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 88,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 89,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      }
+    ],
+    "correlation_not_applicable_count": 10,
+    "correlation_not_applicable_samples": [
+      {
+        "trace_index": 0,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 1,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 2,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 3,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 4,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 5,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 6,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 7,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 8,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 9,
+        "reason": "no packet observed or claimed for this planning cycle"
+      }
+    ],
+    "status": "PASS"
+  },
+  "independent_traffic_geometry_oracle": {
+    "sample_count": 0,
+    "expected_actor_roles_observed": {
+      "front": [],
+      "rear": []
+    },
+    "expected_front_and_rear_ids_observed": false,
+    "expected_adjacent_actor_excluded_from_target_lane": false,
+    "expected_actor_front_gap_below_15_matches": [],
+    "expected_actor_rear_gap_below_15_matches": [],
+    "expected_actor_far_no_ttc_matches": []
+  },
+  "dynamic_actor_motion_oracle": {
+    "applicable": false,
+    "status": "NOT_APPLICABLE"
+  },
+  "lane_change_completion_oracle": {
+    "route_contains_exact_edge": true,
+    "route_epoch": 1,
+    "edge_key": "1:5:G_V_B_2_3:F0:00016->G_V_B_2_3:F1:00018:change_left",
+    "exact_edge_acceptance_rows": 0,
+    "acceptance_precedes_completion_feedback": false,
+    "identity_completion_feedback_rows": 0,
+    "identity_completion_feedback_time_s": null,
+    "post_feedback_trace_rows": 0,
+    "stable_target_lane_samples": 0,
+    "stable_target_lane_span_s": 0.0,
+    "stable_target_lane_window_times_s": [],
+    "max_stable_lateral_error_m": null,
+    "stable_sample_gap_limit_s": 0.12,
+    "stable_window_model": "continuous original trace order; exact edge/epoch, IDLE, lateral bound, increasing nonnegative time, bounded sample gap",
+    "complete": false
+  },
+  "rejection_measurement_gate_oracle": {},
+  "fault_recovery_oracle": [
+    {
+      "fault_id": "pause-before-request",
+      "injection_layer": "publisher",
+      "fault": "pause_publisher",
+      "started": true,
+      "recovered": true,
+      "expected_gate_branch_observed": false,
+      "during_fault_trace_rows": 41,
+      "measured_speed_mps_during_fault": [
+        0.7734771359200672,
+        0.738464791315985,
+        0.6947950221270072,
+        0.6439237187168239,
+        0.5873595179804489,
+        0.5266659927469726,
+        0.46348476040345715,
+        0.3995974204227736,
+        0.33706253574524675,
+        0.2784966418778521,
+        0.22758942128829826,
+        0.18970790496205206,
+        0.171140329789391,
+        0.17444702567658282,
+        0.19457824347440125,
+        0.2233572876790232,
+        0.2546554380622223,
+        0.28496846810474913,
+        0.31244963555111793,
+        0.33617045587022154,
+        0.35572508441133,
+        0.371028570674578,
+        0.38220971329656256,
+        0.3895496540305345,
+        0.39344310949285083,
+        0.39437095677616235,
+        0.39287824480446737,
+        0.38955415832793,
+        0.38501164525389636,
+        0.379865144740157,
+        0.3747056040596708,
+        0.3700730443708629,
+        0.366428402456071,
+        0.3641279626187739,
+        0.3634047471421951,
+        0.36436098340238965,
+        0.3669738677137754,
+        0.3711138338849241,
+        0.3765716637554599,
+        0.3830892527441404,
+        0.39038907096954417
+      ],
+      "measured_speed_range_mps": [
+        0.171140329789391,
+        0.7734771359200672
+      ],
+      "active_path_sha256_values": [],
+      "path_preserved_during_fault": true,
+      "same_execution_resumed_after_recovery": true,
+      "packets_logged_during_fault": 1,
+      "fresh_complete_packets_after_recovery": 78
+    }
+  ],
+  "expected_gate_branch": "truth_snapshot_stale_or_future",
+  "expected_gate_branch_observed_by_log_or_oracle": true
+}

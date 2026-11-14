@@ -1,0 +1,94 @@
+{
+  "schema": "item5_integration_tolerances/v1",
+  "purpose": "Frozen acceptance contract for the Issue #49 item-5 obstacle, traffic-light and combined validation runs. Written before any item-5 run.",
+  "fixed_before_runs": true,
+  "scope": "Declared routes and scenes only: G_V_C_1_2:F0 road-only test lane, and the junction catalogue j-straight / j-two-junction at G_C2 and G_C3.",
+  "speed_cap_mps": 5.0,
+  "stopped_speed_mps": 0.05,
+  "moving_speed_mps": 1.0,
+  "perception_age_limit_s": 0.2,
+  "obstacle_clearance_m": {"min": 2.5, "max": 9.0},
+  "end_stop_hold_s": 2.0,
+  "no_lane_change": true,
+  "no_overtaking": true,
+  "no_navigation_guidance": true,
+  "scenarios": {
+    "obstacle_path": {
+      "world": "examples/webots_demo/worlds/group2_item5_obstacle_path.wbt",
+      "mode": "road_only_test",
+      "channels": ["objects", "lidar"],
+      "hold_min_s": 3.0,
+      "path_source": "ego_corridor",
+      "max_sim_s": 70.0
+    },
+    "obstacle_adjacent": {
+      "world": "examples/webots_demo/worlds/group2_item5_obstacle_adjacent.wbt",
+      "mode": "road_only_test",
+      "channels": ["objects", "lidar"],
+      "pass_window_m": 12.0,
+      "min_pass_speed_mps": 2.0,
+      "max_sim_s": 70.0
+    },
+    "obstacle_connector": {
+      "world": "examples/webots_demo/worlds/group2_item5_obstacle_connector.wbt",
+      "mode": "junction_test",
+      "route": "j-straight",
+      "channels": ["objects", "lidar"],
+      "hold_min_s": 5.0,
+      "min_legal_wait_s": 21.0,
+      "expected_phase": "JUNCTION_TRAVERSE",
+      "max_sim_s": 80.0
+    },
+    "obstacle_release": {
+      "world": "examples/webots_demo/worlds/group2_item5_obstacle_release.wbt",
+      "mode": "road_only_test",
+      "channels": ["objects", "lidar"],
+      "hold_min_s": 3.0,
+      "release_at_s": 12.0,
+      "resume_speed_mps": 1.0,
+      "max_sim_s": 80.0
+    },
+    "light_straight": {
+      "world": "examples/webots_demo/worlds/group2_junction_f0.wbt",
+      "mode": "junction_test",
+      "route": "j-straight",
+      "channels": ["lights"],
+      "traffic_schedule": "examples/webots_demo/scenarios/item5_traffic_straight_red.json",
+      "hold_min_s": 3.0,
+      "max_sim_s": 90.0
+    },
+    "light_two_junction": {
+      "world": "examples/webots_demo/worlds/group2_junction_f0.wbt",
+      "mode": "junction_test",
+      "route": "j-two-junction",
+      "channels": ["lights"],
+      "traffic_schedule": "examples/webots_demo/scenarios/item5_traffic_two_junction.json",
+      "hold_min_s": 3.0,
+      "min_legal_wait_s": 12.0,
+      "multi_head_site": "TL_C3_S",
+      "max_sim_s": 140.0
+    },
+    "combined_single": {
+      "world": "examples/webots_demo/worlds/group2_item5_combined_single.wbt",
+      "mode": "junction_test",
+      "route": "j-straight",
+      "channels": ["objects", "lidar", "lights"],
+      "traffic_schedule": "examples/webots_demo/scenarios/item5_traffic_two_junction.json",
+      "release_at_s": 50.0,
+      "green_obstacle_hold_s": 2.0,
+      "red_clear_hold_s": 2.0,
+      "max_sim_s": 140.0
+    },
+    "combined_two_junction": {
+      "world": "examples/webots_demo/worlds/group2_item5_combined_two_junction.wbt",
+      "mode": "junction_test",
+      "route": "j-two-junction",
+      "channels": ["objects", "lidar", "lights"],
+      "traffic_schedule": "examples/webots_demo/scenarios/item5_traffic_two_junction.json",
+      "release_at_s": 50.0,
+      "obstacle_hold_min_s": 2.0,
+      "red_hold_min_s": 2.0,
+      "max_sim_s": 160.0
+    }
+  }
+}

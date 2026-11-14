@@ -1,0 +1,45 @@
+{
+  "actor_xy_m": [
+    -151.74999836602552,
+    -74.45710000000027
+  ],
+  "ego_start_xy_m": [
+    -151.7500009803847,
+    -82.45709999999984
+  ],
+  "initial_along_m": 8.0,
+  "samples": 4108,
+  "last_time_s": 41.08,
+  "closest_approach": {
+    "t": 4.04,
+    "along_m": 4.378,
+    "lateral_m": -0.129,
+    "bumper_gap_m": -0.177,
+    "speed_mps": 0.418,
+    "target_mps": 5.0,
+    "obstacles_mps": 25.0,
+    "gate_reason": null,
+    "state": "EXECUTING",
+    "emergency_stop": false
+  },
+  "minimum_bumper_gap": {
+    "t": 4.04,
+    "along_m": 4.378,
+    "lateral_m": -0.129,
+    "bumper_gap_m": -0.177,
+    "speed_mps": 0.418,
+    "target_mps": 5.0,
+    "obstacles_mps": 25.0,
+    "gate_reason": null,
+    "state": "EXECUTING",
+    "emergency_stop": false
+  },
+  "obstacles_mps_zero_rows": 0,
+  "obstacles_mps_below_navigation_cap_rows": 0,
+  "gate_reason_counts": {
+    "null": 3907,
+    "planner_accepted_exact_edge": 1,
+    "navigation_not_active": 200
+  },
+  "stop_cycles": 200
+}

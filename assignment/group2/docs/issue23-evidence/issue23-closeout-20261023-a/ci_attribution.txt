@@ -1,0 +1,67 @@
+Issue #23 close-out, round 3: CI attribution evidence
+repository: USYD-ELEC5308/26-S2-Assignment2-Group2
+captured: 2026-10-23T21:42:12.9436367+11:00
+
+[A] gh pr view <n> --json number,isCrossRepository,headRefName,state
+number`tisCrossRepository`theadRefName`tstate
+17	False	fix/ci-ruff-after-pr15	MERGED
+28	True	ci/include-webots-example-tests	MERGED
+30	False	fix/issue29-lane-change-obstacle-stop	MERGED
+32	False	fix/issue22-clearance-validation	MERGED
+33	True	navigation-integration-pr	OPEN
+34	True	fix/issue23-lane-boundary-policy	OPEN
+
+[B] gh api repos/<repo>/actions/runs?per_page=40 --jq runs[] | [id,event,head_branch,head_repository.full_name,conclusion,created_at] | @tsv
+39895113346	push	main	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-23T03:27:27Z
+39894930767	pull_request	fix/issue22-clearance-validation	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-23T03:25:21Z
+39892164216	pull_request	fix/issue22-clearance-validation	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-23T02:54:57Z
+39886342757	pull_request	fix/issue22-clearance-validation	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-23T01:51:25Z
+39884383481	pull_request	fix/issue22-clearance-validation	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-23T01:30:31Z
+39874233288	pull_request	fix/issue22-clearance-validation	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-22T23:49:00Z
+39871617005	pull_request	fix/issue22-clearance-validation	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-22T23:24:57Z
+39870382684	pull_request	fix/issue22-clearance-validation	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-22T23:13:41Z
+39858064082	push	main	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-22T21:32:18Z
+39852824230	push	main	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-22T20:54:17Z
+39852248040	pull_request	fix/issue29-lane-change-obstacle-stop	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-22T20:50:09Z
+39846072900	pull_request	fix/issue29-lane-change-obstacle-stop	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-22T20:07:20Z
+39845716604	pull_request	fix/issue29-lane-change-obstacle-stop	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-22T20:04:58Z
+39836115036	pull_request	fix/issue29-lane-change-obstacle-stop	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-22T18:59:08Z
+39836090640	pull_request	fix/issue29-lane-change-obstacle-stop	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-22T18:58:57Z
+39835680800	pull_request	fix/issue29-lane-change-obstacle-stop	USYD-ELEC5308/26-S2-Assignment2-Group2	failure	2026-10-22T18:55:59Z
+39769888186	pull_request	fix/issue29-lane-change-obstacle-stop	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-22T11:20:54Z
+39769718798	pull_request	fix/issue29-lane-change-obstacle-stop	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-22T11:19:34Z
+39769621143	pull_request	fix/issue29-lane-change-obstacle-stop	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-22T11:18:46Z
+39759952920	pull_request	fix/issue29-lane-change-obstacle-stop	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-22T10:01:37Z
+39754671845	push	main	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-22T09:20:34Z
+39753979290	workflow_dispatch	ci/include-webots-example-tests	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-22T09:15:14Z
+39743173264	push	main	USYD-ELEC5308/26-S2-Assignment2-Group2	failure	2026-10-22T07:49:06Z
+39740690816	dynamic	main	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-22T07:28:09Z
+39734478405	dynamic	main	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-22T06:31:32Z
+39549476837	push	main	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-21T05:25:31Z
+39549273490	dynamic	main	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-21T05:23:24Z
+39547263321	push	main	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-21T05:01:53Z
+39544726311	push	main	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-21T04:33:50Z
+39544571794	pull_request	fix/ci-ruff-after-pr15	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-21T04:32:10Z
+39543820805	dynamic	fix/ci-ruff-after-pr15	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-21T04:24:01Z
+39543788907	pull_request	fix/ci-ruff-after-pr15	USYD-ELEC5308/26-S2-Assignment2-Group2	failure	2026-10-21T04:23:40Z
+39542394111	dynamic	fix/ci-ruff-after-pr15	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-21T04:08:34Z
+39372217366	pull_request	fix/ci-ruff-after-pr15	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-20T04:56:28Z
+39368685743	push	main	USYD-ELEC5308/26-S2-Assignment2-Group2	failure	2026-10-20T04:16:17Z
+39174607196	push	main	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-18T22:59:50Z
+39103483518	pull_request	docs/issue-10-api-documentation	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-18T06:16:57Z
+39101432475	pull_request	docs/issue-10-api-documentation	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-18T05:41:47Z
+38843977035	push	main	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-16T03:08:00Z
+38520396811	push	main	USYD-ELEC5308/26-S2-Assignment2-Group2	success	2026-10-14T06:07:38Z
+
+[C] event counts over those 40 runs
+[{"count":5,"event":"dynamic"},{"count":22,"event":"pull_request"},{"count":12,"event":"push"},{"count":1,"event":"workflow_dispatch"}]
+
+[D] head_repository counts over those 40 runs
+[{"count":40,"repo":"USYD-ELEC5308/26-S2-Assignment2-Group2"}]
+
+[E] workflow_dispatch runs
+39753979290	ci/include-webots-example-tests	53dab6fe9bb4addfa600ce5fd117eea0b8464405	success	2026-10-22T09:15:14Z
+
+[F] distinct head repositories over all pull_request runs (per_page=100)
+pull_request runs inspected: 22
+["USYD-ELEC5308/26-S2-Assignment2-Group2"]

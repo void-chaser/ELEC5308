@@ -1,0 +1,262 @@
+{
+  "schema": "vision_navigation_main11_formal/v1",
+  "purpose": "Frozen 11 x 2 formal matrix for fixed start S. Phase A GO at 4 s and phase B at 34 s; the light-state analysis records the actual first route-relevant red/green interaction for each pair.",
+  "fixed_before_runs": true,
+  "speed_cap_mps": 5,
+  "stopped_speed_mps": 0.05,
+  "moving_speed_mps": 1,
+  "perception_age_limit_s": 0.2,
+  "arrival_station_margin_m": 6.5,
+  "arrival_hold_s": 1,
+  "idle_seconds": 12,
+  "channels": [
+    "objects",
+    "lidar",
+    "lights"
+  ],
+  "forbidden_features": [
+    "synthetic_map_reference",
+    "vision_loss_injection",
+    "obstacle_release_stimulus",
+    "timed_green_fallback",
+    "left_turn_signal_exemption"
+  ],
+  "parking_arrival": {
+    "bay_id": "PARK_G_V_D_3_4_L_03",
+    "position_tol_m": 0.4,
+    "heading_tol_deg": 5,
+    "body_clearance_m": 0.3,
+    "hold_s": 0.8,
+    "approach_lane_id": "G_V_D_3_4:F2",
+    "forward_only": true,
+    "bay_center": [
+      137.75,
+      79.66667
+    ],
+    "bay_length_m": 9.33333,
+    "bay_width_m": 3.5,
+    "bay_heading_rad": 1.5707963267948966
+  },
+  "scenarios": {
+    "original_exit_d01_p1": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "EXIT_G_V_B_1_2",
+      "parking_space_id": "PARK_G_V_B_1_2_R_04",
+      "approach_lane_id": "G_V_B_1_2:B0",
+      "request_at_s": 4,
+      "max_sim_s": 900,
+      "phase_tag": "p1",
+      "phase_request_s": 4
+    },
+    "original_exit_d01_p2": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "EXIT_G_V_B_1_2",
+      "parking_space_id": "PARK_G_V_B_1_2_R_04",
+      "approach_lane_id": "G_V_B_1_2:B0",
+      "request_at_s": 34,
+      "max_sim_s": 900,
+      "phase_tag": "p2",
+      "phase_request_s": 34
+    },
+    "original_exit_d02_p1": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "EXIT_G_V_B_4_5",
+      "parking_space_id": "PARK_G_V_B_4_5_L_04",
+      "approach_lane_id": "G_V_B_4_5:F1",
+      "request_at_s": 4,
+      "max_sim_s": 900,
+      "phase_tag": "p1",
+      "phase_request_s": 4
+    },
+    "original_exit_d02_p2": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "EXIT_G_V_B_4_5",
+      "parking_space_id": "PARK_G_V_B_4_5_L_04",
+      "approach_lane_id": "G_V_B_4_5:F1",
+      "request_at_s": 34,
+      "max_sim_s": 900,
+      "phase_tag": "p2",
+      "phase_request_s": 34
+    },
+    "original_exit_d03_p1": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "EXIT_G_V_C_4_5",
+      "parking_space_id": "PARK_G_V_C_4_5_L_04",
+      "approach_lane_id": "G_V_C_4_5:F2",
+      "request_at_s": 4,
+      "max_sim_s": 900,
+      "phase_tag": "p1",
+      "phase_request_s": 4
+    },
+    "original_exit_d03_p2": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "EXIT_G_V_C_4_5",
+      "parking_space_id": "PARK_G_V_C_4_5_L_04",
+      "approach_lane_id": "G_V_C_4_5:F2",
+      "request_at_s": 34,
+      "max_sim_s": 900,
+      "phase_tag": "p2",
+      "phase_request_s": 34
+    },
+    "original_exit_d04_p1": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "EXIT_G_V_D_1_2",
+      "parking_space_id": "PARK_G_V_D_1_2_R_04",
+      "approach_lane_id": "G_V_D_1_2:B2",
+      "request_at_s": 4,
+      "max_sim_s": 900,
+      "phase_tag": "p1",
+      "phase_request_s": 4
+    },
+    "original_exit_d04_p2": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "EXIT_G_V_D_1_2",
+      "parking_space_id": "PARK_G_V_D_1_2_R_04",
+      "approach_lane_id": "G_V_D_1_2:B2",
+      "request_at_s": 34,
+      "max_sim_s": 900,
+      "phase_tag": "p2",
+      "phase_request_s": 34
+    },
+    "original_exit_d05_p1": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "EXIT_G_V_D_4_5",
+      "parking_space_id": "PARK_G_V_D_4_5_L_04",
+      "approach_lane_id": "G_V_D_4_5:F1",
+      "request_at_s": 4,
+      "max_sim_s": 900,
+      "phase_tag": "p1",
+      "phase_request_s": 4
+    },
+    "original_exit_d05_p2": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "EXIT_G_V_D_4_5",
+      "parking_space_id": "PARK_G_V_D_4_5_L_04",
+      "approach_lane_id": "G_V_D_4_5:F1",
+      "request_at_s": 34,
+      "max_sim_s": 900,
+      "phase_tag": "p2",
+      "phase_request_s": 34
+    },
+    "original_exit_d06_p1": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "EXIT_G_H_2_A_B",
+      "parking_space_id": "PARK_G_H_2_A_B_R_04",
+      "approach_lane_id": "G_H_2_A_B:B1",
+      "request_at_s": 4,
+      "max_sim_s": 900,
+      "phase_tag": "p1",
+      "phase_request_s": 4
+    },
+    "original_exit_d06_p2": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "EXIT_G_H_2_A_B",
+      "parking_space_id": "PARK_G_H_2_A_B_R_04",
+      "approach_lane_id": "G_H_2_A_B:B1",
+      "request_at_s": 34,
+      "max_sim_s": 900,
+      "phase_tag": "p2",
+      "phase_request_s": 34
+    },
+    "original_exit_d07_p1": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "EXIT_G_H_2_D_E",
+      "parking_space_id": "PARK_G_H_2_D_E_L_04",
+      "approach_lane_id": "G_H_2_D_E:F2",
+      "request_at_s": 4,
+      "max_sim_s": 900,
+      "phase_tag": "p1",
+      "phase_request_s": 4
+    },
+    "original_exit_d07_p2": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "EXIT_G_H_2_D_E",
+      "parking_space_id": "PARK_G_H_2_D_E_L_04",
+      "approach_lane_id": "G_H_2_D_E:F2",
+      "request_at_s": 34,
+      "max_sim_s": 900,
+      "phase_tag": "p2",
+      "phase_request_s": 34
+    },
+    "original_exit_d08_p1": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "EXIT_G_H_3_A_B",
+      "parking_space_id": "PARK_G_H_3_A_B_R_04",
+      "approach_lane_id": "G_H_3_A_B:B2",
+      "request_at_s": 4,
+      "max_sim_s": 900,
+      "phase_tag": "p1",
+      "phase_request_s": 4
+    },
+    "original_exit_d08_p2": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "EXIT_G_H_3_A_B",
+      "parking_space_id": "PARK_G_H_3_A_B_R_04",
+      "approach_lane_id": "G_H_3_A_B:B2",
+      "request_at_s": 34,
+      "max_sim_s": 900,
+      "phase_tag": "p2",
+      "phase_request_s": 34
+    },
+    "original_exit_d09_p1": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "EXIT_G_H_3_D_E",
+      "parking_space_id": "PARK_G_H_3_D_E_L_04",
+      "approach_lane_id": "G_H_3_D_E:F1",
+      "request_at_s": 4,
+      "max_sim_s": 900,
+      "phase_tag": "p1",
+      "phase_request_s": 4
+    },
+    "original_exit_d09_p2": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "EXIT_G_H_3_D_E",
+      "parking_space_id": "PARK_G_H_3_D_E_L_04",
+      "approach_lane_id": "G_H_3_D_E:F1",
+      "request_at_s": 34,
+      "max_sim_s": 900,
+      "phase_tag": "p2",
+      "phase_request_s": 34
+    },
+    "original_exit_d10_p1": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "EXIT_G_H_4_A_B",
+      "parking_space_id": "PARK_G_H_4_A_B_R_04",
+      "approach_lane_id": "G_H_4_A_B:B3",
+      "request_at_s": 4,
+      "max_sim_s": 900,
+      "phase_tag": "p1",
+      "phase_request_s": 4
+    },
+    "original_exit_d10_p2": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "EXIT_G_H_4_A_B",
+      "parking_space_id": "PARK_G_H_4_A_B_R_04",
+      "approach_lane_id": "G_H_4_A_B:B3",
+      "request_at_s": 34,
+      "max_sim_s": 900,
+      "phase_tag": "p2",
+      "phase_request_s": 34
+    },
+    "original_exit_d11_p1": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "EXIT_G_H_4_D_E",
+      "parking_space_id": "PARK_G_H_4_D_E_L_04",
+      "approach_lane_id": "G_H_4_D_E:F0",
+      "request_at_s": 4,
+      "max_sim_s": 900,
+      "phase_tag": "p1",
+      "phase_request_s": 4
+    },
+    "original_exit_d11_p2": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "EXIT_G_H_4_D_E",
+      "parking_space_id": "PARK_G_H_4_D_E_L_04",
+      "approach_lane_id": "G_H_4_D_E:F0",
+      "request_at_s": 34,
+      "max_sim_s": 900,
+      "phase_tag": "p2",
+      "phase_request_s": 34
+    }
+  }
+}

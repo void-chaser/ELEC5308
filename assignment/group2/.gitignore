@@ -1,0 +1,117 @@
+docs/_build/
+docs/api/generated/
+
+# A performance run directory exposes the checked-out project's controllers,
+# plugins and textures through junctions so Webots can find them. Their
+# contents belong to the commit under test, not to the evidence.
+docs/perf-evidence/**/runs/*/controllers
+docs/perf-evidence/**/runs/*/plugins
+docs/perf-evidence/**/runs/*/textures
+
+# Python cache and build files
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+
+# Test and lint caches
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Documentation build output
+docs/_build/
+
+# Notebook cache
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Large datasets and model weights
+data/
+datasets/
+models/
+weights/
+*.pt
+*.pth
+*.onnx
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Webots local project/editor state
+*.wbproj
+
+# Local model weights and evaluation data
+checkpoints/
+local_data/
+local_outputs/
+
+# Keep local checkpoint artifacts ignored, except the reviewed lane model.
+!checkpoints/
+checkpoints/*
+!checkpoints/lane_segmentation/
+checkpoints/lane_segmentation/*
+!checkpoints/lane_segmentation/best_model.pt
+
+# Generated A2 perception recordings and evaluation outputs
+artifacts/a2/
+
+/.venv-docs/
+
+# Local scorecards and Webots traces produced by the scoring quick start
+results/
+
+# Generated Webots waypoint and navigation outputs
+**/planned_route.json
+**/navigation_route.png
+**/waypoint_map.png
+
+# Shared Webots workstation ownership lock and lock-test scratch
+.webots_workstation.lock
+.webots_workstation.lock.stale-*
+.pytest-scratch-workstation-lock/
+
+# Webots navigation runtime files
+examples/webots_demo/waypoints/current_route.json
+examples/webots_demo/waypoints/navigation_pose.json
+examples/webots_demo/waypoints/navigation_status.json
+
+# Issue #29 evidence: raw Webots recordings stay on the workstation
+docs/issue29-evidence/**/ego_trace.jsonl
+docs/issue29-evidence/**/publisher_packets.jsonl
+
+# Webots performance profiling outputs
+/webots_perf*/
+
+# Generated opt-in 25 ms benchmark world; never commit large scene copies
+/examples/webots_demo/worlds/group2_city_fast_25ms.wbt
+# Issue #49 raw Webots records and generated offset worlds stay on the workstation.
+# The run records, hashes and analyzer outputs remain trackable.
+docs/issue49-evidence/**/frames.jsonl
+docs/issue54-evidence/**/frames.jsonl
+docs/issue49-evidence/**/before_frames.jsonl
+examples/webots_demo/worlds/group2_road_only_offset_*.wbt
+# Issue #49 static-diagnosis raw frames and generated probe worlds stay on the workstation
+docs/issue49-evidence/**/static_*/frame_*.png
+docs/issue49-evidence/20261105-offset-diagnosis/camera_mount/frame_*.png
+examples/webots_demo/worlds/group2_road_only_still_*.wbt
+examples/webots_demo/worlds/group2_road_only_camera_probe.wbt
+
+# Issue #49 generated exit-probe scene copies stay on the workstation.
+# The criteria file, world manifest and hashes remain trackable.
+docs/issue49-evidence/**/probe-worlds/*.wbt
+docs/issue49-evidence/**/probe-worlds/*.meta.json
+examples/webots_demo/worlds/group2_exit_probe_*.wbt
+examples/webots_demo/worlds/group2_exit_probe_*.meta.json
+examples/webots_demo/worlds/group2_exit_merge_*.wbt
+examples/webots_demo/worlds/group2_exit_merge_*.meta.json

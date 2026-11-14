@@ -1,0 +1,46 @@
+grid max |business - lane-normal| = 0.000e+00
+grid max |business - vehicle-frame| = 0.1184 m at F/left heading=14.7
+trace rows = 2462; max |business - lane-normal| = 4.441e-16; max |business - vehicle-frame| = 0.0580 m
+worst trace row: {'run': 'open_lane_B_left', 'time_s': 13.6, 'business': 2.1520529213654243, 'oracle_vehicle_frame': 2.21003742974735, 'heading_error_deg': 13.153700552727448}
+{
+ "normal_F_left": {
+  "rows": 780,
+  "lane_normal": {
+   "count": 780,
+   "max_abs_m": 4.440892098500626e-16,
+   "mean_abs_m": 5.70557223262141e-17
+  },
+  "vehicle_frame": {
+   "count": 780,
+   "max_abs_m": 0.057655984134381555,
+   "mean_abs_m": 0.019407577816300096
+  }
+ },
+ "front_and_rear_far_B_right": {
+  "rows": 823,
+  "lane_normal": {
+   "count": 823,
+   "max_abs_m": 4.440892098500626e-16,
+   "mean_abs_m": 5.1652946003361964e-17
+  },
+  "vehicle_frame": {
+   "count": 823,
+   "max_abs_m": 0.0572862476297189,
+   "mean_abs_m": 0.018222623973081404
+  }
+ },
+ "open_lane_B_left": {
+  "rows": 859,
+  "lane_normal": {
+   "count": 859,
+   "max_abs_m": 4.440892098500626e-16,
+   "mean_abs_m": 4.7525162889290094e-17
+  },
+  "vehicle_frame": {
+   "count": 859,
+   "max_abs_m": 0.0579845083819257,
+   "mean_abs_m": 0.02091840504721658
+  }
+ }
+}
+exit=0

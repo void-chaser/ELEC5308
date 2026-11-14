@@ -1,0 +1,54 @@
+{
+  "case": "open_lane_B_left",
+  "reviewedCommit": "fd2b4707c720b715dd39cc4c920d18f369ab5551",
+  "analyzerPath": "examples/webots_demo/tools/analyze_issue24_offset_trace.py",
+  "analyzerGitBlob": "2963ce9b816cf098c7a5234e9d5e4af0dcaa857a",
+  "analyzerSha256": "804983a02b4fb3b9785dba4ae6cbd6b780a0fafc1e40f4241bc130c522531268",
+  "command": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe -B examples\\webots_demo\\tools\\analyze_issue24_offset_trace.py docs\\issue24-evidence\\issue24-r1-20261024-c1\\open_lane_B_left --output docs\\issue24-evidence\\issue24-r1-20261024-d1\\open_lane_B_left\\issue24_offset_analysis.json --convergence-mode required",
+  "commandArgv": [
+    "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe",
+    "-B",
+    "examples\\webots_demo\\tools\\analyze_issue24_offset_trace.py",
+    "docs\\issue24-evidence\\issue24-r1-20261024-c1\\open_lane_B_left",
+    "--output",
+    "docs\\issue24-evidence\\issue24-r1-20261024-d1\\open_lane_B_left\\issue24_offset_analysis.json",
+    "--convergence-mode",
+    "required"
+  ],
+  "startedAt": "2026-10-23T17:00:36.411Z",
+  "finishedAt": "2026-10-23T17:00:36.840Z",
+  "exitCode": 0,
+  "convergenceMode": "required",
+  "convergenceModeRationale": "open-lane acceptance requires analyzer 1-5 PASS",
+  "convergenceRequired": true,
+  "inputSha256": {
+    "ego_trace.jsonl": "397205fd01e902ce5e0416c22182e26c343a4aceb50c49fb5f657d5787226521",
+    "group2_city_navigation_waypoints.json": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+    "ego_trace_bytes": 20382570
+  },
+  "outputSha256": {
+    "issue24_offset_analysis.json": "c20c31f5dc757b5da5fc6b735301404c01861cbde114367b24851ddd6f63f857"
+  },
+  "overall": "PASS",
+  "checks": {
+    "offset_consistency": "PASS",
+    "execution_convergence": "PASS",
+    "authorized_freshness": "PASS",
+    "authorized_clearance": "PASS",
+    "null_semantics": "PASS"
+  },
+  "matchesCommittedPhaseC": true,
+  "committedComparison": {
+    "committedOverall": "PASS",
+    "differences": [],
+    "differenceCount": 0
+  },
+  "phaseCCommitedExitCode": {
+    "present": true,
+    "case": "open_lane_B_left",
+    "check": 0,
+    "run": 0,
+    "verify": 0,
+    "analyzer": 0
+  }
+}

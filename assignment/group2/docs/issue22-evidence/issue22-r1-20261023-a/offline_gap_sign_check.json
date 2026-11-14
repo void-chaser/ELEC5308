@@ -1,0 +1,146 @@
+{
+  "generated_by": "docs/issue22-evidence/issue22-r1-20261023-a/analyze_issue22_offline.py",
+  "note": "observation = examples/webots_demo/controllers/group2_demo/lane_change_observation.py::_lane_clearance (681-749); verifier = examples/webots_demo/tools/verify_issue22_scenario.py::_traffic_oracle (274-493)",
+  "cases": [
+    {
+      "scenario_id": "front_and_rear_far_F_left",
+      "direction": "F",
+      "side": "left",
+      "from_lane_id": "G_V_B_2_3:F0",
+      "to_lane_id": "G_V_B_2_3:F1",
+      "ego_xy_m": [
+        -151.7500009803847,
+        -82.45709999999984
+      ],
+      "ego_target_lateral_offset_m": 3.499999019615302,
+      "ego_station_road_s_m": 44.54290000000016,
+      "ego_station_along_m": 44.54290000000016,
+      "lane_heading_rad": 1.5707963267948966,
+      "directed_progress_sign": 1.0,
+      "actors": [
+        {
+          "actor_def": "GRID_PARKED_001",
+          "control_mode": "physics_solid_stationary",
+          "actor_xy_m": [
+            -155.24999050425495,
+            -44.457098856219105
+          ],
+          "target_lane_lateral_m": 9.495745047161108e-06,
+          "verifier_lateral_m": 9.495745047161108e-06,
+          "observation_station_road_s_m": 82.5429011437809,
+          "ego_station_road_s_m": 44.54290000000016,
+          "verifier_station_along_m": 82.5429011437809,
+          "verifier_ego_along_m": 44.54290000000016,
+          "observation_delta_s_m": 38.000001143780736,
+          "verifier_signed_m": 38.000001143780736,
+          "role_by_observation_code": "front",
+          "role_by_verifier_code": "front",
+          "gap_m_observation": 38.000001143780736,
+          "gap_m_verifier": 38.000001143780736,
+          "actor_speed_along_lane_mps": 0.0,
+          "closing_speed_mps_observation": 0.0,
+          "closing_speed_mps_verifier": 0.0,
+          "ttc_s_observation": null,
+          "roles_agree": true,
+          "gaps_agree_within_1m": true
+        },
+        {
+          "actor_def": "GRID_PARKED_002",
+          "control_mode": "physics_solid_stationary",
+          "actor_xy_m": [
+            -155.2500153406671,
+            -120.45709885621504
+          ],
+          "target_lane_lateral_m": 1.5340667090413262e-05,
+          "verifier_lateral_m": 1.5340667090413262e-05,
+          "observation_station_road_s_m": 6.542901143784965,
+          "ego_station_road_s_m": 44.54290000000016,
+          "verifier_station_along_m": 6.54290114378496,
+          "verifier_ego_along_m": 44.54290000000016,
+          "observation_delta_s_m": -37.99999885621519,
+          "verifier_signed_m": -37.9999988562152,
+          "role_by_observation_code": "rear",
+          "role_by_verifier_code": "rear",
+          "gap_m_observation": 37.99999885621519,
+          "gap_m_verifier": 37.9999988562152,
+          "actor_speed_along_lane_mps": 0.0,
+          "closing_speed_mps_observation": 0.0,
+          "closing_speed_mps_verifier": 0.0,
+          "ttc_s_observation": null,
+          "roles_agree": true,
+          "gaps_agree_within_1m": true
+        }
+      ]
+    },
+    {
+      "scenario_id": "front_and_rear_far_B_right",
+      "direction": "B",
+      "side": "right",
+      "from_lane_id": "G_V_B_2_3:B1",
+      "to_lane_id": "G_V_B_2_3:B0",
+      "ego_xy_m": [
+        -144.7500009803847,
+        -67.54290000000016
+      ],
+      "ego_target_lateral_offset_m": 3.499999019615302,
+      "ego_station_road_s_m": 59.45709999999984,
+      "ego_station_along_m": 44.54290000000016,
+      "lane_heading_rad": -1.5707963267948966,
+      "directed_progress_sign": -1.0,
+      "actors": [
+        {
+          "actor_def": "GRID_PARKED_001",
+          "control_mode": "physics_solid_stationary",
+          "actor_xy_m": [
+            -148.24999050425495,
+            -105.5429011437809
+          ],
+          "target_lane_lateral_m": 9.495745047161108e-06,
+          "verifier_lateral_m": 9.495745047161108e-06,
+          "observation_station_road_s_m": 21.45709885621911,
+          "ego_station_road_s_m": 59.45709999999984,
+          "verifier_station_along_m": 82.5429011437809,
+          "verifier_ego_along_m": 44.54290000000016,
+          "observation_delta_s_m": 38.000001143780736,
+          "verifier_signed_m": 38.000001143780736,
+          "role_by_observation_code": "front",
+          "role_by_verifier_code": "front",
+          "gap_m_observation": 38.000001143780736,
+          "gap_m_verifier": 38.000001143780736,
+          "actor_speed_along_lane_mps": 0.0,
+          "closing_speed_mps_observation": 0.0,
+          "closing_speed_mps_verifier": 0.0,
+          "ttc_s_observation": null,
+          "roles_agree": true,
+          "gaps_agree_within_1m": true
+        },
+        {
+          "actor_def": "GRID_PARKED_002",
+          "control_mode": "physics_solid_stationary",
+          "actor_xy_m": [
+            -148.2500153406671,
+            -29.54290114378496
+          ],
+          "target_lane_lateral_m": 1.5340667090413262e-05,
+          "verifier_lateral_m": 1.5340667090413262e-05,
+          "observation_station_road_s_m": 97.45709885621504,
+          "ego_station_road_s_m": 59.45709999999984,
+          "verifier_station_along_m": 6.54290114378496,
+          "verifier_ego_along_m": 44.54290000000016,
+          "observation_delta_s_m": -37.9999988562152,
+          "verifier_signed_m": -37.9999988562152,
+          "role_by_observation_code": "rear",
+          "role_by_verifier_code": "rear",
+          "gap_m_observation": 37.9999988562152,
+          "gap_m_verifier": 37.9999988562152,
+          "actor_speed_along_lane_mps": 0.0,
+          "closing_speed_mps_observation": 0.0,
+          "closing_speed_mps_verifier": 0.0,
+          "ttc_s_observation": null,
+          "roles_agree": true,
+          "gaps_agree_within_1m": true
+        }
+      ]
+    }
+  ]
+}

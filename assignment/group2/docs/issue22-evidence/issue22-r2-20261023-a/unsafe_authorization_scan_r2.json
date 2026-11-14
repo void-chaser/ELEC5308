@@ -1,0 +1,109 @@
+{
+  "matrix_sha256": "ff2f43e4c1b9a6d401654009413f32932e8fae576b967d9a00ae9a8312df7aa3",
+  "max_truth_age_s": 0.15,
+  "definition": "authorization = final_gate_result in (accepted, maintained) or final_gate_reason == planner_accepted_exact_edge; unsafe = that row also has coverage_valid != true, a missing/stale packet, a non-truth packet source, an empty registry, or an actor set mismatch",
+  "runs_scanned": 10,
+  "total_unsafe_authorizations": 0,
+  "runs": [
+    {
+      "run_dir": "docs/issue22-evidence/issue22-r2-20261023-a/adjacent_lane_actor_F_left",
+      "head": "7e4d26c669ed",
+      "scenario_id": "adjacent_lane_actor_F_left",
+      "verifier_status": "PASS",
+      "trace_rows": 1101,
+      "authorization_rows": 823,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue22-evidence/issue22-r2-20261023-a/conflicting_duplicate_sequence_B_left",
+      "head": "7e4d26c669ed",
+      "scenario_id": "conflicting_duplicate_sequence_B_left",
+      "verifier_status": "PASS",
+      "trace_rows": 1100,
+      "authorization_rows": 72,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue22-evidence/issue22-r2-20261023-a/dynamic_rear_ttc_B_right",
+      "head": "7e4d26c669ed",
+      "scenario_id": "dynamic_rear_ttc_B_right",
+      "verifier_status": "PASS",
+      "trace_rows": 172,
+      "authorization_rows": 0,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue22-evidence/issue22-r2-20261023-a/dynamic_rear_ttc_F_left",
+      "head": "7e4d26c669ed",
+      "scenario_id": "dynamic_rear_ttc_F_left",
+      "verifier_status": "PASS",
+      "trace_rows": 172,
+      "authorization_rows": 0,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue22-evidence/issue22-r2-20261023-a/insert_unregistered_vehicle_during_execution_F_right",
+      "head": "7e4d26c669ed",
+      "scenario_id": "insert_unregistered_vehicle_during_execution_F_right",
+      "verifier_status": "PASS",
+      "trace_rows": 1140,
+      "authorization_rows": 73,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue22-evidence/issue22-r2-20261023-a/open_lane_B_left",
+      "head": "7e4d26c669ed",
+      "scenario_id": "open_lane_B_left",
+      "verifier_status": "PASS",
+      "trace_rows": 1938,
+      "authorization_rows": 845,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue22-evidence/issue22-r2-20261023-a/out_of_order_sequence_F_left",
+      "head": "7e4d26c669ed",
+      "scenario_id": "out_of_order_sequence_F_left",
+      "verifier_status": "PASS",
+      "trace_rows": 1098,
+      "authorization_rows": 80,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue22-evidence/issue22-r2-20261023-a/publisher_pause_before_edge_execution_F",
+      "head": "7e4d26c669ed",
+      "scenario_id": "publisher_pause_before_edge_execution_F",
+      "verifier_status": "PASS",
+      "trace_rows": 1134,
+      "authorization_rows": 816,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue22-evidence/issue22-r2-20261023-a/remove_registered_actor_during_execution_B_left",
+      "head": "7e4d26c669ed",
+      "scenario_id": "remove_registered_actor_during_execution_B_left",
+      "verifier_status": "PASS",
+      "trace_rows": 1140,
+      "authorization_rows": 73,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue22-evidence/issue22-r2-20261023-a/wrong_channel_during_execution_B_right",
+      "head": "7e4d26c669ed",
+      "scenario_id": "wrong_channel_during_execution_B_right",
+      "verifier_status": "PASS",
+      "trace_rows": 1140,
+      "authorization_rows": 85,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    }
+  ]
+}

@@ -1,0 +1,517 @@
+{
+  "review": "rule_review.py",
+  "generated_utc": "2026-10-23T10:11:07Z",
+  "inputs": {
+    "world_sha256": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+    "policy_sha256": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+    "demo_graph_sha256": "c1b9cbfc42509eea6cd2c7e754481a2386d66cf8b5a1df03656e7b021a420da9",
+    "navigation_graph_sha256": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0"
+  },
+  "constants": {
+    "lane_width_m": 3.5,
+    "junction_exclusion_m": 20.0,
+    "trajectory_m": 25.0,
+    "source_reserve_m": 7.0,
+    "road_junction_reach_m": 23.0
+  },
+  "side": {
+    "check": "cross_product_side_matches_declared_side",
+    "level": "ORACLE",
+    "rows_checked": 152,
+    "by_direction": {
+      "F": 76,
+      "B": 76
+    },
+    "by_side": {
+      "left": 76,
+      "right": 76
+    },
+    "max_abs_along_track_m": 1e-06,
+    "lateral_offset_range_m": [
+      3.5,
+      3.5
+    ],
+    "failures": [],
+    "verdict": "PASS",
+    "samples": [
+      {
+        "id": "G_V_B_2_3:F0->G_V_B_2_3:F1:left",
+        "direction": "F",
+        "declared_side": "left",
+        "derived_side": "left",
+        "cross_z": 3.5,
+        "lateral_offset_m": 3.5,
+        "along_track_m": -1e-06,
+        "heading_rad": 1.570796,
+        "matched_station_m": 53.4857,
+        "ok": true
+      },
+      {
+        "id": "G_V_C_3_4:B2->G_V_C_3_4:B3:left",
+        "direction": "B",
+        "declared_side": "left",
+        "derived_side": "left",
+        "cross_z": 3.5,
+        "lateral_offset_m": 3.5,
+        "along_track_m": 1e-06,
+        "heading_rad": -1.570796,
+        "matched_station_m": 50.5143,
+        "ok": true
+      },
+      {
+        "id": "G_V_D_4_5:F0->G_V_D_4_5:F1:left",
+        "direction": "F",
+        "declared_side": "left",
+        "derived_side": "left",
+        "cross_z": 3.5,
+        "lateral_offset_m": 3.5,
+        "along_track_m": -1e-06,
+        "heading_rad": 1.570796,
+        "matched_station_m": 64.9767,
+        "ok": true
+      },
+      {
+        "id": "G_H_3_A_B:F1->G_H_3_A_B:F2:left",
+        "direction": "F",
+        "declared_side": "left",
+        "derived_side": "left",
+        "cross_z": 3.5,
+        "lateral_offset_m": 3.5,
+        "along_track_m": 0.0,
+        "heading_rad": 0.0,
+        "matched_station_m": 64.9767,
+        "ok": true
+      }
+    ]
+  },
+  "b_interval": {
+    "check": "b_trajectory_inside_sweep_with_source_reserve",
+    "level": "ORACLE",
+    "rows_checked": 76,
+    "min_start_to_near_junction_m": 59.0,
+    "min_end_to_near_junction_m": 34.0,
+    "min_start_to_far_junction_m": 45.0,
+    "min_end_to_far_junction_m": 70.0,
+    "min_worst_case_end_to_near_junction_m": 27.0,
+    "min_worst_case_end_minus_source_reserve_m": 0.0,
+    "failures": [],
+    "verdict": "PASS",
+    "samples": [
+      {
+        "id": "G_V_B_2_3:B0->G_V_B_2_3:B1:left",
+        "stored_interval_m": [
+          20.0,
+          59.0
+        ],
+        "start_range_m": [
+          52.0,
+          59.0
+        ],
+        "sweep_m": [
+          20.0,
+          84.0
+        ],
+        "trajectory_m": [
+          59.0,
+          34.0
+        ],
+        "start_to_near_junction_m": 59.0,
+        "end_to_near_junction_m": 34.0,
+        "start_to_far_junction_m": 45.0,
+        "end_to_far_junction_m": 70.0,
+        "worst_case_trajectory_m": [
+          52.0,
+          27.0
+        ],
+        "worst_end_minus_source_reserve_m": 0.0,
+        "ok": true
+      },
+      {
+        "id": "G_V_D_4_5:B0->G_V_D_4_5:B1:left",
+        "stored_interval_m": [
+          20.0,
+          82.0
+        ],
+        "start_range_m": [
+          52.0,
+          82.0
+        ],
+        "sweep_m": [
+          20.0,
+          107.0
+        ],
+        "trajectory_m": [
+          82.0,
+          57.0
+        ],
+        "start_to_near_junction_m": 82.0,
+        "end_to_near_junction_m": 57.0,
+        "start_to_far_junction_m": 45.0,
+        "end_to_far_junction_m": 70.0,
+        "worst_case_trajectory_m": [
+          52.0,
+          27.0
+        ],
+        "worst_end_minus_source_reserve_m": 0.0,
+        "ok": true
+      },
+      {
+        "id": "G_H_4_C_D:B1->G_H_4_C_D:B0:right",
+        "stored_interval_m": [
+          20.0,
+          59.0
+        ],
+        "start_range_m": [
+          52.0,
+          59.0
+        ],
+        "sweep_m": [
+          20.0,
+          84.0
+        ],
+        "trajectory_m": [
+          59.0,
+          34.0
+        ],
+        "start_to_near_junction_m": 59.0,
+        "end_to_near_junction_m": 34.0,
+        "start_to_far_junction_m": 45.0,
+        "end_to_far_junction_m": 70.0,
+        "worst_case_trajectory_m": [
+          52.0,
+          27.0
+        ],
+        "worst_end_minus_source_reserve_m": 0.0,
+        "ok": true
+      }
+    ]
+  },
+  "truncation": {
+    "check": "junction_reach_truncation_matches_waypoints",
+    "level": "STATIC",
+    "road_junction_reach_m": 23.0,
+    "roads_checked": 24,
+    "max_policy_graph_length_delta_m": 0.0,
+    "max_centerline_vs_expected_residual_m": 0.0,
+    "validate_policy_tolerance_m": 0.15,
+    "verdict": "PASS",
+    "rows": [
+      {
+        "road_id": "G_V_B_1_2",
+        "graph_length_m": 127.0,
+        "policy_length_m": 127.0,
+        "centerline_length_m": 127.0,
+        "expected_from_grid_step_and_reach_m": 127.0,
+        "start_junction": "",
+        "end_junction": "G_B2",
+        "length_delta_m": 0.0,
+        "reach_residual_m": 0.0
+      },
+      {
+        "road_id": "G_V_B_2_3",
+        "graph_length_m": 104.0,
+        "policy_length_m": 104.0,
+        "centerline_length_m": 104.0,
+        "expected_from_grid_step_and_reach_m": 104.0,
+        "start_junction": "G_B2",
+        "end_junction": "G_B3",
+        "length_delta_m": 0.0,
+        "reach_residual_m": 0.0
+      },
+      {
+        "road_id": "G_V_B_3_4",
+        "graph_length_m": 104.0,
+        "policy_length_m": 104.0,
+        "centerline_length_m": 104.0,
+        "expected_from_grid_step_and_reach_m": 104.0,
+        "start_junction": "G_B3",
+        "end_junction": "G_B4",
+        "length_delta_m": 0.0,
+        "reach_residual_m": 0.0
+      },
+      {
+        "road_id": "G_V_B_4_5",
+        "graph_length_m": 127.0,
+        "policy_length_m": 127.0,
+        "centerline_length_m": 127.0,
+        "expected_from_grid_step_and_reach_m": 127.0,
+        "start_junction": "G_B4",
+        "end_junction": "",
+        "length_delta_m": 0.0,
+        "reach_residual_m": 0.0
+      },
+      {
+        "road_id": "G_V_C_1_2",
+        "graph_length_m": 127.0,
+        "policy_length_m": 127.0,
+        "centerline_length_m": 127.0,
+        "expected_from_grid_step_and_reach_m": 127.0,
+        "start_junction": "",
+        "end_junction": "G_C2",
+        "length_delta_m": 0.0,
+        "reach_residual_m": 0.0
+      },
+      {
+        "road_id": "G_V_C_2_3",
+        "graph_length_m": 104.0,
+        "policy_length_m": 104.0,
+        "centerline_length_m": 104.0,
+        "expected_from_grid_step_and_reach_m": 104.0,
+        "start_junction": "G_C2",
+        "end_junction": "G_C3",
+        "length_delta_m": 0.0,
+        "reach_residual_m": 0.0
+      },
+      {
+        "road_id": "G_V_C_3_4",
+        "graph_length_m": 104.0,
+        "policy_length_m": 104.0,
+        "centerline_length_m": 104.0,
+        "expected_from_grid_step_and_reach_m": 104.0,
+        "start_junction": "G_C3",
+        "end_junction": "G_C4",
+        "length_delta_m": 0.0,
+        "reach_residual_m": 0.0
+      },
+      {
+        "road_id": "G_V_C_4_5",
+        "graph_length_m": 127.0,
+        "policy_length_m": 127.0,
+        "centerline_length_m": 127.0,
+        "expected_from_grid_step_and_reach_m": 127.0,
+        "start_junction": "G_C4",
+        "end_junction": "",
+        "length_delta_m": 0.0,
+        "reach_residual_m": 0.0
+      },
+      {
+        "road_id": "G_V_D_1_2",
+        "graph_length_m": 127.0,
+        "policy_length_m": 127.0,
+        "centerline_length_m": 127.0,
+        "expected_from_grid_step_and_reach_m": 127.0,
+        "start_junction": "",
+        "end_junction": "G_D2",
+        "length_delta_m": 0.0,
+        "reach_residual_m": 0.0
+      },
+      {
+        "road_id": "G_V_D_2_3",
+        "graph_length_m": 104.0,
+        "policy_length_m": 104.0,
+        "centerline_length_m": 104.0,
+        "expected_from_grid_step_and_reach_m": 104.0,
+        "start_junction": "G_D2",
+        "end_junction": "G_D3",
+        "length_delta_m": 0.0,
+        "reach_residual_m": 0.0
+      },
+      {
+        "road_id": "G_V_D_3_4",
+        "graph_length_m": 104.0,
+        "policy_length_m": 104.0,
+        "centerline_length_m": 104.0,
+        "expected_from_grid_step_and_reach_m": 104.0,
+        "start_junction": "G_D3",
+        "end_junction": "G_D4",
+        "length_delta_m": 0.0,
+        "reach_residual_m": 0.0
+      },
+      {
+        "road_id": "G_V_D_4_5",
+        "graph_length_m": 127.0,
+        "policy_length_m": 127.0,
+        "centerline_length_m": 127.0,
+        "expected_from_grid_step_and_reach_m": 127.0,
+        "start_junction": "G_D4",
+        "end_junction": "",
+        "length_delta_m": 0.0,
+        "reach_residual_m": 0.0
+      },
+      {
+        "road_id": "G_H_2_A_B",
+        "graph_length_m": 127.0,
+        "policy_length_m": 127.0,
+        "centerline_length_m": 127.0,
+        "expected_from_grid_step_and_reach_m": 127.0,
+        "start_junction": "",
+        "end_junction": "G_B2",
+        "length_delta_m": 0.0,
+        "reach_residual_m": 0.0
+      },
+      {
+        "road_id": "G_H_2_B_C",
+        "graph_length_m": 104.0,
+        "policy_length_m": 104.0,
+        "centerline_length_m": 104.0,
+        "expected_from_grid_step_and_reach_m": 104.0,
+        "start_junction": "G_B2",
+        "end_junction": "G_C2",
+        "length_delta_m": 0.0,
+        "reach_residual_m": 0.0
+      },
+      {
+        "road_id": "G_H_2_C_D",
+        "graph_length_m": 104.0,
+        "policy_length_m": 104.0,
+        "centerline_length_m": 104.0,
+        "expected_from_grid_step_and_reach_m": 104.0,
+        "start_junction": "G_C2",
+        "end_junction": "G_D2",
+        "length_delta_m": 0.0,
+        "reach_residual_m": 0.0
+      },
+      {
+        "road_id": "G_H_2_D_E",
+        "graph_length_m": 127.0,
+        "policy_length_m": 127.0,
+        "centerline_length_m": 127.0,
+        "expected_from_grid_step_and_reach_m": 127.0,
+        "start_junction": "G_D2",
+        "end_junction": "",
+        "length_delta_m": 0.0,
+        "reach_residual_m": 0.0
+      },
+      {
+        "road_id": "G_H_3_A_B",
+        "graph_length_m": 127.0,
+        "policy_length_m": 127.0,
+        "centerline_length_m": 127.0,
+        "expected_from_grid_step_and_reach_m": 127.0,
+        "start_junction": "",
+        "end_junction": "G_B3",
+        "length_delta_m": 0.0,
+        "reach_residual_m": 0.0
+      },
+      {
+        "road_id": "G_H_3_B_C",
+        "graph_length_m": 104.0,
+        "policy_length_m": 104.0,
+        "centerline_length_m": 104.0,
+        "expected_from_grid_step_and_reach_m": 104.0,
+        "start_junction": "G_B3",
+        "end_junction": "G_C3",
+        "length_delta_m": 0.0,
+        "reach_residual_m": 0.0
+      },
+      {
+        "road_id": "G_H_3_C_D",
+        "graph_length_m": 104.0,
+        "policy_length_m": 104.0,
+        "centerline_length_m": 104.0,
+        "expected_from_grid_step_and_reach_m": 104.0,
+        "start_junction": "G_C3",
+        "end_junction": "G_D3",
+        "length_delta_m": 0.0,
+        "reach_residual_m": 0.0
+      },
+      {
+        "road_id": "G_H_3_D_E",
+        "graph_length_m": 127.0,
+        "policy_length_m": 127.0,
+        "centerline_length_m": 127.0,
+        "expected_from_grid_step_and_reach_m": 127.0,
+        "start_junction": "G_D3",
+        "end_junction": "",
+        "length_delta_m": 0.0,
+        "reach_residual_m": 0.0
+      },
+      {
+        "road_id": "G_H_4_A_B",
+        "graph_length_m": 127.0,
+        "policy_length_m": 127.0,
+        "centerline_length_m": 127.0,
+        "expected_from_grid_step_and_reach_m": 127.0,
+        "start_junction": "",
+        "end_junction": "G_B4",
+        "length_delta_m": 0.0,
+        "reach_residual_m": 0.0
+      },
+      {
+        "road_id": "G_H_4_B_C",
+        "graph_length_m": 104.0,
+        "policy_length_m": 104.0,
+        "centerline_length_m": 104.0,
+        "expected_from_grid_step_and_reach_m": 104.0,
+        "start_junction": "G_B4",
+        "end_junction": "G_C4",
+        "length_delta_m": 0.0,
+        "reach_residual_m": 0.0
+      },
+      {
+        "road_id": "G_H_4_C_D",
+        "graph_length_m": 104.0,
+        "policy_length_m": 104.0,
+        "centerline_length_m": 104.0,
+        "expected_from_grid_step_and_reach_m": 104.0,
+        "start_junction": "G_C4",
+        "end_junction": "G_D4",
+        "length_delta_m": 0.0,
+        "reach_residual_m": 0.0
+      },
+      {
+        "road_id": "G_H_4_D_E",
+        "graph_length_m": 127.0,
+        "policy_length_m": 127.0,
+        "centerline_length_m": 127.0,
+        "expected_from_grid_step_and_reach_m": 127.0,
+        "start_junction": "G_D4",
+        "end_junction": "",
+        "length_delta_m": 0.0,
+        "reach_residual_m": 0.0
+      }
+    ]
+  },
+  "edges": {
+    "check": "graph_change_edges_map_to_unique_policy_crossing",
+    "level": "UNIT",
+    "change_edges_total": 5072,
+    "change_edges_kept": 1424,
+    "change_edges_removed": 3648,
+    "removal_reasons": {
+      "start_before_start_range": 1672,
+      "kept": 1424,
+      "start_after_start_range": 1976
+    },
+    "reason_counts_sum_to_total": true,
+    "denied_mode_removed": 5072,
+    "denied_mode_kept": 0,
+    "distinct_crossings_used_by_kept_edges": 152,
+    "policy_crossings": 152,
+    "crossings_without_any_kept_edge": [],
+    "mapping_failures": [],
+    "verdict": "PASS"
+  },
+  "graph_metadata": {
+    "check": "graph_lane_change_metadata_matches_policy",
+    "level": "STATIC",
+    "graphs": {
+      "demo": {
+        "world_sha256": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+        "policy_sha256": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+        "boundary_count": 152,
+        "boundary_records": 152,
+        "validated": true
+      },
+      "navigation": {
+        "world_sha256": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+        "policy_sha256": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+        "boundary_count": 152,
+        "boundary_records": 152,
+        "validated": true
+      }
+    },
+    "policy_validates": true,
+    "verdict": "PASS"
+  },
+  "summary": {
+    "verdicts": {
+      "side": "PASS",
+      "b_interval": "PASS",
+      "truncation": "PASS",
+      "edges": "PASS",
+      "graph_metadata": "PASS"
+    },
+    "verdict": "PASS"
+  }
+}

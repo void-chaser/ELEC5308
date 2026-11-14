@@ -1,0 +1,25 @@
+{
+  "schema": "vision_navigation_signal_heads/v1",
+  "description": [
+    "Physical signal heads that the normal vision-navigation world adds on top of the",
+    "accepted base world. Each entry copies one existing GRID_SIGNAL_<logical> node,",
+    "keeps its DEF and LED names (so the real city_traffic_lights controller drives it",
+    "on the same logical phase) and changes only the node name and the Solid translation.",
+    "The same declaration is used by tools/derive_vision_navigation_world.py; the",
+    "derived world, its meta and the matcher layout are generated together."
+  ],
+  "accepted_evidence": {
+    "probe_config": "examples/webots_demo/config/junction_exit_selection_b4_probe.json",
+    "probe_runs": "docs/issue49-evidence/20261106-b4-f1",
+    "decision": "The far-side repeater is the accepted B4 F1 fix; this file promotes the same head into the normal demo world."
+  },
+  "extra_signal_heads": [
+    {
+      "logical_signal": "TL_B4_W",
+      "head_suffix": "(1)",
+      "position": [-172.038, 150.0, 0.158],
+      "facing_rad": -3.14159,
+      "reason": "Far-side repeater on the B4 west approach centreline, inside the camera field from the F1 stop pose. It keeps the TL_B4_W DEF and LED names, so the real city controller drives it on the same logical phase."
+    }
+  ]
+}

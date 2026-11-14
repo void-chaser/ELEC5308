@@ -1,0 +1,230 @@
+{
+  "candidate": "ab5552f67528e05833c2747bd731c31596c35efc",
+  "files": {
+    "checkpoints/road_perception/inference_fp32.pt": "d370d51bdae851a97dc3a53e02d45104669e5ec78f4235a6ff6d9f9c6462e19a",
+    "data/gtsrb/traffic_sign_cnn.pt": "438a77cdca42a4edd5388d1803909fda2580b1cf87586bfb38ba336a523810f1",
+    "examples/webots_demo/config/vision_navigation_signal_heads.json": "334e391001e8cdc638790773850c340e3611420391652380e88316ec56e00339",
+    "examples/webots_demo/controllers/city_traffic_lights/city_traffic_lights.py": "459f3d94d724271ac151652c41b34ad2e0927dfa6ff866cc5e31e827947355a7",
+    "examples/webots_demo/controllers/city_traffic_lights/traffic_light_positions.json": "e33c54a939b4d0371cbfdd2e770abb59f0cd00eb6f4ef541e8cbf3b7ccede262",
+    "examples/webots_demo/controllers/city_traffic_lights/traffic_light_positions_vision_navigation.json": "50cfe6afe051d11f05b12bd4e7e660b90bdde47dfb91305ff69cf22ad08854bd",
+    "examples/webots_demo/controllers/group2_demo/group2_demo.py": "34974fcf6b4829f6b617c03b46d632b8d811ee314d150bc5091ffa48db5ada1d",
+    "examples/webots_demo/controllers/group2_demo/junction_config.py": "97bc386047376e571dcf3759fb65e9d2152dde8bcbd26d66f605f45dc29f6927",
+    "examples/webots_demo/controllers/group2_demo/junction_policy.py": "b229b2d1ebe9fabea26f91f3828d9f43735ac4796720388bb198b272633fb964",
+    "examples/webots_demo/controllers/group2_demo/sign_association.py": "a2599c7bdbb203d5439ec2c02f0c6a339f49845db75d00e552c39f16058fe142",
+    "examples/webots_demo/controllers/group2_demo/speed_control.py": "71b0c37e40ec5babc245a9c82d866e545bb223fd38a268d1845c648d09f1ef5f",
+    "examples/webots_demo/controllers/group2_demo/start_profiles.py": "4c784c706b31cfc7d174eed812a5864858cbed4925ec16c815e9f18d42ac49f3",
+    "examples/webots_demo/controllers/group2_demo/telemetry_dashboard.py": "1f839fd5160d5785eadc75b20b8564d5c0abfc27ae0621335951e55cc61e90e8",
+    "examples/webots_demo/controllers/group2_demo/vision_navigation_config.py": "d8ea9357b09c57ed4f742864f77a3d2e32b34097f535dde09da048f8abbb3977",
+    "examples/webots_demo/controllers/group2_demo/vision_navigation_runtime.py": "89dc56a687738567a52b0945b6176ee0a426daf92a5ecfe58e655fe0cdc78733",
+    "examples/webots_demo/scenarios/vision_navigation_dynamic_speed.json": "84026bfc18d03b209357eed7eee4c5fc57c5c95b4dfaa37c18f089cb254f6b0a",
+    "examples/webots_demo/scenarios/vision_navigation_main11_dynamic.json": "531ae48a947bafd4d0ef1bdeaf90ce3c7f1cd8224e40b436d7e6efefbd5175e9",
+    "examples/webots_demo/tools/analyze_speed_limit_run.py": "1fc8e86da34490627abd9801e076de6d719421cda5cbd2b9644de2c2f4b28404",
+    "examples/webots_demo/tools/analyze_vision_navigation_run.py": "a0cf7d66c20dc9949e25ecafb999c65651eaad3ace63256d20e741c7417f2824",
+    "examples/webots_demo/tools/derive_vision_navigation_world.py": "08ecbfd909fa0a6da38f1cb3cbfb91ec785d6962fca39898570166c509620bed",
+    "examples/webots_demo/tools/launch_vision_navigation.py": "d1c2d55bfb02b61b1f4150dc25be30cd8a4b75e052839e18abe7b93af755c32b",
+    "examples/webots_demo/tools/prepare_exit_probe_worlds.py": "7a438666ef73f3b581a11c12426b721173a0dba46321dc4208fb4f8d2bd7f8f1",
+    "examples/webots_demo/tools/run_vision_navigation_acceptance.py": "b3c0b7676d791359dc927da3706bcb54c8c514f2af462bc4494f4855c0f47a1a",
+    "examples/webots_demo/worlds/group2_vision_navigation_b4.meta.json": "2294e7f55fedaf3e8429ee39afdd9d2c09c5261fb4edfffd9c460f1cce7ce394",
+    "examples/webots_demo/worlds/group2_vision_navigation_b4.wbt": "fb883c50bc45397aaa135982d7643d116435271c34e79f0a8b5341b07d64a084",
+    "src/group2_autonomy/perception/traffic_sign_model.py": "8817d749659eef6793568bbc11b046fa1ebbeca4e41e94681cbb0689452cb3cf",
+    "src/group2_autonomy/planning/basic_planner.py": "82a54c89f3046da95bde6031ae36a8dd82426756a066fe16952f9a07461c0729"
+  },
+  "runs": {
+    "b4-formal-green-01": {
+      "monitor_reason": "arrived",
+      "passed": true,
+      "source_unchanged": true,
+      "t_last": 34.79,
+      "wall_duration_s": 46.285
+    },
+    "b4-formal-red-01": {
+      "monitor_reason": "arrived",
+      "passed": true,
+      "source_unchanged": true,
+      "t_last": 49.29,
+      "wall_duration_s": 55.941
+    },
+    "main11-dyn-d01-p1": {
+      "monitor_reason": "parked",
+      "passed": true,
+      "source_unchanged": true,
+      "t_last": 168.49,
+      "wall_duration_s": 162.398
+    },
+    "main11-dyn-d01-p2": {
+      "monitor_reason": "parked",
+      "passed": true,
+      "source_unchanged": true,
+      "t_last": 207.79,
+      "wall_duration_s": 196.752
+    },
+    "main11-dyn-d02-p1": {
+      "monitor_reason": "parked",
+      "passed": true,
+      "source_unchanged": true,
+      "t_last": 227.99,
+      "wall_duration_s": 217.111
+    },
+    "main11-dyn-d02-p2": {
+      "monitor_reason": "parked",
+      "passed": true,
+      "source_unchanged": true,
+      "t_last": 255.99,
+      "wall_duration_s": 237.465
+    },
+    "main11-dyn-d03-p1": {
+      "monitor_reason": "parked",
+      "passed": true,
+      "source_unchanged": true,
+      "t_last": 144.19,
+      "wall_duration_s": 142.952
+    },
+    "main11-dyn-d03-p2": {
+      "monitor_reason": "parked",
+      "passed": true,
+      "source_unchanged": true,
+      "t_last": 172.09,
+      "wall_duration_s": 166.029
+    },
+    "main11-dyn-d04-p1": {
+      "monitor_reason": "parked",
+      "passed": true,
+      "source_unchanged": true,
+      "t_last": 103.79,
+      "wall_duration_s": 102.409
+    },
+    "main11-dyn-d04-p2": {
+      "monitor_reason": "parked",
+      "passed": true,
+      "source_unchanged": true,
+      "t_last": 131.69,
+      "wall_duration_s": 126.094
+    },
+    "main11-dyn-d05-p1": {
+      "monitor_reason": "parked",
+      "passed": true,
+      "source_unchanged": true,
+      "t_last": 171.69,
+      "wall_duration_s": 168.909
+    },
+    "main11-dyn-d05-p2": {
+      "monitor_reason": "parked",
+      "passed": true,
+      "source_unchanged": true,
+      "t_last": 199.99,
+      "wall_duration_s": 194.122
+    },
+    "main11-dyn-d06-p1": {
+      "monitor_reason": "parked",
+      "passed": true,
+      "source_unchanged": true,
+      "t_last": 168.47,
+      "wall_duration_s": 163.073
+    },
+    "main11-dyn-d06-p2": {
+      "monitor_reason": "parked",
+      "passed": true,
+      "source_unchanged": true,
+      "t_last": 196.6,
+      "wall_duration_s": 189.238
+    },
+    "main11-dyn-d07-p1": {
+      "monitor_reason": "parked",
+      "passed": true,
+      "source_unchanged": true,
+      "t_last": 102.99,
+      "wall_duration_s": 104.994
+    },
+    "main11-dyn-d07-p2": {
+      "monitor_reason": "parked",
+      "passed": true,
+      "source_unchanged": true,
+      "t_last": 131.19,
+      "wall_duration_s": 128.933
+    },
+    "main11-dyn-d08-p1": {
+      "monitor_reason": "terminal state ERROR and stopped",
+      "passed": false,
+      "source_unchanged": true,
+      "t_last": 37.0,
+      "wall_duration_s": 46.179
+    },
+    "main11-dyn-d08-p1-retry": {
+      "monitor_reason": "parked",
+      "passed": true,
+      "source_unchanged": true,
+      "t_last": 140.6,
+      "wall_duration_s": 178.304
+    },
+    "main11-dyn-d08-p2": {
+      "monitor_reason": "parked",
+      "passed": true,
+      "source_unchanged": true,
+      "t_last": 169.29,
+      "wall_duration_s": 164.517
+    },
+    "main11-dyn-d09-p1": {
+      "monitor_reason": "parked",
+      "passed": true,
+      "source_unchanged": true,
+      "t_last": 140.89,
+      "wall_duration_s": 140.132
+    },
+    "main11-dyn-d09-p2": {
+      "monitor_reason": "parked",
+      "passed": true,
+      "source_unchanged": true,
+      "t_last": 169.09,
+      "wall_duration_s": 164.55
+    },
+    "main11-dyn-d10-p1": {
+      "monitor_reason": "parked",
+      "passed": true,
+      "source_unchanged": true,
+      "t_last": 178.8,
+      "wall_duration_s": 206.584
+    },
+    "main11-dyn-d10-p2": {
+      "monitor_reason": "parked",
+      "passed": true,
+      "source_unchanged": true,
+      "t_last": 206.69,
+      "wall_duration_s": 230.316
+    },
+    "main11-dyn-d11-p1": {
+      "monitor_reason": "parked",
+      "passed": true,
+      "source_unchanged": true,
+      "t_last": 178.59,
+      "wall_duration_s": 268.518
+    },
+    "main11-dyn-d11-p2": {
+      "monitor_reason": "parked",
+      "passed": true,
+      "source_unchanged": true,
+      "t_last": 206.79,
+      "wall_duration_s": 201.313
+    },
+    "speed-north-01": {
+      "monitor_reason": "parked",
+      "passed": true,
+      "source_unchanged": true,
+      "t_last": 144.19,
+      "wall_duration_s": 142.82
+    },
+    "speed-north-02": {
+      "monitor_reason": "parked",
+      "passed": true,
+      "source_unchanged": true,
+      "t_last": 172.2,
+      "wall_duration_s": 165.693
+    },
+    "stop-speed-01": {
+      "monitor_reason": "STOP latched and late GO refused",
+      "passed": true,
+      "source_unchanged": true,
+      "t_last": 28.79,
+      "wall_duration_s": 37.651
+    }
+  }
+}

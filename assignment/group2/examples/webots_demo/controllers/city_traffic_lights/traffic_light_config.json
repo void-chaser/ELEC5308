@@ -1,0 +1,9 @@
+{
+  "north_south_green_s": 5,
+  "east_west_green_s": 5,
+  "yellow_s": 2,
+  "all_red_s": 0,
+  "initial_phase_offset_s": 0,
+  "stagger_intersections": true,
+  "notes": "Conflict-free two-axis cycle (14 s): each approach GREEN 5 s, YELLOW 2 s, RED 7 s while the perpendicular direction has its 5 s green and 2 s yellow. Exactly 5 s red is incompatible with simultaneous 5 s green and 2 s yellow on two exclusive crossing axes."
+}

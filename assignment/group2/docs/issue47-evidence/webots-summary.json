@@ -1,0 +1,649 @@
+{
+  "issue": 47,
+  "candidate_commit": "bce757a",
+  "branch": "fix/issue47-multi-head-traffic-signals",
+  "world_source_sha256": "0d0abc9255e97af95217330c2698a9f9807b8c6a9cc6d15402823ca2816dc3a5",
+  "layout_sha256": "cc3f4a8dc6d4d679a1d067735053212d6e856789737ed1ce428724ed5c71757e",
+  "matcher_sha256": "4a8f7bd141ac3825bc672f8aad0dcbc6ad3c3082e63e4837612826e9940a65b9",
+  "planner_sha256": "23210ab76f04946db333caaf0fe9ed5555ae2f12678f117a267f189e18c86246",
+  "controller_sha256": "fd1df96269eb7cf36f5e3ed72f075824703889aa43123b1ba26020c132d2141a",
+  "webots": "R2025a",
+  "controller_python": "C:\\Users\\ziyan\\miniforge3\\envs\\elec5308\\python.exe",
+  "fallbacks": {
+    "GROUP2_SIM_TIMED_GREEN_FALLBACK": "0",
+    "GROUP2_SIM_LEFT_TURN_SIGNAL_EXEMPT": "0"
+  },
+  "previous_round": {
+    "candidate_commit": "dbf7105",
+    "matcher_sha256": "5f91daebf599e7b181e9c3c7fe2f9c2a9a7565d5dcc5b5543a6422a79ea59ec5",
+    "controller_sha256": "b7a5949baf5dd51c8f7bfed10d9533693fedfef40d478b614e54a36e96054c10",
+    "runs": [
+      "_issue47-webots-a18",
+      "_issue47-webots-a19"
+    ]
+  },
+  "candidate_commits": {
+    "start": "d4cb843",
+    "frame_idempotency_fix": "6e6cba3",
+    "diagnostic_trace": "bce757a"
+  },
+  "traffic_light_config_sha256": "0dd1f8e3805bddfc1299e68e35843e7ab53d8182bfd6b9c4651fa4bde6a547c7",
+  "regression_test_sha256": "c5ad82b8909aa74cd5cf4102fa7a3a82ac79b3288aa3ba30683e1d9f87dfc863",
+  "round_dbf7105": {
+    "a18_full_stop_secondary_release": {
+      "run": "_issue47-webots-a18",
+      "samples": 6035,
+      "final_sim_s": 60.35,
+      "final_position_m": [
+        162.215,
+        -236.125
+      ],
+      "first_d2_condition": {
+        "sim_s": 0.3,
+        "position_m": [
+          99.999,
+          -148.2
+        ],
+        "conditions": [
+          {
+            "state": "red",
+            "head_id": "TL_D2_W",
+            "map_verified": true,
+            "confidence": 0.795
+          },
+          {
+            "state": "red",
+            "head_id": "TL_D2_W(1)",
+            "map_verified": true,
+            "confidence": 0.778
+          }
+        ]
+      },
+      "first_verified_latch": {
+        "sim_s": 12.3,
+        "position_m": [
+          105.405,
+          -148.224
+        ],
+        "signal_id": 1026,
+        "candidate_id": null
+      },
+      "stop_episode": {
+        "first_sim_s": 18.61,
+        "first_position_m": [
+          110.945,
+          -148.247
+        ],
+        "last_sim_s": 21.62,
+        "last_position_m": [
+          110.947,
+          -148.247
+        ],
+        "duration_s": 3.01,
+        "max_speed_mps": 0.049
+      },
+      "stop_identity": {
+        "frames": 302,
+        "signal_1026_map_verified_frames": 299,
+        "identityless_frames": 3
+      },
+      "pre_release_stop": {
+        "first_sim_s": 18.61,
+        "last_sim_s": 21.59,
+        "duration_s": 2.98,
+        "max_speed_mps": 0.049,
+        "frames": 299
+      },
+      "pre_release_identity": {
+        "frames": 299,
+        "signal_1026_map_verified_frames": 299,
+        "identityless_frames": 0
+      },
+      "releases": [
+        {
+          "sim_s": 21.6,
+          "position_m": [
+            110.946,
+            -148.247
+          ],
+          "speed_mps": 0.0,
+          "target_speed_mps": 6.646,
+          "release": {
+            "reason": "map_verified_same_signal_green",
+            "signal_id": 1026,
+            "cached_remaining_m": 2.96,
+            "observed_green_distance_m": 2.96
+          },
+          "conditions": [
+            {
+              "state": "green",
+              "track_id": 1026,
+              "head_id": "TL_D2_W(1)",
+              "map_verified": true,
+              "confidence": 0.818
+            }
+          ]
+        }
+      ]
+    },
+    "a19_full_eastbound_route": {
+      "run": "_issue47-webots-a19",
+      "samples": 12025,
+      "final_sim_s": 120.25,
+      "final_position_m": [
+        236.125,
+        -137.785
+      ],
+      "first_d2_condition": {
+        "sim_s": 40.300000000000004,
+        "position_m": [
+          5.073,
+          -138.849
+        ],
+        "conditions": [
+          {
+            "state": "yellow",
+            "head_id": "TL_D2_W(1)",
+            "map_verified": true,
+            "confidence": 0.633
+          }
+        ]
+      },
+      "first_verified_latch": {
+        "sim_s": 40.300000000000004,
+        "position_m": [
+          5.073,
+          -138.849
+        ],
+        "signal_id": 1026,
+        "candidate_id": null
+      },
+      "stop_episode": null,
+      "stop_identity": null,
+      "pre_release_stop": null,
+      "pre_release_identity": null,
+      "releases": [
+        {
+          "sim_s": 21.5,
+          "position_m": [
+            -189.239,
+            -144.75
+          ],
+          "speed_mps": 0.248,
+          "target_speed_mps": 14.457,
+          "release": {
+            "reason": "map_verified_same_signal_green",
+            "signal_id": 1002,
+            "cached_remaining_m": 3.14,
+            "observed_green_distance_m": 3.14
+          },
+          "conditions": [
+            {
+              "state": "green",
+              "track_id": 1002,
+              "head_id": "TL_B2_W",
+              "map_verified": true,
+              "confidence": 0.836
+            }
+          ]
+        },
+        {
+          "sim_s": 35.5,
+          "position_m": [
+            -53.674,
+            -141.25
+          ],
+          "speed_mps": 6.242,
+          "target_speed_mps": 14.714,
+          "release": {
+            "reason": "map_verified_same_signal_green",
+            "signal_id": 1014,
+            "cached_remaining_m": 15.99,
+            "observed_green_distance_m": 17.58
+          },
+          "conditions": [
+            {
+              "state": "green",
+              "track_id": 1014,
+              "head_id": "TL_C2_W(1)",
+              "map_verified": true,
+              "confidence": 0.693
+            }
+          ]
+        },
+        {
+          "sim_s": 49.6,
+          "position_m": [
+            103.209,
+            -137.75
+          ],
+          "speed_mps": 4.012,
+          "target_speed_mps": 14.614,
+          "release": {
+            "reason": "map_verified_same_signal_green",
+            "signal_id": 1026,
+            "cached_remaining_m": 8.71,
+            "observed_green_distance_m": 10.69
+          },
+          "conditions": [
+            {
+              "state": "green",
+              "track_id": 1026,
+              "head_id": "TL_D2_W(1)",
+              "map_verified": true,
+              "confidence": 0.799
+            },
+            {
+              "state": "green",
+              "track_id": 1026,
+              "head_id": "TL_D2_W",
+              "map_verified": true,
+              "confidence": 0.783
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "round_bce757a": {
+    "a20_d2_full_stop_secondary_release": {
+      "run": "_issue47-webots-a20",
+      "candidate_commit": "bce757a",
+      "clean_tracked_tree": true,
+      "samples": 6029,
+      "final_sim_s": 60.29,
+      "final_position_m": [
+        162.215,
+        -236.125
+      ],
+      "start_pose": {
+        "x_m": 100.0,
+        "y_m": -148.2,
+        "z_m": 0.65,
+        "heading_rad": 0.0
+      },
+      "destination_id": "EXIT_G_V_D_1_2",
+      "world_source_sha256": "0d0abc9255e97af95217330c2698a9f9807b8c6a9cc6d15402823ca2816dc3a5",
+      "world_copy_sha256": "cc4f4aaed3e8de036fc20e938b0e73b627bd0521982f32cd4b608b69325f7455",
+      "controller_sha256": "fd1df96269eb7cf36f5e3ed72f075824703889aa43123b1ba26020c132d2141a",
+      "first_d2_condition": {
+        "sim_s": 0.3,
+        "position_m": [
+          99.999,
+          -148.2
+        ],
+        "conditions": [
+          {
+            "state": "red",
+            "track_id": 1026,
+            "head_id": "TL_D2_W",
+            "map_verified": true,
+            "confidence": 0.795,
+            "fresh": true
+          },
+          {
+            "state": "red",
+            "track_id": 1026,
+            "head_id": "TL_D2_W(1)",
+            "map_verified": true,
+            "confidence": 0.778,
+            "fresh": true
+          }
+        ]
+      },
+      "first_verified_latch": {
+        "sim_s": 12.3,
+        "position_m": [
+          106.335,
+          -148.229
+        ],
+        "signal_id": 1026,
+        "map_verified": true
+      },
+      "pre_release_stop": {
+        "first_sim_s": 18.29,
+        "first_position_m": [
+          110.945,
+          -148.247
+        ],
+        "last_sim_s": 21.48,
+        "last_position_m": [
+          110.946,
+          -148.247
+        ],
+        "duration_s": 3.19,
+        "frames": 320,
+        "max_speed_mps": 0.0479,
+        "signal_1026_map_verified_frames": 320,
+        "identityless_frames": 0
+      },
+      "releases": [
+        {
+          "sim_s": 21.5,
+          "position_m": [
+            110.946,
+            -148.247
+          ],
+          "speed_mps": 0.0,
+          "target_speed_mps": 6.646,
+          "release": {
+            "reason": "map_verified_same_signal_green",
+            "signal_id": 1026,
+            "cached_remaining_m": 2.96,
+            "observed_green_distance_m": 2.96
+          },
+          "conditions": [
+            {
+              "state": "green",
+              "track_id": 1026,
+              "head_id": "TL_D2_W(1)",
+              "map_verified": true,
+              "confidence": 0.82,
+              "fresh": true
+            }
+          ]
+        }
+      ],
+      "diagnostic_queries": [
+        {
+          "sim_s": 12.4,
+          "frame": 124,
+          "read_only": true
+        },
+        {
+          "sim_s": 13.9,
+          "frame": 139,
+          "read_only": true
+        },
+        {
+          "sim_s": 15.4,
+          "frame": 154,
+          "read_only": true
+        },
+        {
+          "sim_s": 16.9,
+          "frame": 169,
+          "read_only": true
+        },
+        {
+          "sim_s": 18.4,
+          "frame": 184,
+          "read_only": true
+        },
+        {
+          "sim_s": 19.9,
+          "frame": 199,
+          "read_only": true
+        },
+        {
+          "sim_s": 21.4,
+          "frame": 214,
+          "read_only": true
+        }
+      ],
+      "diagnostic_all_read_only": true,
+      "confirmation_around_release": [
+        {
+          "sim_s": 21.3,
+          "records": {
+            "1": {
+              "map_id": 1026,
+              "head_id": "TL_D2_W(1)",
+              "first_time": 21.3,
+              "last_time": 21.3,
+              "count": 1
+            }
+          }
+        },
+        {
+          "sim_s": 21.4,
+          "records": {
+            "1": {
+              "map_id": 1026,
+              "head_id": "TL_D2_W(1)",
+              "first_time": 21.3,
+              "last_time": 21.400000000000002,
+              "count": 2
+            }
+          }
+        },
+        {
+          "sim_s": 21.5,
+          "records": {
+            "1": {
+              "map_id": 1026,
+              "head_id": "TL_D2_W(1)",
+              "first_time": 21.3,
+              "last_time": 21.5,
+              "count": 3
+            }
+          }
+        }
+      ]
+    },
+    "a21_north_south_left_turn": {
+      "run": "_issue47-webots-a21",
+      "candidate_commit": "bce757a",
+      "clean_tracked_tree": true,
+      "samples": 6029,
+      "final_sim_s": 60.29,
+      "final_position_m": [
+        236.128,
+        -137.785
+      ],
+      "final_heading_rad": 0.1037,
+      "final_speed_mps": 0.0,
+      "start_pose": {
+        "x_m": 162.25,
+        "y_m": -60.0,
+        "z_m": 0.65,
+        "heading_rad": -1.5707963267948966
+      },
+      "destination_id": "EXIT_G_H_2_D_E",
+      "world_source_sha256": "0d0abc9255e97af95217330c2698a9f9807b8c6a9cc6d15402823ca2816dc3a5",
+      "world_copy_sha256": "e51b7dca3eca260a254b1b59d081a1b76283c36d74f13b7e2ff1d7af197d7b84",
+      "controller_sha256": "fd1df96269eb7cf36f5e3ed72f075824703889aa43123b1ba26020c132d2141a",
+      "route": {
+        "destination_id": "EXIT_G_H_2_D_E",
+        "start_id": "G_V_D_2_3:B3:00012",
+        "goal_id": "PARK_G_H_2_D_E_L_04:016",
+        "edge_types": {
+          "follow": 39,
+          "left": 11,
+          "park": 16
+        },
+        "left_from_lane_ids": [
+          "G_V_D_2_3:B3"
+        ],
+        "left_to_lane_ids": [
+          "G_H_2_D_E:F2"
+        ],
+        "turn_entry_lanes_checked": 1,
+        "route_uses_lane_change_edge": false,
+        "waypoints": 67,
+        "estimated_travel_time_s": 20.15
+      },
+      "observed_heads": {
+        "TL_D2_N": {
+          "frames": 154,
+          "first_sim_s": 0.4,
+          "last_sim_s": 17.1,
+          "states": [
+            "green",
+            "red",
+            "yellow"
+          ],
+          "track_ids": [
+            1025
+          ],
+          "verified_frames": 154
+        },
+        "TL_D2_N(1)": {
+          "frames": 37,
+          "first_sim_s": 0.3,
+          "last_sim_s": 7.8,
+          "states": [
+            "green",
+            "red",
+            "yellow"
+          ],
+          "track_ids": [
+            1025
+          ],
+          "verified_frames": 37
+        }
+      },
+      "latch": {
+        "first_sim_s": 5.3,
+        "last_sim_s": 14.49,
+        "frames": 920,
+        "signal_ids": [
+          1025
+        ],
+        "map_verified": true
+      },
+      "pre_release_approach": {
+        "min_speed_mps": 0.0582,
+        "min_speed_sim_s": 14.5,
+        "min_speed_position_m": [
+          162.25,
+          -110.939
+        ],
+        "frames_at_or_below_0_05_mps": 0,
+        "frames_at_or_below_0_3_mps": 426,
+        "full_standstill": false
+      },
+      "releases": [
+        {
+          "sim_s": 14.5,
+          "position_m": [
+            162.25,
+            -110.939
+          ],
+          "heading_rad": -1.5708,
+          "speed_mps": 0.0582,
+          "target_speed_mps": 6.648,
+          "release": {
+            "reason": "map_verified_same_signal_green",
+            "signal_id": 1025,
+            "cached_remaining_m": 2.96,
+            "observed_green_distance_m": 2.96
+          },
+          "conditions": [
+            {
+              "state": "green",
+              "track_id": 1025,
+              "head_id": "TL_D2_N",
+              "map_verified": true,
+              "confidence": 0.869,
+              "fresh": true
+            }
+          ]
+        }
+      ],
+      "diagnostic_queries": [
+        {
+          "sim_s": 5.4,
+          "frame": 54,
+          "read_only": true
+        },
+        {
+          "sim_s": 6.9,
+          "frame": 69,
+          "read_only": true
+        },
+        {
+          "sim_s": 8.4,
+          "frame": 84,
+          "read_only": true
+        },
+        {
+          "sim_s": 9.9,
+          "frame": 99,
+          "read_only": true
+        },
+        {
+          "sim_s": 11.4,
+          "frame": 114,
+          "read_only": true
+        },
+        {
+          "sim_s": 12.9,
+          "frame": 129,
+          "read_only": true
+        },
+        {
+          "sim_s": 14.4,
+          "frame": 144,
+          "read_only": true
+        }
+      ],
+      "diagnostic_all_read_only": true,
+      "confirmation_around_release": [
+        {
+          "sim_s": 14.3,
+          "records": {
+            "4": {
+              "map_id": 1025,
+              "head_id": "TL_D2_N",
+              "first_time": 14.3,
+              "last_time": 14.3,
+              "count": 1
+            }
+          }
+        },
+        {
+          "sim_s": 14.4,
+          "records": {
+            "4": {
+              "map_id": 1025,
+              "head_id": "TL_D2_N",
+              "first_time": 14.3,
+              "last_time": 14.4,
+              "count": 2
+            }
+          }
+        },
+        {
+          "sim_s": 14.5,
+          "records": {
+            "4": {
+              "map_id": 1025,
+              "head_id": "TL_D2_N",
+              "first_time": 14.3,
+              "last_time": 14.5,
+              "count": 3
+            }
+          }
+        }
+      ],
+      "post_turn": {
+        "east_heading_frames": 3529,
+        "latched_frames": 0,
+        "release_events": 0,
+        "heading_turn_time_s": 22.47
+      },
+      "tuning_runs_not_used": {
+        "a22": "farther north start (y=-40) reached the line but the phase turned green at 0.26 m/s",
+        "a23": "y=-95 after an 8 s hold; released at 0.25 m/s",
+        "a24": "y=-95 after a 6 s hold; released at 0.25 m/s",
+        "a25": "y=-92 after a 6 s hold; released at 0.25 m/s",
+        "note": "All four showed the same red latch, green release and left turn; none reached a full standstill, so a21 is the reported run."
+      }
+    }
+  },
+  "local_checks": {
+    "interpreter": "C:\\Users\\ziyan\\miniforge3\\envs\\elec5308\\python.exe",
+    "pythonpath_note": "The environment's editable install points at a different worktree; PYTHONPATH must contain this worktree's src and root.",
+    "targeted": "14 passed in tests/unit/test_issue47_frame_idempotency.py",
+    "full_pytest": "2871 passed",
+    "ruff": "All checks passed",
+    "git_diff_check": "clean",
+    "layout_check": "OK: 36 logical signals, 54 physical heads, 18 extra heads",
+    "docs_check": "see README"
+  },
+  "ci": {
+    "online_ci": "not run: the course organisation's GitHub Actions quota is unavailable",
+    "claim": "local Windows checks only; not a Linux CI pass"
+  }
+}

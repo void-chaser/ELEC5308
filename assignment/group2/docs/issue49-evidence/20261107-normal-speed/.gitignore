@@ -1,0 +1,6 @@
+# Per-run frame traces and camera captures stay on the workstation; the
+# summaries, records and the selected proof frames are committed.
+frames.jsonl
+*/frames/
+*/*/frames.jsonl
+*.log

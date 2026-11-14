@@ -1,0 +1,320 @@
+{
+  "schema": "junction_run_record/v1",
+  "run_id": "merge-baseline-junction-two",
+  "scenario": "two_junction",
+  "route_id": "j-two-junction",
+  "candidate_commit": "d6a140a86e372e8e0e869a7cad6534beee15a0f7",
+  "branch": "feat/issue49-vision-road-foundation",
+  "source_clean": true,
+  "dirty_paths": [],
+  "created_at_utc": "2026-11-05T05:54:07.083874+00:00",
+  "files": [
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/group2_demo.py",
+      "sha256": "f77d1d9330b03b080d192b60957127660c7d86e97496163bd1e65f078b3112e3",
+      "bytes": 141369,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/junction_config.py",
+      "sha256": "15faece632b55a1ba25e1ae60f2ba68b3ab496a68a0b6decf5a02c2f3cce2740",
+      "bytes": 14940,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/junction_plan.py",
+      "sha256": "481b1616186bd1723487293d5b6fc4810e351969f8e1553f4997e1229f4935e4",
+      "bytes": 22951,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/junction_policy.py",
+      "sha256": "9cd38d8c900870d4da5d247042c54dee02a0ad96c30f30c77a5c4b60f9fabcd3",
+      "bytes": 44601,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/junction_runtime.py",
+      "sha256": "587b3df60f893761f14f8092276f026a8d5aabbc16cf0c9efa67e4d9684eadbf",
+      "bytes": 17503,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/road_only_calibration.py",
+      "sha256": "200d2061b52e8631be176c6e9c4b1680fa29afb65a1ebe637c52701c787cbbc7",
+      "bytes": 3808,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/road_only_config.py",
+      "sha256": "ad1a9d35b761829258df83c76213daf22f7efd0d5c0a0b646c8dbf7bad20c974",
+      "bytes": 20387,
+      "line_endings": "crlf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/road_only_faults.py",
+      "sha256": "bddd421a3cd74a42bbdb1ce60aef64de431b5c58036c8bdf6836a58a6d509904",
+      "bytes": 8085,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/demo_pipeline.py",
+      "sha256": "efda211cb8c87aa069d8c7ed02c85ed461f10080c3dbe250f51057c420a10106",
+      "bytes": 7615,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/camera_geometry.py",
+      "sha256": "147ba9c151e3ccfdb70eff6454fd5fb068131af69324bda8b0e6302be169f122",
+      "bytes": 2573,
+      "line_endings": "crlf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/sensor_geometry.py",
+      "sha256": "205032f79b1fc39219b2f3eb6e6908cb714d53ef32ce3342441d1f88b6c6cc94",
+      "bytes": 2895,
+      "line_endings": "crlf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/vision_road_route.py",
+      "sha256": "e71258cbfcbef03e64e9fc9469219fdb650110bbece5f3c0695a1f4cf16ef470",
+      "bytes": 12422,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/navigation_route_planner.py",
+      "sha256": "cc9bf1698c6e5c0c74d6ad6e63446293cba3d5ea75762903ce79a52aaecde483",
+      "bytes": 19181,
+      "line_endings": "lf"
+    },
+    {
+      "path": "src/group2_autonomy/planning/basic_planner.py",
+      "sha256": "d77b0eb3d72c71235eaa8d236f9547e991a1b37387322935cca461d9fc577b2e",
+      "bytes": 159131,
+      "line_endings": "lf"
+    },
+    {
+      "path": "src/group2_autonomy/control/basic_controller.py",
+      "sha256": "b9d09455c4b506697a397e71852d2986582127f388ce58892de207609913d8fc",
+      "bytes": 11995,
+      "line_endings": "lf"
+    },
+    {
+      "path": "src/group2_autonomy/core/types.py",
+      "sha256": "ca0c63d24dc4fadb1d8d1aee0bde6ed9a8c18f9947686871deefbbd67957e4ea",
+      "bytes": 21372,
+      "line_endings": "lf"
+    },
+    {
+      "path": "src/group2_autonomy/perception/runtime.py",
+      "sha256": "18476763056412e276b6127be36a510100189abd7b9a2e883d245a60b5516260",
+      "bytes": 4066,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+      "sha256": "95b39c21b327bf7f1b027b6c6fdbd158ae0bdbd59f41ab1d69d242547ebfdabb",
+      "bytes": 11487501,
+      "line_endings": "crlf"
+    }
+  ],
+  "world": {
+    "path": "examples/webots_demo/worlds/group2_junction_f0.wbt",
+    "sha256": "f783ceff5548680d2fc67da04f4e793afb07f3dc0cdc21685414c6e52de64dad",
+    "bytes": 2629479,
+    "line_endings": "crlf",
+    "ego_pose": {
+      "translation": [
+        -1.75,
+        -300.0,
+        0.33092150050271635
+      ],
+      "rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        1.5707963267948966
+      ],
+      "yaw_rad": 1.5707963267948966
+    },
+    "start_projection": {
+      "station_m": 0.0,
+      "lateral_m": 0.0,
+      "distance_m": 0.0,
+      "heading_rad": 1.5707963267948966,
+      "clamped_to_route": false,
+      "at_goal": false
+    }
+  },
+  "criteria": {
+    "path": "examples/webots_demo/scenarios/junction_closed_loop_tolerances_v2.json",
+    "sha256": "3a5bcf064d77370b2a704a5e1780313be3b372265b12b70595c6d109964aa108",
+    "bytes": 2791,
+    "line_endings": "lf"
+  },
+  "model_checkpoint": {
+    "path": "checkpoints/road_perception/inference_fp32.pt",
+    "sha256": "d370d51bdae851a97dc3a53e02d45104669e5ec78f4235a6ff6d9f9c6462e19a",
+    "bytes": 57061953,
+    "line_endings": "lf"
+  },
+  "plan": {
+    "route_id": "j-two-junction",
+    "route_epoch": 1,
+    "start_lane_id": "G_V_C_1_2:F0",
+    "start_waypoint_id": "G_V_C_1_2:F0:00000",
+    "goal_waypoint_id": "G_H_3_C_D:F0:00026",
+    "goal_lane_id": "G_H_3_C_D:F0",
+    "goal_station_m": 395.2494621091149,
+    "route_length_m": 395.2494621091149,
+    "segments": [
+      {
+        "junction_id": "G_C2",
+        "connector_id": "G_C2:C00073",
+        "action": "straight",
+        "entry_lane_id": "G_V_C_1_2:F0",
+        "exit_lane_id": "G_V_C_2_3:F0",
+        "entry_station_m": 127.0,
+        "exit_station_m": 173.0,
+        "connector_length_m": 46.0,
+        "min_radius_m": null,
+        "speed_cap_mps": 5.0,
+        "geometry": {
+          "steering_needed_rad": 0.0,
+          "steering_limit_rad": 0.5,
+          "steering_within_limit": true,
+          "endpoints": {
+            "entry_lateral_m": 0.0,
+            "entry_along_m": 0.0,
+            "entry_heading_deg": 0.0,
+            "exit_lateral_m": 0.0,
+            "exit_along_m": 0.0,
+            "exit_heading_deg": 0.0,
+            "passed": true,
+            "checks": {
+              "entry_lateral": true,
+              "entry_along": true,
+              "entry_heading": true,
+              "exit_lateral": true,
+              "exit_along": true,
+              "exit_heading": true
+            }
+          },
+          "swept_body_outside_points": 0,
+          "swept_body_outside_sample": [],
+          "passed": true
+        },
+        "route_epoch": 1
+      },
+      {
+        "junction_id": "G_C3",
+        "connector_id": "G_C3:C00102",
+        "action": "right",
+        "entry_lane_id": "G_V_C_2_3:F0",
+        "exit_lane_id": "G_H_3_C_D:F0",
+        "entry_station_m": 277.00000000000006,
+        "exit_station_m": 317.9923621091147,
+        "connector_length_m": 40.992362109114815,
+        "min_radius_m": 14.351625354506657,
+        "speed_cap_mps": 4.63976702343555,
+        "geometry": {
+          "steering_needed_rad": 0.206068,
+          "steering_limit_rad": 0.5,
+          "steering_within_limit": true,
+          "endpoints": {
+            "entry_lateral_m": 0.0,
+            "entry_along_m": 0.0,
+            "entry_heading_deg": 0.0,
+            "exit_lateral_m": 0.0,
+            "exit_along_m": 0.0,
+            "exit_heading_deg": 0.0,
+            "passed": true,
+            "checks": {
+              "entry_lateral": true,
+              "entry_along": true,
+              "entry_heading": true,
+              "exit_lateral": true,
+              "exit_along": true,
+              "exit_heading": true
+            }
+          },
+          "swept_body_outside_points": 0,
+          "swept_body_outside_sample": [],
+          "passed": true
+        },
+        "route_epoch": 1
+      }
+    ],
+    "graph_source": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+    "graph_sha256": "95b39c21b327bf7f1b027b6c6fdbd158ae0bdbd59f41ab1d69d242547ebfdabb"
+  },
+  "plan_start_projection": {
+    "station_m": 0.0,
+    "lateral_m": 0.0,
+    "distance_m": 0.0,
+    "heading_rad": 1.5707963267948966,
+    "clamped_to_route": false,
+    "at_goal": false
+  },
+  "interpreter": {
+    "path": "C:/Users/ziyan/miniforge3/envs/elec5308/python.exe",
+    "source": "examples/webots_demo/controllers/group2_demo/runtime.ini",
+    "python_version": "Python 3.12.16"
+  },
+  "webots": {
+    "path": "D:\\Apps\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+    "version": "Webots version: R2025a"
+  },
+  "launch": {
+    "argv": [
+      "D:\\Apps\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+      "--batch",
+      "--mode=fast",
+      "--stdout",
+      "--stderr",
+      "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\examples\\webots_demo\\worlds\\group2_junction_f0.wbt"
+    ],
+    "cwd": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2",
+    "frames_path": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-item5\\merge-baseline\\junction-two\\frames.jsonl",
+    "request_path": null,
+    "env_subset": {
+      "GROUP2_JUNCTION_AUTHORISED": "1",
+      "GROUP2_JUNCTION_ROUTE": "j-two-junction",
+      "GROUP2_FRAME_TRACE": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-item5\\merge-baseline\\junction-two\\frames.jsonl",
+      "LANE_CHANGE_RUN_ID": "merge-baseline-junction-two",
+      "PYTHONPATH": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\src;D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\examples\\webots_demo\\controllers\\group2_demo"
+    }
+  },
+  "sim": {
+    "basic_timestep_ms": 10.0,
+    "speed_cap_mps": 5.0
+  },
+  "lock": {
+    "owner": {
+      "schema": 1,
+      "issue": 49,
+      "run_id": "merge-baseline-junction-two",
+      "pid": 32980,
+      "process_start_token": "134383316467393529",
+      "host": "HX370-Windows",
+      "launcher": "run_junction_verification",
+      "argv": [
+        "examples/webots_demo/tools/run_junction_verification.py",
+        "--scenario",
+        "two_junction",
+        "--run-id",
+        "merge-baseline-junction-two",
+        "--output",
+        "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-item5\\merge-baseline\\junction-two",
+        "--world",
+        "examples/webots_demo/worlds/group2_junction_f0.wbt",
+        "--criteria",
+        "examples/webots_demo/scenarios/junction_closed_loop_tolerances_v2.json"
+      ],
+      "cwd": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2",
+      "acquired_utc": "2026-11-05T05:54:07.570459+00:00",
+      "preexisting_webots_processes": []
+    },
+    "events": []
+  }
+}

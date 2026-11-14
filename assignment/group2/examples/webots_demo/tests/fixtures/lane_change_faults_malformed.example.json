@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "test_only": true,
+  "enabled": true,
+  "windows": [
+    {"start_s": 10.0, "fault": "stale_observation"}
+  ]
+}

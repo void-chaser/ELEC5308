@@ -1,0 +1,181 @@
+{
+  "artifact": "issue24_phase_c_exit_code_explanation",
+  "method": "materialise the analyzer source of each phase-C commit with 'git show <commit>:<path>' and re-run it against the same trace",
+  "cases": [
+    {
+      "case": "open_lane_F_right",
+      "analyzerCommit": "dbc8e20",
+      "analyzerVersionLabel": "phase-C start (no codes.json written)",
+      "supportsConvergenceMode": true,
+      "recordedPhaseCExitCode": null,
+      "replayedExitCode": 0,
+      "replayMatchesRecorded": true,
+      "replayedOverall": "PASS",
+      "replayedChecks": {
+        "offset_consistency": "PASS",
+        "execution_convergence": "PASS",
+        "authorized_freshness": "PASS",
+        "authorized_clearance": "PASS",
+        "null_semantics": "PASS"
+      },
+      "startedAt": "2026-10-23T17:01:08.603Z",
+      "finishedAt": "2026-10-23T17:01:09.016Z",
+      "command": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe -B C:\\Users\\ziyan\\AppData\\Local\\Temp\\tmphlfiz2t1\\analyzer_dbc8e20_open_lane_F_right.py docs\\issue24-evidence\\issue24-r1-20261024-c1\\open_lane_F_right --graph D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\waypoints\\group2_city_navigation_waypoints.json --output C:\\Users\\ziyan\\AppData\\Local\\Temp\\tmphlfiz2t1\\open_lane_F_right_dbc8e20.json --convergence-mode required",
+      "stdoutTail": [
+        "offset_consistency: PASS",
+        "execution_convergence: PASS",
+        "authorized_freshness: PASS",
+        "authorized_clearance: PASS",
+        "null_semantics: PASS",
+        "heading_error_max_deg: 13.8681",
+        "overall: PASS"
+      ]
+    },
+    {
+      "case": "open_lane_F_left",
+      "analyzerCommit": "dbc8e20",
+      "analyzerVersionLabel": "before the crossed_zero relaxation",
+      "supportsConvergenceMode": true,
+      "recordedPhaseCExitCode": 1,
+      "replayedExitCode": 1,
+      "replayMatchesRecorded": true,
+      "replayedOverall": "FAIL",
+      "replayedChecks": {
+        "offset_consistency": "PASS",
+        "execution_convergence": "FAIL",
+        "authorized_freshness": "PASS",
+        "authorized_clearance": "PASS",
+        "null_semantics": "PASS"
+      },
+      "startedAt": "2026-10-23T17:01:09.071Z",
+      "finishedAt": "2026-10-23T17:01:09.492Z",
+      "command": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe -B C:\\Users\\ziyan\\AppData\\Local\\Temp\\tmphlfiz2t1\\analyzer_dbc8e20_open_lane_F_left.py docs\\issue24-evidence\\issue24-r1-20261024-c1\\open_lane_F_left --graph D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\waypoints\\group2_city_navigation_waypoints.json --output C:\\Users\\ziyan\\AppData\\Local\\Temp\\tmphlfiz2t1\\open_lane_F_left_dbc8e20.json --convergence-mode required",
+      "stdoutTail": [
+        "offset_consistency: PASS",
+        "execution_convergence: FAIL",
+        "authorized_freshness: PASS",
+        "authorized_clearance: PASS",
+        "null_semantics: PASS",
+        "heading_error_max_deg: 13.8489",
+        "overall: FAIL"
+      ]
+    },
+    {
+      "case": "open_lane_B_left",
+      "analyzerCommit": "f39057c",
+      "analyzerVersionLabel": "after the crossed_zero relaxation",
+      "supportsConvergenceMode": true,
+      "recordedPhaseCExitCode": 0,
+      "replayedExitCode": 0,
+      "replayMatchesRecorded": true,
+      "replayedOverall": "PASS",
+      "replayedChecks": {
+        "offset_consistency": "PASS",
+        "execution_convergence": "PASS",
+        "authorized_freshness": "PASS",
+        "authorized_clearance": "PASS",
+        "null_semantics": "PASS"
+      },
+      "startedAt": "2026-10-23T17:01:09.537Z",
+      "finishedAt": "2026-10-23T17:01:09.973Z",
+      "command": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe -B C:\\Users\\ziyan\\AppData\\Local\\Temp\\tmphlfiz2t1\\analyzer_f39057c_open_lane_B_left.py docs\\issue24-evidence\\issue24-r1-20261024-c1\\open_lane_B_left --graph D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\waypoints\\group2_city_navigation_waypoints.json --output C:\\Users\\ziyan\\AppData\\Local\\Temp\\tmphlfiz2t1\\open_lane_B_left_f39057c.json --convergence-mode required",
+      "stdoutTail": [
+        "offset_consistency: PASS",
+        "execution_convergence: PASS",
+        "authorized_freshness: PASS",
+        "authorized_clearance: PASS",
+        "null_semantics: PASS",
+        "heading_error_max_deg: 13.9128",
+        "overall: PASS"
+      ]
+    },
+    {
+      "case": "open_lane_B_right",
+      "analyzerCommit": "f39057c",
+      "analyzerVersionLabel": "after the crossed_zero relaxation",
+      "supportsConvergenceMode": true,
+      "recordedPhaseCExitCode": 0,
+      "replayedExitCode": 0,
+      "replayMatchesRecorded": true,
+      "replayedOverall": "PASS",
+      "replayedChecks": {
+        "offset_consistency": "PASS",
+        "execution_convergence": "PASS",
+        "authorized_freshness": "PASS",
+        "authorized_clearance": "PASS",
+        "null_semantics": "PASS"
+      },
+      "startedAt": "2026-10-23T17:01:10.018Z",
+      "finishedAt": "2026-10-23T17:01:10.430Z",
+      "command": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe -B C:\\Users\\ziyan\\AppData\\Local\\Temp\\tmphlfiz2t1\\analyzer_f39057c_open_lane_B_right.py docs\\issue24-evidence\\issue24-r1-20261024-c1\\open_lane_B_right --graph D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\waypoints\\group2_city_navigation_waypoints.json --output C:\\Users\\ziyan\\AppData\\Local\\Temp\\tmphlfiz2t1\\open_lane_B_right_f39057c.json --convergence-mode required",
+      "stdoutTail": [
+        "offset_consistency: PASS",
+        "execution_convergence: PASS",
+        "authorized_freshness: PASS",
+        "authorized_clearance: PASS",
+        "null_semantics: PASS",
+        "heading_error_max_deg: 13.8452",
+        "overall: PASS"
+      ]
+    },
+    {
+      "case": "publisher_pause_before_edge_execution_F",
+      "analyzerCommit": "f39057c",
+      "analyzerVersionLabel": "before the null-scope fix",
+      "supportsConvergenceMode": true,
+      "recordedPhaseCExitCode": 1,
+      "replayedExitCode": 1,
+      "replayMatchesRecorded": true,
+      "replayedOverall": "FAIL",
+      "replayedChecks": {
+        "offset_consistency": "PASS",
+        "execution_convergence": "PASS",
+        "authorized_freshness": "PASS",
+        "authorized_clearance": "PASS",
+        "null_semantics": "FAIL"
+      },
+      "startedAt": "2026-10-23T17:01:10.476Z",
+      "finishedAt": "2026-10-23T17:01:10.823Z",
+      "command": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe -B C:\\Users\\ziyan\\AppData\\Local\\Temp\\tmphlfiz2t1\\analyzer_f39057c_publisher_pause_before_edge_execution_F.py docs\\issue24-evidence\\issue24-r1-20261024-c1\\publisher_pause_before_edge_execution_F --graph D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\waypoints\\group2_city_navigation_waypoints.json --output C:\\Users\\ziyan\\AppData\\Local\\Temp\\tmphlfiz2t1\\publisher_pause_before_edge_execution_F_f39057c.json --convergence-mode required",
+      "stdoutTail": [
+        "offset_consistency: PASS",
+        "execution_convergence: PASS",
+        "authorized_freshness: PASS",
+        "authorized_clearance: PASS",
+        "null_semantics: FAIL",
+        "heading_error_max_deg: 13.8214",
+        "overall: FAIL"
+      ]
+    },
+    {
+      "case": "publisher_pause_during_execution_B_left",
+      "analyzerCommit": "d16725c",
+      "analyzerVersionLabel": "after the null-scope fix",
+      "supportsConvergenceMode": true,
+      "recordedPhaseCExitCode": 1,
+      "replayedExitCode": 1,
+      "replayMatchesRecorded": true,
+      "replayedOverall": "FAIL",
+      "replayedChecks": {
+        "offset_consistency": "PASS",
+        "execution_convergence": "FAIL",
+        "authorized_freshness": "PASS",
+        "authorized_clearance": "PASS",
+        "null_semantics": "PASS"
+      },
+      "startedAt": "2026-10-23T17:01:10.869Z",
+      "finishedAt": "2026-10-23T17:01:11.124Z",
+      "command": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe -B C:\\Users\\ziyan\\AppData\\Local\\Temp\\tmphlfiz2t1\\analyzer_d16725c_publisher_pause_during_execution_B_left.py docs\\issue24-evidence\\issue24-r1-20261024-c1\\publisher_pause_during_execution_B_left --graph D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\waypoints\\group2_city_navigation_waypoints.json --output C:\\Users\\ziyan\\AppData\\Local\\Temp\\tmphlfiz2t1\\publisher_pause_during_execution_B_left_d16725c.json --convergence-mode required",
+      "stdoutTail": [
+        "offset_consistency: PASS",
+        "execution_convergence: FAIL",
+        "authorized_freshness: PASS",
+        "authorized_clearance: PASS",
+        "null_semantics: PASS",
+        "heading_error_max_deg: 0.6225",
+        "overall: FAIL"
+      ]
+    }
+  ],
+  "mismatches": 0
+}

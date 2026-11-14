@@ -1,0 +1,262 @@
+{
+ "label": "s2",
+ "trace": "docs/issue29-evidence/issue29-round3-20261023-c1/neg-adjacent-lane-actor-F-left/ego_trace.jsonl",
+ "actor": "GRID_PARKED_001",
+ "proto": "ToyotaPriusSimple",
+ "footprints_at_lidar_height_m": [
+  {
+   "rear": -0.7000000945867755,
+   "front": 3.5000000945867753,
+   "half_width": 0.9000001655268632
+  }
+ ],
+ "scan_cycles": 1496,
+ "attribution_cycles": 1495,
+ "first_visible_s": 0.05,
+ "last_visible_s": 15.0,
+ "nearest_point_error_m": {
+  "count": 1495,
+  "median": 0.043364381946701266,
+  "p90": 0.09942903891381172,
+  "max": 0.1301289909191968,
+  "mean": 0.05048089663676271
+ },
+ "range_residual_m": {
+  "count": 33207,
+  "median": -0.07902830932405136,
+  "p90": -0.007938668839758023,
+  "min": -0.14999065413333001,
+  "max": 0.1496771336510494
+ },
+ "beam_confusion": {
+  "confirmed": 33207,
+  "occluded_by_actor": 0,
+  "occluded_unexplained": 128999,
+  "missing_surface": 409
+ },
+ "penetration_cycles": 1105,
+ "clutter_cycles": 8,
+ "clutter_points": 256,
+ "unexplained_beams_total": 617,
+ "unexplained_beam_buckets": [
+  {
+   "forward_m": 4,
+   "lateral_m": 0,
+   "beams": 129
+  },
+  {
+   "forward_m": 21,
+   "lateral_m": 6,
+   "beams": 74
+  },
+  {
+   "forward_m": 20,
+   "lateral_m": 6,
+   "beams": 60
+  },
+  {
+   "forward_m": 23,
+   "lateral_m": 6,
+   "beams": 58
+  },
+  {
+   "forward_m": 5,
+   "lateral_m": 0,
+   "beams": 57
+  },
+  {
+   "forward_m": 4,
+   "lateral_m": -1,
+   "beams": 47
+  },
+  {
+   "forward_m": 24,
+   "lateral_m": 6,
+   "beams": 39
+  },
+  {
+   "forward_m": 19,
+   "lateral_m": 7,
+   "beams": 25
+  },
+  {
+   "forward_m": 5,
+   "lateral_m": -1,
+   "beams": 24
+  },
+  {
+   "forward_m": 7,
+   "lateral_m": -1,
+   "beams": 23
+  },
+  {
+   "forward_m": 7,
+   "lateral_m": 1,
+   "beams": 23
+  },
+  {
+   "forward_m": 22,
+   "lateral_m": 6,
+   "beams": 12
+  }
+ ],
+ "clutter_examples": [
+  {
+   "simulation_time_s": 3.8000000000000003,
+   "clusters": [
+    {
+     "beam_count": 16,
+     "first_beam_m": [
+      4.253213113777233,
+      -0.4638251378820861
+     ],
+     "nearest_range_m": 0.577
+    }
+   ]
+  },
+  {
+   "simulation_time_s": 3.85,
+   "clusters": [
+    {
+     "beam_count": 25,
+     "first_beam_m": [
+      4.111645139636884,
+      -0.2725073167106191
+     ],
+     "nearest_range_m": 0.339
+    }
+   ]
+  },
+  {
+   "simulation_time_s": 3.85,
+   "clusters": [
+    {
+     "beam_count": 2,
+     "first_beam_m": [
+      4.102872913263799,
+      -0.46563509245882123
+     ],
+     "nearest_range_m": 0.504
+    },
+    {
+     "beam_count": 7,
+     "first_beam_m": [
+      4.105777589751712,
+      -0.5851154889002773
+     ],
+     "nearest_range_m": 0.617
+    }
+   ]
+  },
+  {
+   "simulation_time_s": 3.9,
+   "clusters": [
+    {
+     "beam_count": 19,
+     "first_beam_m": [
+      4.032411723542677,
+      0.3107593440901032
+     ],
+     "nearest_range_m": 0.126
+    },
+    {
+     "beam_count": 35,
+     "first_beam_m": [
+      3.9712668123380506,
+      -0.0827972083221055
+     ],
+     "nearest_range_m": 0.103
+    }
+   ]
+  },
+  {
+   "simulation_time_s": 3.9,
+   "clusters": [
+    {
+     "beam_count": 21,
+     "first_beam_m": [
+      3.967785337108797,
+      -0.13950575190730555
+     ],
+     "nearest_range_m": 0.151
+    }
+   ]
+  },
+  {
+   "simulation_time_s": 3.9,
+   "clusters": [
+    {
+     "beam_count": 9,
+     "first_beam_m": [
+      3.9577460096016512,
+      -0.25761272982350675
+     ],
+     "nearest_range_m": 0.262
+    }
+   ]
+  },
+  {
+   "simulation_time_s": 3.9,
+   "clusters": [
+    {
+     "beam_count": 3,
+     "first_beam_m": [
+      4.032411723542677,
+      0.3107593440901032
+     ],
+     "nearest_range_m": 0.262
+    },
+    {
+     "beam_count": 4,
+     "first_beam_m": [
+      3.9467093981267802,
+      -0.3812366982455513
+     ],
+     "nearest_range_m": 0.383
+    }
+   ]
+  },
+  {
+   "simulation_time_s": 3.95,
+   "clusters": [
+    {
+     "beam_count": 39,
+     "first_beam_m": [
+      4.370752873697113,
+      0.5028228210611094
+     ],
+     "nearest_range_m": 0.578
+    },
+    {
+     "beam_count": 51,
+     "first_beam_m": [
+      7.080487826078647,
+      0.36123115132432637
+     ],
+     "nearest_range_m": 0.741
+    },
+    {
+     "beam_count": 25,
+     "first_beam_m": [
+      4.860792755123634,
+      -1.1132336398099054
+     ],
+     "nearest_range_m": 1.164
+    }
+   ]
+  }
+ ],
+ "nearest_seen": {
+  "simulation_time_s": 15.0,
+  "measured_point_m": [
+   4.1731971753927635,
+   0.5055959324057807
+  ],
+  "predicted_point_m": [
+   4.189398218526325,
+   0.5367177766916679
+  ],
+  "error_m": 0.035086222229965436,
+  "predicted_range_m": 0.6050862222299651
+ }
+}

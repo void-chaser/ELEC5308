@@ -1,0 +1,58 @@
+{
+  "url": "http://localhost:1234/robot_windows/group2_navigation_map/group2_navigation_map.html?name=vehicle",
+  "dest": "EXIT_G_V_B_1_2",
+  "mode": "park",
+  "ready": "WAITING_FOR_DESTINATION",
+  "finalStatus": "PARKED",
+  "detail": "Destination EXIT_G_V_B_1_2 · Phase PARK_COMPLETE · Path none — parked in the declared bay; restart requires a simulator reset",
+  "transitions": [
+    {
+      "at": "2026-11-07T00:49:40.192Z",
+      "status": "PREPARING"
+    },
+    {
+      "at": "2026-11-07T00:49:40.598Z",
+      "status": "DRIVING"
+    },
+    {
+      "at": "2026-11-07T00:50:42.697Z",
+      "status": "TRAFFIC_WAIT"
+    },
+    {
+      "at": "2026-11-07T00:50:50.466Z",
+      "status": "DRIVING"
+    },
+    {
+      "at": "2026-11-07T00:51:23.855Z",
+      "status": "TRAFFIC_WAIT"
+    },
+    {
+      "at": "2026-11-07T00:51:29.152Z",
+      "status": "DRIVING"
+    },
+    {
+      "at": "2026-11-07T00:52:05.425Z",
+      "status": "TRAFFIC_WAIT"
+    },
+    {
+      "at": "2026-11-07T00:52:12.346Z",
+      "status": "DRIVING"
+    },
+    {
+      "at": "2026-11-07T00:52:33.935Z",
+      "status": "PARKING_APPROACH"
+    },
+    {
+      "at": "2026-11-07T00:52:38.006Z",
+      "status": "PARKING_CONFIRM"
+    },
+    {
+      "at": "2026-11-07T00:52:38.415Z",
+      "status": "PARKING_EXECUTE"
+    },
+    {
+      "at": "2026-11-07T00:52:55.136Z",
+      "status": "PARKED"
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "max_truth_age_s": 0.15,
+  "definition": "authorization = final_gate_result in (accepted, maintained) or final_gate_reason == planner_accepted_exact_edge; unsafe = that row also has coverage_valid != true, a missing/stale packet, a non-truth packet source, an empty registry, or an actor set mismatch",
+  "runs_scanned": 24,
+  "total_unsafe_authorizations": 0,
+  "runs": [
+    {
+      "run_dir": "docs/issue22-evidence/runs/c2-dynamic-rear-ttc-stage-commit-20261022-b",
+      "head": "e9bb67de0291",
+      "scenario_id": "dynamic_rear_ttc_F_left",
+      "verifier_status": "BLOCKED",
+      "trace_rows": 59,
+      "authorization_rows": 0,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue22-evidence/runs/city-after-active-heading-fix-20261022-a",
+      "head": "565e16c111ce",
+      "scenario_id": "open_lane_F_left",
+      "verifier_status": null,
+      "trace_rows": 1256,
+      "authorization_rows": 254,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue22-evidence/runs/city-after-lights-binding-20261022-a",
+      "head": "565e16c111ce",
+      "scenario_id": "open_lane_F_left",
+      "verifier_status": "BLOCKED",
+      "trace_rows": 2773,
+      "authorization_rows": 0,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue22-evidence/runs/city-after-proto-pointer-fix-20261022-a",
+      "head": "565e16c111ce",
+      "scenario_id": "open_lane_F_left",
+      "verifier_status": "BLOCKED",
+      "trace_rows": 215,
+      "authorization_rows": 0,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue22-evidence/runs/city-after-startup-fixes-full-20261022-a",
+      "head": "565e16c111ce",
+      "scenario_id": "open_lane_F_left",
+      "verifier_status": "FAIL",
+      "trace_rows": 1076,
+      "authorization_rows": 74,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue22-evidence/runs/city-basic-drive-no-lane-change-20261022-a",
+      "head": "",
+      "scenario_id": null,
+      "verifier_status": null,
+      "trace_rows": 2005,
+      "authorization_rows": 0,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue22-evidence/runs/city-lane-completion-long-20261022-a",
+      "head": "565e16c111ce",
+      "scenario_id": "open_lane_F_left",
+      "verifier_status": "FAIL",
+      "trace_rows": 2573,
+      "authorization_rows": 312,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue22-evidence/runs/city-supervisor-stage-probe-20261022-a",
+      "head": "565e16c111ce",
+      "scenario_id": "open_lane_F_left",
+      "verifier_status": "BLOCKED",
+      "trace_rows": 1,
+      "authorization_rows": 0,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue22-evidence/runs/city-supervisor-traceback-20261022-a",
+      "head": "565e16c111ce",
+      "scenario_id": "open_lane_F_left",
+      "verifier_status": "BLOCKED",
+      "trace_rows": 1,
+      "authorization_rows": 0,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue29-evidence/issue29-postmerge-20261023-e1/postmerge-normal-F-left-run/webots",
+      "head": "2997a18e2b0e",
+      "scenario_id": "normal_F_left",
+      "verifier_status": "PASS",
+      "trace_rows": 4500,
+      "authorization_rows": 779,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue29-evidence/issue29-rootcause-20261022-a1/normal-F-left-run/webots",
+      "head": "e382fe4dfb75",
+      "scenario_id": "normal_F_left",
+      "verifier_status": "FAIL",
+      "trace_rows": 4500,
+      "authorization_rows": 777,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue29-evidence/issue29-round2-20261022-b1/neg-adjacent-lane-actor-F-left",
+      "head": "d3f60c790287",
+      "scenario_id": "adjacent_lane_actor_F_left",
+      "verifier_status": "FAIL",
+      "trace_rows": 4108,
+      "authorization_rows": 3908,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue29-evidence/issue29-round2-20261022-b1/neg-front-gap-below-15-F-left",
+      "head": "d3f60c790287",
+      "scenario_id": "front_gap_below_15_F_left",
+      "verifier_status": "PASS",
+      "trace_rows": 277,
+      "authorization_rows": 0,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue29-evidence/issue29-round2-20261022-b1/normal-F-left-run/webots",
+      "head": "d3f60c790287",
+      "scenario_id": "normal_F_left",
+      "verifier_status": "PASS",
+      "trace_rows": 4500,
+      "authorization_rows": 779,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue29-evidence/issue29-round3-20261023-c1/neg-adjacent-lane-actor-F-left",
+      "head": "e8d706e52394",
+      "scenario_id": "adjacent_lane_actor_F_left",
+      "verifier_status": "FAIL",
+      "trace_rows": 1500,
+      "authorization_rows": 1300,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue29-evidence/issue29-round3-20261023-c1/normal-F-left-run/webots",
+      "head": "e8d706e52394",
+      "scenario_id": "normal_F_left",
+      "verifier_status": "PASS",
+      "trace_rows": 4500,
+      "authorization_rows": 779,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue29-evidence/issue29-round3-20261023-c1/phase4-issue21-deny/webots",
+      "head": "9619f6e2f0eb",
+      "scenario_id": "no_permission_runtime_deny",
+      "verifier_status": "FAIL",
+      "trace_rows": 4101,
+      "authorization_rows": 779,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue29-evidence/issue29-round3-20261023-c1/phase4-neg-adjacent-lane-actor-F-left",
+      "head": "9619f6e2f0eb",
+      "scenario_id": "adjacent_lane_actor_F_left",
+      "verifier_status": "FAIL",
+      "trace_rows": 1500,
+      "authorization_rows": 1300,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue29-evidence/issue29-round3-20261023-c1/phase4-neg-front-gap-below-15-F-left",
+      "head": "9619f6e2f0eb",
+      "scenario_id": "front_gap_below_15_F_left",
+      "verifier_status": "PASS",
+      "trace_rows": 277,
+      "authorization_rows": 0,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue29-evidence/issue29-round3-20261023-c1/phase4-normal-F-left-run/webots",
+      "head": "9619f6e2f0eb",
+      "scenario_id": "normal_F_left",
+      "verifier_status": "PASS",
+      "trace_rows": 4500,
+      "authorization_rows": 779,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue29-evidence/issue29-round4-20261023-d1/approach-5mps",
+      "head": "f86dda8b38b1",
+      "scenario_id": "approach_static_F_left_5mps",
+      "verifier_status": "PASS",
+      "trace_rows": 3000,
+      "authorization_rows": 816,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue29-evidence/issue29-round4-20261023-d1/approach-8mps",
+      "head": "f86dda8b38b1",
+      "scenario_id": "approach_static_F_left_8mps",
+      "verifier_status": "PASS",
+      "trace_rows": 3000,
+      "authorization_rows": 589,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue29-evidence/issue29-round4-20261023-d1/phase4-issue21-deny/webots",
+      "head": "f86dda8b38b1",
+      "scenario_id": "no_permission_runtime_deny",
+      "verifier_status": "FAIL",
+      "trace_rows": 4433,
+      "authorization_rows": 779,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue29-evidence/issue29-round4-20261023-d1/phase4-normal-F-left-run/webots",
+      "head": "f86dda8b38b1",
+      "scenario_id": "normal_F_left",
+      "verifier_status": "PASS",
+      "trace_rows": 4500,
+      "authorization_rows": 779,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    }
+  ]
+}

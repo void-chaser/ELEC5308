@@ -1,0 +1,55 @@
+{
+  "artifact": "issue24_offset_trace_analysis",
+  "checks": {
+    "offset_consistency": {
+      "status": "PASS",
+      "rows": 782,
+      "max_difference_m": 4.440892098500626e-16,
+      "failures": [],
+      "failure_count": 0
+    },
+    "execution_convergence": {
+      "status": "PASS",
+      "segments": 1,
+      "rows": 781,
+      "side": "right",
+      "start_offset_m": -3.500096188990682,
+      "end_offset_m": 0.005124114782518063,
+      "arrival_residual_m": 0.005124114782518063,
+      "max_abs_offset_m": 3.500096188990682,
+      "zero_crossing_index": 777,
+      "crossed_zero": true,
+      "increase_steps": 1,
+      "max_single_step_increase_m": 0.0005958990536782949,
+      "step_violations": [],
+      "failures": []
+    },
+    "authorized_freshness": {
+      "status": "PASS",
+      "authorized_rows": 781,
+      "failure_count": 0,
+      "failures": []
+    },
+    "authorized_clearance": {
+      "status": "PASS",
+      "authorized_rows": 781,
+      "failure_count": 0,
+      "failures": []
+    },
+    "null_semantics": {
+      "status": "PASS",
+      "early_denial_rows": 1079,
+      "finite_on_post_projection_denial": 0,
+      "failure_count": 0,
+      "failures": []
+    }
+  },
+  "heading_error": {
+    "rows": 781,
+    "max_abs_deg": 13.868092949669498
+  },
+  "convergence_required": true,
+  "overall": "PASS",
+  "trace": "docs\\issue24-evidence\\issue24-r1-20261024-c1\\open_lane_F_right\\ego_trace.jsonl",
+  "graph": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\waypoints\\group2_city_navigation_waypoints.json"
+}

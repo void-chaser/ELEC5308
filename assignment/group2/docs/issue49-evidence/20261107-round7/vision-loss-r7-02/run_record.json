@@ -1,0 +1,161 @@
+{
+  "schema": "road_only_run_record/v1",
+  "run_id": "vision-loss-r7-02",
+  "kind": "vision_loss",
+  "candidate_commit": "626de281bb7d4e7453a02ad8ceb45a72114beeec",
+  "branch": "feat/issue49-junction-exit-selection",
+  "source_clean": true,
+  "dirty_paths": [],
+  "created_at_utc": "2026-11-07T00:46:32.411745+00:00",
+  "files": [
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/group2_demo.py",
+      "sha256": "34974fcf6b4829f6b617c03b46d632b8d811ee314d150bc5091ffa48db5ada1d",
+      "bytes": 169329,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/road_only_config.py",
+      "sha256": "ad1a9d35b761829258df83c76213daf22f7efd0d5c0a0b646c8dbf7bad20c974",
+      "bytes": 20387,
+      "line_endings": "crlf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/road_only_faults.py",
+      "sha256": "bddd421a3cd74a42bbdb1ce60aef64de431b5c58036c8bdf6836a58a6d509904",
+      "bytes": 8085,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/road_only_reference.py",
+      "sha256": "2d87ae55477f4f9e5376e771f70c3236cab5e96d0ffd7b10b19a7df1e7fbc07f",
+      "bytes": 4207,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/road_only_calibration.py",
+      "sha256": "200d2061b52e8631be176c6e9c4b1680fa29afb65a1ebe637c52701c787cbbc7",
+      "bytes": 3808,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/demo_pipeline.py",
+      "sha256": "efda211cb8c87aa069d8c7ed02c85ed461f10080c3dbe250f51057c420a10106",
+      "bytes": 7615,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/camera_geometry.py",
+      "sha256": "147ba9c151e3ccfdb70eff6454fd5fb068131af69324bda8b0e6302be169f122",
+      "bytes": 2573,
+      "line_endings": "crlf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/sensor_geometry.py",
+      "sha256": "205032f79b1fc39219b2f3eb6e6908cb714d53ef32ce3342441d1f88b6c6cc94",
+      "bytes": 2895,
+      "line_endings": "crlf"
+    },
+    {
+      "path": "src/group2_autonomy/planning/basic_planner.py",
+      "sha256": "4d07feb78a2731eab8acf7ff2865115c580863b7f0816054cc9cac534a00bf35",
+      "bytes": 199214,
+      "line_endings": "lf"
+    },
+    {
+      "path": "src/group2_autonomy/control/basic_controller.py",
+      "sha256": "b9d09455c4b506697a397e71852d2986582127f388ce58892de207609913d8fc",
+      "bytes": 11995,
+      "line_endings": "lf"
+    },
+    {
+      "path": "src/group2_autonomy/core/types.py",
+      "sha256": "4dda3fc21624b4a6f7d395259c4f252afe0bade801d549d33d15ffe8888491da",
+      "bytes": 22925,
+      "line_endings": "lf"
+    },
+    {
+      "path": "src/group2_autonomy/perception/runtime.py",
+      "sha256": "ccaf16254cd5f2a28d89ae0f2c2e11e843fe99543ed1262241e57348d0eedb51",
+      "bytes": 8274,
+      "line_endings": "lf"
+    }
+  ],
+  "world": {
+    "path": "examples/webots_demo/worlds/group2_road_only_test.wbt",
+    "sha256": "700b38ccd6d00a60195b354de85d9acf051cfd69b5e7353420ae74b4821b6437",
+    "bytes": 2629480,
+    "line_endings": "crlf",
+    "ego_pose": {
+      "translation": [
+        -1.75,
+        -300.0,
+        0.33092150050271635
+      ],
+      "rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        1.5707963267948966
+      ],
+      "yaw_deg": 90.0
+    },
+    "expected_lateral_error_m": 0.0,
+    "location": "world"
+  },
+  "criteria": {
+    "path": "examples/webots_demo/scenarios/road_only_closed_loop_tolerances.json",
+    "sha256": "74bbbe528811b9eff4e03c481f82887cb118acde6b0fac566b10a5a042441ad0",
+    "bytes": 8614,
+    "line_endings": "lf"
+  },
+  "model_checkpoint": {
+    "path": "checkpoints/road_perception/inference_fp32.pt",
+    "sha256": "d370d51bdae851a97dc3a53e02d45104669e5ec78f4235a6ff6d9f9c6462e19a",
+    "bytes": 57061953,
+    "line_endings": "lf"
+  },
+  "interpreter": {
+    "path": "C:/Users/ziyan/miniforge3/envs/elec5308/python.exe",
+    "source": "examples/webots_demo/controllers/group2_demo/runtime.ini",
+    "python_version": "Python 3.12.16"
+  },
+  "webots": {
+    "path": "D:\\Apps\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+    "version": "Webots version: R2025a"
+  },
+  "runner_interpreter": {
+    "path": "C:\\Users\\ziyan\\miniforge3\\envs\\elec5308\\python.exe",
+    "python_version": "3.12.16"
+  },
+  "launch": {
+    "argv": [
+      "D:\\Apps\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+      "--batch",
+      "--mode=fast",
+      "--stdout",
+      "--stderr",
+      "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\examples\\webots_demo\\worlds\\group2_road_only_test.wbt"
+    ],
+    "cwd": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2",
+    "frames_path": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261107-round7\\vision-loss-r7-02\\frames.jsonl",
+    "stdout_path": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261107-round7\\vision-loss-r7-02\\webots_stdout.txt",
+    "stderr_path": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261107-round7\\vision-loss-r7-02\\webots_stderr.txt",
+    "env_subset": {
+      "GROUP2_ROAD_ONLY_AUTHORISED": "1",
+      "GROUP2_FRAME_TRACE": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261107-round7\\vision-loss-r7-02\\frames.jsonl",
+      "LANE_CHANGE_RUN_ID": "vision-loss-r7-02",
+      "PYTHONPATH": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\src;D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\examples\\webots_demo\\controllers\\group2_demo",
+      "GROUP2_ROAD_ONLY_VISION_LOSS": "1",
+      "GROUP2_ROAD_ONLY_VISION_LOSS_ARM_AFTER_S": "9.0",
+      "GROUP2_ROAD_ONLY_VISION_LOSS_MIN_SPEED_MPS": "4.5",
+      "GROUP2_ROAD_ONLY_VISION_LOSS_MIN_FRONT_M": "40.0"
+    }
+  },
+  "sim": {
+    "basic_timestep_ms": 10.0,
+    "control_period_s": 0.01,
+    "camera_period_ms": 100,
+    "speed_cap_mps": 5.0
+  }
+}

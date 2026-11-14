@@ -1,0 +1,30 @@
+{
+  "schema": "issue49_candidate_check/v1",
+  "driving_candidate": "2f1a7b29024e10cc388a5b67e5fab29dfa74947d",
+  "current_head": "f6be202b3bcc059513080e502f48296f720446fc",
+  "matrix_records": 22,
+  "all_records_same_files": true,
+  "all_records_source_clean": true,
+  "driving_files": 41,
+  "driving_files_equal": 41,
+  "driving_files_changed": [],
+  "evidence_or_tool_files_changed_after_runs": [
+    "examples/webots_demo/tools/build_destination_coverage.py",
+    "examples/webots_demo/waypoints/vision_navigation_coverage_v2.json"
+  ],
+  "all_driving_hashes_match": true,
+  "b4_records": [
+    {
+      "run_id": "b4-f1-green-01",
+      "candidate": "550c1d231b782bd35dbf1dcee2f4c3ccb0b7058f",
+      "driving_common": 41,
+      "driving_different": []
+    },
+    {
+      "run_id": "b4-f1-red-01",
+      "candidate": "550c1d231b782bd35dbf1dcee2f4c3ccb0b7058f",
+      "driving_common": 41,
+      "driving_different": []
+    }
+  ]
+}

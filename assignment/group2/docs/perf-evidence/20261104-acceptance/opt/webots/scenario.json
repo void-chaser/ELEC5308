@@ -1,0 +1,79 @@
+{
+  "actor_registry": {
+    "expected_count": 58,
+    "source": "city_world_controllerArgs"
+  },
+  "actors": [],
+  "ego": {
+    "initial_pose": {
+      "heading_rad": 1.570796,
+      "x_m": -151.75,
+      "y_m": -121.0571,
+      "z_m": 0.65
+    },
+    "initial_speed_mps": 5.0,
+    "target_speed_mps": 5.0
+  },
+  "expected": {
+    "gate_branch": "planner_accepted_exact_edge",
+    "outcome": "lane_change_complete"
+  },
+  "faults": [],
+  "issue21_actions": [],
+  "issue21_fault_windows": [],
+  "lane_change": {
+    "direction": "F",
+    "from_lane_id": "G_V_B_2_3:F0",
+    "from_waypoint_id": "G_V_B_2_3:F0:00015",
+    "goal_waypoint_id": "G_V_B_2_3:F1:00029",
+    "lane_tangent_xy": [
+      3.2679489653813835e-07,
+      0.9999999999999466
+    ],
+    "road_id": "G_V_B_2_3",
+    "side": "left",
+    "target_lane_reference_xy_m": [
+      -155.25,
+      -40.8286
+    ],
+    "to_lane_id": "G_V_B_2_3:F1",
+    "to_waypoint_id": "G_V_B_2_3:F1:00017"
+  },
+  "limits": {
+    "simulation_time_s": 60.0,
+    "wall_time_s": 900.0
+  },
+  "navigation_request": {
+    "from_waypoint_id": "G_V_B_2_3:F0:00015",
+    "goal_waypoint_id": "G_V_B_2_3:F1:00029",
+    "to_waypoint_id": "G_V_B_2_3:F1:00017"
+  },
+  "request_trigger": {
+    "at_s": 2,
+    "type": "simulation_time"
+  },
+  "scenario_id": "normal_F_left",
+  "scene": {
+    "policy": "examples\\webots_demo\\worlds\\group2_city_demo.lane_change_policy.json",
+    "policy_sha256": "e86ba1bfdb7b8ab8a64d2e40754d2501650d6cbbdccf59e63a715c3de8805bad",
+    "waypoint_graph": "examples\\webots_demo\\waypoints\\group2_city_navigation_waypoints.json",
+    "waypoint_graph_sha256": "95b39c21b327bf7f1b027b6c6fdbd158ae0bdbd59f41ab1d69d242547ebfdabb",
+    "world": "examples\\webots_demo\\worlds\\group2_city_demo.wbt",
+    "world_sha256": "0d0abc9255e97af95217330c2698a9f9807b8c6a9cc6d15402823ca2816dc3a5"
+  },
+  "schema_version": 1,
+  "stop_condition": {
+    "at_s": 60.0,
+    "type": "simulation_time"
+  },
+  "test_only": true,
+  "tolerances": {
+    "actor_velocity_derivative_mps": 1.0,
+    "closing_speed_mps": 1.0,
+    "gap_m": 1.0,
+    "lane_center_error_m": 0.75,
+    "speed_mps": 0.75,
+    "stable_window_s": 0.75,
+    "ttc_s": 0.35
+  }
+}

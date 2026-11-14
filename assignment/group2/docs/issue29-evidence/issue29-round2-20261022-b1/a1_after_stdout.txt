@@ -1,0 +1,20 @@
+wrote docs\issue29-evidence\issue29-round2-20261022-b1\a1_reachability_after.json
+lane                 d_m  bbox_px                        clip(b/l/r)   old_m  new_m  new_lat              ovl ovl_ext  v25   v8    v5   gt_vis
+ego_lane              2.0  [0.0, np.float64(131.6), 319.0, 179.0] 111        4.607  7.373  [-3.069, 3.088]      1   1      11.865 3.797 2.373  False
+ego_lane              3.0  [0.0, np.float64(124.41), 319.0, 179.0] 111        4.607  7.373  [-3.069, 3.088]      1   1      11.865 3.797 2.373  False
+ego_lane              4.0  [np.float64(44.39), np.float64(119.33), np.float64(275.61), 179.0] 100        4.607  7.373  [np.float64(-2.231), np.float64(2.231)] 1   1      11.865 3.797 2.373  False
+ego_lane              5.0  [np.float64(79.64), np.float64(115.56), np.float64(240.36), 179.0] 100        4.607  7.373  [np.float64(-1.551), np.float64(1.551)] 1   1      11.865 3.797 2.373  False
+ego_lane              6.0  [np.float64(98.41), np.float64(112.65), np.float64(221.59), 179.0] 100        4.607  7.373  [np.float64(-1.189), np.float64(1.189)] 1   1      11.865 3.797 2.373  False
+ego_lane              7.0  [np.float64(110.08), np.float64(110.33), np.float64(209.92), np.float64(166.49)] 000        5.361  8.298  [np.float64(-1.121), np.float64(1.121)] 1   1      16.488 5.276 3.298   True
+ego_lane              8.0  [np.float64(118.03), np.float64(108.45), np.float64(201.97), np.float64(154.31)] 000        6.376  9.543  [np.float64(-1.121), np.float64(1.121)] 1   1      22.716 7.269 4.543   True
+ego_lane             10.0  [np.float64(128.17), np.float64(105.56), np.float64(191.83), np.float64(138.78)] 000        8.406  12.034  [np.float64(-1.121), np.float64(1.121)] 1   1       25.0   8.0   5.0   True
+ego_lane             12.0  [np.float64(134.36), np.float64(103.45), np.float64(185.64), np.float64(129.29)] 000        10.436  14.525  [np.float64(-1.121), np.float64(1.121)] 1   1       25.0   8.0   5.0   True
+adjacent_left_lane    2.0  [0.0, np.float64(131.6), np.float64(0.69), 179.0] 110        4.607  7.373  [np.float64(3.075), 3.088] 1   0      11.865 3.797 2.373  False
+adjacent_left_lane    3.0  [0.0, np.float64(124.41), np.float64(28.26), 179.0] 110        4.607  7.373  [np.float64(2.543), 3.088] 1   0      11.865 3.797 2.373  False
+adjacent_left_lane    4.0  [0.0, np.float64(119.33), np.float64(47.69), 179.0] 110        4.607  7.373  [np.float64(2.168), 3.088] 1   0      11.865 3.797 2.373  False
+adjacent_left_lane    5.0  [0.0, np.float64(115.56), np.float64(62.12), 179.0] 110        4.607  7.373  [np.float64(1.889), 3.088] 1   0      11.865 3.797 2.373  False
+adjacent_left_lane    6.0  [0.0, np.float64(112.65), np.float64(73.27), 179.0] 110        4.607  7.373  [np.float64(1.674), 3.088] 1   0      11.865 3.797 2.373  False
+adjacent_left_lane    7.0  [0.0, np.float64(110.33), np.float64(82.14), np.float64(166.49)] 010        5.361  8.298  [np.float64(1.749), 3.593] 1   0      16.488 5.276 3.298   True
+adjacent_left_lane    8.0  [0.0, np.float64(108.45), np.float64(89.36), np.float64(154.31)] 010        6.376  9.543  [np.float64(1.887), 4.274] 1   0      22.716 7.269 4.543   True
+adjacent_left_lane   10.0  [np.float64(4.36), np.float64(105.56), np.float64(100.42), np.float64(138.78)] 000        8.406  12.034  [np.float64(2.098), np.float64(5.481)] 1   0       25.0   8.0   5.0   True
+adjacent_left_lane   12.0  [np.float64(34.64), np.float64(103.45), np.float64(108.48), np.float64(129.29)] 000        10.436  14.525  [np.float64(2.253), np.float64(5.481)] 1   1       25.0   8.0   5.0   True

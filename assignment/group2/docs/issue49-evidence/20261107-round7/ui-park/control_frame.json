@@ -1,0 +1,16 @@
+{
+  "frame": 728,
+  "t": 72.8,
+  "speed_mps": 5.592,
+  "final_target_mps": 5.8778,
+  "confirmed_road_limit_kmh": 50,
+  "primary_reason": "vision_safety_cap",
+  "vision_cap_mps": 5.8778482788066135,
+  "usable_forward_m": 15.279721279865274,
+  "display": {
+    "current_kmh": 20.1,
+    "target_kmh": 21.2,
+    "road_limit_kmh": 50,
+    "reason": "Vision safety cap"
+  }
+}

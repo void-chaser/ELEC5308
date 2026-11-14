@@ -1,0 +1,4 @@
+half width 2.1 u 0.5537 lateral 2.1
+forward travel before actor leaves corridor 16.84
+required bumper gap if actor stays ahead 21.84
+required centre gap 26.2211

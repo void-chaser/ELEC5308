@@ -1,0 +1,43 @@
+{
+  "base_world": "examples/webots_demo/worlds/group2_vision_navigation_b4.wbt",
+  "base_world_sha256": "fb883c50bc45397aaa135982d7643d116435271c34e79f0a8b5341b07d64a084",
+  "config": "examples/webots_demo/config/junction_exit_selection_b4_probe.json",
+  "config_sha256": "89dec30339ceeabc606306df8e47c930c7c0c3a401904cd239f0774fcc3832c0",
+  "probes": [
+    {
+      "connector_id": "G_B4:C00063",
+      "extra_signal_heads": [
+        {
+          "facing_rad": -3.14159,
+          "head_id": "TL_B4_W(1)",
+          "inserted": false,
+          "logical_signal": "TL_B4_W",
+          "physical_heads_on_signal": 2,
+          "position": [
+            -172.038,
+            150.0,
+            0.158
+          ],
+          "reason": "Far-side repeater on the B4 west approach centreline, inside the camera field from the F1 stop pose. It keeps the TL_B4_W DEF and LED names, so the real city controller drives it on the same logical phase."
+        }
+      ],
+      "goal_waypoint_id": "G_H_4_B_C:F1:00009",
+      "id": "probe_G_B4_exit_straight_f1",
+      "signal_heads": {
+        "logical_signals": 36,
+        "physical_heads": 55
+      },
+      "start_pose": [
+        -208.4419,
+        155.25,
+        0.0
+      ],
+      "start_profile": "probe_G_B4_exit_straight_f1",
+      "traffic_light_layout": "docs/issue49-evidence/20261107-normal-speed/probe-worlds/traffic_light_positions_probe_G_B4_exit_straight_f1.json",
+      "traffic_light_layout_sha256": "50cfe6afe051d11f05b12bd4e7e660b90bdde47dfb91305ff69cf22ad08854bd",
+      "world": "examples/webots_demo/worlds/group2_exit_probe_probe_G_B4_exit_straight_f1.wbt",
+      "world_sha256": "9a9f25605a4412a50488718d3a0d0cb44232e024d7465ba2ce7d1fe08a4630a6"
+    }
+  ],
+  "schema": "junction_exit_probe_worlds/v1"
+}

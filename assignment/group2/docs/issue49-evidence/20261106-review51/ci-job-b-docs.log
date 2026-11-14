@@ -1,0 +1,32 @@
+=== pip check ===
+No broken requirements found.
+=== worked example ===
+target_speed_mps=5.00
+steering=0.00
+throttle=0.36
+brake=0.00
+example_exit=0
+=== api docs ===
+Generated 39 module pages covering 148 declarations.
+api_exit=0
+=== mkdocs ===
+INFO    -  Cleaning site directory
+INFO    -  Building documentation to directory: D:\Projects\ELEC5308_Assignment2\_review51_clean_post\docs\_build\html
+INFO    -  mkdocstrings_handlers: Formatting signatures requires either Black or Ruff to be installed.
+INFO    -  Documentation built in 1.31 seconds
+mkdocs_exit=0
+=== check docs ===
+[PASS] Homepage no longer claims selected core/control coverage
+[PASS] Homepage body links to getting-started.html
+[PASS] Homepage body links to worked-example.html
+[PASS] Homepage body links to api/core.html
+[PASS] Dataclass field anchors: 73/73
+[PASS] Rendered field signature: speed_mps: float
+[PASS] Rendered field signature: confidence: float = 0.0
+[PASS] Rendered field signature: hazard_detections: tuple[Detection, ...] | None = None
+
+Result: 0 failed checks.
+check_exit=0
+=== package ===
+Artifact ready: 44 HTML pages.
+package_exit=0

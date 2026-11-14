@@ -1,0 +1,87 @@
+{
+  "schema": "vision_navigation_ui_manifest/v1",
+  "created_at_local": "2026-11-05T10:42:40.348Z",
+  "candidate_commit": "0105c718918be6899bee10078dd9917a8ca5ddb4",
+  "tracked_source_clean": true,
+  "launcher_note": "Normal launcher environment plus GROUP2_FRAME_TRACE/GROUP2_CRASH_LOG; GROUP2_VISION_NAV_REQUEST removed. Actions came from the Robot Window (request ids ui-*).",
+  "files": [
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/group2_demo.py",
+      "sha256": "d19316f1839e76d3102e1ff95b6f8f4ae8ddcba2c171c1aa555e844c6a547fc5"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/vision_navigation_runtime.py",
+      "sha256": "098c2f81d28745681b97964f03de2d77294adb2a58c1d3bd393b07f3d953326b"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/destination_routes.py",
+      "sha256": "31aaafb7291b96ca82a077a59963405c4ba5557c1e914ca063306003526a6e81"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/parking_destinations.py",
+      "sha256": "455b68ab58f41075c1312db49f1bed553b2f147a7f93ccfe9b02fffb8924e7d0"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/parking_policy.py",
+      "sha256": "dc0d9aba21cd7d70f556d6f73c86e04945989d95e7399ba6d9e4150c24520e8c"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/webots_map_bridge.py",
+      "sha256": "4f7a6305c3a7d72bc6d7d22a9dd0452536f1ba796394469056188a85b1cfdc76"
+    },
+    {
+      "path": "examples/webots_demo/plugins/robot_windows/group2_navigation_map/group2_navigation_map.html",
+      "sha256": "153079011a8c28d132c30dc0abf2d5b7daec208642424e4580d15b3b0bddf691"
+    },
+    {
+      "path": "src/group2_autonomy/planning/basic_planner.py",
+      "sha256": "6abb0d496965a56f45f74209deb5443662d87f457130509793156b57c79f7a22"
+    },
+    {
+      "path": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "sha256": "05b3f60bb58c3565ca97b276611cfdc2ef331a9cb69cac31feedae63a6589a9a"
+    }
+  ],
+  "runs": [
+    "ui-c2-right-01",
+    "ui-parking-01",
+    "ui-parking-stop-01"
+  ],
+  "evidence_script": "analyze_ui_runs.py",
+  "final_docs_commit": "0baa9c0",
+  "pull_request": "https://github.com/USYD-ELEC5308/26-S2-Assignment2-Group2/pull/51",
+  "interpreter": {
+    "path": "C:/Users/ziyan/miniforge3/envs/elec5308/python.exe",
+    "python_version": "Python 3.12.16"
+  },
+  "webots": {
+    "path": "D:\\Apps\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+    "version": "Webots version: R2025a"
+  },
+  "model_checkpoint": {
+    "path": "checkpoints/road_perception/inference_fp32.pt",
+    "sha256": "d370d51bdae851a97dc3a53e02d45104669e5ec78f4235a6ff6d9f9c6462e19a",
+    "bytes": 57061953,
+    "line_endings": "lf"
+  },
+  "criteria_for_the_same_code": {
+    "path": "examples/webots_demo/scenarios/vision_navigation_parking_tolerances.json",
+    "sha256": "877c7b9a46acc617b79bfbb49db818063aea236df848a3544fae81d5bf91a6ca",
+    "bytes": 3453,
+    "line_endings": "lf"
+  },
+  "graph": {
+    "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+    "sha256": "95b39c21b327bf7f1b027b6c6fdbd158ae0bdbd59f41ab1d69d242547ebfdabb"
+  },
+  "extra_files": [
+    {
+      "path": "yolo26n.pt",
+      "sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef"
+    },
+    {
+      "path": "checkpoints/road_perception/inference_fp32.pt",
+      "sha256": "d370d51bdae851a97dc3a53e02d45104669e5ec78f4235a6ff6d9f9c6462e19a"
+    }
+  ]
+}

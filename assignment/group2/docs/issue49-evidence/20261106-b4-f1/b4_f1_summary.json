@@ -1,0 +1,371 @@
+{
+  "schema": "b4_f1_summary/v1",
+  "driving_candidate": "2f1a7b29024e10cc388a5b67e5fab29dfa74947d",
+  "b4_run_commit": "550c1d231b782bd35dbf1dcee2f4c3ccb0b7058f",
+  "same_b4_candidate": true,
+  "layout": {
+    "path": "docs/issue49-evidence/20261106-b4-f1/probe-worlds/traffic_light_positions_probe_G_B4_exit_straight_f1.json",
+    "sha256": "50cfe6afe051d11f05b12bd4e7e660b90bdde47dfb91305ff69cf22ad08854bd",
+    "logical_signal": "TL_B4_W",
+    "signal_id": 1010,
+    "primary": {
+      "head_id": "TL_B4_W",
+      "node_name": "traffic_light_TL_B4_W",
+      "position": [
+        -172.038,
+        164.4481,
+        0.158
+      ],
+      "facing_rad": -3.14159,
+      "role": "primary"
+    },
+    "secondary": {
+      "head_id": "TL_B4_W(1)",
+      "node_name": "traffic_light_TL_B4_W(1)",
+      "position": [
+        -172.038,
+        150.0,
+        0.158
+      ],
+      "facing_rad": -3.14159,
+      "role": "secondary"
+    },
+    "physical_heads": 55
+  },
+  "world": {
+    "path": "examples/webots_demo/worlds/group2_exit_probe_probe_G_B4_exit_straight_f1.wbt",
+    "sha256": "9a9f25605a4412a50488718d3a0d0cb44232e024d7465ba2ce7d1fe08a4630a6",
+    "base_world_sha256": "700b38ccd6d00a60195b354de85d9acf051cfd69b5e7353420ae74b4821b6437",
+    "probe_id": "probe_G_B4_exit_straight_f1",
+    "extra_signal_heads": [
+      {
+        "facing_rad": -3.14159,
+        "head_id": "TL_B4_W(1)",
+        "inserted": true,
+        "logical_signal": "TL_B4_W",
+        "physical_heads_on_signal": 2,
+        "position": [
+          -172.038,
+          150.0,
+          0.158
+        ],
+        "reason": "Far-side repeater on the B4 west approach centreline, inside the camera field from the F1 stop pose. It keeps the TL_B4_W DEF and LED names, so the real city controller drives it on the same logical phase."
+      }
+    ]
+  },
+  "config_sha256": "89dec30339ceeabc606306df8e47c930c7c0c3a401904cd239f0774fcc3832c0",
+  "criteria_sha256": "91e46a8196cf05bb00a64f316294364f8a8624a66aed4048371d3caf76cad73f",
+  "matcher_sha256": "3c50e48794079edbc0cbdc0489541f87b423235330c4aecde02f75e739721135",
+  "red_run": {
+    "run_id": "b4-f1-red-01",
+    "red_approach": {
+      "sim_time_s": 21.6,
+      "x": -190.605,
+      "y": 155.248,
+      "speed_mps": 2.492,
+      "conditions": [
+        {
+          "state": "red",
+          "confidence": 0.8418,
+          "signal_head_id": "TL_B4_W(1)",
+          "signal_track_id": 1010,
+          "signal_map_verified": true,
+          "distance_m": 8.188
+        },
+        {
+          "state": "red",
+          "confidence": 0.8337,
+          "signal_head_id": "TL_B4_W",
+          "signal_track_id": 1010,
+          "signal_map_verified": true,
+          "distance_m": 8.188
+        }
+      ]
+    },
+    "stop": {
+      "start_s": 23.13,
+      "end_s": 27.52,
+      "duration_s": 4.39,
+      "x": -188.934,
+      "y": 155.248,
+      "red_light_remaining_m": 2.834406324900477,
+      "distance_before_painted_line_m": 6.514,
+      "front_gap_m": 2.837,
+      "speed_max_mps": 0.049,
+      "red_frames": 39,
+      "red_latched_frames": 437
+    },
+    "release": {
+      "sim_time_s": 27.5,
+      "x": -188.923,
+      "y": 155.248,
+      "speed_mps": 0.0,
+      "target_mps": 5.0,
+      "release": {
+        "reason": "map_verified_same_signal_green",
+        "signal_id": 1010,
+        "cached_remaining_m": 2.82,
+        "observed_green_distance_m": 2.83
+      },
+      "condition": {
+        "state": "green",
+        "confidence": 0.6796,
+        "signal_head_id": "TL_B4_W(1)",
+        "signal_track_id": 1010,
+        "signal_map_verified": true,
+        "distance_m": 6.503
+      }
+    },
+    "connector": {
+      "planned": [
+        "G_B4:C00063"
+      ],
+      "required": [
+        "G_B4:C00063"
+      ],
+      "required_present": true,
+      "status": "PASS",
+      "windows": [
+        {
+          "action": "straight",
+          "connector_id": "G_B4:C00063",
+          "entered": true,
+          "entry_station_m": 35.441900000000004,
+          "exit_station_m": 81.4419,
+          "junction_id": "G_B4",
+          "left": true,
+          "passed": true,
+          "station_coverage": 1.0,
+          "traverse_frames": 2106
+        }
+      ]
+    },
+    "handover": {
+      "connectors": [
+        {
+          "connector_id": "G_B4:C00063",
+          "exit_lane_id": "G_H_4_B_C:F1",
+          "exit_lane_match_frames": 31,
+          "first_vision_distance_past_m": 3.398,
+          "first_vision_time_past_s": 0.31,
+          "passed": true,
+          "reacquire_frames": 31,
+          "vision_stable_frames": 673
+        }
+      ],
+      "status": "PASS"
+    },
+    "final": {
+      "state": "ARRIVED",
+      "x": -105.881,
+      "y": 155.252,
+      "speed_mps": 0.0,
+      "sim_time_s": 49.19
+    },
+    "camera_frames": [
+      {
+        "label": "red_approach",
+        "sim_time_s": 21.53,
+        "evidence_sim_time_s": 21.6,
+        "raw": "red_approach_raw.jpg",
+        "annotated": "red_approach_annotated.jpg",
+        "labels": [
+          "TL_B4_W(1) red id=1010 map=True conf=0.84"
+        ],
+        "state": "DRIVING",
+        "x": -190.783,
+        "y": 155.248,
+        "speed_mps": 2.608,
+        "red_latched": true
+      },
+      {
+        "label": "red_stop",
+        "sim_time_s": 25.53,
+        "evidence_sim_time_s": 23.2,
+        "raw": "red_stop_raw.jpg",
+        "annotated": "red_stop_annotated.jpg",
+        "labels": [
+          "TL_B4_W(1) red id=1010 map=True conf=0.88"
+        ],
+        "state": "TRAFFIC_WAIT",
+        "x": -188.923,
+        "y": 155.248,
+        "speed_mps": 0.0,
+        "red_latched": true
+      },
+      {
+        "label": "green_release",
+        "sim_time_s": 27.53,
+        "evidence_sim_time_s": 27.5,
+        "raw": "green_release_raw.jpg",
+        "annotated": "green_release_annotated.jpg",
+        "labels": [
+          "TL_B4_W(1) green id=1010 map=True conf=0.68"
+        ],
+        "state": "DRIVING",
+        "x": -188.921,
+        "y": 155.248,
+        "speed_mps": 0.06,
+        "red_latched": false
+      },
+      {
+        "label": "green_exit",
+        "sim_time_s": 29.03,
+        "evidence_sim_time_s": 29.0,
+        "raw": "green_exit_raw.jpg",
+        "annotated": "green_exit_annotated.jpg",
+        "labels": [
+          "TL_B4_W(1) green id=1010 map=True conf=0.88"
+        ],
+        "state": "DRIVING",
+        "x": -186.706,
+        "y": 155.248,
+        "speed_mps": 2.86,
+        "red_latched": false
+      }
+    ]
+  },
+  "green_run": {
+    "run_id": "b4-f1-green-01",
+    "red_approach": {
+      "sim_time_s": 12.8,
+      "x": -190.804,
+      "y": 155.243,
+      "speed_mps": 2.632,
+      "conditions": [
+        {
+          "state": "red",
+          "confidence": 0.8425,
+          "signal_head_id": "TL_B4_W(1)",
+          "signal_track_id": 1010,
+          "signal_map_verified": true,
+          "distance_m": 8.395
+        },
+        {
+          "state": "red",
+          "confidence": 0.8101,
+          "signal_head_id": "TL_B4_W",
+          "signal_track_id": 1010,
+          "signal_map_verified": true,
+          "distance_m": 8.395
+        }
+      ]
+    },
+    "stop": null,
+    "release": {
+      "sim_time_s": 13.5,
+      "x": -189.395,
+      "y": 155.24,
+      "speed_mps": 1.384,
+      "target_mps": 5.0,
+      "release": {
+        "reason": "map_verified_same_signal_green",
+        "signal_id": 1010,
+        "cached_remaining_m": 3.3,
+        "observed_green_distance_m": 3.31
+      },
+      "condition": {
+        "state": "green",
+        "confidence": 0.8576,
+        "signal_head_id": "TL_B4_W(1)",
+        "signal_track_id": 1010,
+        "signal_map_verified": true,
+        "distance_m": 6.983
+      }
+    },
+    "connector": {
+      "planned": [
+        "G_B4:C00063"
+      ],
+      "required": [
+        "G_B4:C00063"
+      ],
+      "required_present": true,
+      "status": "PASS",
+      "windows": [
+        {
+          "action": "straight",
+          "connector_id": "G_B4:C00063",
+          "entered": true,
+          "entry_station_m": 35.441900000000004,
+          "exit_station_m": 81.4419,
+          "junction_id": "G_B4",
+          "left": true,
+          "passed": true,
+          "station_coverage": 1.0,
+          "traverse_frames": 1346
+        }
+      ]
+    },
+    "handover": {
+      "connectors": [
+        {
+          "connector_id": "G_B4:C00063",
+          "exit_lane_id": "G_H_4_B_C:F1",
+          "exit_lane_match_frames": 30,
+          "first_vision_distance_past_m": 3.365,
+          "first_vision_time_past_s": 0.3,
+          "passed": true,
+          "reacquire_frames": 30,
+          "vision_stable_frames": 674
+        }
+      ],
+      "status": "PASS"
+    },
+    "final": {
+      "state": "ARRIVED",
+      "x": -105.881,
+      "y": 155.252,
+      "speed_mps": 0.0,
+      "sim_time_s": 35.02
+    },
+    "camera_frames": [
+      {
+        "label": "red_approach",
+        "sim_time_s": 13.03,
+        "evidence_sim_time_s": 12.8,
+        "raw": "red_approach_raw.jpg",
+        "annotated": "red_approach_annotated.jpg",
+        "labels": [
+          "TL_B4_W(1) red id=1010 map=True conf=0.84",
+          "TL_B4_W red id=1010 map=True conf=0.81"
+        ],
+        "state": "DRIVING",
+        "x": -190.246,
+        "y": 155.242,
+        "speed_mps": 2.238,
+        "red_latched": true
+      },
+      {
+        "label": "green_release",
+        "sim_time_s": 13.53,
+        "evidence_sim_time_s": 13.5,
+        "raw": "green_release_raw.jpg",
+        "annotated": "green_release_annotated.jpg",
+        "labels": [
+          "TL_B4_W(1) green id=1010 map=True conf=0.86"
+        ],
+        "state": "DRIVING",
+        "x": -189.353,
+        "y": 155.24,
+        "speed_mps": 1.442,
+        "red_latched": false
+      },
+      {
+        "label": "green_exit",
+        "sim_time_s": 15.03,
+        "evidence_sim_time_s": 15.0,
+        "raw": "green_exit_raw.jpg",
+        "annotated": "green_exit_annotated.jpg",
+        "labels": [
+          "TL_B4_W(1) green id=1010 map=True conf=0.88"
+        ],
+        "state": "DRIVING",
+        "x": -185.112,
+        "y": 155.237,
+        "speed_mps": 4.088,
+        "red_latched": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "argv": [
+    "D:\\Apps\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+    "--mode=fast",
+    "--batch",
+    "--stdout",
+    "--stderr",
+    "--heartbeat=1000",
+    "D:\\Projects\\ELEC5308_Assignment2\\_ab-base\\examples\\webots_demo\\worlds\\group2_city_demo.wbt"
+  ],
+  "cwd": "D:\\Projects\\ELEC5308_Assignment2\\_ab-base\\examples\\webots_demo",
+  "controller_python": "C:\\Users\\ziyan\\miniforge3\\envs\\elec5308\\python.exe",
+  "launch_profile": {
+    "mode": "fast",
+    "batch": true,
+    "rendering_enabled": true,
+    "scenario_test_mode": true
+  },
+  "environment_overrides": {
+    "WEBOTS_HOME": "D:\\Apps\\Webots",
+    "WEBOTS_CONTROLLER_PATH": "D:\\Projects\\ELEC5308_Assignment2\\_ab-base\\examples\\webots_demo\\controllers",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  }
+}

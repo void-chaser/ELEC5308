@@ -1,0 +1,407 @@
+{
+  "schema": "main11_route_regression/v1",
+  "start_pose": [
+    -1.75,
+    -300.0,
+    1.5707963267948966
+  ],
+  "planner": "DestinationRouter / RouteCostModel (executed speeds)",
+  "before_config": "junction_exit_selection_v2.json at cb1d4bf",
+  "after_config": "junction_exit_selection_v2.json after the C3 F2->B0 release",
+  "before_graph_sha256": "d59a2fdce910df66fcf284a3ebc83edc875c48bd1afd0656c41f0387aa32acf9",
+  "after_graph_sha256": "d33a31a438249126f935ca76434002a1e102bff63f7d5b523d0dce197d34fa0c",
+  "rows": [
+    {
+      "target": "D1",
+      "destination": "EXIT_G_V_B_1_2",
+      "before_distance_m": 652.0,
+      "after_distance_m": 652.0,
+      "delta_distance_m": 0.0,
+      "before_eta_s": 144.97,
+      "after_eta_s": 144.97,
+      "delta_eta_s": 0.0,
+      "before_connectors": [
+        "G_C2:X08763026",
+        "G_C3:C00105",
+        "G_B3:C00043",
+        "G_B2:C00009"
+      ],
+      "after_connectors": [
+        "G_C2:X08763026",
+        "G_C3:C00105",
+        "G_B3:C00043",
+        "G_B2:C00009"
+      ],
+      "after_lanes": [
+        "G_V_C_1_2:F0",
+        "G_V_C_2_3:F2",
+        "G_H_3_B_C:B1",
+        "G_V_B_2_3:B1",
+        "G_V_B_1_2:B0",
+        "PARK_G_V_B_1_2_R_04"
+      ],
+      "after_junctions": [
+        "G_C2",
+        "G_C3",
+        "G_B3",
+        "G_B2"
+      ],
+      "changed": false,
+      "explanation": "Unchanged: the C3 left exit is not on the D1 shortest-time route."
+    },
+    {
+      "target": "D2",
+      "destination": "EXIT_G_V_B_4_5",
+      "before_distance_m": 946.7,
+      "after_distance_m": 673.2,
+      "delta_distance_m": -273.5,
+      "before_eta_s": 208.31,
+      "after_eta_s": 148.27,
+      "delta_eta_s": -60.04,
+      "before_connectors": [
+        "G_C2:C00077",
+        "G_D2:C00175",
+        "G_D3:C00191",
+        "G_C3:C00124",
+        "G_B3:C00041",
+        "G_B4:C00050"
+      ],
+      "after_connectors": [
+        "G_C2:X08763026",
+        "G_C3:X03760562",
+        "G_B3:C00041",
+        "G_B4:C00050"
+      ],
+      "after_lanes": [
+        "G_V_C_1_2:F0",
+        "G_V_C_2_3:F2",
+        "G_H_3_B_C:B0",
+        "G_V_B_3_4:F2",
+        "G_V_B_4_5:F1",
+        "PARK_G_V_B_4_5_L_04"
+      ],
+      "after_junctions": [
+        "G_C2",
+        "G_C3",
+        "G_B3",
+        "G_B4"
+      ],
+      "changed": true,
+      "explanation": "Direct route: C3 left F2->B0 removes the east G_D2/G_D3 loop; C2->C3->B3->B4 and the original bay remain."
+    },
+    {
+      "target": "D3",
+      "destination": "EXIT_G_V_C_4_5",
+      "before_distance_m": 537.4,
+      "after_distance_m": 537.4,
+      "delta_distance_m": 0.0,
+      "before_eta_s": 117.61,
+      "after_eta_s": 117.61,
+      "delta_eta_s": 0.0,
+      "before_connectors": [
+        "G_C2:X02727882",
+        "G_C3:C00103",
+        "G_C4:X03283745"
+      ],
+      "after_connectors": [
+        "G_C2:X02727882",
+        "G_C3:C00103",
+        "G_C4:X03283745"
+      ],
+      "after_lanes": [
+        "G_V_C_1_2:F0",
+        "G_V_C_2_3:F1",
+        "G_V_C_3_4:F2",
+        "G_V_C_4_5:F2",
+        "PARK_G_V_C_4_5_L_04"
+      ],
+      "after_junctions": [
+        "G_C2",
+        "G_C3",
+        "G_C4"
+      ],
+      "changed": false,
+      "explanation": "Unchanged: C2 X exits to the middle lane F1, C3 C00103 stays in the central lane F2, and C4 X moves left to the bay lane only after C4."
+    },
+    {
+      "target": "D4",
+      "destination": "EXIT_G_V_D_1_2",
+      "before_distance_m": 383.2,
+      "after_distance_m": 383.2,
+      "delta_distance_m": 0.0,
+      "before_eta_s": 86.76,
+      "after_eta_s": 86.76,
+      "delta_eta_s": 0.0,
+      "before_connectors": [
+        "G_C2:C00074",
+        "G_D2:C00171"
+      ],
+      "after_connectors": [
+        "G_C2:C00074",
+        "G_D2:C00171"
+      ],
+      "after_lanes": [
+        "G_V_C_1_2:F0",
+        "G_H_2_C_D:F0",
+        "G_V_D_1_2:B2",
+        "PARK_G_V_D_1_2_R_04"
+      ],
+      "after_junctions": [
+        "G_C2",
+        "G_D2"
+      ],
+      "changed": false,
+      "explanation": "Unchanged: no shorter connection exists on its route."
+    },
+    {
+      "target": "D5",
+      "destination": "EXIT_G_V_D_4_5",
+      "before_distance_m": 663.7,
+      "after_distance_m": 663.7,
+      "delta_distance_m": 0.0,
+      "before_eta_s": 146.27,
+      "after_eta_s": 146.27,
+      "delta_eta_s": 0.0,
+      "before_connectors": [
+        "G_C2:C00077",
+        "G_D2:C00175",
+        "G_D3:C00190",
+        "G_D4:C00212"
+      ],
+      "after_connectors": [
+        "G_C2:C00077",
+        "G_D2:C00175",
+        "G_D3:C00190",
+        "G_D4:C00212"
+      ],
+      "after_lanes": [
+        "G_V_C_1_2:F0",
+        "G_H_2_C_D:F3",
+        "G_V_D_2_3:F3",
+        "G_V_D_3_4:F2",
+        "G_V_D_4_5:F1",
+        "PARK_G_V_D_4_5_L_04"
+      ],
+      "after_junctions": [
+        "G_C2",
+        "G_D2",
+        "G_D3",
+        "G_D4"
+      ],
+      "changed": false,
+      "explanation": "Unchanged: no shorter connection exists on its route."
+    },
+    {
+      "target": "D6",
+      "destination": "EXIT_G_H_2_A_B",
+      "before_distance_m": 652.9,
+      "after_distance_m": 652.9,
+      "delta_distance_m": 0.0,
+      "before_eta_s": 145.54,
+      "after_eta_s": 145.54,
+      "delta_eta_s": 0.0,
+      "before_connectors": [
+        "G_C2:X08763026",
+        "G_C3:C00105",
+        "G_B3:X06198433",
+        "G_B2:C00008"
+      ],
+      "after_connectors": [
+        "G_C2:X08763026",
+        "G_C3:C00105",
+        "G_B3:X06198433",
+        "G_B2:C00008"
+      ],
+      "after_lanes": [
+        "G_V_C_1_2:F0",
+        "G_V_C_2_3:F2",
+        "G_H_3_B_C:B1",
+        "G_V_B_2_3:B0",
+        "G_H_2_A_B:B1",
+        "PARK_G_H_2_A_B_R_04"
+      ],
+      "after_junctions": [
+        "G_C2",
+        "G_C3",
+        "G_B3",
+        "G_B2"
+      ],
+      "changed": false,
+      "explanation": "Unchanged: it already uses the C2 X connector and the B3 left exit selection; the new C3 left is not shorter for D6."
+    },
+    {
+      "target": "D7",
+      "destination": "EXIT_G_H_2_D_E",
+      "before_distance_m": 391.7,
+      "after_distance_m": 391.7,
+      "delta_distance_m": 0.0,
+      "before_eta_s": 87.82,
+      "after_eta_s": 87.82,
+      "delta_eta_s": 0.0,
+      "before_connectors": [
+        "G_C2:C00077",
+        "G_D2:C00176"
+      ],
+      "after_connectors": [
+        "G_C2:C00077",
+        "G_D2:C00176"
+      ],
+      "after_lanes": [
+        "G_V_C_1_2:F0",
+        "G_H_2_C_D:F3",
+        "G_H_2_D_E:F2",
+        "PARK_G_H_2_D_E_L_04"
+      ],
+      "after_junctions": [
+        "G_C2",
+        "G_D2"
+      ],
+      "changed": false,
+      "explanation": "Unchanged: the C3 left exit is not on its route."
+    },
+    {
+      "target": "D8",
+      "destination": "EXIT_G_H_3_A_B",
+      "before_distance_m": 518.6,
+      "after_distance_m": 518.6,
+      "delta_distance_m": 0.0,
+      "before_eta_s": 115.79,
+      "after_eta_s": 115.79,
+      "delta_eta_s": 0.0,
+      "before_connectors": [
+        "G_C2:X08763026",
+        "G_C3:C00105",
+        "G_B3:C00044"
+      ],
+      "after_connectors": [
+        "G_C2:X08763026",
+        "G_C3:C00105",
+        "G_B3:C00044"
+      ],
+      "after_lanes": [
+        "G_V_C_1_2:F0",
+        "G_V_C_2_3:F2",
+        "G_H_3_B_C:B1",
+        "G_H_3_A_B:B2",
+        "PARK_G_H_3_A_B_R_04"
+      ],
+      "after_junctions": [
+        "G_C2",
+        "G_C3",
+        "G_B3"
+      ],
+      "changed": false,
+      "explanation": "Unchanged: it still uses the C2 X connector and the C3 right turn; the new left exit is not on its route."
+    },
+    {
+      "target": "D9",
+      "destination": "EXIT_G_H_3_D_E",
+      "before_distance_m": 532.2,
+      "after_distance_m": 532.2,
+      "delta_distance_m": 0.0,
+      "before_eta_s": 117.2,
+      "after_eta_s": 117.2,
+      "delta_eta_s": 0.0,
+      "before_connectors": [
+        "G_C2:C00073",
+        "G_C3:C00102",
+        "G_D3:X01647385"
+      ],
+      "after_connectors": [
+        "G_C2:C00073",
+        "G_C3:C00102",
+        "G_D3:X01647385"
+      ],
+      "after_lanes": [
+        "G_V_C_1_2:F0",
+        "G_V_C_2_3:F0",
+        "G_H_3_C_D:F0",
+        "G_H_3_D_E:F1",
+        "PARK_G_H_3_D_E_L_04"
+      ],
+      "after_junctions": [
+        "G_C2",
+        "G_C3",
+        "G_D3"
+      ],
+      "changed": false,
+      "explanation": "Unchanged: it still uses the D3 H_3_C_D -> H_3_D_E exit selection."
+    },
+    {
+      "target": "D10",
+      "destination": "EXIT_G_H_4_A_B",
+      "before_distance_m": 663.1,
+      "after_distance_m": 647.9,
+      "delta_distance_m": -15.2,
+      "before_eta_s": 146.01,
+      "after_eta_s": 145.48,
+      "delta_eta_s": -0.53,
+      "before_connectors": [
+        "G_C2:X08763026",
+        "G_C3:C00104",
+        "G_C4:C00131",
+        "G_B4:C00072"
+      ],
+      "after_connectors": [
+        "G_C2:X08763026",
+        "G_C3:X03760562",
+        "G_B3:C00041",
+        "G_B4:C00051"
+      ],
+      "after_lanes": [
+        "G_V_C_1_2:F0",
+        "G_V_C_2_3:F2",
+        "G_H_3_B_C:B0",
+        "G_V_B_3_4:F2",
+        "G_H_4_A_B:B3",
+        "PARK_G_H_4_A_B_R_04"
+      ],
+      "after_junctions": [
+        "G_C2",
+        "G_C3",
+        "G_B3",
+        "G_B4"
+      ],
+      "changed": true,
+      "explanation": "Changed and re-driven: the new C3 left exit gives a shorter legal corner C2->C3 left->B3 right->B4 left into the same westbound approach lane, saving 15.2 m; native D10 ended PARKED in the same bay (d10-recheck/)."
+    },
+    {
+      "target": "D11",
+      "destination": "EXIT_G_H_4_D_E",
+      "before_distance_m": 685.2,
+      "after_distance_m": 685.2,
+      "delta_distance_m": 0.0,
+      "before_eta_s": 148.59,
+      "after_eta_s": 148.59,
+      "delta_eta_s": 0.0,
+      "before_connectors": [
+        "G_C2:C00073",
+        "G_C3:C00101",
+        "G_C4:C00127",
+        "G_D4:C00224"
+      ],
+      "after_connectors": [
+        "G_C2:C00073",
+        "G_C3:C00101",
+        "G_C4:C00127",
+        "G_D4:C00224"
+      ],
+      "after_lanes": [
+        "G_V_C_1_2:F0",
+        "G_V_C_2_3:F0",
+        "G_V_C_3_4:F0",
+        "G_H_4_C_D:F1",
+        "G_H_4_D_E:F0",
+        "PARK_G_H_4_D_E_L_04"
+      ],
+      "after_junctions": [
+        "G_C2",
+        "G_C3",
+        "G_C4",
+        "G_D4"
+      ],
+      "changed": false,
+      "explanation": "Unchanged: the preferred route C2 C00073->F0, C3 C00101->F0, C4 C00127, D4 C00224 still holds."
+    }
+  ]
+}

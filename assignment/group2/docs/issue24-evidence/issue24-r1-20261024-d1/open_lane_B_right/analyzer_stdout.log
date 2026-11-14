@@ -1,0 +1,7 @@
+offset_consistency: PASS
+execution_convergence: PASS
+authorized_freshness: PASS
+authorized_clearance: PASS
+null_semantics: PASS
+heading_error_max_deg: 13.8452
+overall: PASS

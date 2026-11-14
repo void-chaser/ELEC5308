@@ -1,0 +1,54 @@
+{
+  "schema": "integration_world/v1",
+  "base_world": "examples/webots_demo/worlds/group2_road_only_test.wbt",
+  "base_world_sha256": "700b38ccd6d00a60195b354de85d9acf051cfd69b5e7353420ae74b4821b6437",
+  "derived_world_sha256": "d35d9ff794d5eb7c6acf4c780b4536e9e642aff96c2cfacd7e06c9a225ea618b",
+  "derived_world_text_sha256": "149d4b936458e438a7fbc880b992db5efe8e8ba6f63c07ae56b7d41f0b48028b",
+  "previous_derived_world_sha256": "ea0c149cc74a83773acd978831287945ba10ec0e7fdaeac2cc230cca746eb051",
+  "line_endings": "crlf",
+  "previous_line_endings": "crlf except the inserted scene lines, which ended with a bare lf",
+  "previous_bare_lf_lines": [
+    9116,
+    9117,
+    9118,
+    9119,
+    9120,
+    9121,
+    9122,
+    9123,
+    9124,
+    9125,
+    9126,
+    9127,
+    9128,
+    9129,
+    9130,
+    9131,
+    9132,
+    9133,
+    9134
+  ],
+  "line_ending_note": "The world text is unchanged. The previous file wrote the inserted scene block with LF line endings, so its bytes and sha256 depended on how the edit was made. Converting exactly the listed lines back to LF reproduces the previous digest.",
+  "inserted_at_line": 9116,
+  "inserted_text": "DEF INTEGRATION_OBSTACLE ToyotaPriusSimple {\r\n  translation -1.75 -270.0 0.4\r\n  rotation 0 0 1 1.5707963267948966\r\n  color 0.75 0.15 0.18\r\n  name \"integration_obstacle\"\r\n}\r\nDEF INTEGRATION_STIMULUS Robot {\r\n  translation 0 0 0\r\n  name \"integration_stimulus\"\r\n  controller \"integration_stimulus\"\r\n  controllerArgs [\r\n    \"release_def=INTEGRATION_OBSTACLE\"\r\n    \"release_at_s=12.0\"\r\n    \"release_translation=-40.0 -270.0 0.4\"\r\n  ]\r\n  supervisor TRUE\r\n  children [\r\n  ]\r\n}\r\n",
+  "controller_argument": "road_only_test",
+  "obstacles": [
+    {
+      "name": "INTEGRATION_OBSTACLE",
+      "x_m": -1.75,
+      "y_m": -270.0,
+      "yaw_rad": 1.5707963267948966
+    }
+  ],
+  "supervisor": {
+    "release_def": "INTEGRATION_OBSTACLE",
+    "release_at_s": 12.0,
+    "release_translation": [
+      -40.0,
+      -270.0,
+      0.4
+    ]
+  },
+  "unchanged": "every other byte of the base world is preserved",
+  "derived_world": "examples/webots_demo/worlds/group2_item5_obstacle_release.wbt"
+}

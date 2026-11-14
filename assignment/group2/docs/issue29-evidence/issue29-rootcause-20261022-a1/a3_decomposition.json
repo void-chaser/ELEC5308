@@ -1,0 +1,230 @@
+{
+  "measured_extrinsics": {
+    "camera_above_road_m": 1.7388346737849,
+    "camera_in_ego_frame": {
+      "forward_m": 1.7199999999999949,
+      "left_m": -2.6140252149692436e-14,
+      "up_m": 1.4000000000000004
+    },
+    "camera_pitch_rad": -2.5072175238727285e-19,
+    "camera_yaw_rad": -3.813890095975371e-16,
+    "adapter_defaults": {
+      "camera_height_m": 1.4,
+      "camera_pitch_rad": 0.0
+    },
+    "horizontal_fov_rad": 1.0,
+    "focal_length_px": 292.8780354739923
+  },
+  "parked_car": {
+    "node_position_ego_frame": {
+      "forward_m": 7.49847993141625,
+      "left_m": 2.7842273073369808
+    },
+    "collision_box_size": [
+      4.5,
+      1.8,
+      0.7
+    ],
+    "collision_box_center": [
+      1.37,
+      0.0,
+      0.21
+    ]
+  },
+  "production_detections_on_probe_frame": [
+    {
+      "class_name": "traffic_light",
+      "confidence": 0.5378,
+      "bbox": [
+        175.58,
+        69.9,
+        179.35,
+        80.32
+      ],
+      "production_distance_m": null,
+      "production_lateral_m": null,
+      "measured_distance_m": null,
+      "measured_lateral_m": null
+    },
+    {
+      "class_name": "vehicle",
+      "confidence": 0.4198,
+      "bbox": [
+        0.32,
+        101.09,
+        115.45,
+        174.93
+      ],
+      "production_distance_m": 4.828,
+      "production_lateral_m": [
+        0.734,
+        2.632
+      ],
+      "measured_distance_m": 5.996,
+      "measured_lateral_m": [
+        0.912,
+        3.269
+      ]
+    },
+    {
+      "class_name": "vehicle",
+      "confidence": 0.3685,
+      "bbox": [
+        0.83,
+        101.36,
+        115.52,
+        175.32
+      ],
+      "production_distance_m": 4.806,
+      "production_lateral_m": [
+        0.73,
+        2.612
+      ],
+      "measured_distance_m": 5.969,
+      "measured_lateral_m": [
+        0.906,
+        3.244
+      ]
+    },
+    {
+      "class_name": "traffic_light",
+      "confidence": 0.35,
+      "bbox": [
+        287.42,
+        69.96,
+        292.69,
+        81.14
+      ],
+      "production_distance_m": null,
+      "production_lateral_m": null,
+      "measured_distance_m": null,
+      "measured_lateral_m": null
+    }
+  ],
+  "r3c_at_32_37_s": {
+    "ego_position_xy_m": [
+      -154.85739400036223,
+      -67.98754627479279
+    ],
+    "ego_heading_rad": 1.723526697672968,
+    "obstacle_nearest": {
+      "class_name": "vehicle",
+      "distance_m": 4.876779070459522,
+      "lateral_bounds_m": [
+        0.7400545686053027,
+        2.6634044617475308
+      ],
+      "confidence": 0.6228550672531128,
+      "overlapping_count": 1,
+      "detection_count": 3
+    },
+    "planned_local_path_m": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.9983675329020341,
+        0.042357792012342375
+      ],
+      [
+        1.9965561830220064,
+        -0.006666345509941059
+      ],
+      [
+        2.9913596151017043,
+        -0.10768015731100089
+      ],
+      [
+        3.983575440273315,
+        -0.23183492476660453
+      ],
+      [
+        4.973716312523647,
+        -0.37181065323175555
+      ],
+      [
+        5.555439155998924,
+        -0.4577928149792063
+      ]
+    ],
+    "target_speed_mps": 0.0,
+    "obstacles_mps": 0.0,
+    "reconstructed_bbox_from_trace": {
+      "y_max_row": 174.08,
+      "x_columns": [
+        0.05,
+        115.56
+      ]
+    },
+    "corridor_test_with_recorded_values": {
+      "overlap": false,
+      "station_x_m": 4.876779070459522,
+      "path_y_m": -0.3581066829648882,
+      "corridor_min_m": -2.458106682964888,
+      "corridor_max_m": 1.7418933170351119,
+      "object_min_m": 0.7400545686053027,
+      "object_max_m": 2.6634044617475308,
+      "clearance_m": -1.001838748429809
+    }
+  },
+  "truth_footprint_ego_frame": {
+    "corners_forward_left_m": [
+      [
+        6.492,
+        2.029
+      ],
+      [
+        6.766,
+        3.808
+      ],
+      [
+        10.939,
+        1.344
+      ],
+      [
+        11.213,
+        3.123
+      ]
+    ],
+    "nearest_forward_m": 6.492,
+    "lateral_span_at_nearest_m": 2.029,
+    "camera_range_to_nearest_m": 5.185
+  },
+  "truth_projected_bbox": {
+    "collision_box_visible_rows": {
+      "x_min": -61.020144589041934,
+      "x_max": 117.30474542903147,
+      "y_min": 135.79469732943147,
+      "y_max": 180.93826849680323,
+      "clipped": true
+    },
+    "wheel_contact_rows": {
+      "x_min": -61.02677712221168,
+      "x_max": 117.30404424604095,
+      "y_min": 143.81692132911945,
+      "y_max": 196.89990013224292,
+      "clipped": true
+    }
+  },
+  "truth_cross_section_at_recorded_station": {
+    "station_m": 4.876779070459522,
+    "points_in_band": 0,
+    "lateral_span_m": null,
+    "corridor_test_truth_at_that_station": {
+      "overlap": false,
+      "reason": "car absent at that station"
+    }
+  },
+  "truth_cross_section_at_nearest_station": {
+    "station_m": 6.492,
+    "lateral_span_m": [
+      2.023,
+      2.417
+    ],
+    "corridor_test_truth": {
+      "overlap": true,
+      "reason": "no path segment at station (fail closed)"
+    }
+  }
+}

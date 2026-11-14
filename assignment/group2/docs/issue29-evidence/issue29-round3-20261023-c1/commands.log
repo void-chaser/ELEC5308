@@ -1,0 +1,63 @@
+# Issue #29 round 3 - commands actually run
+# run id: issue29-round3-20261023-c1
+# host: JACKAL-TX-AIR-2024   python: C:\Users\ziyan\miniconda3\envs\elec5308\python.exe
+# branch: fix/issue29-lane-change-obstacle-stop   base commit: 5108709
+
+# ---------------------------------------------------------------- phase 0 ----
+& $py docs/issue29-evidence/issue29-round3-20261023-c1/phase0_hygiene.py
+#   -> trace sha256 9f6513d1... (4500 lines, 34.6 MB) and c3fa1785... (4108 lines, 37.6 MB)
+#   -> 9 UTF-16-LE evidence files rewritten as UTF-8 without BOM
+#   -> .gitignore gained docs/issue29-evidence/**/ego_trace.jsonl and publisher_packets.jsonl
+git rm --cached issue29-round2-20261022-b1/normal-F-left-run/webots/ego_trace.jsonl
+git rm --cached issue29-round2-20261022-b1/neg-adjacent-lane-actor-F-left/ego_trace.jsonl
+# ---------------------------------------------------------------- phase 2 ----
+& $py .pytest-workaround/run_pytest.py -q -p no:cacheprovider          # 1009 passed
+& $py -m ruff check --no-cache .                                      # All checks passed
+# 2026-10-23  git commit e8d706e  feat(issue29): publish the ego lidar scan in shadow mode
+
+# S1: normal_F_left with the lidar recording only (45 s sim, 300 s wall budget)
+& $py examples/webots_demo/tools/issue21_runtime_adapter.py --case normal_F_left     --output docs/issue29-evidence/issue29-round3-20261023-c1/normal-F-left-run     --mode fast --batch --rendering --simulation-time-s 45 --wall-time-s 300
+#   -> exit 0, status FINAL_PASS, Webots child wall 194.1 s, 4496/4500 cycles carry a scan
+
+# S2: the near-field negative control, 15 s budget, own matrix copy
+& $py examples/webots_demo/tools/run_issue22_scenario.py     --scenario docs/issue29-evidence/issue29-round3-20261023-c1/neg_matrix.json     --case adjacent_lane_actor_F_left     --output docs/issue29-evidence/issue29-round3-20261023-c1/neg-adjacent-lane-actor-F-left     --mode fast --batch --rendering
+#   -> exit 2 (the issue22 verifier expects a completed lane change; not used for the judgement)
+
+& $py docs/issue29-evidence/issue29-round3-20261023-c1/shadow_actor_poses.py     --packets .../normal-F-left-run/webots/publisher_packets.jsonl     --out docs/issue29-evidence/issue29-round3-20261023-c1/shadow_actor_poses_s1.json
+& $py docs/issue29-evidence/issue29-round3-20261023-c1/shadow_oracle.py     --trace .../normal-F-left-run/webots/ego_trace.jsonl     --actor-poses .../shadow_actor_poses_s1.json --actor GRID_PARKED_006 --label s1     --out docs/issue29-evidence/issue29-round3-20261023-c1/shadow_oracle_s1.json
+#   -> nearest-point error median 0.0428 m, p90 0.1022 m; 0 in-corridor clutter cycles
+& $py docs/issue29-evidence/issue29-round3-20261023-c1/shadow_oracle.py     --trace .../neg-adjacent-lane-actor-F-left/ego_trace.jsonl     --actor-poses .../shadow_actor_poses_s2.json --actor GRID_PARKED_001 --label s2     --out docs/issue29-evidence/issue29-round3-20261023-c1/shadow_oracle_s2.json
+#   -> nearest-point error median 0.0434 m, p90 0.0994 m; 8 in-corridor cycles at contact
+# ---------------------------------------------------------------- phase 3 ----
+& $py docs/issue29-evidence/issue29-round3-20261023-c1/phase3_replay.py \
+    --p1-trace docs/issue29-evidence/issue29-round3-20261023-c1/normal-F-left-run/webots/ego_trace.jsonl \
+    --p2-trace docs/issue29-evidence/issue29-round3-20261023-c1/neg-adjacent-lane-actor-F-left/ego_trace.jsonl \
+    --out docs/issue29-evidence/issue29-round3-20261023-c1/phase3_replay.json
+#   -> P1 lidar channel: 4300 cycles, 0 zero-speed; camera channel alone: 75 zero-speed from t=31.65 s
+#   -> P2 lidar channel: 1300/1300 zero-speed, first at t=2.01 s with a 3.524 m bumper gap, never released
+#   -> P3: 22/22 truth-driven placements agree (8 stop, 3 slow, 11 no effect)
+& $py .pytest-workaround/run_pytest.py -q -p no:cacheprovider          # 1037 passed
+& $py -m ruff check --no-cache .                                      # All checks passed
+# ---------------------------------------------------------------- phase 4 ----
+& $py examples/webots_demo/tools/issue21_runtime_adapter.py --case normal_F_left \
+    --output .../phase4-normal-F-left-run --mode fast --batch --rendering \
+    --simulation-time-s 45 --wall-time-s 300
+#   -> exit 0, FINAL_PASS, analyzer PASS/PASS/0, verifier complete at 33.67 s,
+#      0 zero-speed cycles, 0 HOLD, range_fusion in 4300/4300 cycles, 0.2296x real time
+& $py examples/webots_demo/tools/run_issue22_scenario.py --scenario .../neg_matrix.json \
+    --case adjacent_lane_actor_F_left --output .../phase4-neg-adjacent-lane-actor-F-left
+#   -> exit 2 (issue22 verifier expects a completed change); near_field_oracle.json:
+#      no contact, stop gap 3.624 m, never released
+& $py docs/issue29-evidence/issue29-round3-20261023-c1/near_field_oracle.py \
+    --trace .../phase4-neg-adjacent-lane-actor-F-left/ego_trace.jsonl \
+    --scenario .../phase4-neg-adjacent-lane-actor-F-left/scenario.json \
+    --out docs/issue29-evidence/issue29-round3-20261023-c1/phase4_n1_near_field.json
+& $py examples/webots_demo/tools/run_issue22_scenario.py \
+    --scenario examples/webots_demo/scenarios/issue22_city_matrix.json \
+    --case front_gap_below_15_F_left --output .../phase4-neg-front-gap-below-15-F-left
+#   -> exit 0, verifier PASS, front_gap_below_minimum 77 rows, 0 accepted
+& $py examples/webots_demo/tools/issue21_runtime_adapter.py --case no_permission_runtime_deny \
+    --output .../phase4-issue21-deny
+#   -> exit 2, RUNNER_FAILED: wait_before_boundary FAIL (completion-handshake denial row);
+#      minimum_waiting_body_clearance 0.88499 m
+& $py docs/issue29-evidence/issue29-round3-20261023-c1/to_utf8.py --all

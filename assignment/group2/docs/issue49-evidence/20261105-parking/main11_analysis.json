@@ -1,0 +1,4234 @@
+{
+  "schema": "issue49_main11_analysis/v1",
+  "candidate": "ea1cb93c3aef58d14c7a6182c9c2110a2725816e",
+  "criteria": "vision_navigation_main11_formal.json",
+  "graph_sha256": "95b39c21b327bf7f1b027b6c6fdbd158ae0bdbd59f41ab1d69d242547ebfdabb",
+  "runs": {
+    "main11-formal-d01-p1": {
+      "status": "PASS",
+      "candidate": "ea1cb93c3aef58d14c7a6182c9c2110a2725816e",
+      "criteria": "e799e088a8ee18b183a92d1aa8ff1ecfd75dc51fc9955bb779490eee72bf9cf8",
+      "source_unchanged": true,
+      "destination": "EXIT_G_V_B_1_2",
+      "phase_tag": "p1",
+      "phase": {
+        "go_conditions": [
+          [
+            "unknown",
+            null
+          ]
+        ],
+        "go_red_latched": false,
+        "go_red_track_id": null,
+        "go_red_remaining_m": null,
+        "first_red_hold_t": 61.48,
+        "first_red_hold_s": 5.01,
+        "red_hold_windows": 12
+      },
+      "parking": {
+        "destination_id": "EXIT_G_V_B_1_2",
+        "bay_id": "PARK_G_V_B_1_2_R_04",
+        "final_state": "PARKED",
+        "final_phase": "PARK_COMPLETE",
+        "final_x": -144.748,
+        "final_y": -236.525,
+        "final_heading_deg": -85.103,
+        "takeover": {
+          "at_station_m": 29.286785567801644,
+          "entry_station_m": 47.255799999999994,
+          "takeover_station_m": 29.255799999999994,
+          "lateral_m": 0.12152384684802087,
+          "heading_deg": 0.1253594376930244,
+          "speed_mps": 4.919964667952402,
+          "approach_lane_id": "G_V_B_1_2:B0",
+          "bay_id": "PARK_G_V_B_1_2_R_04",
+          "source": "parking_approach"
+        },
+        "phases": [
+          "JUNCTION_APPROACH",
+          "JUNCTION_TRAVERSE",
+          "LANE_REACQUIRE",
+          "PARK_APPROACH",
+          "PARK_COMPLETE",
+          "PARK_CONFIRM",
+          "PARK_EXECUTE",
+          "ROAD_LANE_KEEP"
+        ],
+        "path_sources": [
+          "ego_corridor",
+          "junction_connector",
+          "junction_exit_lane",
+          "none",
+          "parking_approach",
+          "parking_trajectory"
+        ],
+        "road_cycles": 11282,
+        "parking_cycles": 1990,
+        "run_min_body_clearance_m": null
+      },
+      "coverage": {
+        "destination": "EXIT_G_V_B_1_2",
+        "bay": "PARK_G_V_B_1_2_R_04",
+        "bay_side": "right",
+        "bay_heading_deg": -90.0,
+        "bay_center": [
+          -144.75,
+          -236.5
+        ],
+        "segments": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00073",
+            "action": "straight",
+            "entry": "G_V_C_1_2:F0",
+            "exit": "G_V_C_2_3:F0",
+            "frames": 1518,
+            "seen": true
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00102",
+            "action": "right",
+            "entry": "G_V_C_2_3:F0",
+            "exit": "G_H_3_C_D:F0",
+            "frames": 2138,
+            "seen": true
+          },
+          {
+            "junction": "G_D3",
+            "connector": "G_D3:C00197",
+            "action": "right",
+            "entry": "G_H_3_C_D:F0",
+            "exit": "G_V_D_2_3:B0",
+            "frames": 1839,
+            "seen": true
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00164",
+            "action": "right",
+            "entry": "G_V_D_2_3:B0",
+            "exit": "G_H_2_C_D:B3",
+            "frames": 2433,
+            "seen": true
+          },
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00100",
+            "action": "straight",
+            "entry": "G_H_2_C_D:B3",
+            "exit": "G_H_2_B_C:B2",
+            "frames": 1536,
+            "seen": true
+          },
+          {
+            "junction": "G_B2",
+            "connector": "G_B2:C00019",
+            "action": "left",
+            "entry": "G_H_2_B_C:B2",
+            "exit": "G_V_B_1_2:B0",
+            "frames": 1518,
+            "seen": true
+          }
+        ],
+        "lanes": [
+          {
+            "lane": "G_H_2_B_C:B2",
+            "road": "G_H_2_B_C",
+            "direction": "B",
+            "index": 2,
+            "count": 3
+          },
+          {
+            "lane": "G_H_2_C_D:B3",
+            "road": "G_H_2_C_D",
+            "direction": "B",
+            "index": 3,
+            "count": 4
+          },
+          {
+            "lane": "G_H_3_C_D:F0",
+            "road": "G_H_3_C_D",
+            "direction": "F",
+            "index": 0,
+            "count": 1
+          },
+          {
+            "lane": "G_V_B_1_2:B0",
+            "road": "G_V_B_1_2",
+            "direction": "B",
+            "index": 0,
+            "count": 1
+          },
+          {
+            "lane": "G_V_C_1_2:F0",
+            "road": "G_V_C_1_2",
+            "direction": "F",
+            "index": 0,
+            "count": 2
+          },
+          {
+            "lane": "G_V_C_2_3:F0",
+            "road": "G_V_C_2_3",
+            "direction": "F",
+            "index": 0,
+            "count": 3
+          },
+          {
+            "lane": "G_V_D_2_3:B0",
+            "road": "G_V_D_2_3",
+            "direction": "B",
+            "index": 0,
+            "count": 4
+          }
+        ],
+        "all_segments_seen": true,
+        "parked": true
+      }
+    },
+    "main11-formal-d01-p2": {
+      "status": "PASS",
+      "candidate": "ea1cb93c3aef58d14c7a6182c9c2110a2725816e",
+      "criteria": "e799e088a8ee18b183a92d1aa8ff1ecfd75dc51fc9955bb779490eee72bf9cf8",
+      "source_unchanged": true,
+      "destination": "EXIT_G_V_B_1_2",
+      "phase_tag": "p2",
+      "phase": {
+        "go_conditions": [],
+        "go_red_latched": true,
+        "go_red_track_id": 1012,
+        "go_red_remaining_m": 113.8,
+        "first_red_hold_t": 90.41,
+        "first_red_hold_s": 4.08,
+        "red_hold_windows": 12
+      },
+      "parking": {
+        "destination_id": "EXIT_G_V_B_1_2",
+        "bay_id": "PARK_G_V_B_1_2_R_04",
+        "final_state": "PARKED",
+        "final_phase": "PARK_COMPLETE",
+        "final_x": -144.748,
+        "final_y": -236.528,
+        "final_heading_deg": -85.099,
+        "takeover": {
+          "at_station_m": 29.30446961640297,
+          "entry_station_m": 47.255799999999994,
+          "takeover_station_m": 29.255799999999994,
+          "lateral_m": 0.12500415237212792,
+          "heading_deg": 0.10251444280517934,
+          "speed_mps": 4.91995531138925,
+          "approach_lane_id": "G_V_B_1_2:B0",
+          "bay_id": "PARK_G_V_B_1_2_R_04",
+          "source": "parking_approach"
+        },
+        "phases": [
+          "JUNCTION_APPROACH",
+          "JUNCTION_TRAVERSE",
+          "LANE_REACQUIRE",
+          "PARK_APPROACH",
+          "PARK_COMPLETE",
+          "PARK_CONFIRM",
+          "PARK_EXECUTE",
+          "ROAD_LANE_KEEP"
+        ],
+        "path_sources": [
+          "ego_corridor",
+          "junction_connector",
+          "junction_exit_lane",
+          "none",
+          "parking_approach",
+          "parking_trajectory"
+        ],
+        "road_cycles": 11272,
+        "parking_cycles": 1999,
+        "run_min_body_clearance_m": null
+      },
+      "coverage": {
+        "destination": "EXIT_G_V_B_1_2",
+        "bay": "PARK_G_V_B_1_2_R_04",
+        "bay_side": "right",
+        "bay_heading_deg": -90.0,
+        "bay_center": [
+          -144.75,
+          -236.5
+        ],
+        "segments": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00073",
+            "action": "straight",
+            "entry": "G_V_C_1_2:F0",
+            "exit": "G_V_C_2_3:F0",
+            "frames": 1413,
+            "seen": true
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00102",
+            "action": "right",
+            "entry": "G_V_C_2_3:F0",
+            "exit": "G_H_3_C_D:F0",
+            "frames": 2045,
+            "seen": true
+          },
+          {
+            "junction": "G_D3",
+            "connector": "G_D3:C00197",
+            "action": "right",
+            "entry": "G_H_3_C_D:F0",
+            "exit": "G_V_D_2_3:B0",
+            "frames": 1837,
+            "seen": true
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00164",
+            "action": "right",
+            "entry": "G_V_D_2_3:B0",
+            "exit": "G_H_2_C_D:B3",
+            "frames": 2433,
+            "seen": true
+          },
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00100",
+            "action": "straight",
+            "entry": "G_H_2_C_D:B3",
+            "exit": "G_H_2_B_C:B2",
+            "frames": 1537,
+            "seen": true
+          },
+          {
+            "junction": "G_B2",
+            "connector": "G_B2:C00019",
+            "action": "left",
+            "entry": "G_H_2_B_C:B2",
+            "exit": "G_V_B_1_2:B0",
+            "frames": 1520,
+            "seen": true
+          }
+        ],
+        "lanes": [
+          {
+            "lane": "G_H_2_B_C:B2",
+            "road": "G_H_2_B_C",
+            "direction": "B",
+            "index": 2,
+            "count": 3
+          },
+          {
+            "lane": "G_H_2_C_D:B3",
+            "road": "G_H_2_C_D",
+            "direction": "B",
+            "index": 3,
+            "count": 4
+          },
+          {
+            "lane": "G_H_3_C_D:F0",
+            "road": "G_H_3_C_D",
+            "direction": "F",
+            "index": 0,
+            "count": 1
+          },
+          {
+            "lane": "G_V_B_1_2:B0",
+            "road": "G_V_B_1_2",
+            "direction": "B",
+            "index": 0,
+            "count": 1
+          },
+          {
+            "lane": "G_V_C_1_2:F0",
+            "road": "G_V_C_1_2",
+            "direction": "F",
+            "index": 0,
+            "count": 2
+          },
+          {
+            "lane": "G_V_C_2_3:F0",
+            "road": "G_V_C_2_3",
+            "direction": "F",
+            "index": 0,
+            "count": 3
+          },
+          {
+            "lane": "G_V_D_2_3:B0",
+            "road": "G_V_D_2_3",
+            "direction": "B",
+            "index": 0,
+            "count": 4
+          }
+        ],
+        "all_segments_seen": true,
+        "parked": true
+      }
+    },
+    "main11-formal-d02-p1": {
+      "status": "PASS",
+      "candidate": "ea1cb93c3aef58d14c7a6182c9c2110a2725816e",
+      "criteria": "e799e088a8ee18b183a92d1aa8ff1ecfd75dc51fc9955bb779490eee72bf9cf8",
+      "source_unchanged": true,
+      "destination": "EXIT_G_V_B_4_5",
+      "phase_tag": "p1",
+      "phase": {
+        "go_conditions": [],
+        "go_red_latched": false,
+        "go_red_track_id": null,
+        "go_red_remaining_m": null,
+        "first_red_hold_t": 128.56,
+        "first_red_hold_s": 0.93,
+        "red_hold_windows": 2
+      },
+      "parking": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "bay_id": "PARK_G_V_B_4_5_L_04",
+        "final_state": "PARKED",
+        "final_phase": "PARK_COMPLETE",
+        "final_x": -158.752,
+        "final_y": 236.526,
+        "final_heading_deg": 94.949,
+        "takeover": {
+          "at_station_m": 29.285228426485872,
+          "entry_station_m": 47.255799999999994,
+          "takeover_station_m": 29.255799999999994,
+          "lateral_m": -0.07514270686550617,
+          "heading_deg": -0.1274497566173127,
+          "speed_mps": 4.920237387938328,
+          "approach_lane_id": "G_V_B_4_5:F1",
+          "bay_id": "PARK_G_V_B_4_5_L_04",
+          "source": "parking_approach"
+        },
+        "phases": [
+          "JUNCTION_APPROACH",
+          "JUNCTION_TRAVERSE",
+          "LANE_REACQUIRE",
+          "PARK_APPROACH",
+          "PARK_COMPLETE",
+          "PARK_CONFIRM",
+          "PARK_EXECUTE",
+          "ROAD_LANE_KEEP"
+        ],
+        "path_sources": [
+          "ego_corridor",
+          "junction_connector",
+          "junction_exit_lane",
+          "none",
+          "parking_approach",
+          "parking_trajectory"
+        ],
+        "road_cycles": 11525,
+        "parking_cycles": 1992,
+        "run_min_body_clearance_m": null
+      },
+      "coverage": {
+        "destination": "EXIT_G_V_B_4_5",
+        "bay": "PARK_G_V_B_4_5_L_04",
+        "bay_side": "left",
+        "bay_heading_deg": 90.0,
+        "bay_center": [
+          -158.75,
+          236.5
+        ],
+        "segments": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00077",
+            "action": "right",
+            "entry": "G_V_C_1_2:F0",
+            "exit": "G_H_2_C_D:F3",
+            "frames": 1645,
+            "seen": true
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00175",
+            "action": "left",
+            "entry": "G_H_2_C_D:F3",
+            "exit": "G_V_D_2_3:F3",
+            "frames": 1367,
+            "seen": true
+          },
+          {
+            "junction": "G_D3",
+            "connector": "G_D3:C00191",
+            "action": "left",
+            "entry": "G_V_D_2_3:F3",
+            "exit": "G_H_3_C_D:B0",
+            "frames": 1677,
+            "seen": true
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00124",
+            "action": "straight",
+            "entry": "G_H_3_C_D:B0",
+            "exit": "G_H_3_B_C:B0",
+            "frames": 1740,
+            "seen": true
+          },
+          {
+            "junction": "G_B3",
+            "connector": "G_B3:C00041",
+            "action": "right",
+            "entry": "G_H_3_B_C:B0",
+            "exit": "G_V_B_3_4:F2",
+            "frames": 2546,
+            "seen": true
+          },
+          {
+            "junction": "G_B4",
+            "connector": "G_B4:C00050",
+            "action": "straight",
+            "entry": "G_V_B_3_4:F2",
+            "exit": "G_V_B_4_5:F1",
+            "frames": 1424,
+            "seen": true
+          }
+        ],
+        "lanes": [
+          {
+            "lane": "G_H_2_C_D:F3",
+            "road": "G_H_2_C_D",
+            "direction": "F",
+            "index": 3,
+            "count": 4
+          },
+          {
+            "lane": "G_H_3_B_C:B0",
+            "road": "G_H_3_B_C",
+            "direction": "B",
+            "index": 0,
+            "count": 2
+          },
+          {
+            "lane": "G_H_3_C_D:B0",
+            "road": "G_H_3_C_D",
+            "direction": "B",
+            "index": 0,
+            "count": 1
+          },
+          {
+            "lane": "G_V_B_3_4:F2",
+            "road": "G_V_B_3_4",
+            "direction": "F",
+            "index": 2,
+            "count": 3
+          },
+          {
+            "lane": "G_V_B_4_5:F1",
+            "road": "G_V_B_4_5",
+            "direction": "F",
+            "index": 1,
+            "count": 2
+          },
+          {
+            "lane": "G_V_C_1_2:F0",
+            "road": "G_V_C_1_2",
+            "direction": "F",
+            "index": 0,
+            "count": 2
+          },
+          {
+            "lane": "G_V_D_2_3:F3",
+            "road": "G_V_D_2_3",
+            "direction": "F",
+            "index": 3,
+            "count": 4
+          }
+        ],
+        "all_segments_seen": true,
+        "parked": true
+      }
+    },
+    "main11-formal-d02-p2": {
+      "status": "PASS",
+      "candidate": "ea1cb93c3aef58d14c7a6182c9c2110a2725816e",
+      "criteria": "e799e088a8ee18b183a92d1aa8ff1ecfd75dc51fc9955bb779490eee72bf9cf8",
+      "source_unchanged": true,
+      "destination": "EXIT_G_V_B_4_5",
+      "phase_tag": "p2",
+      "phase": {
+        "go_conditions": [],
+        "go_red_latched": true,
+        "go_red_track_id": 1012,
+        "go_red_remaining_m": 113.8,
+        "first_red_hold_t": 156.75,
+        "first_red_hold_s": 0.74,
+        "red_hold_windows": 2
+      },
+      "parking": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "bay_id": "PARK_G_V_B_4_5_L_04",
+        "final_state": "PARKED",
+        "final_phase": "PARK_COMPLETE",
+        "final_x": -158.752,
+        "final_y": 236.526,
+        "final_heading_deg": 94.931,
+        "takeover": {
+          "at_station_m": 29.2566988618797,
+          "entry_station_m": 47.255799999999994,
+          "takeover_station_m": 29.255799999999994,
+          "lateral_m": -0.07495123779619917,
+          "heading_deg": -0.12749927222399407,
+          "speed_mps": 4.920237109696866,
+          "approach_lane_id": "G_V_B_4_5:F1",
+          "bay_id": "PARK_G_V_B_4_5_L_04",
+          "source": "parking_approach"
+        },
+        "phases": [
+          "JUNCTION_APPROACH",
+          "JUNCTION_TRAVERSE",
+          "LANE_REACQUIRE",
+          "PARK_APPROACH",
+          "PARK_COMPLETE",
+          "PARK_CONFIRM",
+          "PARK_EXECUTE",
+          "ROAD_LANE_KEEP"
+        ],
+        "path_sources": [
+          "ego_corridor",
+          "junction_connector",
+          "junction_exit_lane",
+          "none",
+          "parking_approach",
+          "parking_trajectory"
+        ],
+        "road_cycles": 11496,
+        "parking_cycles": 1970,
+        "run_min_body_clearance_m": null
+      },
+      "coverage": {
+        "destination": "EXIT_G_V_B_4_5",
+        "bay": "PARK_G_V_B_4_5_L_04",
+        "bay_side": "left",
+        "bay_heading_deg": 90.0,
+        "bay_center": [
+          -158.75,
+          236.5
+        ],
+        "segments": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00077",
+            "action": "right",
+            "entry": "G_V_C_1_2:F0",
+            "exit": "G_H_2_C_D:F3",
+            "frames": 1565,
+            "seen": true
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00175",
+            "action": "left",
+            "entry": "G_H_2_C_D:F3",
+            "exit": "G_V_D_2_3:F3",
+            "frames": 1317,
+            "seen": true
+          },
+          {
+            "junction": "G_D3",
+            "connector": "G_D3:C00191",
+            "action": "left",
+            "entry": "G_V_D_2_3:F3",
+            "exit": "G_H_3_C_D:B0",
+            "frames": 1605,
+            "seen": true
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00124",
+            "action": "straight",
+            "entry": "G_H_3_C_D:B0",
+            "exit": "G_H_3_B_C:B0",
+            "frames": 1709,
+            "seen": true
+          },
+          {
+            "junction": "G_B3",
+            "connector": "G_B3:C00041",
+            "action": "right",
+            "entry": "G_H_3_B_C:B0",
+            "exit": "G_V_B_3_4:F2",
+            "frames": 2533,
+            "seen": true
+          },
+          {
+            "junction": "G_B4",
+            "connector": "G_B4:C00050",
+            "action": "straight",
+            "entry": "G_V_B_3_4:F2",
+            "exit": "G_V_B_4_5:F1",
+            "frames": 1431,
+            "seen": true
+          }
+        ],
+        "lanes": [
+          {
+            "lane": "G_H_2_C_D:F3",
+            "road": "G_H_2_C_D",
+            "direction": "F",
+            "index": 3,
+            "count": 4
+          },
+          {
+            "lane": "G_H_3_B_C:B0",
+            "road": "G_H_3_B_C",
+            "direction": "B",
+            "index": 0,
+            "count": 2
+          },
+          {
+            "lane": "G_H_3_C_D:B0",
+            "road": "G_H_3_C_D",
+            "direction": "B",
+            "index": 0,
+            "count": 1
+          },
+          {
+            "lane": "G_V_B_3_4:F2",
+            "road": "G_V_B_3_4",
+            "direction": "F",
+            "index": 2,
+            "count": 3
+          },
+          {
+            "lane": "G_V_B_4_5:F1",
+            "road": "G_V_B_4_5",
+            "direction": "F",
+            "index": 1,
+            "count": 2
+          },
+          {
+            "lane": "G_V_C_1_2:F0",
+            "road": "G_V_C_1_2",
+            "direction": "F",
+            "index": 0,
+            "count": 2
+          },
+          {
+            "lane": "G_V_D_2_3:F3",
+            "road": "G_V_D_2_3",
+            "direction": "F",
+            "index": 3,
+            "count": 4
+          }
+        ],
+        "all_segments_seen": true,
+        "parked": true
+      }
+    },
+    "main11-formal-d03-p1": {
+      "status": "PASS",
+      "candidate": "ea1cb93c3aef58d14c7a6182c9c2110a2725816e",
+      "criteria": "e799e088a8ee18b183a92d1aa8ff1ecfd75dc51fc9955bb779490eee72bf9cf8",
+      "source_unchanged": true,
+      "destination": "EXIT_G_V_C_4_5",
+      "phase_tag": "p1",
+      "phase": {
+        "go_conditions": [],
+        "go_red_latched": false,
+        "go_red_track_id": null,
+        "go_red_remaining_m": null,
+        "first_red_hold_t": 62.3,
+        "first_red_hold_s": 1.19,
+        "red_hold_windows": 2
+      },
+      "parking": {
+        "destination_id": "EXIT_G_V_C_4_5",
+        "bay_id": "PARK_G_V_C_4_5_L_04",
+        "final_state": "PARKED",
+        "final_phase": "PARK_COMPLETE",
+        "final_x": -12.252,
+        "final_y": 236.528,
+        "final_heading_deg": 94.952,
+        "takeover": {
+          "at_station_m": 29.28826705062093,
+          "entry_station_m": 47.255799999999994,
+          "takeover_station_m": 29.255799999999994,
+          "lateral_m": -0.07293919429993068,
+          "heading_deg": -0.14646577192789328,
+          "speed_mps": 4.7338622638221235,
+          "approach_lane_id": "G_V_C_4_5:F2",
+          "bay_id": "PARK_G_V_C_4_5_L_04",
+          "source": "parking_approach"
+        },
+        "phases": [
+          "JUNCTION_APPROACH",
+          "JUNCTION_TRAVERSE",
+          "LANE_REACQUIRE",
+          "PARK_APPROACH",
+          "PARK_COMPLETE",
+          "PARK_CONFIRM",
+          "PARK_EXECUTE",
+          "ROAD_LANE_KEEP"
+        ],
+        "path_sources": [
+          "ego_corridor",
+          "junction_connector",
+          "junction_exit_lane",
+          "none",
+          "parking_approach",
+          "parking_trajectory"
+        ],
+        "road_cycles": 9628,
+        "parking_cycles": 1985,
+        "run_min_body_clearance_m": null
+      },
+      "coverage": {
+        "destination": "EXIT_G_V_C_4_5",
+        "bay": "PARK_G_V_C_4_5_L_04",
+        "bay_side": "left",
+        "bay_heading_deg": 90.0,
+        "bay_center": [
+          -12.25,
+          236.5
+        ],
+        "segments": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00077",
+            "action": "right",
+            "entry": "G_V_C_1_2:F0",
+            "exit": "G_H_2_C_D:F3",
+            "frames": 1625,
+            "seen": true
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00175",
+            "action": "left",
+            "entry": "G_H_2_C_D:F3",
+            "exit": "G_V_D_2_3:F3",
+            "frames": 1585,
+            "seen": true
+          },
+          {
+            "junction": "G_D3",
+            "connector": "G_D3:C00191",
+            "action": "left",
+            "entry": "G_V_D_2_3:F3",
+            "exit": "G_H_3_C_D:B0",
+            "frames": 1621,
+            "seen": true
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00123",
+            "action": "right",
+            "entry": "G_H_3_C_D:B0",
+            "exit": "G_V_C_3_4:F3",
+            "frames": 1843,
+            "seen": true
+          },
+          {
+            "junction": "G_C4",
+            "connector": "G_C4:C00130",
+            "action": "straight",
+            "entry": "G_V_C_3_4:F3",
+            "exit": "G_V_C_4_5:F2",
+            "frames": 1417,
+            "seen": true
+          }
+        ],
+        "lanes": [
+          {
+            "lane": "G_H_2_C_D:F3",
+            "road": "G_H_2_C_D",
+            "direction": "F",
+            "index": 3,
+            "count": 4
+          },
+          {
+            "lane": "G_H_3_C_D:B0",
+            "road": "G_H_3_C_D",
+            "direction": "B",
+            "index": 0,
+            "count": 1
+          },
+          {
+            "lane": "G_V_C_1_2:F0",
+            "road": "G_V_C_1_2",
+            "direction": "F",
+            "index": 0,
+            "count": 2
+          },
+          {
+            "lane": "G_V_C_3_4:F3",
+            "road": "G_V_C_3_4",
+            "direction": "F",
+            "index": 3,
+            "count": 4
+          },
+          {
+            "lane": "G_V_C_4_5:F2",
+            "road": "G_V_C_4_5",
+            "direction": "F",
+            "index": 2,
+            "count": 3
+          },
+          {
+            "lane": "G_V_D_2_3:F3",
+            "road": "G_V_D_2_3",
+            "direction": "F",
+            "index": 3,
+            "count": 4
+          }
+        ],
+        "all_segments_seen": true,
+        "parked": true
+      }
+    },
+    "main11-formal-d03-p2": {
+      "status": "PASS",
+      "candidate": "ea1cb93c3aef58d14c7a6182c9c2110a2725816e",
+      "criteria": "e799e088a8ee18b183a92d1aa8ff1ecfd75dc51fc9955bb779490eee72bf9cf8",
+      "source_unchanged": true,
+      "destination": "EXIT_G_V_C_4_5",
+      "phase_tag": "p2",
+      "phase": {
+        "go_conditions": [],
+        "go_red_latched": true,
+        "go_red_track_id": 1012,
+        "go_red_remaining_m": 113.8,
+        "first_red_hold_t": 156.75,
+        "first_red_hold_s": 0.74,
+        "red_hold_windows": 6
+      },
+      "parking": {
+        "destination_id": "EXIT_G_V_C_4_5",
+        "bay_id": "PARK_G_V_C_4_5_L_04",
+        "final_state": "PARKED",
+        "final_phase": "PARK_COMPLETE",
+        "final_x": -12.252,
+        "final_y": 236.528,
+        "final_heading_deg": 94.938,
+        "takeover": {
+          "at_station_m": 29.28531428943839,
+          "entry_station_m": 47.255799999999994,
+          "takeover_station_m": 29.255799999999994,
+          "lateral_m": -0.07275828826565522,
+          "heading_deg": -0.12772556398374602,
+          "speed_mps": 4.920238947750003,
+          "approach_lane_id": "G_V_C_4_5:F2",
+          "bay_id": "PARK_G_V_C_4_5_L_04",
+          "source": "parking_approach"
+        },
+        "phases": [
+          "JUNCTION_APPROACH",
+          "JUNCTION_TRAVERSE",
+          "LANE_REACQUIRE",
+          "PARK_APPROACH",
+          "PARK_COMPLETE",
+          "PARK_CONFIRM",
+          "PARK_EXECUTE",
+          "ROAD_LANE_KEEP"
+        ],
+        "path_sources": [
+          "ego_corridor",
+          "junction_connector",
+          "junction_exit_lane",
+          "none",
+          "parking_approach",
+          "parking_trajectory"
+        ],
+        "road_cycles": 9906,
+        "parking_cycles": 2021,
+        "run_min_body_clearance_m": null
+      },
+      "coverage": {
+        "destination": "EXIT_G_V_C_4_5",
+        "bay": "PARK_G_V_C_4_5_L_04",
+        "bay_side": "left",
+        "bay_heading_deg": 90.0,
+        "bay_center": [
+          -12.25,
+          236.5
+        ],
+        "segments": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00077",
+            "action": "right",
+            "entry": "G_V_C_1_2:F0",
+            "exit": "G_H_2_C_D:F3",
+            "frames": 1565,
+            "seen": true
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00175",
+            "action": "left",
+            "entry": "G_H_2_C_D:F3",
+            "exit": "G_V_D_2_3:F3",
+            "frames": 1317,
+            "seen": true
+          },
+          {
+            "junction": "G_D3",
+            "connector": "G_D3:C00191",
+            "action": "left",
+            "entry": "G_V_D_2_3:F3",
+            "exit": "G_H_3_C_D:B0",
+            "frames": 1605,
+            "seen": true
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00123",
+            "action": "right",
+            "entry": "G_H_3_C_D:B0",
+            "exit": "G_V_C_3_4:F3",
+            "frames": 1858,
+            "seen": true
+          },
+          {
+            "junction": "G_C4",
+            "connector": "G_C4:C00130",
+            "action": "straight",
+            "entry": "G_V_C_3_4:F3",
+            "exit": "G_V_C_4_5:F2",
+            "frames": 1454,
+            "seen": true
+          }
+        ],
+        "lanes": [
+          {
+            "lane": "G_H_2_C_D:F3",
+            "road": "G_H_2_C_D",
+            "direction": "F",
+            "index": 3,
+            "count": 4
+          },
+          {
+            "lane": "G_H_3_C_D:B0",
+            "road": "G_H_3_C_D",
+            "direction": "B",
+            "index": 0,
+            "count": 1
+          },
+          {
+            "lane": "G_V_C_1_2:F0",
+            "road": "G_V_C_1_2",
+            "direction": "F",
+            "index": 0,
+            "count": 2
+          },
+          {
+            "lane": "G_V_C_3_4:F3",
+            "road": "G_V_C_3_4",
+            "direction": "F",
+            "index": 3,
+            "count": 4
+          },
+          {
+            "lane": "G_V_C_4_5:F2",
+            "road": "G_V_C_4_5",
+            "direction": "F",
+            "index": 2,
+            "count": 3
+          },
+          {
+            "lane": "G_V_D_2_3:F3",
+            "road": "G_V_D_2_3",
+            "direction": "F",
+            "index": 3,
+            "count": 4
+          }
+        ],
+        "all_segments_seen": true,
+        "parked": true
+      }
+    },
+    "main11-formal-d04-p1": {
+      "status": "PASS",
+      "candidate": "ea1cb93c3aef58d14c7a6182c9c2110a2725816e",
+      "criteria": "e799e088a8ee18b183a92d1aa8ff1ecfd75dc51fc9955bb779490eee72bf9cf8",
+      "source_unchanged": true,
+      "destination": "EXIT_G_V_D_1_2",
+      "phase_tag": "p1",
+      "phase": {
+        "go_conditions": [],
+        "go_red_latched": false,
+        "go_red_track_id": null,
+        "go_red_remaining_m": null,
+        "first_red_hold_t": 60.84,
+        "first_red_hold_s": 2.65,
+        "red_hold_windows": 1
+      },
+      "parking": {
+        "destination_id": "EXIT_G_V_D_1_2",
+        "bay_id": "PARK_G_V_D_1_2_R_04",
+        "final_state": "PARKED",
+        "final_phase": "PARK_COMPLETE",
+        "final_x": 162.252,
+        "final_y": -236.525,
+        "final_heading_deg": -85.043,
+        "takeover": {
+          "at_station_m": 29.28289005182137,
+          "entry_station_m": 47.255799999999994,
+          "takeover_station_m": 29.255799999999994,
+          "lateral_m": -0.15870287327331312,
+          "heading_deg": 0.01115318931299226,
+          "speed_mps": 4.920223678894105,
+          "approach_lane_id": "G_V_D_1_2:B2",
+          "bay_id": "PARK_G_V_D_1_2_R_04",
+          "source": "parking_approach"
+        },
+        "phases": [
+          "JUNCTION_APPROACH",
+          "JUNCTION_TRAVERSE",
+          "LANE_REACQUIRE",
+          "PARK_APPROACH",
+          "PARK_COMPLETE",
+          "PARK_CONFIRM",
+          "PARK_EXECUTE",
+          "ROAD_LANE_KEEP"
+        ],
+        "path_sources": [
+          "ego_corridor",
+          "junction_connector",
+          "junction_exit_lane",
+          "none",
+          "parking_approach",
+          "parking_trajectory"
+        ],
+        "road_cycles": 4519,
+        "parking_cycles": 2018,
+        "run_min_body_clearance_m": null
+      },
+      "coverage": {
+        "destination": "EXIT_G_V_D_1_2",
+        "bay": "PARK_G_V_D_1_2_R_04",
+        "bay_side": "right",
+        "bay_heading_deg": -90.0,
+        "bay_center": [
+          162.25,
+          -236.5
+        ],
+        "segments": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00074",
+            "action": "right",
+            "entry": "G_V_C_1_2:F0",
+            "exit": "G_H_2_C_D:F0",
+            "frames": 1478,
+            "seen": true
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00171",
+            "action": "right",
+            "entry": "G_H_2_C_D:F0",
+            "exit": "G_V_D_1_2:B2",
+            "frames": 1988,
+            "seen": true
+          }
+        ],
+        "lanes": [
+          {
+            "lane": "G_H_2_C_D:F0",
+            "road": "G_H_2_C_D",
+            "direction": "F",
+            "index": 0,
+            "count": 4
+          },
+          {
+            "lane": "G_V_C_1_2:F0",
+            "road": "G_V_C_1_2",
+            "direction": "F",
+            "index": 0,
+            "count": 2
+          },
+          {
+            "lane": "G_V_D_1_2:B2",
+            "road": "G_V_D_1_2",
+            "direction": "B",
+            "index": 2,
+            "count": 3
+          }
+        ],
+        "all_segments_seen": true,
+        "parked": true
+      }
+    },
+    "main11-formal-d04-p2": {
+      "status": "PASS",
+      "candidate": "ea1cb93c3aef58d14c7a6182c9c2110a2725816e",
+      "criteria": "e799e088a8ee18b183a92d1aa8ff1ecfd75dc51fc9955bb779490eee72bf9cf8",
+      "source_unchanged": true,
+      "destination": "EXIT_G_V_D_1_2",
+      "phase_tag": "p2",
+      "phase": {
+        "go_conditions": [],
+        "go_red_latched": true,
+        "go_red_track_id": 1012,
+        "go_red_remaining_m": 113.8,
+        "first_red_hold_t": 89.84,
+        "first_red_hold_s": 1.65,
+        "red_hold_windows": 1
+      },
+      "parking": {
+        "destination_id": "EXIT_G_V_D_1_2",
+        "bay_id": "PARK_G_V_D_1_2_R_04",
+        "final_state": "PARKED",
+        "final_phase": "PARK_COMPLETE",
+        "final_x": 162.252,
+        "final_y": -236.528,
+        "final_heading_deg": -85.036,
+        "takeover": {
+          "at_station_m": 29.26058977555968,
+          "entry_station_m": 47.255799999999994,
+          "takeover_station_m": 29.255799999999994,
+          "lateral_m": -0.1587192189768416,
+          "heading_deg": 0.010623797766999031,
+          "speed_mps": 4.920221785814636,
+          "approach_lane_id": "G_V_D_1_2:B2",
+          "bay_id": "PARK_G_V_D_1_2_R_04",
+          "source": "parking_approach"
+        },
+        "phases": [
+          "JUNCTION_APPROACH",
+          "JUNCTION_TRAVERSE",
+          "LANE_REACQUIRE",
+          "PARK_APPROACH",
+          "PARK_COMPLETE",
+          "PARK_CONFIRM",
+          "PARK_EXECUTE",
+          "ROAD_LANE_KEEP"
+        ],
+        "path_sources": [
+          "ego_corridor",
+          "junction_connector",
+          "junction_exit_lane",
+          "none",
+          "parking_approach",
+          "parking_trajectory"
+        ],
+        "road_cycles": 4511,
+        "parking_cycles": 2019,
+        "run_min_body_clearance_m": null
+      },
+      "coverage": {
+        "destination": "EXIT_G_V_D_1_2",
+        "bay": "PARK_G_V_D_1_2_R_04",
+        "bay_side": "right",
+        "bay_heading_deg": -90.0,
+        "bay_center": [
+          162.25,
+          -236.5
+        ],
+        "segments": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00074",
+            "action": "right",
+            "entry": "G_V_C_1_2:F0",
+            "exit": "G_H_2_C_D:F0",
+            "frames": 1420,
+            "seen": true
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00171",
+            "action": "right",
+            "entry": "G_H_2_C_D:F0",
+            "exit": "G_V_D_1_2:B2",
+            "frames": 1886,
+            "seen": true
+          }
+        ],
+        "lanes": [
+          {
+            "lane": "G_H_2_C_D:F0",
+            "road": "G_H_2_C_D",
+            "direction": "F",
+            "index": 0,
+            "count": 4
+          },
+          {
+            "lane": "G_V_C_1_2:F0",
+            "road": "G_V_C_1_2",
+            "direction": "F",
+            "index": 0,
+            "count": 2
+          },
+          {
+            "lane": "G_V_D_1_2:B2",
+            "road": "G_V_D_1_2",
+            "direction": "B",
+            "index": 2,
+            "count": 3
+          }
+        ],
+        "all_segments_seen": true,
+        "parked": true
+      }
+    },
+    "main11-formal-d05-p1": {
+      "status": "PASS",
+      "candidate": "ea1cb93c3aef58d14c7a6182c9c2110a2725816e",
+      "criteria": "e799e088a8ee18b183a92d1aa8ff1ecfd75dc51fc9955bb779490eee72bf9cf8",
+      "source_unchanged": true,
+      "destination": "EXIT_G_V_D_4_5",
+      "phase_tag": "p1",
+      "phase": {
+        "go_conditions": [],
+        "go_red_latched": false,
+        "go_red_track_id": null,
+        "go_red_remaining_m": null,
+        "first_red_hold_t": 62.3,
+        "first_red_hold_s": 1.19,
+        "red_hold_windows": 2
+      },
+      "parking": {
+        "destination_id": "EXIT_G_V_D_4_5",
+        "bay_id": "PARK_G_V_D_4_5_L_04",
+        "final_state": "PARKED",
+        "final_phase": "PARK_COMPLETE",
+        "final_x": 141.247,
+        "final_y": 236.532,
+        "final_heading_deg": 94.936,
+        "takeover": {
+          "at_station_m": 29.27160328859918,
+          "entry_station_m": 47.255799999999994,
+          "takeover_station_m": 29.255799999999994,
+          "lateral_m": -0.07479313249953634,
+          "heading_deg": -0.13016747635483314,
+          "speed_mps": 4.920237398288791,
+          "approach_lane_id": "G_V_D_4_5:F1",
+          "bay_id": "PARK_G_V_D_4_5_L_04",
+          "source": "parking_approach"
+        },
+        "phases": [
+          "JUNCTION_APPROACH",
+          "JUNCTION_TRAVERSE",
+          "LANE_REACQUIRE",
+          "PARK_APPROACH",
+          "PARK_COMPLETE",
+          "PARK_CONFIRM",
+          "PARK_EXECUTE",
+          "ROAD_LANE_KEEP"
+        ],
+        "path_sources": [
+          "ego_corridor",
+          "junction_connector",
+          "junction_exit_lane",
+          "none",
+          "parking_approach",
+          "parking_trajectory"
+        ],
+        "road_cycles": 7969,
+        "parking_cycles": 1988,
+        "run_min_body_clearance_m": null
+      },
+      "coverage": {
+        "destination": "EXIT_G_V_D_4_5",
+        "bay": "PARK_G_V_D_4_5_L_04",
+        "bay_side": "left",
+        "bay_heading_deg": 90.0,
+        "bay_center": [
+          141.25,
+          236.5
+        ],
+        "segments": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00077",
+            "action": "right",
+            "entry": "G_V_C_1_2:F0",
+            "exit": "G_H_2_C_D:F3",
+            "frames": 1625,
+            "seen": true
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00175",
+            "action": "left",
+            "entry": "G_H_2_C_D:F3",
+            "exit": "G_V_D_2_3:F3",
+            "frames": 1585,
+            "seen": true
+          },
+          {
+            "junction": "G_D3",
+            "connector": "G_D3:C00190",
+            "action": "straight",
+            "entry": "G_V_D_2_3:F3",
+            "exit": "G_V_D_3_4:F2",
+            "frames": 1448,
+            "seen": true
+          },
+          {
+            "junction": "G_D4",
+            "connector": "G_D4:C00212",
+            "action": "straight",
+            "entry": "G_V_D_3_4:F2",
+            "exit": "G_V_D_4_5:F1",
+            "frames": 2178,
+            "seen": true
+          }
+        ],
+        "lanes": [
+          {
+            "lane": "G_H_2_C_D:F3",
+            "road": "G_H_2_C_D",
+            "direction": "F",
+            "index": 3,
+            "count": 4
+          },
+          {
+            "lane": "G_V_C_1_2:F0",
+            "road": "G_V_C_1_2",
+            "direction": "F",
+            "index": 0,
+            "count": 2
+          },
+          {
+            "lane": "G_V_D_2_3:F3",
+            "road": "G_V_D_2_3",
+            "direction": "F",
+            "index": 3,
+            "count": 4
+          },
+          {
+            "lane": "G_V_D_3_4:F2",
+            "road": "G_V_D_3_4",
+            "direction": "F",
+            "index": 2,
+            "count": 3
+          },
+          {
+            "lane": "G_V_D_4_5:F1",
+            "road": "G_V_D_4_5",
+            "direction": "F",
+            "index": 1,
+            "count": 2
+          }
+        ],
+        "all_segments_seen": true,
+        "parked": true
+      }
+    },
+    "main11-formal-d05-p2": {
+      "status": "PASS",
+      "candidate": "ea1cb93c3aef58d14c7a6182c9c2110a2725816e",
+      "criteria": "e799e088a8ee18b183a92d1aa8ff1ecfd75dc51fc9955bb779490eee72bf9cf8",
+      "source_unchanged": true,
+      "destination": "EXIT_G_V_D_4_5",
+      "phase_tag": "p2",
+      "phase": {
+        "go_conditions": [
+          [
+            "unknown",
+            null
+          ]
+        ],
+        "go_red_latched": true,
+        "go_red_track_id": 1012,
+        "go_red_remaining_m": 113.7,
+        "first_red_hold_t": 155.95,
+        "first_red_hold_s": 4.54,
+        "red_hold_windows": 1
+      },
+      "parking": {
+        "destination_id": "EXIT_G_V_D_4_5",
+        "bay_id": "PARK_G_V_D_4_5_L_04",
+        "final_state": "PARKED",
+        "final_phase": "PARK_COMPLETE",
+        "final_x": 141.247,
+        "final_y": 236.531,
+        "final_heading_deg": 94.924,
+        "takeover": {
+          "at_station_m": 29.291976756270884,
+          "entry_station_m": 47.255799999999994,
+          "takeover_station_m": 29.255799999999994,
+          "lateral_m": -0.0751333182788585,
+          "heading_deg": -0.12983531741112697,
+          "speed_mps": 4.920235648491825,
+          "approach_lane_id": "G_V_D_4_5:F1",
+          "bay_id": "PARK_G_V_D_4_5_L_04",
+          "source": "parking_approach"
+        },
+        "phases": [
+          "JUNCTION_APPROACH",
+          "JUNCTION_TRAVERSE",
+          "LANE_REACQUIRE",
+          "PARK_APPROACH",
+          "PARK_COMPLETE",
+          "PARK_CONFIRM",
+          "PARK_EXECUTE",
+          "ROAD_LANE_KEEP"
+        ],
+        "path_sources": [
+          "ego_corridor",
+          "junction_connector",
+          "junction_exit_lane",
+          "none",
+          "parking_approach",
+          "parking_trajectory"
+        ],
+        "road_cycles": 8213,
+        "parking_cycles": 1978,
+        "run_min_body_clearance_m": null
+      },
+      "coverage": {
+        "destination": "EXIT_G_V_D_4_5",
+        "bay": "PARK_G_V_D_4_5_L_04",
+        "bay_side": "left",
+        "bay_heading_deg": 90.0,
+        "bay_center": [
+          141.25,
+          236.5
+        ],
+        "segments": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00077",
+            "action": "right",
+            "entry": "G_V_C_1_2:F0",
+            "exit": "G_H_2_C_D:F3",
+            "frames": 1566,
+            "seen": true
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00175",
+            "action": "left",
+            "entry": "G_H_2_C_D:F3",
+            "exit": "G_V_D_2_3:F3",
+            "frames": 1362,
+            "seen": true
+          },
+          {
+            "junction": "G_D3",
+            "connector": "G_D3:C00190",
+            "action": "straight",
+            "entry": "G_V_D_2_3:F3",
+            "exit": "G_V_D_3_4:F2",
+            "frames": 1422,
+            "seen": true
+          },
+          {
+            "junction": "G_D4",
+            "connector": "G_D4:C00212",
+            "action": "straight",
+            "entry": "G_V_D_3_4:F2",
+            "exit": "G_V_D_4_5:F1",
+            "frames": 2096,
+            "seen": true
+          }
+        ],
+        "lanes": [
+          {
+            "lane": "G_H_2_C_D:F3",
+            "road": "G_H_2_C_D",
+            "direction": "F",
+            "index": 3,
+            "count": 4
+          },
+          {
+            "lane": "G_V_C_1_2:F0",
+            "road": "G_V_C_1_2",
+            "direction": "F",
+            "index": 0,
+            "count": 2
+          },
+          {
+            "lane": "G_V_D_2_3:F3",
+            "road": "G_V_D_2_3",
+            "direction": "F",
+            "index": 3,
+            "count": 4
+          },
+          {
+            "lane": "G_V_D_3_4:F2",
+            "road": "G_V_D_3_4",
+            "direction": "F",
+            "index": 2,
+            "count": 3
+          },
+          {
+            "lane": "G_V_D_4_5:F1",
+            "road": "G_V_D_4_5",
+            "direction": "F",
+            "index": 1,
+            "count": 2
+          }
+        ],
+        "all_segments_seen": true,
+        "parked": true
+      }
+    },
+    "main11-formal-d06-p1": {
+      "status": "PASS",
+      "candidate": "ea1cb93c3aef58d14c7a6182c9c2110a2725816e",
+      "criteria": "e799e088a8ee18b183a92d1aa8ff1ecfd75dc51fc9955bb779490eee72bf9cf8",
+      "source_unchanged": true,
+      "destination": "EXIT_G_H_2_A_B",
+      "phase_tag": "p1",
+      "phase": {
+        "go_conditions": [
+          [
+            "unknown",
+            null
+          ]
+        ],
+        "go_red_latched": false,
+        "go_red_track_id": null,
+        "go_red_remaining_m": null,
+        "first_red_hold_t": 61.48,
+        "first_red_hold_s": 5.01,
+        "red_hold_windows": 4
+      },
+      "parking": {
+        "destination_id": "EXIT_G_H_2_A_B",
+        "bay_id": "PARK_G_H_2_A_B_R_04",
+        "final_state": "PARKED",
+        "final_phase": "PARK_COMPLETE",
+        "final_x": -236.535,
+        "final_y": -158.754,
+        "final_heading_deg": -175.131,
+        "takeover": {
+          "at_station_m": 29.2978442514582,
+          "entry_station_m": 47.255799999999994,
+          "takeover_station_m": 29.255799999999994,
+          "lateral_m": -0.07597170554069521,
+          "heading_deg": -0.14031248207583702,
+          "speed_mps": 4.920236365453591,
+          "approach_lane_id": "G_H_2_A_B:B1",
+          "bay_id": "PARK_G_H_2_A_B_R_04",
+          "source": "parking_approach"
+        },
+        "phases": [
+          "JUNCTION_APPROACH",
+          "JUNCTION_TRAVERSE",
+          "LANE_REACQUIRE",
+          "PARK_APPROACH",
+          "PARK_COMPLETE",
+          "PARK_CONFIRM",
+          "PARK_EXECUTE",
+          "ROAD_LANE_KEEP"
+        ],
+        "path_sources": [
+          "ego_corridor",
+          "junction_connector",
+          "junction_exit_lane",
+          "none",
+          "parking_approach",
+          "parking_trajectory"
+        ],
+        "road_cycles": 11268,
+        "parking_cycles": 1981,
+        "run_min_body_clearance_m": null
+      },
+      "coverage": {
+        "destination": "EXIT_G_H_2_A_B",
+        "bay": "PARK_G_H_2_A_B_R_04",
+        "bay_side": "right",
+        "bay_heading_deg": 180.0,
+        "bay_center": [
+          -236.5,
+          -158.75
+        ],
+        "segments": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00073",
+            "action": "straight",
+            "entry": "G_V_C_1_2:F0",
+            "exit": "G_V_C_2_3:F0",
+            "frames": 1518,
+            "seen": true
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00102",
+            "action": "right",
+            "entry": "G_V_C_2_3:F0",
+            "exit": "G_H_3_C_D:F0",
+            "frames": 2138,
+            "seen": true
+          },
+          {
+            "junction": "G_D3",
+            "connector": "G_D3:C00197",
+            "action": "right",
+            "entry": "G_H_3_C_D:F0",
+            "exit": "G_V_D_2_3:B0",
+            "frames": 1839,
+            "seen": true
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00164",
+            "action": "right",
+            "entry": "G_V_D_2_3:B0",
+            "exit": "G_H_2_C_D:B3",
+            "frames": 2433,
+            "seen": true
+          },
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00100",
+            "action": "straight",
+            "entry": "G_H_2_C_D:B3",
+            "exit": "G_H_2_B_C:B2",
+            "frames": 1536,
+            "seen": true
+          },
+          {
+            "junction": "G_B2",
+            "connector": "G_B2:C00020",
+            "action": "straight",
+            "entry": "G_H_2_B_C:B2",
+            "exit": "G_H_2_A_B:B1",
+            "frames": 1432,
+            "seen": true
+          }
+        ],
+        "lanes": [
+          {
+            "lane": "G_H_2_A_B:B1",
+            "road": "G_H_2_A_B",
+            "direction": "B",
+            "index": 1,
+            "count": 2
+          },
+          {
+            "lane": "G_H_2_B_C:B2",
+            "road": "G_H_2_B_C",
+            "direction": "B",
+            "index": 2,
+            "count": 3
+          },
+          {
+            "lane": "G_H_2_C_D:B3",
+            "road": "G_H_2_C_D",
+            "direction": "B",
+            "index": 3,
+            "count": 4
+          },
+          {
+            "lane": "G_H_3_C_D:F0",
+            "road": "G_H_3_C_D",
+            "direction": "F",
+            "index": 0,
+            "count": 1
+          },
+          {
+            "lane": "G_V_C_1_2:F0",
+            "road": "G_V_C_1_2",
+            "direction": "F",
+            "index": 0,
+            "count": 2
+          },
+          {
+            "lane": "G_V_C_2_3:F0",
+            "road": "G_V_C_2_3",
+            "direction": "F",
+            "index": 0,
+            "count": 3
+          },
+          {
+            "lane": "G_V_D_2_3:B0",
+            "road": "G_V_D_2_3",
+            "direction": "B",
+            "index": 0,
+            "count": 4
+          }
+        ],
+        "all_segments_seen": true,
+        "parked": true
+      }
+    },
+    "main11-formal-d06-p2": {
+      "status": "PASS",
+      "candidate": "ea1cb93c3aef58d14c7a6182c9c2110a2725816e",
+      "criteria": "e799e088a8ee18b183a92d1aa8ff1ecfd75dc51fc9955bb779490eee72bf9cf8",
+      "source_unchanged": true,
+      "destination": "EXIT_G_H_2_A_B",
+      "phase_tag": "p2",
+      "phase": {
+        "go_conditions": [],
+        "go_red_latched": true,
+        "go_red_track_id": 1012,
+        "go_red_remaining_m": 113.9,
+        "first_red_hold_t": 90.62,
+        "first_red_hold_s": 3.87,
+        "red_hold_windows": 7
+      },
+      "parking": {
+        "destination_id": "EXIT_G_H_2_A_B",
+        "bay_id": "PARK_G_H_2_A_B_R_04",
+        "final_state": "PARKED",
+        "final_phase": "PARK_COMPLETE",
+        "final_x": -236.525,
+        "final_y": -158.752,
+        "final_heading_deg": -175.062,
+        "takeover": {
+          "at_station_m": 29.30135763285992,
+          "entry_station_m": 47.255799999999994,
+          "takeover_station_m": 29.255799999999994,
+          "lateral_m": -0.07639901252238701,
+          "heading_deg": -0.1334322715549701,
+          "speed_mps": 4.920239292546952,
+          "approach_lane_id": "G_H_2_A_B:B1",
+          "bay_id": "PARK_G_H_2_A_B_R_04",
+          "source": "parking_approach"
+        },
+        "phases": [
+          "JUNCTION_APPROACH",
+          "JUNCTION_TRAVERSE",
+          "LANE_REACQUIRE",
+          "PARK_APPROACH",
+          "PARK_COMPLETE",
+          "PARK_CONFIRM",
+          "PARK_EXECUTE",
+          "ROAD_LANE_KEEP"
+        ],
+        "path_sources": [
+          "ego_corridor",
+          "junction_connector",
+          "junction_exit_lane",
+          "none",
+          "parking_approach",
+          "parking_trajectory"
+        ],
+        "road_cycles": 11215,
+        "parking_cycles": 2028,
+        "run_min_body_clearance_m": null
+      },
+      "coverage": {
+        "destination": "EXIT_G_H_2_A_B",
+        "bay": "PARK_G_H_2_A_B_R_04",
+        "bay_side": "right",
+        "bay_heading_deg": 180.0,
+        "bay_center": [
+          -236.5,
+          -158.75
+        ],
+        "segments": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00073",
+            "action": "straight",
+            "entry": "G_V_C_1_2:F0",
+            "exit": "G_V_C_2_3:F0",
+            "frames": 1413,
+            "seen": true
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00102",
+            "action": "right",
+            "entry": "G_V_C_2_3:F0",
+            "exit": "G_H_3_C_D:F0",
+            "frames": 2024,
+            "seen": true
+          },
+          {
+            "junction": "G_D3",
+            "connector": "G_D3:C00197",
+            "action": "right",
+            "entry": "G_H_3_C_D:F0",
+            "exit": "G_V_D_2_3:B0",
+            "frames": 1838,
+            "seen": true
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00164",
+            "action": "right",
+            "entry": "G_V_D_2_3:B0",
+            "exit": "G_H_2_C_D:B3",
+            "frames": 2433,
+            "seen": true
+          },
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00100",
+            "action": "straight",
+            "entry": "G_H_2_C_D:B3",
+            "exit": "G_H_2_B_C:B2",
+            "frames": 1609,
+            "seen": true
+          },
+          {
+            "junction": "G_B2",
+            "connector": "G_B2:C00020",
+            "action": "straight",
+            "entry": "G_H_2_B_C:B2",
+            "exit": "G_H_2_A_B:B1",
+            "frames": 1436,
+            "seen": true
+          }
+        ],
+        "lanes": [
+          {
+            "lane": "G_H_2_A_B:B1",
+            "road": "G_H_2_A_B",
+            "direction": "B",
+            "index": 1,
+            "count": 2
+          },
+          {
+            "lane": "G_H_2_B_C:B2",
+            "road": "G_H_2_B_C",
+            "direction": "B",
+            "index": 2,
+            "count": 3
+          },
+          {
+            "lane": "G_H_2_C_D:B3",
+            "road": "G_H_2_C_D",
+            "direction": "B",
+            "index": 3,
+            "count": 4
+          },
+          {
+            "lane": "G_H_3_C_D:F0",
+            "road": "G_H_3_C_D",
+            "direction": "F",
+            "index": 0,
+            "count": 1
+          },
+          {
+            "lane": "G_V_C_1_2:F0",
+            "road": "G_V_C_1_2",
+            "direction": "F",
+            "index": 0,
+            "count": 2
+          },
+          {
+            "lane": "G_V_C_2_3:F0",
+            "road": "G_V_C_2_3",
+            "direction": "F",
+            "index": 0,
+            "count": 3
+          },
+          {
+            "lane": "G_V_D_2_3:B0",
+            "road": "G_V_D_2_3",
+            "direction": "B",
+            "index": 0,
+            "count": 4
+          }
+        ],
+        "all_segments_seen": true,
+        "parked": true
+      }
+    },
+    "main11-formal-d07-p1": {
+      "status": "PASS",
+      "candidate": "ea1cb93c3aef58d14c7a6182c9c2110a2725816e",
+      "criteria": "e799e088a8ee18b183a92d1aa8ff1ecfd75dc51fc9955bb779490eee72bf9cf8",
+      "source_unchanged": true,
+      "destination": "EXIT_G_H_2_D_E",
+      "phase_tag": "p1",
+      "phase": {
+        "go_conditions": [],
+        "go_red_latched": false,
+        "go_red_track_id": null,
+        "go_red_remaining_m": null,
+        "first_red_hold_t": null,
+        "first_red_hold_s": null,
+        "red_hold_windows": 0
+      },
+      "parking": {
+        "destination_id": "EXIT_G_H_2_D_E",
+        "bay_id": "PARK_G_H_2_D_E_L_04",
+        "final_state": "PARKED",
+        "final_phase": "PARK_COMPLETE",
+        "final_x": 236.53,
+        "final_y": -137.748,
+        "final_heading_deg": 4.94,
+        "takeover": {
+          "at_station_m": 29.258812184524913,
+          "entry_station_m": 47.255799999999994,
+          "takeover_station_m": 29.255799999999994,
+          "lateral_m": -0.07350147419336395,
+          "heading_deg": -0.12950565863921232,
+          "speed_mps": 4.9202352376116965,
+          "approach_lane_id": "G_H_2_D_E:F2",
+          "bay_id": "PARK_G_H_2_D_E_L_04",
+          "source": "parking_approach"
+        },
+        "phases": [
+          "JUNCTION_APPROACH",
+          "JUNCTION_TRAVERSE",
+          "LANE_REACQUIRE",
+          "PARK_APPROACH",
+          "PARK_COMPLETE",
+          "PARK_CONFIRM",
+          "PARK_EXECUTE",
+          "ROAD_LANE_KEEP"
+        ],
+        "path_sources": [
+          "ego_corridor",
+          "junction_connector",
+          "junction_exit_lane",
+          "none",
+          "parking_approach",
+          "parking_trajectory"
+        ],
+        "road_cycles": 4708,
+        "parking_cycles": 2023,
+        "run_min_body_clearance_m": null
+      },
+      "coverage": {
+        "destination": "EXIT_G_H_2_D_E",
+        "bay": "PARK_G_H_2_D_E_L_04",
+        "bay_side": "left",
+        "bay_heading_deg": 0.0,
+        "bay_center": [
+          236.5,
+          -137.75
+        ],
+        "segments": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00077",
+            "action": "right",
+            "entry": "G_V_C_1_2:F0",
+            "exit": "G_H_2_C_D:F3",
+            "frames": 1645,
+            "seen": true
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00176",
+            "action": "straight",
+            "entry": "G_H_2_C_D:F3",
+            "exit": "G_H_2_D_E:F2",
+            "frames": 1509,
+            "seen": true
+          }
+        ],
+        "lanes": [
+          {
+            "lane": "G_H_2_C_D:F3",
+            "road": "G_H_2_C_D",
+            "direction": "F",
+            "index": 3,
+            "count": 4
+          },
+          {
+            "lane": "G_H_2_D_E:F2",
+            "road": "G_H_2_D_E",
+            "direction": "F",
+            "index": 2,
+            "count": 3
+          },
+          {
+            "lane": "G_V_C_1_2:F0",
+            "road": "G_V_C_1_2",
+            "direction": "F",
+            "index": 0,
+            "count": 2
+          }
+        ],
+        "all_segments_seen": true,
+        "parked": true
+      }
+    },
+    "main11-formal-d07-p2": {
+      "status": "PASS",
+      "candidate": "ea1cb93c3aef58d14c7a6182c9c2110a2725816e",
+      "criteria": "e799e088a8ee18b183a92d1aa8ff1ecfd75dc51fc9955bb779490eee72bf9cf8",
+      "source_unchanged": true,
+      "destination": "EXIT_G_H_2_D_E",
+      "phase_tag": "p2",
+      "phase": {
+        "go_conditions": [],
+        "go_red_latched": true,
+        "go_red_track_id": 1012,
+        "go_red_remaining_m": 113.9,
+        "first_red_hold_t": null,
+        "first_red_hold_s": null,
+        "red_hold_windows": 0
+      },
+      "parking": {
+        "destination_id": "EXIT_G_H_2_D_E",
+        "bay_id": "PARK_G_H_2_D_E_L_04",
+        "final_state": "PARKED",
+        "final_phase": "PARK_COMPLETE",
+        "final_x": 236.526,
+        "final_y": -137.748,
+        "final_heading_deg": 4.949,
+        "takeover": {
+          "at_station_m": 29.28531119816097,
+          "entry_station_m": 47.255799999999994,
+          "takeover_station_m": 29.255799999999994,
+          "lateral_m": -0.07320165252414768,
+          "heading_deg": -0.12924524288596348,
+          "speed_mps": 4.920236181816744,
+          "approach_lane_id": "G_H_2_D_E:F2",
+          "bay_id": "PARK_G_H_2_D_E_L_04",
+          "source": "parking_approach"
+        },
+        "phases": [
+          "JUNCTION_APPROACH",
+          "JUNCTION_TRAVERSE",
+          "LANE_REACQUIRE",
+          "PARK_APPROACH",
+          "PARK_COMPLETE",
+          "PARK_CONFIRM",
+          "PARK_EXECUTE",
+          "ROAD_LANE_KEEP"
+        ],
+        "path_sources": [
+          "ego_corridor",
+          "junction_connector",
+          "junction_exit_lane",
+          "none",
+          "parking_approach",
+          "parking_trajectory"
+        ],
+        "road_cycles": 4509,
+        "parking_cycles": 1981,
+        "run_min_body_clearance_m": null
+      },
+      "coverage": {
+        "destination": "EXIT_G_H_2_D_E",
+        "bay": "PARK_G_H_2_D_E_L_04",
+        "bay_side": "left",
+        "bay_heading_deg": 0.0,
+        "bay_center": [
+          236.5,
+          -137.75
+        ],
+        "segments": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00077",
+            "action": "right",
+            "entry": "G_V_C_1_2:F0",
+            "exit": "G_H_2_C_D:F3",
+            "frames": 1580,
+            "seen": true
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00176",
+            "action": "straight",
+            "entry": "G_H_2_C_D:F3",
+            "exit": "G_H_2_D_E:F2",
+            "frames": 1585,
+            "seen": true
+          }
+        ],
+        "lanes": [
+          {
+            "lane": "G_H_2_C_D:F3",
+            "road": "G_H_2_C_D",
+            "direction": "F",
+            "index": 3,
+            "count": 4
+          },
+          {
+            "lane": "G_H_2_D_E:F2",
+            "road": "G_H_2_D_E",
+            "direction": "F",
+            "index": 2,
+            "count": 3
+          },
+          {
+            "lane": "G_V_C_1_2:F0",
+            "road": "G_V_C_1_2",
+            "direction": "F",
+            "index": 0,
+            "count": 2
+          }
+        ],
+        "all_segments_seen": true,
+        "parked": true
+      }
+    },
+    "main11-formal-d08-p1": {
+      "status": "PASS",
+      "candidate": "ea1cb93c3aef58d14c7a6182c9c2110a2725816e",
+      "criteria": "e799e088a8ee18b183a92d1aa8ff1ecfd75dc51fc9955bb779490eee72bf9cf8",
+      "source_unchanged": true,
+      "destination": "EXIT_G_H_3_A_B",
+      "phase_tag": "p1",
+      "phase": {
+        "go_conditions": [],
+        "go_red_latched": false,
+        "go_red_track_id": null,
+        "go_red_remaining_m": null,
+        "first_red_hold_t": 61.44,
+        "first_red_hold_s": 5.05,
+        "red_hold_windows": 12
+      },
+      "parking": {
+        "destination_id": "EXIT_G_H_3_A_B",
+        "bay_id": "PARK_G_H_3_A_B_R_04",
+        "final_state": "PARKED",
+        "final_phase": "PARK_COMPLETE",
+        "final_x": -236.528,
+        "final_y": -12.252,
+        "final_heading_deg": -175.076,
+        "takeover": {
+          "at_station_m": 29.282972053589106,
+          "entry_station_m": 47.255799999999994,
+          "takeover_station_m": 29.255799999999994,
+          "lateral_m": 0.030945053267934952,
+          "heading_deg": -0.41691875658006905,
+          "speed_mps": 4.527796586505642,
+          "approach_lane_id": "G_H_3_A_B:B2",
+          "bay_id": "PARK_G_H_3_A_B_R_04",
+          "source": "parking_approach"
+        },
+        "phases": [
+          "JUNCTION_APPROACH",
+          "JUNCTION_TRAVERSE",
+          "LANE_REACQUIRE",
+          "PARK_APPROACH",
+          "PARK_COMPLETE",
+          "PARK_CONFIRM",
+          "PARK_EXECUTE",
+          "ROAD_LANE_KEEP"
+        ],
+        "path_sources": [
+          "ego_corridor",
+          "junction_connector",
+          "junction_exit_lane",
+          "none",
+          "parking_approach",
+          "parking_trajectory"
+        ],
+        "road_cycles": 12894,
+        "parking_cycles": 1997,
+        "run_min_body_clearance_m": null
+      },
+      "coverage": {
+        "destination": "EXIT_G_H_3_A_B",
+        "bay": "PARK_G_H_3_A_B_R_04",
+        "bay_side": "right",
+        "bay_heading_deg": 180.0,
+        "bay_center": [
+          -236.5,
+          -12.25
+        ],
+        "segments": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00073",
+            "action": "straight",
+            "entry": "G_V_C_1_2:F0",
+            "exit": "G_V_C_2_3:F0",
+            "frames": 1495,
+            "seen": true
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00102",
+            "action": "right",
+            "entry": "G_V_C_2_3:F0",
+            "exit": "G_H_3_C_D:F0",
+            "frames": 2142,
+            "seen": true
+          },
+          {
+            "junction": "G_D3",
+            "connector": "G_D3:C00197",
+            "action": "right",
+            "entry": "G_H_3_C_D:F0",
+            "exit": "G_V_D_2_3:B0",
+            "frames": 1838,
+            "seen": true
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00161",
+            "action": "right",
+            "entry": "G_V_D_2_3:B0",
+            "exit": "G_H_2_C_D:B0",
+            "frames": 2264,
+            "seen": true
+          },
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00096",
+            "action": "straight",
+            "entry": "G_H_2_C_D:B0",
+            "exit": "G_H_2_B_C:B0",
+            "frames": 1817,
+            "seen": true
+          },
+          {
+            "junction": "G_B2",
+            "connector": "G_B2:C00016",
+            "action": "right",
+            "entry": "G_H_2_B_C:B0",
+            "exit": "G_V_B_2_3:F1",
+            "frames": 1466,
+            "seen": true
+          },
+          {
+            "junction": "G_B3",
+            "connector": "G_B3:C00025",
+            "action": "left",
+            "entry": "G_V_B_2_3:F1",
+            "exit": "G_H_3_A_B:B2",
+            "frames": 2391,
+            "seen": true
+          }
+        ],
+        "lanes": [
+          {
+            "lane": "G_H_2_B_C:B0",
+            "road": "G_H_2_B_C",
+            "direction": "B",
+            "index": 0,
+            "count": 3
+          },
+          {
+            "lane": "G_H_2_C_D:B0",
+            "road": "G_H_2_C_D",
+            "direction": "B",
+            "index": 0,
+            "count": 4
+          },
+          {
+            "lane": "G_H_3_A_B:B2",
+            "road": "G_H_3_A_B",
+            "direction": "B",
+            "index": 2,
+            "count": 3
+          },
+          {
+            "lane": "G_H_3_C_D:F0",
+            "road": "G_H_3_C_D",
+            "direction": "F",
+            "index": 0,
+            "count": 1
+          },
+          {
+            "lane": "G_V_B_2_3:F1",
+            "road": "G_V_B_2_3",
+            "direction": "F",
+            "index": 1,
+            "count": 2
+          },
+          {
+            "lane": "G_V_C_1_2:F0",
+            "road": "G_V_C_1_2",
+            "direction": "F",
+            "index": 0,
+            "count": 2
+          },
+          {
+            "lane": "G_V_C_2_3:F0",
+            "road": "G_V_C_2_3",
+            "direction": "F",
+            "index": 0,
+            "count": 3
+          },
+          {
+            "lane": "G_V_D_2_3:B0",
+            "road": "G_V_D_2_3",
+            "direction": "B",
+            "index": 0,
+            "count": 4
+          }
+        ],
+        "all_segments_seen": true,
+        "parked": true
+      }
+    },
+    "main11-formal-d08-p2": {
+      "status": "PASS",
+      "candidate": "ea1cb93c3aef58d14c7a6182c9c2110a2725816e",
+      "criteria": "e799e088a8ee18b183a92d1aa8ff1ecfd75dc51fc9955bb779490eee72bf9cf8",
+      "source_unchanged": true,
+      "destination": "EXIT_G_H_3_A_B",
+      "phase_tag": "p2",
+      "phase": {
+        "go_conditions": [],
+        "go_red_latched": true,
+        "go_red_track_id": 1012,
+        "go_red_remaining_m": 113.8,
+        "first_red_hold_t": 90.41,
+        "first_red_hold_s": 4.08,
+        "red_hold_windows": 12
+      },
+      "parking": {
+        "destination_id": "EXIT_G_H_3_A_B",
+        "bay_id": "PARK_G_H_3_A_B_R_04",
+        "final_state": "PARKED",
+        "final_phase": "PARK_COMPLETE",
+        "final_x": -236.524,
+        "final_y": -12.252,
+        "final_heading_deg": -175.068,
+        "takeover": {
+          "at_station_m": 29.292597502678404,
+          "entry_station_m": 47.255799999999994,
+          "takeover_station_m": 29.255799999999994,
+          "lateral_m": 0.030850967814270543,
+          "heading_deg": -0.4162569078420114,
+          "speed_mps": 4.920148548302667,
+          "approach_lane_id": "G_H_3_A_B:B2",
+          "bay_id": "PARK_G_H_3_A_B_R_04",
+          "source": "parking_approach"
+        },
+        "phases": [
+          "JUNCTION_APPROACH",
+          "JUNCTION_TRAVERSE",
+          "LANE_REACQUIRE",
+          "PARK_APPROACH",
+          "PARK_COMPLETE",
+          "PARK_CONFIRM",
+          "PARK_EXECUTE",
+          "ROAD_LANE_KEEP"
+        ],
+        "path_sources": [
+          "ego_corridor",
+          "junction_connector",
+          "junction_exit_lane",
+          "none",
+          "parking_approach",
+          "parking_trajectory"
+        ],
+        "road_cycles": 12882,
+        "parking_cycles": 1971,
+        "run_min_body_clearance_m": null
+      },
+      "coverage": {
+        "destination": "EXIT_G_H_3_A_B",
+        "bay": "PARK_G_H_3_A_B_R_04",
+        "bay_side": "right",
+        "bay_heading_deg": 180.0,
+        "bay_center": [
+          -236.5,
+          -12.25
+        ],
+        "segments": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00073",
+            "action": "straight",
+            "entry": "G_V_C_1_2:F0",
+            "exit": "G_V_C_2_3:F0",
+            "frames": 1413,
+            "seen": true
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00102",
+            "action": "right",
+            "entry": "G_V_C_2_3:F0",
+            "exit": "G_H_3_C_D:F0",
+            "frames": 2045,
+            "seen": true
+          },
+          {
+            "junction": "G_D3",
+            "connector": "G_D3:C00197",
+            "action": "right",
+            "entry": "G_H_3_C_D:F0",
+            "exit": "G_V_D_2_3:B0",
+            "frames": 1837,
+            "seen": true
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00161",
+            "action": "right",
+            "entry": "G_V_D_2_3:B0",
+            "exit": "G_H_2_C_D:B0",
+            "frames": 2265,
+            "seen": true
+          },
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00096",
+            "action": "straight",
+            "entry": "G_H_2_C_D:B0",
+            "exit": "G_H_2_B_C:B0",
+            "frames": 1815,
+            "seen": true
+          },
+          {
+            "junction": "G_B2",
+            "connector": "G_B2:C00016",
+            "action": "right",
+            "entry": "G_H_2_B_C:B0",
+            "exit": "G_V_B_2_3:F1",
+            "frames": 1466,
+            "seen": true
+          },
+          {
+            "junction": "G_B3",
+            "connector": "G_B3:C00025",
+            "action": "left",
+            "entry": "G_V_B_2_3:F1",
+            "exit": "G_H_3_A_B:B2",
+            "frames": 2383,
+            "seen": true
+          }
+        ],
+        "lanes": [
+          {
+            "lane": "G_H_2_B_C:B0",
+            "road": "G_H_2_B_C",
+            "direction": "B",
+            "index": 0,
+            "count": 3
+          },
+          {
+            "lane": "G_H_2_C_D:B0",
+            "road": "G_H_2_C_D",
+            "direction": "B",
+            "index": 0,
+            "count": 4
+          },
+          {
+            "lane": "G_H_3_A_B:B2",
+            "road": "G_H_3_A_B",
+            "direction": "B",
+            "index": 2,
+            "count": 3
+          },
+          {
+            "lane": "G_H_3_C_D:F0",
+            "road": "G_H_3_C_D",
+            "direction": "F",
+            "index": 0,
+            "count": 1
+          },
+          {
+            "lane": "G_V_B_2_3:F1",
+            "road": "G_V_B_2_3",
+            "direction": "F",
+            "index": 1,
+            "count": 2
+          },
+          {
+            "lane": "G_V_C_1_2:F0",
+            "road": "G_V_C_1_2",
+            "direction": "F",
+            "index": 0,
+            "count": 2
+          },
+          {
+            "lane": "G_V_C_2_3:F0",
+            "road": "G_V_C_2_3",
+            "direction": "F",
+            "index": 0,
+            "count": 3
+          },
+          {
+            "lane": "G_V_D_2_3:B0",
+            "road": "G_V_D_2_3",
+            "direction": "B",
+            "index": 0,
+            "count": 4
+          }
+        ],
+        "all_segments_seen": true,
+        "parked": true
+      }
+    },
+    "main11-formal-d09-p1": {
+      "status": "PASS",
+      "candidate": "ea1cb93c3aef58d14c7a6182c9c2110a2725816e",
+      "criteria": "e799e088a8ee18b183a92d1aa8ff1ecfd75dc51fc9955bb779490eee72bf9cf8",
+      "source_unchanged": true,
+      "destination": "EXIT_G_H_3_D_E",
+      "phase_tag": "p1",
+      "phase": {
+        "go_conditions": [],
+        "go_red_latched": false,
+        "go_red_track_id": null,
+        "go_red_remaining_m": null,
+        "first_red_hold_t": 61.45,
+        "first_red_hold_s": 5.04,
+        "red_hold_windows": 4
+      },
+      "parking": {
+        "destination_id": "EXIT_G_H_3_D_E",
+        "bay_id": "PARK_G_H_3_D_E_L_04",
+        "final_state": "PARKED",
+        "final_phase": "PARK_COMPLETE",
+        "final_x": 236.551,
+        "final_y": 8.755,
+        "final_heading_deg": 4.863,
+        "takeover": {
+          "at_station_m": 29.273959425892627,
+          "entry_station_m": 47.255799999999994,
+          "takeover_station_m": 29.255799999999994,
+          "lateral_m": 0.018165769831885115,
+          "heading_deg": -0.0798162512874268,
+          "speed_mps": 4.919915306691586,
+          "approach_lane_id": "G_H_3_D_E:F1",
+          "bay_id": "PARK_G_H_3_D_E_L_04",
+          "source": "parking_approach"
+        },
+        "phases": [
+          "JUNCTION_APPROACH",
+          "JUNCTION_TRAVERSE",
+          "LANE_REACQUIRE",
+          "PARK_APPROACH",
+          "PARK_COMPLETE",
+          "PARK_CONFIRM",
+          "PARK_EXECUTE",
+          "ROAD_LANE_KEEP"
+        ],
+        "path_sources": [
+          "ego_corridor",
+          "junction_connector",
+          "junction_exit_lane",
+          "none",
+          "parking_approach",
+          "parking_trajectory"
+        ],
+        "road_cycles": 9576,
+        "parking_cycles": 1981,
+        "run_min_body_clearance_m": null
+      },
+      "coverage": {
+        "destination": "EXIT_G_H_3_D_E",
+        "bay": "PARK_G_H_3_D_E_L_04",
+        "bay_side": "left",
+        "bay_heading_deg": 0.0,
+        "bay_center": [
+          236.5,
+          8.75
+        ],
+        "segments": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00073",
+            "action": "straight",
+            "entry": "G_V_C_1_2:F0",
+            "exit": "G_V_C_2_3:F0",
+            "frames": 1474,
+            "seen": true
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00101",
+            "action": "straight",
+            "entry": "G_V_C_2_3:F0",
+            "exit": "G_V_C_3_4:F0",
+            "frames": 2142,
+            "seen": true
+          },
+          {
+            "junction": "G_C4",
+            "connector": "G_C4:C00126",
+            "action": "right",
+            "entry": "G_V_C_3_4:F0",
+            "exit": "G_H_4_C_D:F0",
+            "frames": 2146,
+            "seen": true
+          },
+          {
+            "junction": "G_D4",
+            "connector": "G_D4:C00221",
+            "action": "right",
+            "entry": "G_H_4_C_D:F0",
+            "exit": "G_V_D_3_4:B2",
+            "frames": 1920,
+            "seen": true
+          },
+          {
+            "junction": "G_D3",
+            "connector": "G_D3:C00196",
+            "action": "left",
+            "entry": "G_V_D_3_4:B2",
+            "exit": "G_H_3_D_E:F1",
+            "frames": 2085,
+            "seen": true
+          }
+        ],
+        "lanes": [
+          {
+            "lane": "G_H_3_D_E:F1",
+            "road": "G_H_3_D_E",
+            "direction": "F",
+            "index": 1,
+            "count": 2
+          },
+          {
+            "lane": "G_H_4_C_D:F0",
+            "road": "G_H_4_C_D",
+            "direction": "F",
+            "index": 0,
+            "count": 2
+          },
+          {
+            "lane": "G_V_C_1_2:F0",
+            "road": "G_V_C_1_2",
+            "direction": "F",
+            "index": 0,
+            "count": 2
+          },
+          {
+            "lane": "G_V_C_2_3:F0",
+            "road": "G_V_C_2_3",
+            "direction": "F",
+            "index": 0,
+            "count": 3
+          },
+          {
+            "lane": "G_V_C_3_4:F0",
+            "road": "G_V_C_3_4",
+            "direction": "F",
+            "index": 0,
+            "count": 4
+          },
+          {
+            "lane": "G_V_D_3_4:B2",
+            "road": "G_V_D_3_4",
+            "direction": "B",
+            "index": 2,
+            "count": 3
+          }
+        ],
+        "all_segments_seen": true,
+        "parked": true
+      }
+    },
+    "main11-formal-d09-p2": {
+      "status": "PASS",
+      "candidate": "ea1cb93c3aef58d14c7a6182c9c2110a2725816e",
+      "criteria": "e799e088a8ee18b183a92d1aa8ff1ecfd75dc51fc9955bb779490eee72bf9cf8",
+      "source_unchanged": true,
+      "destination": "EXIT_G_H_3_D_E",
+      "phase_tag": "p2",
+      "phase": {
+        "go_conditions": [],
+        "go_red_latched": true,
+        "go_red_track_id": 1012,
+        "go_red_remaining_m": 113.9,
+        "first_red_hold_t": 90.62,
+        "first_red_hold_s": 3.87,
+        "red_hold_windows": 4
+      },
+      "parking": {
+        "destination_id": "EXIT_G_H_3_D_E",
+        "bay_id": "PARK_G_H_3_D_E_L_04",
+        "final_state": "PARKED",
+        "final_phase": "PARK_COMPLETE",
+        "final_x": 236.539,
+        "final_y": 8.754,
+        "final_heading_deg": 4.881,
+        "takeover": {
+          "at_station_m": 29.274095667449643,
+          "entry_station_m": 47.255799999999994,
+          "takeover_station_m": 29.255799999999994,
+          "lateral_m": 0.018138930462082037,
+          "heading_deg": -0.07980029126229181,
+          "speed_mps": 4.919914867257139,
+          "approach_lane_id": "G_H_3_D_E:F1",
+          "bay_id": "PARK_G_H_3_D_E_L_04",
+          "source": "parking_approach"
+        },
+        "phases": [
+          "JUNCTION_APPROACH",
+          "JUNCTION_TRAVERSE",
+          "LANE_REACQUIRE",
+          "PARK_APPROACH",
+          "PARK_COMPLETE",
+          "PARK_CONFIRM",
+          "PARK_EXECUTE",
+          "ROAD_LANE_KEEP"
+        ],
+        "path_sources": [
+          "ego_corridor",
+          "junction_connector",
+          "junction_exit_lane",
+          "none",
+          "parking_approach",
+          "parking_trajectory"
+        ],
+        "road_cycles": 9567,
+        "parking_cycles": 1982,
+        "run_min_body_clearance_m": null
+      },
+      "coverage": {
+        "destination": "EXIT_G_H_3_D_E",
+        "bay": "PARK_G_H_3_D_E_L_04",
+        "bay_side": "left",
+        "bay_heading_deg": 0.0,
+        "bay_center": [
+          236.5,
+          8.75
+        ],
+        "segments": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00073",
+            "action": "straight",
+            "entry": "G_V_C_1_2:F0",
+            "exit": "G_V_C_2_3:F0",
+            "frames": 1413,
+            "seen": true
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00101",
+            "action": "straight",
+            "entry": "G_V_C_2_3:F0",
+            "exit": "G_V_C_3_4:F0",
+            "frames": 2025,
+            "seen": true
+          },
+          {
+            "junction": "G_C4",
+            "connector": "G_C4:C00126",
+            "action": "right",
+            "entry": "G_V_C_3_4:F0",
+            "exit": "G_H_4_C_D:F0",
+            "frames": 2152,
+            "seen": true
+          },
+          {
+            "junction": "G_D4",
+            "connector": "G_D4:C00221",
+            "action": "right",
+            "entry": "G_H_4_C_D:F0",
+            "exit": "G_V_D_3_4:B2",
+            "frames": 1913,
+            "seen": true
+          },
+          {
+            "junction": "G_D3",
+            "connector": "G_D3:C00196",
+            "action": "left",
+            "entry": "G_V_D_3_4:B2",
+            "exit": "G_H_3_D_E:F1",
+            "frames": 2085,
+            "seen": true
+          }
+        ],
+        "lanes": [
+          {
+            "lane": "G_H_3_D_E:F1",
+            "road": "G_H_3_D_E",
+            "direction": "F",
+            "index": 1,
+            "count": 2
+          },
+          {
+            "lane": "G_H_4_C_D:F0",
+            "road": "G_H_4_C_D",
+            "direction": "F",
+            "index": 0,
+            "count": 2
+          },
+          {
+            "lane": "G_V_C_1_2:F0",
+            "road": "G_V_C_1_2",
+            "direction": "F",
+            "index": 0,
+            "count": 2
+          },
+          {
+            "lane": "G_V_C_2_3:F0",
+            "road": "G_V_C_2_3",
+            "direction": "F",
+            "index": 0,
+            "count": 3
+          },
+          {
+            "lane": "G_V_C_3_4:F0",
+            "road": "G_V_C_3_4",
+            "direction": "F",
+            "index": 0,
+            "count": 4
+          },
+          {
+            "lane": "G_V_D_3_4:B2",
+            "road": "G_V_D_3_4",
+            "direction": "B",
+            "index": 2,
+            "count": 3
+          }
+        ],
+        "all_segments_seen": true,
+        "parked": true
+      }
+    },
+    "main11-formal-d10-p1": {
+      "status": "PASS",
+      "candidate": "ea1cb93c3aef58d14c7a6182c9c2110a2725816e",
+      "criteria": "e799e088a8ee18b183a92d1aa8ff1ecfd75dc51fc9955bb779490eee72bf9cf8",
+      "source_unchanged": true,
+      "destination": "EXIT_G_H_4_A_B",
+      "phase_tag": "p1",
+      "phase": {
+        "go_conditions": [],
+        "go_red_latched": false,
+        "go_red_track_id": null,
+        "go_red_remaining_m": null,
+        "first_red_hold_t": 62.3,
+        "first_red_hold_s": 1.19,
+        "red_hold_windows": 10
+      },
+      "parking": {
+        "destination_id": "EXIT_G_H_4_A_B",
+        "bay_id": "PARK_G_H_4_A_B_R_04",
+        "final_state": "PARKED",
+        "final_phase": "PARK_COMPLETE",
+        "final_x": -236.538,
+        "final_y": 134.247,
+        "final_heading_deg": -175.081,
+        "takeover": {
+          "at_station_m": 29.284100149998068,
+          "entry_station_m": 47.255799999999994,
+          "takeover_station_m": 29.255799999999994,
+          "lateral_m": -0.09516902761384927,
+          "heading_deg": -0.12343223603155903,
+          "speed_mps": 4.9202582241710635,
+          "approach_lane_id": "G_H_4_A_B:B3",
+          "bay_id": "PARK_G_H_4_A_B_R_04",
+          "source": "parking_approach"
+        },
+        "phases": [
+          "JUNCTION_APPROACH",
+          "JUNCTION_TRAVERSE",
+          "LANE_REACQUIRE",
+          "PARK_APPROACH",
+          "PARK_COMPLETE",
+          "PARK_CONFIRM",
+          "PARK_EXECUTE",
+          "ROAD_LANE_KEEP"
+        ],
+        "path_sources": [
+          "ego_corridor",
+          "junction_connector",
+          "junction_exit_lane",
+          "none",
+          "parking_approach",
+          "parking_trajectory"
+        ],
+        "road_cycles": 11423,
+        "parking_cycles": 1985,
+        "run_min_body_clearance_m": null
+      },
+      "coverage": {
+        "destination": "EXIT_G_H_4_A_B",
+        "bay": "PARK_G_H_4_A_B_R_04",
+        "bay_side": "right",
+        "bay_heading_deg": 180.0,
+        "bay_center": [
+          -236.5,
+          134.25
+        ],
+        "segments": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00077",
+            "action": "right",
+            "entry": "G_V_C_1_2:F0",
+            "exit": "G_H_2_C_D:F3",
+            "frames": 1625,
+            "seen": true
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00175",
+            "action": "left",
+            "entry": "G_H_2_C_D:F3",
+            "exit": "G_V_D_2_3:F3",
+            "frames": 1585,
+            "seen": true
+          },
+          {
+            "junction": "G_D3",
+            "connector": "G_D3:C00190",
+            "action": "straight",
+            "entry": "G_V_D_2_3:F3",
+            "exit": "G_V_D_3_4:F2",
+            "frames": 1448,
+            "seen": true
+          },
+          {
+            "junction": "G_D4",
+            "connector": "G_D4:C00213",
+            "action": "left",
+            "entry": "G_V_D_3_4:F2",
+            "exit": "G_H_4_C_D:B1",
+            "frames": 2104,
+            "seen": true
+          },
+          {
+            "junction": "G_C4",
+            "connector": "G_C4:C00152",
+            "action": "straight",
+            "entry": "G_H_4_C_D:B1",
+            "exit": "G_H_4_B_C:B2",
+            "frames": 1767,
+            "seen": true
+          },
+          {
+            "junction": "G_B4",
+            "connector": "G_B4:C00072",
+            "action": "straight",
+            "entry": "G_H_4_B_C:B2",
+            "exit": "G_H_4_A_B:B3",
+            "frames": 1436,
+            "seen": true
+          }
+        ],
+        "lanes": [
+          {
+            "lane": "G_H_2_C_D:F3",
+            "road": "G_H_2_C_D",
+            "direction": "F",
+            "index": 3,
+            "count": 4
+          },
+          {
+            "lane": "G_H_4_A_B:B3",
+            "road": "G_H_4_A_B",
+            "direction": "B",
+            "index": 3,
+            "count": 4
+          },
+          {
+            "lane": "G_H_4_B_C:B2",
+            "road": "G_H_4_B_C",
+            "direction": "B",
+            "index": 2,
+            "count": 3
+          },
+          {
+            "lane": "G_H_4_C_D:B1",
+            "road": "G_H_4_C_D",
+            "direction": "B",
+            "index": 1,
+            "count": 2
+          },
+          {
+            "lane": "G_V_C_1_2:F0",
+            "road": "G_V_C_1_2",
+            "direction": "F",
+            "index": 0,
+            "count": 2
+          },
+          {
+            "lane": "G_V_D_2_3:F3",
+            "road": "G_V_D_2_3",
+            "direction": "F",
+            "index": 3,
+            "count": 4
+          },
+          {
+            "lane": "G_V_D_3_4:F2",
+            "road": "G_V_D_3_4",
+            "direction": "F",
+            "index": 2,
+            "count": 3
+          }
+        ],
+        "all_segments_seen": true,
+        "parked": true
+      }
+    },
+    "main11-formal-d10-p2": {
+      "status": "PASS",
+      "candidate": "ea1cb93c3aef58d14c7a6182c9c2110a2725816e",
+      "criteria": "e799e088a8ee18b183a92d1aa8ff1ecfd75dc51fc9955bb779490eee72bf9cf8",
+      "source_unchanged": true,
+      "destination": "EXIT_G_H_4_A_B",
+      "phase_tag": "p2",
+      "phase": {
+        "go_conditions": [],
+        "go_red_latched": true,
+        "go_red_track_id": 1012,
+        "go_red_remaining_m": 113.9,
+        "first_red_hold_t": 154.78,
+        "first_red_hold_s": 5.71,
+        "red_hold_windows": 9
+      },
+      "parking": {
+        "destination_id": "EXIT_G_H_4_A_B",
+        "bay_id": "PARK_G_H_4_A_B_R_04",
+        "final_state": "PARKED",
+        "final_phase": "PARK_COMPLETE",
+        "final_x": -236.538,
+        "final_y": 134.246,
+        "final_heading_deg": -175.083,
+        "takeover": {
+          "at_station_m": 29.274274380439152,
+          "entry_station_m": 47.255799999999994,
+          "takeover_station_m": 29.255799999999994,
+          "lateral_m": -0.09538423922040806,
+          "heading_deg": -0.12456497694624799,
+          "speed_mps": 4.920257557522779,
+          "approach_lane_id": "G_H_4_A_B:B3",
+          "bay_id": "PARK_G_H_4_A_B_R_04",
+          "source": "parking_approach"
+        },
+        "phases": [
+          "JUNCTION_APPROACH",
+          "JUNCTION_TRAVERSE",
+          "LANE_REACQUIRE",
+          "PARK_APPROACH",
+          "PARK_COMPLETE",
+          "PARK_CONFIRM",
+          "PARK_EXECUTE",
+          "ROAD_LANE_KEEP"
+        ],
+        "path_sources": [
+          "ego_corridor",
+          "junction_connector",
+          "junction_exit_lane",
+          "none",
+          "parking_approach",
+          "parking_trajectory"
+        ],
+        "road_cycles": 11386,
+        "parking_cycles": 1998,
+        "run_min_body_clearance_m": null
+      },
+      "coverage": {
+        "destination": "EXIT_G_H_4_A_B",
+        "bay": "PARK_G_H_4_A_B_R_04",
+        "bay_side": "right",
+        "bay_heading_deg": 180.0,
+        "bay_center": [
+          -236.5,
+          134.25
+        ],
+        "segments": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00077",
+            "action": "right",
+            "entry": "G_V_C_1_2:F0",
+            "exit": "G_H_2_C_D:F3",
+            "frames": 1580,
+            "seen": true
+          },
+          {
+            "junction": "G_D2",
+            "connector": "G_D2:C00175",
+            "action": "left",
+            "entry": "G_H_2_C_D:F3",
+            "exit": "G_V_D_2_3:F3",
+            "frames": 1418,
+            "seen": true
+          },
+          {
+            "junction": "G_D3",
+            "connector": "G_D3:C00190",
+            "action": "straight",
+            "entry": "G_V_D_2_3:F3",
+            "exit": "G_V_D_3_4:F2",
+            "frames": 1478,
+            "seen": true
+          },
+          {
+            "junction": "G_D4",
+            "connector": "G_D4:C00213",
+            "action": "left",
+            "entry": "G_V_D_3_4:F2",
+            "exit": "G_H_4_C_D:B1",
+            "frames": 2135,
+            "seen": true
+          },
+          {
+            "junction": "G_C4",
+            "connector": "G_C4:C00152",
+            "action": "straight",
+            "entry": "G_H_4_C_D:B1",
+            "exit": "G_H_4_B_C:B2",
+            "frames": 1767,
+            "seen": true
+          },
+          {
+            "junction": "G_B4",
+            "connector": "G_B4:C00072",
+            "action": "straight",
+            "entry": "G_H_4_B_C:B2",
+            "exit": "G_H_4_A_B:B3",
+            "frames": 1433,
+            "seen": true
+          }
+        ],
+        "lanes": [
+          {
+            "lane": "G_H_2_C_D:F3",
+            "road": "G_H_2_C_D",
+            "direction": "F",
+            "index": 3,
+            "count": 4
+          },
+          {
+            "lane": "G_H_4_A_B:B3",
+            "road": "G_H_4_A_B",
+            "direction": "B",
+            "index": 3,
+            "count": 4
+          },
+          {
+            "lane": "G_H_4_B_C:B2",
+            "road": "G_H_4_B_C",
+            "direction": "B",
+            "index": 2,
+            "count": 3
+          },
+          {
+            "lane": "G_H_4_C_D:B1",
+            "road": "G_H_4_C_D",
+            "direction": "B",
+            "index": 1,
+            "count": 2
+          },
+          {
+            "lane": "G_V_C_1_2:F0",
+            "road": "G_V_C_1_2",
+            "direction": "F",
+            "index": 0,
+            "count": 2
+          },
+          {
+            "lane": "G_V_D_2_3:F3",
+            "road": "G_V_D_2_3",
+            "direction": "F",
+            "index": 3,
+            "count": 4
+          },
+          {
+            "lane": "G_V_D_3_4:F2",
+            "road": "G_V_D_3_4",
+            "direction": "F",
+            "index": 2,
+            "count": 3
+          }
+        ],
+        "all_segments_seen": true,
+        "parked": true
+      }
+    },
+    "main11-formal-d11-p1": {
+      "status": "PASS",
+      "candidate": "ea1cb93c3aef58d14c7a6182c9c2110a2725816e",
+      "criteria": "e799e088a8ee18b183a92d1aa8ff1ecfd75dc51fc9955bb779490eee72bf9cf8",
+      "source_unchanged": true,
+      "destination": "EXIT_G_H_4_D_E",
+      "phase_tag": "p1",
+      "phase": {
+        "go_conditions": [
+          [
+            "unknown",
+            null
+          ]
+        ],
+        "go_red_latched": false,
+        "go_red_track_id": null,
+        "go_red_remaining_m": null,
+        "first_red_hold_t": 61.48,
+        "first_red_hold_s": 5.01,
+        "red_hold_windows": 3
+      },
+      "parking": {
+        "destination_id": "EXIT_G_H_4_D_E",
+        "bay_id": "PARK_G_H_4_D_E_L_04",
+        "final_state": "PARKED",
+        "final_phase": "PARK_COMPLETE",
+        "final_x": 236.533,
+        "final_y": 155.253,
+        "final_heading_deg": 4.895,
+        "takeover": {
+          "at_station_m": 29.27014013501332,
+          "entry_station_m": 47.255799999999994,
+          "takeover_station_m": 29.255799999999994,
+          "lateral_m": 0.02293242766617709,
+          "heading_deg": 0.04124905618800802,
+          "speed_mps": 4.920240388590459,
+          "approach_lane_id": "G_H_4_D_E:F0",
+          "bay_id": "PARK_G_H_4_D_E_L_04",
+          "source": "parking_approach"
+        },
+        "phases": [
+          "JUNCTION_APPROACH",
+          "JUNCTION_TRAVERSE",
+          "LANE_REACQUIRE",
+          "PARK_APPROACH",
+          "PARK_COMPLETE",
+          "PARK_CONFIRM",
+          "PARK_EXECUTE",
+          "ROAD_LANE_KEEP"
+        ],
+        "path_sources": [
+          "ego_corridor",
+          "junction_connector",
+          "junction_exit_lane",
+          "none",
+          "parking_approach",
+          "parking_trajectory"
+        ],
+        "road_cycles": 7900,
+        "parking_cycles": 2005,
+        "run_min_body_clearance_m": null
+      },
+      "coverage": {
+        "destination": "EXIT_G_H_4_D_E",
+        "bay": "PARK_G_H_4_D_E_L_04",
+        "bay_side": "left",
+        "bay_heading_deg": 0.0,
+        "bay_center": [
+          236.5,
+          155.25
+        ],
+        "segments": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00073",
+            "action": "straight",
+            "entry": "G_V_C_1_2:F0",
+            "exit": "G_V_C_2_3:F0",
+            "frames": 1518,
+            "seen": true
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00101",
+            "action": "straight",
+            "entry": "G_V_C_2_3:F0",
+            "exit": "G_V_C_3_4:F0",
+            "frames": 2139,
+            "seen": true
+          },
+          {
+            "junction": "G_C4",
+            "connector": "G_C4:C00126",
+            "action": "right",
+            "entry": "G_V_C_3_4:F0",
+            "exit": "G_H_4_C_D:F0",
+            "frames": 2143,
+            "seen": true
+          },
+          {
+            "junction": "G_D4",
+            "connector": "G_D4:C00222",
+            "action": "straight",
+            "entry": "G_H_4_C_D:F0",
+            "exit": "G_H_4_D_E:F0",
+            "frames": 1839,
+            "seen": true
+          }
+        ],
+        "lanes": [
+          {
+            "lane": "G_H_4_C_D:F0",
+            "road": "G_H_4_C_D",
+            "direction": "F",
+            "index": 0,
+            "count": 2
+          },
+          {
+            "lane": "G_H_4_D_E:F0",
+            "road": "G_H_4_D_E",
+            "direction": "F",
+            "index": 0,
+            "count": 1
+          },
+          {
+            "lane": "G_V_C_1_2:F0",
+            "road": "G_V_C_1_2",
+            "direction": "F",
+            "index": 0,
+            "count": 2
+          },
+          {
+            "lane": "G_V_C_2_3:F0",
+            "road": "G_V_C_2_3",
+            "direction": "F",
+            "index": 0,
+            "count": 3
+          },
+          {
+            "lane": "G_V_C_3_4:F0",
+            "road": "G_V_C_3_4",
+            "direction": "F",
+            "index": 0,
+            "count": 4
+          }
+        ],
+        "all_segments_seen": true,
+        "parked": true
+      }
+    },
+    "main11-formal-d11-p2": {
+      "status": "PASS",
+      "candidate": "ea1cb93c3aef58d14c7a6182c9c2110a2725816e",
+      "criteria": "e799e088a8ee18b183a92d1aa8ff1ecfd75dc51fc9955bb779490eee72bf9cf8",
+      "source_unchanged": true,
+      "destination": "EXIT_G_H_4_D_E",
+      "phase_tag": "p2",
+      "phase": {
+        "go_conditions": [],
+        "go_red_latched": true,
+        "go_red_track_id": 1012,
+        "go_red_remaining_m": 113.8,
+        "first_red_hold_t": 90.41,
+        "first_red_hold_s": 4.08,
+        "red_hold_windows": 3
+      },
+      "parking": {
+        "destination_id": "EXIT_G_H_4_D_E",
+        "bay_id": "PARK_G_H_4_D_E_L_04",
+        "final_state": "PARKED",
+        "final_phase": "PARK_COMPLETE",
+        "final_x": 236.536,
+        "final_y": 155.253,
+        "final_heading_deg": 4.895,
+        "takeover": {
+          "at_station_m": 29.269878106750582,
+          "entry_station_m": 47.255799999999994,
+          "takeover_station_m": 29.255799999999994,
+          "lateral_m": 0.02263104370177871,
+          "heading_deg": 0.04218416370965225,
+          "speed_mps": 4.920240467452352,
+          "approach_lane_id": "G_H_4_D_E:F0",
+          "bay_id": "PARK_G_H_4_D_E_L_04",
+          "source": "parking_approach"
+        },
+        "phases": [
+          "JUNCTION_APPROACH",
+          "JUNCTION_TRAVERSE",
+          "LANE_REACQUIRE",
+          "PARK_APPROACH",
+          "PARK_COMPLETE",
+          "PARK_CONFIRM",
+          "PARK_EXECUTE",
+          "ROAD_LANE_KEEP"
+        ],
+        "path_sources": [
+          "ego_corridor",
+          "junction_connector",
+          "junction_exit_lane",
+          "none",
+          "parking_approach",
+          "parking_trajectory"
+        ],
+        "road_cycles": 7948,
+        "parking_cycles": 2000,
+        "run_min_body_clearance_m": null
+      },
+      "coverage": {
+        "destination": "EXIT_G_H_4_D_E",
+        "bay": "PARK_G_H_4_D_E_L_04",
+        "bay_side": "left",
+        "bay_heading_deg": 0.0,
+        "bay_center": [
+          236.5,
+          155.25
+        ],
+        "segments": [
+          {
+            "junction": "G_C2",
+            "connector": "G_C2:C00073",
+            "action": "straight",
+            "entry": "G_V_C_1_2:F0",
+            "exit": "G_V_C_2_3:F0",
+            "frames": 1413,
+            "seen": true
+          },
+          {
+            "junction": "G_C3",
+            "connector": "G_C3:C00101",
+            "action": "straight",
+            "entry": "G_V_C_2_3:F0",
+            "exit": "G_V_C_3_4:F0",
+            "frames": 2046,
+            "seen": true
+          },
+          {
+            "junction": "G_C4",
+            "connector": "G_C4:C00126",
+            "action": "right",
+            "entry": "G_V_C_3_4:F0",
+            "exit": "G_H_4_C_D:F0",
+            "frames": 2092,
+            "seen": true
+          },
+          {
+            "junction": "G_D4",
+            "connector": "G_D4:C00222",
+            "action": "straight",
+            "entry": "G_H_4_C_D:F0",
+            "exit": "G_H_4_D_E:F0",
+            "frames": 1832,
+            "seen": true
+          }
+        ],
+        "lanes": [
+          {
+            "lane": "G_H_4_C_D:F0",
+            "road": "G_H_4_C_D",
+            "direction": "F",
+            "index": 0,
+            "count": 2
+          },
+          {
+            "lane": "G_H_4_D_E:F0",
+            "road": "G_H_4_D_E",
+            "direction": "F",
+            "index": 0,
+            "count": 1
+          },
+          {
+            "lane": "G_V_C_1_2:F0",
+            "road": "G_V_C_1_2",
+            "direction": "F",
+            "index": 0,
+            "count": 2
+          },
+          {
+            "lane": "G_V_C_2_3:F0",
+            "road": "G_V_C_2_3",
+            "direction": "F",
+            "index": 0,
+            "count": 3
+          },
+          {
+            "lane": "G_V_C_3_4:F0",
+            "road": "G_V_C_3_4",
+            "direction": "F",
+            "index": 0,
+            "count": 4
+          }
+        ],
+        "all_segments_seen": true,
+        "parked": true
+      }
+    }
+  },
+  "matrix": [
+    {
+      "label": "D1",
+      "destination": "EXIT_G_V_B_1_2",
+      "bay": "PARK_G_V_B_1_2_R_04",
+      "bay_side": "right",
+      "phase_a": "PARKED",
+      "phase_b": "PARKED",
+      "phase_a_phase": "PARK_COMPLETE",
+      "phase_b_phase": "PARK_COMPLETE",
+      "light_a": {
+        "go_conditions": [
+          [
+            "unknown",
+            null
+          ]
+        ],
+        "go_red_latched": false,
+        "go_red_track_id": null,
+        "go_red_remaining_m": null,
+        "first_red_hold_t": 61.48,
+        "first_red_hold_s": 5.01,
+        "red_hold_windows": 12
+      },
+      "light_b": {
+        "go_conditions": [],
+        "go_red_latched": true,
+        "go_red_track_id": 1012,
+        "go_red_remaining_m": 113.8,
+        "first_red_hold_t": 90.41,
+        "first_red_hold_s": 4.08,
+        "red_hold_windows": 12
+      },
+      "light_different": true,
+      "final_x_a": -144.748,
+      "final_y_a": -236.525,
+      "final_heading_a": -85.103,
+      "bay_center": [
+        -144.75,
+        -236.5
+      ],
+      "bay_heading": -90.0,
+      "position_error_a": 0.025,
+      "heading_error_a": 4.9,
+      "position_error_b": 0.028,
+      "heading_error_b": 4.9
+    },
+    {
+      "label": "D2",
+      "destination": "EXIT_G_V_B_4_5",
+      "bay": "PARK_G_V_B_4_5_L_04",
+      "bay_side": "left",
+      "phase_a": "PARKED",
+      "phase_b": "PARKED",
+      "phase_a_phase": "PARK_COMPLETE",
+      "phase_b_phase": "PARK_COMPLETE",
+      "light_a": {
+        "go_conditions": [],
+        "go_red_latched": false,
+        "go_red_track_id": null,
+        "go_red_remaining_m": null,
+        "first_red_hold_t": 128.56,
+        "first_red_hold_s": 0.93,
+        "red_hold_windows": 2
+      },
+      "light_b": {
+        "go_conditions": [],
+        "go_red_latched": true,
+        "go_red_track_id": 1012,
+        "go_red_remaining_m": 113.8,
+        "first_red_hold_t": 156.75,
+        "first_red_hold_s": 0.74,
+        "red_hold_windows": 2
+      },
+      "light_different": true,
+      "final_x_a": -158.752,
+      "final_y_a": 236.526,
+      "final_heading_a": 94.949,
+      "bay_center": [
+        -158.75,
+        236.5
+      ],
+      "bay_heading": 90.0,
+      "position_error_a": 0.026,
+      "heading_error_a": 4.95,
+      "position_error_b": 0.026,
+      "heading_error_b": 4.93
+    },
+    {
+      "label": "D3",
+      "destination": "EXIT_G_V_C_4_5",
+      "bay": "PARK_G_V_C_4_5_L_04",
+      "bay_side": "left",
+      "phase_a": "PARKED",
+      "phase_b": "PARKED",
+      "phase_a_phase": "PARK_COMPLETE",
+      "phase_b_phase": "PARK_COMPLETE",
+      "light_a": {
+        "go_conditions": [],
+        "go_red_latched": false,
+        "go_red_track_id": null,
+        "go_red_remaining_m": null,
+        "first_red_hold_t": 62.3,
+        "first_red_hold_s": 1.19,
+        "red_hold_windows": 2
+      },
+      "light_b": {
+        "go_conditions": [],
+        "go_red_latched": true,
+        "go_red_track_id": 1012,
+        "go_red_remaining_m": 113.8,
+        "first_red_hold_t": 156.75,
+        "first_red_hold_s": 0.74,
+        "red_hold_windows": 6
+      },
+      "light_different": true,
+      "final_x_a": -12.252,
+      "final_y_a": 236.528,
+      "final_heading_a": 94.952,
+      "bay_center": [
+        -12.25,
+        236.5
+      ],
+      "bay_heading": 90.0,
+      "position_error_a": 0.028,
+      "heading_error_a": 4.95,
+      "position_error_b": 0.028,
+      "heading_error_b": 4.94
+    },
+    {
+      "label": "D4",
+      "destination": "EXIT_G_V_D_1_2",
+      "bay": "PARK_G_V_D_1_2_R_04",
+      "bay_side": "right",
+      "phase_a": "PARKED",
+      "phase_b": "PARKED",
+      "phase_a_phase": "PARK_COMPLETE",
+      "phase_b_phase": "PARK_COMPLETE",
+      "light_a": {
+        "go_conditions": [],
+        "go_red_latched": false,
+        "go_red_track_id": null,
+        "go_red_remaining_m": null,
+        "first_red_hold_t": 60.84,
+        "first_red_hold_s": 2.65,
+        "red_hold_windows": 1
+      },
+      "light_b": {
+        "go_conditions": [],
+        "go_red_latched": true,
+        "go_red_track_id": 1012,
+        "go_red_remaining_m": 113.8,
+        "first_red_hold_t": 89.84,
+        "first_red_hold_s": 1.65,
+        "red_hold_windows": 1
+      },
+      "light_different": true,
+      "final_x_a": 162.252,
+      "final_y_a": -236.525,
+      "final_heading_a": -85.043,
+      "bay_center": [
+        162.25,
+        -236.5
+      ],
+      "bay_heading": -90.0,
+      "position_error_a": 0.025,
+      "heading_error_a": 4.96,
+      "position_error_b": 0.028,
+      "heading_error_b": 4.96
+    },
+    {
+      "label": "D5",
+      "destination": "EXIT_G_V_D_4_5",
+      "bay": "PARK_G_V_D_4_5_L_04",
+      "bay_side": "left",
+      "phase_a": "PARKED",
+      "phase_b": "PARKED",
+      "phase_a_phase": "PARK_COMPLETE",
+      "phase_b_phase": "PARK_COMPLETE",
+      "light_a": {
+        "go_conditions": [],
+        "go_red_latched": false,
+        "go_red_track_id": null,
+        "go_red_remaining_m": null,
+        "first_red_hold_t": 62.3,
+        "first_red_hold_s": 1.19,
+        "red_hold_windows": 2
+      },
+      "light_b": {
+        "go_conditions": [
+          [
+            "unknown",
+            null
+          ]
+        ],
+        "go_red_latched": true,
+        "go_red_track_id": 1012,
+        "go_red_remaining_m": 113.7,
+        "first_red_hold_t": 155.95,
+        "first_red_hold_s": 4.54,
+        "red_hold_windows": 1
+      },
+      "light_different": true,
+      "final_x_a": 141.247,
+      "final_y_a": 236.532,
+      "final_heading_a": 94.936,
+      "bay_center": [
+        141.25,
+        236.5
+      ],
+      "bay_heading": 90.0,
+      "position_error_a": 0.032,
+      "heading_error_a": 4.94,
+      "position_error_b": 0.031,
+      "heading_error_b": 4.92
+    },
+    {
+      "label": "D6",
+      "destination": "EXIT_G_H_2_A_B",
+      "bay": "PARK_G_H_2_A_B_R_04",
+      "bay_side": "right",
+      "phase_a": "PARKED",
+      "phase_b": "PARKED",
+      "phase_a_phase": "PARK_COMPLETE",
+      "phase_b_phase": "PARK_COMPLETE",
+      "light_a": {
+        "go_conditions": [
+          [
+            "unknown",
+            null
+          ]
+        ],
+        "go_red_latched": false,
+        "go_red_track_id": null,
+        "go_red_remaining_m": null,
+        "first_red_hold_t": 61.48,
+        "first_red_hold_s": 5.01,
+        "red_hold_windows": 4
+      },
+      "light_b": {
+        "go_conditions": [],
+        "go_red_latched": true,
+        "go_red_track_id": 1012,
+        "go_red_remaining_m": 113.9,
+        "first_red_hold_t": 90.62,
+        "first_red_hold_s": 3.87,
+        "red_hold_windows": 7
+      },
+      "light_different": true,
+      "final_x_a": -236.535,
+      "final_y_a": -158.754,
+      "final_heading_a": -175.131,
+      "bay_center": [
+        -236.5,
+        -158.75
+      ],
+      "bay_heading": 180.0,
+      "position_error_a": 0.035,
+      "heading_error_a": 4.87,
+      "position_error_b": 0.025,
+      "heading_error_b": 4.94
+    },
+    {
+      "label": "D7",
+      "destination": "EXIT_G_H_2_D_E",
+      "bay": "PARK_G_H_2_D_E_L_04",
+      "bay_side": "left",
+      "phase_a": "PARKED",
+      "phase_b": "PARKED",
+      "phase_a_phase": "PARK_COMPLETE",
+      "phase_b_phase": "PARK_COMPLETE",
+      "light_a": {
+        "go_conditions": [],
+        "go_red_latched": false,
+        "go_red_track_id": null,
+        "go_red_remaining_m": null,
+        "first_red_hold_t": null,
+        "first_red_hold_s": null,
+        "red_hold_windows": 0
+      },
+      "light_b": {
+        "go_conditions": [],
+        "go_red_latched": true,
+        "go_red_track_id": 1012,
+        "go_red_remaining_m": 113.9,
+        "first_red_hold_t": null,
+        "first_red_hold_s": null,
+        "red_hold_windows": 0
+      },
+      "light_different": true,
+      "final_x_a": 236.53,
+      "final_y_a": -137.748,
+      "final_heading_a": 4.94,
+      "bay_center": [
+        236.5,
+        -137.75
+      ],
+      "bay_heading": 0.0,
+      "position_error_a": 0.03,
+      "heading_error_a": 4.94,
+      "position_error_b": 0.026,
+      "heading_error_b": 4.95
+    },
+    {
+      "label": "D8",
+      "destination": "EXIT_G_H_3_A_B",
+      "bay": "PARK_G_H_3_A_B_R_04",
+      "bay_side": "right",
+      "phase_a": "PARKED",
+      "phase_b": "PARKED",
+      "phase_a_phase": "PARK_COMPLETE",
+      "phase_b_phase": "PARK_COMPLETE",
+      "light_a": {
+        "go_conditions": [],
+        "go_red_latched": false,
+        "go_red_track_id": null,
+        "go_red_remaining_m": null,
+        "first_red_hold_t": 61.44,
+        "first_red_hold_s": 5.05,
+        "red_hold_windows": 12
+      },
+      "light_b": {
+        "go_conditions": [],
+        "go_red_latched": true,
+        "go_red_track_id": 1012,
+        "go_red_remaining_m": 113.8,
+        "first_red_hold_t": 90.41,
+        "first_red_hold_s": 4.08,
+        "red_hold_windows": 12
+      },
+      "light_different": true,
+      "final_x_a": -236.528,
+      "final_y_a": -12.252,
+      "final_heading_a": -175.076,
+      "bay_center": [
+        -236.5,
+        -12.25
+      ],
+      "bay_heading": 180.0,
+      "position_error_a": 0.028,
+      "heading_error_a": 4.92,
+      "position_error_b": 0.024,
+      "heading_error_b": 4.93
+    },
+    {
+      "label": "D9",
+      "destination": "EXIT_G_H_3_D_E",
+      "bay": "PARK_G_H_3_D_E_L_04",
+      "bay_side": "left",
+      "phase_a": "PARKED",
+      "phase_b": "PARKED",
+      "phase_a_phase": "PARK_COMPLETE",
+      "phase_b_phase": "PARK_COMPLETE",
+      "light_a": {
+        "go_conditions": [],
+        "go_red_latched": false,
+        "go_red_track_id": null,
+        "go_red_remaining_m": null,
+        "first_red_hold_t": 61.45,
+        "first_red_hold_s": 5.04,
+        "red_hold_windows": 4
+      },
+      "light_b": {
+        "go_conditions": [],
+        "go_red_latched": true,
+        "go_red_track_id": 1012,
+        "go_red_remaining_m": 113.9,
+        "first_red_hold_t": 90.62,
+        "first_red_hold_s": 3.87,
+        "red_hold_windows": 4
+      },
+      "light_different": true,
+      "final_x_a": 236.551,
+      "final_y_a": 8.755,
+      "final_heading_a": 4.863,
+      "bay_center": [
+        236.5,
+        8.75
+      ],
+      "bay_heading": 0.0,
+      "position_error_a": 0.051,
+      "heading_error_a": 4.86,
+      "position_error_b": 0.039,
+      "heading_error_b": 4.88
+    },
+    {
+      "label": "D10",
+      "destination": "EXIT_G_H_4_A_B",
+      "bay": "PARK_G_H_4_A_B_R_04",
+      "bay_side": "right",
+      "phase_a": "PARKED",
+      "phase_b": "PARKED",
+      "phase_a_phase": "PARK_COMPLETE",
+      "phase_b_phase": "PARK_COMPLETE",
+      "light_a": {
+        "go_conditions": [],
+        "go_red_latched": false,
+        "go_red_track_id": null,
+        "go_red_remaining_m": null,
+        "first_red_hold_t": 62.3,
+        "first_red_hold_s": 1.19,
+        "red_hold_windows": 10
+      },
+      "light_b": {
+        "go_conditions": [],
+        "go_red_latched": true,
+        "go_red_track_id": 1012,
+        "go_red_remaining_m": 113.9,
+        "first_red_hold_t": 154.78,
+        "first_red_hold_s": 5.71,
+        "red_hold_windows": 9
+      },
+      "light_different": true,
+      "final_x_a": -236.538,
+      "final_y_a": 134.247,
+      "final_heading_a": -175.081,
+      "bay_center": [
+        -236.5,
+        134.25
+      ],
+      "bay_heading": 180.0,
+      "position_error_a": 0.038,
+      "heading_error_a": 4.92,
+      "position_error_b": 0.038,
+      "heading_error_b": 4.92
+    },
+    {
+      "label": "D11",
+      "destination": "EXIT_G_H_4_D_E",
+      "bay": "PARK_G_H_4_D_E_L_04",
+      "bay_side": "left",
+      "phase_a": "PARKED",
+      "phase_b": "PARKED",
+      "phase_a_phase": "PARK_COMPLETE",
+      "phase_b_phase": "PARK_COMPLETE",
+      "light_a": {
+        "go_conditions": [
+          [
+            "unknown",
+            null
+          ]
+        ],
+        "go_red_latched": false,
+        "go_red_track_id": null,
+        "go_red_remaining_m": null,
+        "first_red_hold_t": 61.48,
+        "first_red_hold_s": 5.01,
+        "red_hold_windows": 3
+      },
+      "light_b": {
+        "go_conditions": [],
+        "go_red_latched": true,
+        "go_red_track_id": 1012,
+        "go_red_remaining_m": 113.8,
+        "first_red_hold_t": 90.41,
+        "first_red_hold_s": 4.08,
+        "red_hold_windows": 3
+      },
+      "light_different": true,
+      "final_x_a": 236.533,
+      "final_y_a": 155.253,
+      "final_heading_a": 4.895,
+      "bay_center": [
+        236.5,
+        155.25
+      ],
+      "bay_heading": 0.0,
+      "position_error_a": 0.033,
+      "heading_error_a": 4.89,
+      "position_error_b": 0.036,
+      "heading_error_b": 4.89
+    }
+  ],
+  "all_22_parked": true,
+  "all_22_source_unchanged": true,
+  "all_22_same_candidate": true,
+  "all_pairs_light_different": true,
+  "coverage": {
+    "junctions": {
+      "G_B2": [
+        "left",
+        "right",
+        "straight"
+      ],
+      "G_B3": [
+        "left",
+        "right"
+      ],
+      "G_B4": [
+        "straight"
+      ],
+      "G_C2": [
+        "right",
+        "straight"
+      ],
+      "G_C3": [
+        "right",
+        "straight"
+      ],
+      "G_C4": [
+        "right",
+        "straight"
+      ],
+      "G_D2": [
+        "left",
+        "right",
+        "straight"
+      ],
+      "G_D3": [
+        "left",
+        "right",
+        "straight"
+      ],
+      "G_D4": [
+        "left",
+        "right",
+        "straight"
+      ]
+    },
+    "turn_counts": {
+      "straight": 42,
+      "right": 44,
+      "left": 20
+    },
+    "roads": [
+      "G_H_2_A_B",
+      "G_H_2_B_C",
+      "G_H_2_C_D",
+      "G_H_2_D_E",
+      "G_H_3_A_B",
+      "G_H_3_B_C",
+      "G_H_3_C_D",
+      "G_H_3_D_E",
+      "G_H_4_A_B",
+      "G_H_4_B_C",
+      "G_H_4_C_D",
+      "G_H_4_D_E",
+      "G_V_B_1_2",
+      "G_V_B_2_3",
+      "G_V_B_3_4",
+      "G_V_B_4_5",
+      "G_V_C_1_2",
+      "G_V_C_2_3",
+      "G_V_C_3_4",
+      "G_V_C_4_5",
+      "G_V_D_1_2",
+      "G_V_D_2_3",
+      "G_V_D_3_4",
+      "G_V_D_4_5"
+    ],
+    "directed_roads": [
+      [
+        "G_H_2_A_B",
+        "B"
+      ],
+      [
+        "G_H_2_B_C",
+        "B"
+      ],
+      [
+        "G_H_2_C_D",
+        "B"
+      ],
+      [
+        "G_H_2_C_D",
+        "F"
+      ],
+      [
+        "G_H_2_D_E",
+        "F"
+      ],
+      [
+        "G_H_3_A_B",
+        "B"
+      ],
+      [
+        "G_H_3_B_C",
+        "B"
+      ],
+      [
+        "G_H_3_C_D",
+        "B"
+      ],
+      [
+        "G_H_3_C_D",
+        "F"
+      ],
+      [
+        "G_H_3_D_E",
+        "F"
+      ],
+      [
+        "G_H_4_A_B",
+        "B"
+      ],
+      [
+        "G_H_4_B_C",
+        "B"
+      ],
+      [
+        "G_H_4_C_D",
+        "B"
+      ],
+      [
+        "G_H_4_C_D",
+        "F"
+      ],
+      [
+        "G_H_4_D_E",
+        "F"
+      ],
+      [
+        "G_V_B_1_2",
+        "B"
+      ],
+      [
+        "G_V_B_2_3",
+        "F"
+      ],
+      [
+        "G_V_B_3_4",
+        "F"
+      ],
+      [
+        "G_V_B_4_5",
+        "F"
+      ],
+      [
+        "G_V_C_1_2",
+        "F"
+      ],
+      [
+        "G_V_C_2_3",
+        "F"
+      ],
+      [
+        "G_V_C_3_4",
+        "F"
+      ],
+      [
+        "G_V_C_4_5",
+        "F"
+      ],
+      [
+        "G_V_D_1_2",
+        "B"
+      ],
+      [
+        "G_V_D_2_3",
+        "B"
+      ],
+      [
+        "G_V_D_2_3",
+        "F"
+      ],
+      [
+        "G_V_D_3_4",
+        "B"
+      ],
+      [
+        "G_V_D_3_4",
+        "F"
+      ],
+      [
+        "G_V_D_4_5",
+        "F"
+      ]
+    ],
+    "lanes": [
+      "G_H_2_A_B:B1",
+      "G_H_2_B_C:B0",
+      "G_H_2_B_C:B2",
+      "G_H_2_C_D:B0",
+      "G_H_2_C_D:B3",
+      "G_H_2_C_D:F0",
+      "G_H_2_C_D:F3",
+      "G_H_2_D_E:F2",
+      "G_H_3_A_B:B2",
+      "G_H_3_B_C:B0",
+      "G_H_3_C_D:B0",
+      "G_H_3_C_D:F0",
+      "G_H_3_D_E:F1",
+      "G_H_4_A_B:B3",
+      "G_H_4_B_C:B2",
+      "G_H_4_C_D:B1",
+      "G_H_4_C_D:F0",
+      "G_H_4_D_E:F0",
+      "G_V_B_1_2:B0",
+      "G_V_B_2_3:F1",
+      "G_V_B_3_4:F2",
+      "G_V_B_4_5:F1",
+      "G_V_C_1_2:F0",
+      "G_V_C_2_3:F0",
+      "G_V_C_3_4:F0",
+      "G_V_C_3_4:F3",
+      "G_V_C_4_5:F2",
+      "G_V_D_1_2:B2",
+      "G_V_D_2_3:B0",
+      "G_V_D_2_3:F3",
+      "G_V_D_3_4:B2",
+      "G_V_D_3_4:F2",
+      "G_V_D_4_5:F1"
+    ],
+    "lane_count_distribution": {
+      "1": 14,
+      "2": 40,
+      "3": 34,
+      "4": 40
+    },
+    "parking_side_counts": {
+      "right": 10,
+      "left": 12
+    },
+    "segments": 106,
+    "segments_seen": 106,
+    "unique_segments": 32,
+    "unique_parking_bays": 11,
+    "unique_parking_sides": {
+      "left": 6,
+      "right": 5
+    },
+    "graph_totals": {
+      "roads": 24,
+      "directed_roads": 48,
+      "lanes": 124,
+      "junctions": 9
+    }
+  }
+}

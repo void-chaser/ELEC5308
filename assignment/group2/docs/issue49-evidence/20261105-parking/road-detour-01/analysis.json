@@ -1,0 +1,168 @@
+{
+  "schema": "vision_navigation_analysis/v1",
+  "run_id": "road-detour-01",
+  "scenario": "detour",
+  "destination_id": "LEFT_EXIT_DETOUR",
+  "overall": "PASS",
+  "checks": [
+    {
+      "check": "provenance",
+      "status": "PASS",
+      "measured": {
+        "candidate_commit": "0105c718918be6899bee10078dd9917a8ca5ddb4",
+        "criteria_sha256": "ead0f7286ffb43b3f42ae7a7c53efa6d5941723540b710264b1c9357ded64ba5",
+        "world_sha256": "05b3f60bb58c3565ca97b276611cfdc2ef331a9cb69cac31feedae63a6589a9a",
+        "records": 20729,
+        "t_last": 207.29,
+        "source_unchanged": true,
+        "controller_crash": false
+      },
+      "detail": []
+    },
+    {
+      "check": "entry_and_channels",
+      "status": "PASS",
+      "measured": {
+        "frame_modes": [
+          "vision_navigation"
+        ],
+        "channels": [
+          "lidar",
+          "lights",
+          "objects"
+        ],
+        "env": {
+          "GROUP2_VISION_NAV_AUTHORISED": "1",
+          "GROUP2_INTEGRATION_OBJECTS": "1",
+          "GROUP2_INTEGRATION_LIDAR": "1",
+          "GROUP2_INTEGRATION_LIGHTS": "1",
+          "GROUP2_INTEGRATION_SIGNS": "0",
+          "GROUP2_FRAME_TRACE": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-parking\\road-detour-01\\frames.jsonl",
+          "GROUP2_VISION_NAV_REQUEST": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-parking\\road-detour-01\\vision_navigation_request.json",
+          "GROUP2_CRASH_LOG": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-parking\\road-detour-01\\controller_crash.log",
+          "LANE_CHANGE_RUN_ID": "road-detour-01"
+        },
+        "traffic_observation_frames": 17430
+      },
+      "detail": []
+    },
+    {
+      "check": "hold_before_go",
+      "status": "PASS",
+      "measured": {
+        "cycles": 435,
+        "max_speed_mps": 0.014,
+        "max_target_mps": 0.0,
+        "first_state": "WAITING_FOR_DESTINATION"
+      },
+      "detail": []
+    },
+    {
+      "check": "control_ownership",
+      "status": "PASS",
+      "measured": {
+        "path_sources": [
+          "ego_corridor",
+          "junction_connector",
+          "junction_exit_lane",
+          "none"
+        ],
+        "connectors": [
+          "G_C2:C00073",
+          "G_C2:C00100",
+          "G_C3:C00102",
+          "G_D2:C00164",
+          "G_D3:C00197"
+        ],
+        "parking_cycles": 0,
+        "road_cycles": 10529,
+        "visual_road_cycles": 10379,
+        "map_on_road_cycles": 0,
+        "vision_loss_road_cycles": 150,
+        "vision_loss_over_cap": 0,
+        "map_cycles_outside_phases": 0
+      },
+      "detail": []
+    },
+    {
+      "check": "go_and_arrival",
+      "status": "PASS",
+      "measured": {
+        "go_requests": 1,
+        "final_state": "ARRIVED",
+        "station_m": 839.325,
+        "goal_station_m": 844.9491546870614,
+        "arrival_hold_s": 1.66,
+        "route_epoch": 1,
+        "classification": "legal_detour"
+      },
+      "detail": []
+    },
+    {
+      "check": "detour",
+      "status": "PASS",
+      "measured": {
+        "classification": "legal_detour",
+        "occurrences": [
+          {
+            "index": 0,
+            "junction_id": "G_C2",
+            "occurrence": 1,
+            "connector_id": "G_C2:C00073",
+            "action": "straight",
+            "entry_station_m": 127.0,
+            "exit_station_m": 173.0
+          },
+          {
+            "index": 1,
+            "junction_id": "G_C3",
+            "occurrence": 1,
+            "connector_id": "G_C3:C00102",
+            "action": "right",
+            "entry_station_m": 277.00000000000006,
+            "exit_station_m": 317.9923621091147
+          },
+          {
+            "index": 2,
+            "junction_id": "G_D3",
+            "occurrence": 1,
+            "connector_id": "G_D3:C00197",
+            "action": "right",
+            "entry_station_m": 421.992362109115,
+            "exit_station_m": 462.98472421822964
+          },
+          {
+            "index": 3,
+            "junction_id": "G_D2",
+            "occurrence": 1,
+            "connector_id": "G_D2:C00164",
+            "action": "right",
+            "entry_station_m": 566.98472421823,
+            "exit_station_m": 617.4986406167236
+          },
+          {
+            "index": 4,
+            "junction_id": "G_C2",
+            "occurrence": 2,
+            "connector_id": "G_C2:C00100",
+            "action": "straight",
+            "entry_station_m": 721.498640616724,
+            "exit_station_m": 767.6920546870612
+          }
+        ],
+        "executed_connectors": [
+          "G_C2:C00073",
+          "G_C2:C00100",
+          "G_C3:C00102",
+          "G_D2:C00164",
+          "G_D3:C00197"
+        ]
+      },
+      "detail": []
+    }
+  ],
+  "failed_checks": [],
+  "unverified_checks": [],
+  "records": 20729,
+  "monitor_reason": "arrived"
+}

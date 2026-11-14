@@ -1,0 +1,152 @@
+{
+  "schema": "road_only_run_record/v1",
+  "run_id": "diag-ref-left",
+  "kind": "offset_left",
+  "candidate_commit": "d6f50a947e32f434c638d92a1147a97093e96a42",
+  "branch": "feat/issue49-vision-road-foundation",
+  "source_clean": true,
+  "dirty_paths": [],
+  "created_at_utc": "2026-11-05T01:13:28.658627+00:00",
+  "files": [
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/group2_demo.py",
+      "sha256": "9c7f1b722accc00514d50e7518105909d6e1555d3431ed8f480892986bf592b2",
+      "bytes": 130475,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/road_only_config.py",
+      "sha256": "ad1a9d35b761829258df83c76213daf22f7efd0d5c0a0b646c8dbf7bad20c974",
+      "bytes": 20387,
+      "line_endings": "crlf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/road_only_faults.py",
+      "sha256": "bddd421a3cd74a42bbdb1ce60aef64de431b5c58036c8bdf6836a58a6d509904",
+      "bytes": 8085,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/road_only_reference.py",
+      "sha256": "2d87ae55477f4f9e5376e771f70c3236cab5e96d0ffd7b10b19a7df1e7fbc07f",
+      "bytes": 4207,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/demo_pipeline.py",
+      "sha256": "efda211cb8c87aa069d8c7ed02c85ed461f10080c3dbe250f51057c420a10106",
+      "bytes": 7615,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/camera_geometry.py",
+      "sha256": "147ba9c151e3ccfdb70eff6454fd5fb068131af69324bda8b0e6302be169f122",
+      "bytes": 2573,
+      "line_endings": "crlf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/sensor_geometry.py",
+      "sha256": "205032f79b1fc39219b2f3eb6e6908cb714d53ef32ce3342441d1f88b6c6cc94",
+      "bytes": 2895,
+      "line_endings": "crlf"
+    },
+    {
+      "path": "src/group2_autonomy/planning/basic_planner.py",
+      "sha256": "786b1c1b35c0130ebb43dcc5d675e57ad90a88c41e7a6e5d82c5b13256a1d614",
+      "bytes": 153152,
+      "line_endings": "crlf"
+    },
+    {
+      "path": "src/group2_autonomy/control/basic_controller.py",
+      "sha256": "b9d09455c4b506697a397e71852d2986582127f388ce58892de207609913d8fc",
+      "bytes": 11995,
+      "line_endings": "lf"
+    },
+    {
+      "path": "src/group2_autonomy/core/types.py",
+      "sha256": "b65f0e638941a36be9db9fb0942c2f2d0276df11a4b9efcdb581f8791f0839cb",
+      "bytes": 20823,
+      "line_endings": "lf"
+    },
+    {
+      "path": "src/group2_autonomy/perception/runtime.py",
+      "sha256": "18476763056412e276b6127be36a510100189abd7b9a2e883d245a60b5516260",
+      "bytes": 4066,
+      "line_endings": "lf"
+    }
+  ],
+  "world": {
+    "path": "examples/webots_demo/worlds/group2_road_only_offset_left.wbt",
+    "sha256": "c719087b85bb50a248f7ea98f1a4aef774a411d8bae2c57a43232d9ad89da591",
+    "bytes": 2629480,
+    "line_endings": "crlf",
+    "ego_pose": {
+      "translation": [
+        -2.25,
+        -300.0,
+        0.33092150050271635
+      ],
+      "rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        1.5707963267948966
+      ],
+      "yaw_deg": 90.0
+    },
+    "expected_lateral_error_m": 0.5,
+    "location": "world"
+  },
+  "criteria": {
+    "path": "examples/webots_demo/scenarios/road_only_closed_loop_tolerances.json",
+    "sha256": "74bbbe528811b9eff4e03c481f82887cb118acde6b0fac566b10a5a042441ad0",
+    "bytes": 8614,
+    "line_endings": "lf"
+  },
+  "model_checkpoint": {
+    "path": "checkpoints/road_perception/inference_fp32.pt",
+    "sha256": "d370d51bdae851a97dc3a53e02d45104669e5ec78f4235a6ff6d9f9c6462e19a",
+    "bytes": 57061953,
+    "line_endings": "lf"
+  },
+  "interpreter": {
+    "path": "C:/Users/ziyan/miniforge3/envs/elec5308/python.exe",
+    "source": "examples/webots_demo/controllers/group2_demo/runtime.ini",
+    "python_version": "Python 3.12.16"
+  },
+  "webots": {
+    "path": "D:\\Apps\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+    "version": "Webots version: R2025a"
+  },
+  "runner_interpreter": {
+    "path": "C:\\Users\\ziyan\\miniforge3\\envs\\elec5308\\python.exe",
+    "python_version": "3.12.16"
+  },
+  "launch": {
+    "argv": [
+      "D:\\Apps\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+      "--batch",
+      "--mode=fast",
+      "--stdout",
+      "--stderr",
+      "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\examples\\webots_demo\\worlds\\group2_road_only_offset_left.wbt"
+    ],
+    "cwd": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2",
+    "frames_path": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-offset-diagnosis\\diag-ref-left\\frames.jsonl",
+    "stdout_path": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-offset-diagnosis\\diag-ref-left\\webots_stdout.txt",
+    "stderr_path": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-offset-diagnosis\\diag-ref-left\\webots_stderr.txt",
+    "env_subset": {
+      "GROUP2_ROAD_ONLY_REFERENCE": "map_straight",
+      "GROUP2_ROAD_ONLY_AUTHORISED": "1",
+      "GROUP2_FRAME_TRACE": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-offset-diagnosis\\diag-ref-left\\frames.jsonl",
+      "LANE_CHANGE_RUN_ID": "diag-ref-left",
+      "PYTHONPATH": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\src;D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\examples\\webots_demo\\controllers\\group2_demo"
+    }
+  },
+  "sim": {
+    "basic_timestep_ms": 10.0,
+    "control_period_s": 0.01,
+    "camera_period_ms": 100,
+    "speed_cap_mps": 5.0
+  }
+}

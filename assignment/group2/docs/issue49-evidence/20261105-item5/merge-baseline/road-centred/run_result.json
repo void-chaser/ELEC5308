@@ -1,0 +1,87 @@
+{
+  "schema": "road_only_run_result/v1",
+  "run_id": "merge-baseline-road-centred",
+  "kind": "centred",
+  "exit_code": 1,
+  "monitor_reason": "held 6.47 s at rest",
+  "wall_duration_s": 42.003,
+  "records": 3039,
+  "t_first": 0.01,
+  "t_last": 30.39,
+  "frames_path": "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261105-item5\\merge-baseline\\road-centred\\frames.jsonl",
+  "post_files": [
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/group2_demo.py",
+      "sha256": "f77d1d9330b03b080d192b60957127660c7d86e97496163bd1e65f078b3112e3",
+      "bytes": 141369,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/road_only_config.py",
+      "sha256": "ad1a9d35b761829258df83c76213daf22f7efd0d5c0a0b646c8dbf7bad20c974",
+      "bytes": 20387,
+      "line_endings": "crlf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/road_only_faults.py",
+      "sha256": "bddd421a3cd74a42bbdb1ce60aef64de431b5c58036c8bdf6836a58a6d509904",
+      "bytes": 8085,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/road_only_reference.py",
+      "sha256": "2d87ae55477f4f9e5376e771f70c3236cab5e96d0ffd7b10b19a7df1e7fbc07f",
+      "bytes": 4207,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/road_only_calibration.py",
+      "sha256": "200d2061b52e8631be176c6e9c4b1680fa29afb65a1ebe637c52701c787cbbc7",
+      "bytes": 3808,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/demo_pipeline.py",
+      "sha256": "efda211cb8c87aa069d8c7ed02c85ed461f10080c3dbe250f51057c420a10106",
+      "bytes": 7615,
+      "line_endings": "lf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/camera_geometry.py",
+      "sha256": "147ba9c151e3ccfdb70eff6454fd5fb068131af69324bda8b0e6302be169f122",
+      "bytes": 2573,
+      "line_endings": "crlf"
+    },
+    {
+      "path": "examples/webots_demo/controllers/group2_demo/sensor_geometry.py",
+      "sha256": "205032f79b1fc39219b2f3eb6e6908cb714d53ef32ce3342441d1f88b6c6cc94",
+      "bytes": 2895,
+      "line_endings": "crlf"
+    },
+    {
+      "path": "src/group2_autonomy/planning/basic_planner.py",
+      "sha256": "d77b0eb3d72c71235eaa8d236f9547e991a1b37387322935cca461d9fc577b2e",
+      "bytes": 159131,
+      "line_endings": "lf"
+    },
+    {
+      "path": "src/group2_autonomy/control/basic_controller.py",
+      "sha256": "b9d09455c4b506697a397e71852d2986582127f388ce58892de207609913d8fc",
+      "bytes": 11995,
+      "line_endings": "lf"
+    },
+    {
+      "path": "src/group2_autonomy/core/types.py",
+      "sha256": "ca0c63d24dc4fadb1d8d1aee0bde6ed9a8c18f9947686871deefbbd67957e4ea",
+      "bytes": 21372,
+      "line_endings": "lf"
+    },
+    {
+      "path": "src/group2_autonomy/perception/runtime.py",
+      "sha256": "18476763056412e276b6127be36a510100189abd7b9a2e883d245a60b5516260",
+      "bytes": 4066,
+      "line_endings": "lf"
+    }
+  ],
+  "source_unchanged": true
+}

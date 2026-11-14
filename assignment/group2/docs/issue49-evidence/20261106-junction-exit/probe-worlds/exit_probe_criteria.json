@@ -1,0 +1,54 @@
+{
+  "channels": [
+    "objects",
+    "lidar",
+    "lights"
+  ],
+  "description": "Exit-selection probes: one released connector per junction.",
+  "idle_seconds": 2.0,
+  "scenarios": {
+    "probe_G_B2_exit_left": {
+      "destination_id": "PROBE:probe_G_B2_exit_left",
+      "max_sim_s": 90.0,
+      "request_at_s": 4.0
+    },
+    "probe_G_B3_exit_left": {
+      "destination_id": "PROBE:probe_G_B3_exit_left",
+      "max_sim_s": 90.0,
+      "request_at_s": 4.0
+    },
+    "probe_G_B4_exit_right": {
+      "destination_id": "PROBE:probe_G_B4_exit_right",
+      "max_sim_s": 90.0,
+      "request_at_s": 4.0
+    },
+    "probe_G_C3_exit_right": {
+      "destination_id": "PROBE:probe_G_C3_exit_right",
+      "max_sim_s": 90.0,
+      "request_at_s": 4.0
+    },
+    "probe_G_C4_exit_right": {
+      "destination_id": "PROBE:probe_G_C4_exit_right",
+      "max_sim_s": 90.0,
+      "request_at_s": 4.0
+    },
+    "probe_G_D2_exit_right": {
+      "destination_id": "PROBE:probe_G_D2_exit_right",
+      "max_sim_s": 90.0,
+      "request_at_s": 4.0
+    },
+    "probe_G_D3_exit_right": {
+      "destination_id": "PROBE:probe_G_D3_exit_right",
+      "max_sim_s": 90.0,
+      "request_at_s": 4.0
+    },
+    "probe_G_D4_exit_left": {
+      "destination_id": "PROBE:probe_G_D4_exit_left",
+      "max_sim_s": 90.0,
+      "request_at_s": 4.0
+    }
+  },
+  "schema": "vision_navigation_probe_criteria/v1",
+  "speed_cap_mps": 5.0,
+  "stopped_speed_mps": 0.05
+}

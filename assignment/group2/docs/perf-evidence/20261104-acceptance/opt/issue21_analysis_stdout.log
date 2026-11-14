@@ -1,0 +1,13 @@
+{
+  "output": "D:\\Projects\\ELEC5308_Assignment2\\_ab-runs\\opt-clean\\issue21_analysis",
+  "status": "PASS",
+  "parse_status": "PASS",
+  "runtime_status": "OBSERVED",
+  "scenario_status": "PASS",
+  "safety_status": "PASS",
+  "scene_status": "PASS",
+  "sample_count": 6000,
+  "invariant_violation_count": 0,
+  "trajectory": "D:\\Projects\\ELEC5308_Assignment2\\_ab-runs\\opt-clean\\issue21_analysis\\trajectory.svg",
+  "summary": "D:\\Projects\\ELEC5308_Assignment2\\_ab-runs\\opt-clean\\issue21_analysis\\summary.json"
+}

@@ -1,0 +1,15 @@
+### c2-dynamic-rear-ttc-stage-commit-20261022-b
+  head: e9bb67de029115ac0ad4755f27488c166f9ed9ed dirty: None branch: fix/post-merge-pr18-followup
+  exit: 0 wall: 34.5 timed_out: False
+  verifier status: BLOCKED RUN
+  scenario: dynamic_rear_ttc_F_left
+### c2-dynamic-rear-ttc-20261022-a
+  head: 565e16c111ce61fbd13d4b0d00fb65d0444c35fb dirty: None branch: fix/post-merge-pr18-followup
+  exit: 3221225506 wall: 0.1 timed_out: False
+  verifier status: BLOCKED NOT_RUN
+  scenario: dynamic_rear_ttc_F_left
+### round5-S3-dynamic-rear-ttc-real-20261022-b111
+  head: 565e16c111ce61fbd13d4b0d00fb65d0444c35fb dirty: None branch: fix/post-merge-pr18-followup
+  exit: 3221225477 wall: 20.6 timed_out: False
+  verifier status: BLOCKED NOT_RUN
+  scenario: dynamic_rear_ttc_F_left

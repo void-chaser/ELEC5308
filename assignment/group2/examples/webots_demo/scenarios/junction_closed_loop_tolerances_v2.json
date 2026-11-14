@@ -1,0 +1,43 @@
+{
+  "schema": "junction_closed_loop_tolerances/v2",
+  "purpose": "Corrected acceptance contract for the Issue #49 item-4 junction runs. This document is used for the retrospective reanalysis of the 2026-11-05 runs; it was not present when those runs were launched.",
+  "fixed_before_runs": false,
+  "created_after_runs": true,
+  "supersedes": {
+    "schema": "junction_closed_loop_tolerances/v1",
+    "sha256": "ffeb3facc21420eab529fbe2a6fb0e475e8b7389060a78e35ffcf405828b07f8",
+    "reason": "v1 wrote a single field reacquire_hold_s = 3.0. The pre-run design text, the runtime configuration and every run manifest specified 3 distinct new observations over 0.3 s. The runtime never read reacquire_hold_s, and the v1 analyzer multiplied it by zero and hard-coded 3 frames, so the field was never enforced. v2 separates the two quantities instead of changing the driven value.",
+    "v1_file_retained_at": "examples/webots_demo/scenarios/junction_closed_loop_tolerances.json",
+    "v1_archived_copy": "docs/issue49-evidence/20261105-junction/correction-20261105/criteria_v1_original.json"
+  },
+  "historical_basis": {
+    "runtime_config": "15996ac: examples/webots_demo/controllers/group2_demo/junction_config.py: REACQUIRE_STABLE_FRAMES = 3, REACQUIRE_STABLE_HOLD_S = 0.3",
+    "design_text": "15996ac: docs/city-vision-junction-implementation-plan.md: 'vision returns after 3 new observations over 0.3 s'",
+    "run_manifests": "Every formal run manifest records reacquire_stable_frames = 3 and reacquire_stable_hold_s = 0.3 before the run.",
+    "successful_phases": "The four successful runs spend about 0.30-0.31 s in LANE_REACQUIRE.",
+    "conclusion": "The driven contract was 3 distinct new observations plus a 0.3 s continuous hold. v1's 3.0 was an acceptance-field error, not a 3 s requirement."
+  },
+  "criteria_note": "Every driving tolerance other than the reacquire-stability fields is byte-equal to v1. The reacquire stability fields are split and given the values that the pre-run design, runtime and manifests actually used. No driving threshold was relaxed.",
+  "lane_width_m": 3.5,
+  "speed_cap_mps": 5.0,
+  "criteria": {
+    "handover_lateral_m": 0.75,
+    "handover_heading_deg": 12.0,
+    "max_road_lateral_error_m": 0.40,
+    "max_exit_lateral_error_m": 0.45,
+    "max_heading_error_deg": 6.0,
+    "cruise_min_mps": 3.0,
+    "cruise_max_mps": 5.10,
+    "connector_speed_tolerance_mps": 0.10,
+    "stop_front_margin_min_m": 0.3,
+    "stop_front_margin_max_m": 4.0,
+    "stop_hold_s": 2.0,
+    "reacquire_stable_frames_min": 3,
+    "reacquire_stable_hold_s": 0.3,
+    "reacquire_max_observation_age_s": 0.2,
+    "max_source_switches_per_junction": 2,
+    "failure_hold_s": 2.0,
+    "max_stop_travel_after_request_m": 8.0,
+    "max_traverse_lateral_error_m": 1.20
+  }
+}

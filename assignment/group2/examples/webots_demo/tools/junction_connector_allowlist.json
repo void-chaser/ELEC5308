@@ -1,0 +1,24 @@
+{
+  "schema": "junction_connector_allowlist/v1",
+  "scope": "Explicit, reviewable exceptions to the base junction maneuver filters. Each entry restores exactly one candidate connector. Nothing is wildcarded and no other candidate is relaxed. Intended for the minimal three-lane validation junction J in junction_validation_J3.json, not for the production city graph.",
+  "connectors": [
+    {
+      "junction": "J",
+      "from_road": "H_W",
+      "from_lane": 1,
+      "maneuver": "straight",
+      "to_road": "H_E",
+      "to_lane": 2,
+      "rationale": "Three-lane approach: middle entry continues straight to the left exit lane (lane index 2 is leftmost). Base filter maps a middle entry to the middle exit and would drop this candidate."
+    },
+    {
+      "junction": "J",
+      "from_road": "H_W",
+      "from_lane": 2,
+      "maneuver": "left",
+      "to_road": "V_S",
+      "to_lane": 1,
+      "rationale": "Three-lane approach: leftmost entry turns left into the middle exit lane of the northbound arm. Base filter allows a left turn only into the leftmost exit lane and would drop this candidate."
+    }
+  ]
+}

@@ -1,0 +1,693 @@
+{
+  "issue": 22,
+  "round": 5,
+  "recorded_date": "2026-10-22",
+  "generated_by": "docs\\issue22-evidence\\prepare_issue22_resources.py",
+  "generator_scope": "offline, no Webots launch, no network access, no downloads, no world rewrite",
+  "overall_resource_status": "CURRENT_WORLD_TEMPLATE_EVALUATION_PASS",
+  "evidence_classification": {
+    "static_closure": "CURRENT_SCAN_RESULT",
+    "template_instance_enumeration": "PASS_FOR_THESE_R2025A_HASHES_AND_CURRENT_FIELDS",
+    "real_world_loaded_by_webots": false
+  },
+  "source_inputs": {
+    "preflight": "D:\\Projects\\ELEC5308_Assignment2\\_ab-opt\\docs\\perf-evidence\\20261104-acceptance\\base\\webots\\resource_preflight\\resource_scan_for_template_evaluation.json",
+    "preflight_recorded_webots_version": {
+      "available": true,
+      "version_text": "R2025a",
+      "probe_method": "WEBOTS_HOME/resources/version.txt",
+      "version_file": "D:\\Apps\\Webots\\resources\\version.txt",
+      "version_file_sha256": "911e1e72cf088d19b0b6baca8be6aa7d6a48fd2ba6a18c731af2274d79d22553"
+    },
+    "world": "D:\\Projects\\ELEC5308_Assignment2\\_ab-base\\examples\\webots_demo\\worlds\\group2_city_demo.wbt",
+    "world_sha256": "0d0abc9255e97af95217330c2698a9f9807b8c6a9cc6d15402823ca2816dc3a5",
+    "round3_world_sha256": "a9de04d73d5b25c28fe3ced5e4c550bcea432b9e21955a278774e3d63671cf93",
+    "world_matches_round3": false,
+    "policy": "D:\\Projects\\ELEC5308_Assignment2\\_ab-base\\examples\\webots_demo\\worlds\\group2_city_demo.lane_change_policy.json",
+    "policy_sha256": "e86ba1bfdb7b8ab8a64d2e40754d2501650d6cbbdccf59e63a715c3de8805bad",
+    "waypoints": "D:\\Projects\\ELEC5308_Assignment2\\_ab-base\\examples\\webots_demo\\waypoints\\group2_city_navigation_waypoints.json",
+    "waypoints_sha256": "95b39c21b327bf7f1b027b6c6fdbd158ae0bdbd59f41ab1d69d242547ebfdabb",
+    "cache_root": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets",
+    "projects_root": "D:\\Apps\\Webots\\projects",
+    "present_local_dependency_files": 159,
+    "present_local_dependency_bytes": 28283822
+  },
+  "preflight_reconciliation": {
+    "missing_entries": 0,
+    "unresolved_entries": 3,
+    "distinct_missing_uris": 0,
+    "missing_uris_also_unresolved": 0,
+    "missing_uris_only": 0,
+    "dynamic_template_placeholders": 3,
+    "interpretation": "Current scanner counts; template placeholders are evaluated against this run's world and source hashes.",
+    "recursive_closure_complete_before_template_resolution": false
+  },
+  "template_groups": {
+    "Leather": {
+      "source_uri": "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Leather.proto",
+      "source_file": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\f6bf7eb8e1da80246612116da6b28d78de8061ee",
+      "source_size_bytes": 1850,
+      "source_sha256": "4d73e86b3fdfcd65083f2750fc718bb153ed9372901a18441b409ac457e02b14",
+      "source_version": "R2025a",
+      "current_instance_values": {
+        "world_root_type": "BmwX5",
+        "world_root_count": 1,
+        "interior": true,
+        "steeringWheel": "CarSteeringWheel{}",
+        "Leather.type": "dollaro",
+        "Leather.tones": [
+          "dark",
+          "light"
+        ]
+      },
+      "generated_current_uri_count": 5,
+      "generated_current_uris": [
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/leather/dollaro_dark_leather_base_color.jpg",
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/leather/dollaro_leather_normal.jpg",
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/leather/dollaro_leather_occlusion.jpg",
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/leather/dollaro_leather_roughness.jpg",
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/leather/dollaro_light_leather_base_color.jpg"
+      ],
+      "branch_validation": {
+        "current": "PASS: dollaro emits base-color and occlusion; both tones emit distinct base-color files; roughness/normal are shared.",
+        "negative_variation": {
+          "type": "grain",
+          "tone": "dark",
+          "generated_names": [
+            "grain_leather_roughness.jpg",
+            "grain_leather_normal.jpg"
+          ],
+          "assertion": "base-color and occlusion branches absent"
+        },
+        "field_values_are_from": [
+          "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\3ecee09521aac7e74d737670a37ee522878cbb9a",
+          "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\6b447059779a153e11370aecc0cf9b469d81d7b1",
+          "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\a6f5839fb0d8d6a598ecc690b5bb2499ee5502f2",
+          "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\f6bf7eb8e1da80246612116da6b28d78de8061ee"
+        ]
+      },
+      "status": "R2025A_VERSION_BOUND_ENUMERATION_PASS_REAL_WORLD_LOAD_NOT_VERIFIED",
+      "instance_chains": [
+        [
+          "group2_city_demo.wbt: BmwX5 (1 instance)",
+          "BmwX5.proto: interior TRUE (inherited default)",
+          "BmwX5Interior.proto: Leather type=dollaro,tone=dark (type/tone inherited defaults)"
+        ],
+        [
+          "group2_city_demo.wbt: BmwX5 (1 instance)",
+          "BmwX5.proto: interior TRUE (inherited default)",
+          "BmwX5Interior.proto: Leather type=dollaro (inherited), tone=light (explicit)"
+        ],
+        [
+          "group2_city_demo.wbt: BmwX5 (1 instance)",
+          "BmwX5.proto: steeringWheel CarSteeringWheel{} (inherited default)",
+          "CarSteeringWheel.proto: Leather type=dollaro,tone=dark (inherited defaults)"
+        ]
+      ]
+    },
+    "Road": {
+      "source_uri": "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/road/protos/Road.proto",
+      "source_file": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\e1d6eb913dacd0e80ffb743af1f1dcdf48f4d859",
+      "source_size_bytes": 49293,
+      "source_sha256": "d19f022854c5ef06ae0ef56ab623e4fc37a73dbf89746aac51d1f0cd2e0172fc",
+      "source_version": "R2025a",
+      "current_instance_values": {
+        "world_root_type": "Road",
+        "world_root_count": 24,
+        "startLine": [],
+        "endLine": [],
+        "turnLanesForward": "",
+        "turnLanesBackward": ""
+      },
+      "generated_current_uri_count": 0,
+      "generated_current_uris": [],
+      "branch_validation": {
+        "current": "PASS: all four fields use empty defaults for all 24 city Road instances; the start/end line loops and arrow branch emit no URI.",
+        "negative_variation": {
+          "startLine": [],
+          "endLine": [],
+          "turnLanesForward": "",
+          "turnLanesBackward": "",
+          "generated_uris": []
+        },
+        "positive_variation": {
+          "startLine": [
+            "textures/road/test_start.png"
+          ],
+          "endLine": [
+            "textures/road/test_end.png"
+          ],
+          "turnLanesForward": "left",
+          "turnLanesBackward": "through",
+          "generated_uris": [
+            "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/road/protos/textures/road/test_start.png",
+            "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/road/protos/textures/road/test_end.png",
+            "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/road/protos/textures/painted_arrows.png"
+          ]
+        },
+        "road_override_counts": {
+          "startLine": 0,
+          "endLine": 0,
+          "turnLanesForward": 0,
+          "turnLanesBackward": 0,
+          "pavementAppearance": 0
+        }
+      },
+      "status": "R2025A_VERSION_BOUND_EMPTY_BRANCH_CONFIRMED_REAL_WORLD_LOAD_NOT_VERIFIED",
+      "instance_chains": [
+        [
+          "group2_city_demo.wbt: Road nodes (24 instances)",
+          "Road.proto: startLine=[], endLine=[], turnLanesForward='', turnLanesBackward='' (defaults; no city overrides)"
+        ]
+      ]
+    },
+    "Pavement": {
+      "source_uri": "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Pavement.proto",
+      "source_file": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\c2cc9f735dc92db321219497c3c190f6eda87d46",
+      "source_size_bytes": 1901,
+      "source_sha256": "04db80c9e9c62bca5b9cd3d42e02688cfde4966e3979998511a4091d67bd700d",
+      "source_version": "R2025a",
+      "current_instance_values": {
+        "world_root_type": "Road",
+        "world_root_count": 24,
+        "pavementAppearance": "Pavement{}",
+        "Pavement.type": "braun square stone"
+      },
+      "generated_current_uri_count": 4,
+      "generated_current_uris": [
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/pavement/braun_square_stone_pavement_base_color.jpg",
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/pavement/braun_square_stone_pavement_roughness.jpg",
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/pavement/braun_square_stone_pavement_normal.jpg",
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/pavement/braun_square_stone_pavement_occlusion.jpg"
+      ],
+      "branch_validation": {
+        "current": "PASS: braun square stone is non-grid and emits base-color, roughness, normal, and occlusion.",
+        "negative_variation": {
+          "type": "grid",
+          "generated_names": [
+            "grid_pavement_base_color.jpg",
+            "grid_pavement_normal.jpg",
+            "grid_pavement_occlusion.jpg"
+          ],
+          "assertion": "roughness branch omitted"
+        },
+        "positive_variation": {
+          "type": "tiles",
+          "generated_names": [
+            "tiles_pavement_base_color.jpg",
+            "tiles_pavement_roughness.jpg",
+            "tiles_pavement_normal.jpg",
+            "tiles_pavement_occlusion.jpg"
+          ],
+          "assertion": "non-grid roughness branch included"
+        },
+        "road_override_counts": {
+          "startLine": 0,
+          "endLine": 0,
+          "turnLanesForward": 0,
+          "turnLanesBackward": 0,
+          "pavementAppearance": 0
+        }
+      },
+      "status": "R2025A_VERSION_BOUND_ENUMERATION_PASS_REAL_WORLD_LOAD_NOT_VERIFIED",
+      "instance_chains": [
+        [
+          "group2_city_demo.wbt: Road nodes (24 instances; no appearance overrides)",
+          "Road.proto: pavementAppearance=Pavement{} (R2025a default)",
+          "Pavement.proto: type=braun square stone (R2025a default)"
+        ]
+      ]
+    }
+  },
+  "static_conditional_audits": [
+    {
+      "source_proto": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\c0aa12c8c8a4a1696a59e94e035641a4d485b420",
+      "source_sha256": "a8e17d8cdb281600066308589e217c306b7df40a8d599fafc63588b866b472d2",
+      "source_header": "R2025a",
+      "root_proto": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\3ecee09521aac7e74d737670a37ee522878cbb9a",
+      "root_proto_sha256": "fe14c5330c76aad3cc8571d69ce0ab8a31d31b7d46e1cb72cc80bfbfb4d6574a",
+      "world_root_instances": 1,
+      "world_override": false,
+      "inherited_innerWindowDust": false,
+      "branch_result": "inactive; dust texture is not requested by current BmwX5 instance"
+    },
+    {
+      "source_proto": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\e1d6eb913dacd0e80ffb743af1f1dcdf48f4d859",
+      "source_sha256": "d19f022854c5ef06ae0ef56ab623e4fc37a73dbf89746aac51d1f0cd2e0172fc",
+      "world_root_instance_count": 24,
+      "current_turn_lane_values": [
+        "",
+        ""
+      ],
+      "branch_result": "inactive; painted_arrows.png is not requested by current city Road instances"
+    }
+  ],
+  "template_placeholder_reconciliation": [
+    {
+      "placeholder_uri": "%<dynamic-template-url>%",
+      "source_file": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\f6bf7eb8e1da80246612116da6b28d78de8061ee",
+      "source_proto": "Leather",
+      "group": "Leather",
+      "resolution_status": "R2025A_VERSION_BOUND_ENUMERATION_PASS_REAL_WORLD_LOAD_NOT_VERIFIED",
+      "current_generated_uri_count": 5,
+      "reason": "dynamic/template URI is not statically resolvable"
+    },
+    {
+      "placeholder_uri": "%<dynamic-template-url>%",
+      "source_file": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\e1d6eb913dacd0e80ffb743af1f1dcdf48f4d859",
+      "source_proto": "Road",
+      "group": "Road",
+      "resolution_status": "R2025A_VERSION_BOUND_EMPTY_BRANCH_CONFIRMED_REAL_WORLD_LOAD_NOT_VERIFIED",
+      "current_generated_uri_count": 0,
+      "reason": "dynamic/template URI is not statically resolvable"
+    },
+    {
+      "placeholder_uri": "%<dynamic-template-url>%",
+      "source_file": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\c2cc9f735dc92db321219497c3c190f6eda87d46",
+      "source_proto": "Pavement",
+      "group": "Pavement",
+      "resolution_status": "R2025A_VERSION_BOUND_ENUMERATION_PASS_REAL_WORLD_LOAD_NOT_VERIFIED",
+      "current_generated_uri_count": 4,
+      "reason": "dynamic/template URI is not statically resolvable"
+    }
+  ],
+  "resource_entries": [
+    {
+      "requested_uri": "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/leather/dollaro_dark_leather_base_color.jpg",
+      "same_version_source": "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/leather/dollaro_dark_leather_base_color.jpg",
+      "requesting_source_file": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\f6bf7eb8e1da80246612116da6b28d78de8061ee",
+      "requesting_instance_or_chain": [
+        [
+          "group2_city_demo.wbt: BmwX5 (1 instance)",
+          "BmwX5.proto: interior TRUE (inherited default)",
+          "BmwX5Interior.proto: Leather type=dollaro,tone=dark (type/tone inherited defaults)"
+        ],
+        [
+          "group2_city_demo.wbt: BmwX5 (1 instance)",
+          "BmwX5.proto: interior TRUE (inherited default)",
+          "BmwX5Interior.proto: Leather type=dollaro (inherited), tone=light (explicit)"
+        ],
+        [
+          "group2_city_demo.wbt: BmwX5 (1 instance)",
+          "BmwX5.proto: steeringWheel CarSteeringWheel{} (inherited default)",
+          "CarSteeringWheel.proto: Leather type=dollaro,tone=dark (inherited defaults)"
+        ]
+      ],
+      "requiredness": "required_by_current_BmwX5_instance",
+      "resolution_evidence": "R2025a Leather.proto source hash plus exact BmwX5/BmwX5Interior/CarSteeringWheel defaults and tones",
+      "existing_file_or_cache": {
+        "path": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\b5f082744fada81792ed397bf42c1b3fa6da1a5c",
+        "mapping": "Webots URL SHA-1 cache",
+        "size_bytes": 195961,
+        "sha256": "a94c6d8b3c2cc2055dcd3c62a66253b280290e1c3f433e63cddfc9bf7823a226"
+      },
+      "target_mapping": [
+        {
+          "path": "D:\\Apps\\Webots\\projects\\appearances\\protos\\textures\\leather\\dollaro_dark_leather_base_color.jpg",
+          "mapping": "Webots R2025a projects path",
+          "exists": false
+        },
+        {
+          "path": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\b5f082744fada81792ed397bf42c1b3fa6da1a5c",
+          "mapping": "Webots URL SHA-1 cache",
+          "exists": true
+        }
+      ],
+      "size_bytes": 195961,
+      "sha256": "a94c6d8b3c2cc2055dcd3c62a66253b280290e1c3f433e63cddfc9bf7823a226",
+      "obtain_status": "PRESENT",
+      "preflight": {
+        "missing": false,
+        "unresolved": false
+      }
+    },
+    {
+      "requested_uri": "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/leather/dollaro_leather_normal.jpg",
+      "same_version_source": "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/leather/dollaro_leather_normal.jpg",
+      "requesting_source_file": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\f6bf7eb8e1da80246612116da6b28d78de8061ee",
+      "requesting_instance_or_chain": [
+        [
+          "group2_city_demo.wbt: BmwX5 (1 instance)",
+          "BmwX5.proto: interior TRUE (inherited default)",
+          "BmwX5Interior.proto: Leather type=dollaro,tone=dark (type/tone inherited defaults)"
+        ],
+        [
+          "group2_city_demo.wbt: BmwX5 (1 instance)",
+          "BmwX5.proto: interior TRUE (inherited default)",
+          "BmwX5Interior.proto: Leather type=dollaro (inherited), tone=light (explicit)"
+        ],
+        [
+          "group2_city_demo.wbt: BmwX5 (1 instance)",
+          "BmwX5.proto: steeringWheel CarSteeringWheel{} (inherited default)",
+          "CarSteeringWheel.proto: Leather type=dollaro,tone=dark (inherited defaults)"
+        ]
+      ],
+      "requiredness": "required_by_current_BmwX5_instance",
+      "resolution_evidence": "R2025a Leather.proto source hash plus exact BmwX5/BmwX5Interior/CarSteeringWheel defaults and tones",
+      "existing_file_or_cache": {
+        "path": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\d147ede31d34ef9b735f1d72657ca0d53d0843bf",
+        "mapping": "Webots URL SHA-1 cache",
+        "size_bytes": 407616,
+        "sha256": "e0ef8e2c1e35820c8d65e35da0fa6c38da313b8089307eca6730aaa7035c490d"
+      },
+      "target_mapping": [
+        {
+          "path": "D:\\Apps\\Webots\\projects\\appearances\\protos\\textures\\leather\\dollaro_leather_normal.jpg",
+          "mapping": "Webots R2025a projects path",
+          "exists": false
+        },
+        {
+          "path": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\d147ede31d34ef9b735f1d72657ca0d53d0843bf",
+          "mapping": "Webots URL SHA-1 cache",
+          "exists": true
+        }
+      ],
+      "size_bytes": 407616,
+      "sha256": "e0ef8e2c1e35820c8d65e35da0fa6c38da313b8089307eca6730aaa7035c490d",
+      "obtain_status": "PRESENT",
+      "preflight": {
+        "missing": false,
+        "unresolved": false
+      }
+    },
+    {
+      "requested_uri": "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/leather/dollaro_leather_occlusion.jpg",
+      "same_version_source": "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/leather/dollaro_leather_occlusion.jpg",
+      "requesting_source_file": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\f6bf7eb8e1da80246612116da6b28d78de8061ee",
+      "requesting_instance_or_chain": [
+        [
+          "group2_city_demo.wbt: BmwX5 (1 instance)",
+          "BmwX5.proto: interior TRUE (inherited default)",
+          "BmwX5Interior.proto: Leather type=dollaro,tone=dark (type/tone inherited defaults)"
+        ],
+        [
+          "group2_city_demo.wbt: BmwX5 (1 instance)",
+          "BmwX5.proto: interior TRUE (inherited default)",
+          "BmwX5Interior.proto: Leather type=dollaro (inherited), tone=light (explicit)"
+        ],
+        [
+          "group2_city_demo.wbt: BmwX5 (1 instance)",
+          "BmwX5.proto: steeringWheel CarSteeringWheel{} (inherited default)",
+          "CarSteeringWheel.proto: Leather type=dollaro,tone=dark (inherited defaults)"
+        ]
+      ],
+      "requiredness": "required_by_current_BmwX5_instance",
+      "resolution_evidence": "R2025a Leather.proto source hash plus exact BmwX5/BmwX5Interior/CarSteeringWheel defaults and tones",
+      "existing_file_or_cache": {
+        "path": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\e2cca6271b2f749aa61c0dd7a9e32dd8576c8fef",
+        "mapping": "Webots URL SHA-1 cache",
+        "size_bytes": 230198,
+        "sha256": "52232b1b759fca05dc2eb9a7bbdda3cd42ba9f3644befab8c05c5541978e3c1c"
+      },
+      "target_mapping": [
+        {
+          "path": "D:\\Apps\\Webots\\projects\\appearances\\protos\\textures\\leather\\dollaro_leather_occlusion.jpg",
+          "mapping": "Webots R2025a projects path",
+          "exists": false
+        },
+        {
+          "path": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\e2cca6271b2f749aa61c0dd7a9e32dd8576c8fef",
+          "mapping": "Webots URL SHA-1 cache",
+          "exists": true
+        }
+      ],
+      "size_bytes": 230198,
+      "sha256": "52232b1b759fca05dc2eb9a7bbdda3cd42ba9f3644befab8c05c5541978e3c1c",
+      "obtain_status": "PRESENT",
+      "preflight": {
+        "missing": false,
+        "unresolved": false
+      }
+    },
+    {
+      "requested_uri": "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/leather/dollaro_leather_roughness.jpg",
+      "same_version_source": "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/leather/dollaro_leather_roughness.jpg",
+      "requesting_source_file": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\f6bf7eb8e1da80246612116da6b28d78de8061ee",
+      "requesting_instance_or_chain": [
+        [
+          "group2_city_demo.wbt: BmwX5 (1 instance)",
+          "BmwX5.proto: interior TRUE (inherited default)",
+          "BmwX5Interior.proto: Leather type=dollaro,tone=dark (type/tone inherited defaults)"
+        ],
+        [
+          "group2_city_demo.wbt: BmwX5 (1 instance)",
+          "BmwX5.proto: interior TRUE (inherited default)",
+          "BmwX5Interior.proto: Leather type=dollaro (inherited), tone=light (explicit)"
+        ],
+        [
+          "group2_city_demo.wbt: BmwX5 (1 instance)",
+          "BmwX5.proto: steeringWheel CarSteeringWheel{} (inherited default)",
+          "CarSteeringWheel.proto: Leather type=dollaro,tone=dark (inherited defaults)"
+        ]
+      ],
+      "requiredness": "required_by_current_BmwX5_instance",
+      "resolution_evidence": "R2025a Leather.proto source hash plus exact BmwX5/BmwX5Interior/CarSteeringWheel defaults and tones",
+      "existing_file_or_cache": {
+        "path": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\2ea2230ea59879f30b6a0ef8520c0f32f1ef9bb7",
+        "mapping": "Webots URL SHA-1 cache",
+        "size_bytes": 403856,
+        "sha256": "1f849377d1610d3229001dbd3534598956d5b7ea5d18ff3b2e3a25e923815bc4"
+      },
+      "target_mapping": [
+        {
+          "path": "D:\\Apps\\Webots\\projects\\appearances\\protos\\textures\\leather\\dollaro_leather_roughness.jpg",
+          "mapping": "Webots R2025a projects path",
+          "exists": false
+        },
+        {
+          "path": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\2ea2230ea59879f30b6a0ef8520c0f32f1ef9bb7",
+          "mapping": "Webots URL SHA-1 cache",
+          "exists": true
+        }
+      ],
+      "size_bytes": 403856,
+      "sha256": "1f849377d1610d3229001dbd3534598956d5b7ea5d18ff3b2e3a25e923815bc4",
+      "obtain_status": "PRESENT",
+      "preflight": {
+        "missing": false,
+        "unresolved": false
+      }
+    },
+    {
+      "requested_uri": "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/leather/dollaro_light_leather_base_color.jpg",
+      "same_version_source": "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/leather/dollaro_light_leather_base_color.jpg",
+      "requesting_source_file": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\f6bf7eb8e1da80246612116da6b28d78de8061ee",
+      "requesting_instance_or_chain": [
+        [
+          "group2_city_demo.wbt: BmwX5 (1 instance)",
+          "BmwX5.proto: interior TRUE (inherited default)",
+          "BmwX5Interior.proto: Leather type=dollaro,tone=dark (type/tone inherited defaults)"
+        ],
+        [
+          "group2_city_demo.wbt: BmwX5 (1 instance)",
+          "BmwX5.proto: interior TRUE (inherited default)",
+          "BmwX5Interior.proto: Leather type=dollaro (inherited), tone=light (explicit)"
+        ],
+        [
+          "group2_city_demo.wbt: BmwX5 (1 instance)",
+          "BmwX5.proto: steeringWheel CarSteeringWheel{} (inherited default)",
+          "CarSteeringWheel.proto: Leather type=dollaro,tone=dark (inherited defaults)"
+        ]
+      ],
+      "requiredness": "required_by_current_BmwX5_instance",
+      "resolution_evidence": "R2025a Leather.proto source hash plus exact BmwX5/BmwX5Interior/CarSteeringWheel defaults and tones",
+      "existing_file_or_cache": {
+        "path": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\2b1843ef53d9aa38f7ae929e4a9bf174eb359095",
+        "mapping": "Webots URL SHA-1 cache",
+        "size_bytes": 239340,
+        "sha256": "d94a68cdefaa08fa96822e3df826c01852b3c70a3728d351915e81d500b6fdb6"
+      },
+      "target_mapping": [
+        {
+          "path": "D:\\Apps\\Webots\\projects\\appearances\\protos\\textures\\leather\\dollaro_light_leather_base_color.jpg",
+          "mapping": "Webots R2025a projects path",
+          "exists": false
+        },
+        {
+          "path": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\2b1843ef53d9aa38f7ae929e4a9bf174eb359095",
+          "mapping": "Webots URL SHA-1 cache",
+          "exists": true
+        }
+      ],
+      "size_bytes": 239340,
+      "sha256": "d94a68cdefaa08fa96822e3df826c01852b3c70a3728d351915e81d500b6fdb6",
+      "obtain_status": "PRESENT",
+      "preflight": {
+        "missing": false,
+        "unresolved": false
+      }
+    },
+    {
+      "requested_uri": "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/pavement/braun_square_stone_pavement_base_color.jpg",
+      "same_version_source": "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/pavement/braun_square_stone_pavement_base_color.jpg",
+      "requesting_source_file": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\c2cc9f735dc92db321219497c3c190f6eda87d46",
+      "requesting_instance_or_chain": [
+        [
+          "group2_city_demo.wbt: Road nodes (24 instances; no appearance overrides)",
+          "Road.proto: pavementAppearance=Pavement{} (R2025a default)",
+          "Pavement.proto: type=braun square stone (R2025a default)"
+        ]
+      ],
+      "requiredness": "required_by_current_24_Road_instances",
+      "resolution_evidence": "R2025a Road/Pavement source hashes, 24 city Road nodes, no field overrides, current type default",
+      "existing_file_or_cache": {
+        "path": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\b34a3795b4ffcc82264ef6f1083e39b8af3f35fe",
+        "mapping": "Webots URL SHA-1 cache",
+        "size_bytes": 163763,
+        "sha256": "b1ae12c02cdea61df4abb2adaeceddd710cb628692456c7f5f2d224d83bf8a90"
+      },
+      "target_mapping": [
+        {
+          "path": "D:\\Apps\\Webots\\projects\\appearances\\protos\\textures\\pavement\\braun_square_stone_pavement_base_color.jpg",
+          "mapping": "Webots R2025a projects path",
+          "exists": false
+        },
+        {
+          "path": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\b34a3795b4ffcc82264ef6f1083e39b8af3f35fe",
+          "mapping": "Webots URL SHA-1 cache",
+          "exists": true
+        }
+      ],
+      "size_bytes": 163763,
+      "sha256": "b1ae12c02cdea61df4abb2adaeceddd710cb628692456c7f5f2d224d83bf8a90",
+      "obtain_status": "PRESENT",
+      "preflight": {
+        "missing": false,
+        "unresolved": false
+      }
+    },
+    {
+      "requested_uri": "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/pavement/braun_square_stone_pavement_roughness.jpg",
+      "same_version_source": "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/pavement/braun_square_stone_pavement_roughness.jpg",
+      "requesting_source_file": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\c2cc9f735dc92db321219497c3c190f6eda87d46",
+      "requesting_instance_or_chain": [
+        [
+          "group2_city_demo.wbt: Road nodes (24 instances; no appearance overrides)",
+          "Road.proto: pavementAppearance=Pavement{} (R2025a default)",
+          "Pavement.proto: type=braun square stone (R2025a default)"
+        ]
+      ],
+      "requiredness": "required_by_current_24_Road_instances",
+      "resolution_evidence": "R2025a Road/Pavement source hashes, 24 city Road nodes, no field overrides, current type default",
+      "existing_file_or_cache": {
+        "path": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\7ac3b818b2f99e53e3f81688b45fe4cbd4278e3d",
+        "mapping": "Webots URL SHA-1 cache",
+        "size_bytes": 225297,
+        "sha256": "3b37bceef8be84a5979cf5633f106fbcab3b9f5ace095b5c3353733ce2f092d5"
+      },
+      "target_mapping": [
+        {
+          "path": "D:\\Apps\\Webots\\projects\\appearances\\protos\\textures\\pavement\\braun_square_stone_pavement_roughness.jpg",
+          "mapping": "Webots R2025a projects path",
+          "exists": false
+        },
+        {
+          "path": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\7ac3b818b2f99e53e3f81688b45fe4cbd4278e3d",
+          "mapping": "Webots URL SHA-1 cache",
+          "exists": true
+        }
+      ],
+      "size_bytes": 225297,
+      "sha256": "3b37bceef8be84a5979cf5633f106fbcab3b9f5ace095b5c3353733ce2f092d5",
+      "obtain_status": "PRESENT",
+      "preflight": {
+        "missing": false,
+        "unresolved": false
+      }
+    },
+    {
+      "requested_uri": "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/pavement/braun_square_stone_pavement_normal.jpg",
+      "same_version_source": "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/pavement/braun_square_stone_pavement_normal.jpg",
+      "requesting_source_file": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\c2cc9f735dc92db321219497c3c190f6eda87d46",
+      "requesting_instance_or_chain": [
+        [
+          "group2_city_demo.wbt: Road nodes (24 instances; no appearance overrides)",
+          "Road.proto: pavementAppearance=Pavement{} (R2025a default)",
+          "Pavement.proto: type=braun square stone (R2025a default)"
+        ]
+      ],
+      "requiredness": "required_by_current_24_Road_instances",
+      "resolution_evidence": "R2025a Road/Pavement source hashes, 24 city Road nodes, no field overrides, current type default",
+      "existing_file_or_cache": {
+        "path": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\4454ff60c28ef87dfba85b56612b89d0134c77f8",
+        "mapping": "Webots URL SHA-1 cache",
+        "size_bytes": 341132,
+        "sha256": "f580db9ce1afe6e6e29e0c2fb0cee974f2fe2aa5fc62fadb48422e8200800614"
+      },
+      "target_mapping": [
+        {
+          "path": "D:\\Apps\\Webots\\projects\\appearances\\protos\\textures\\pavement\\braun_square_stone_pavement_normal.jpg",
+          "mapping": "Webots R2025a projects path",
+          "exists": false
+        },
+        {
+          "path": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\4454ff60c28ef87dfba85b56612b89d0134c77f8",
+          "mapping": "Webots URL SHA-1 cache",
+          "exists": true
+        }
+      ],
+      "size_bytes": 341132,
+      "sha256": "f580db9ce1afe6e6e29e0c2fb0cee974f2fe2aa5fc62fadb48422e8200800614",
+      "obtain_status": "PRESENT",
+      "preflight": {
+        "missing": false,
+        "unresolved": false
+      }
+    },
+    {
+      "requested_uri": "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/pavement/braun_square_stone_pavement_occlusion.jpg",
+      "same_version_source": "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/pavement/braun_square_stone_pavement_occlusion.jpg",
+      "requesting_source_file": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\c2cc9f735dc92db321219497c3c190f6eda87d46",
+      "requesting_instance_or_chain": [
+        [
+          "group2_city_demo.wbt: Road nodes (24 instances; no appearance overrides)",
+          "Road.proto: pavementAppearance=Pavement{} (R2025a default)",
+          "Pavement.proto: type=braun square stone (R2025a default)"
+        ]
+      ],
+      "requiredness": "required_by_current_24_Road_instances",
+      "resolution_evidence": "R2025a Road/Pavement source hashes, 24 city Road nodes, no field overrides, current type default",
+      "existing_file_or_cache": {
+        "path": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\b41d81bc0dae234b90eda9ef4a7d9c20ce9c1363",
+        "mapping": "Webots URL SHA-1 cache",
+        "size_bytes": 156977,
+        "sha256": "98c602b4c9186d9a07fcbeadfc7c015729d378cce8e889e803dbc70fce0ce2ac"
+      },
+      "target_mapping": [
+        {
+          "path": "D:\\Apps\\Webots\\projects\\appearances\\protos\\textures\\pavement\\braun_square_stone_pavement_occlusion.jpg",
+          "mapping": "Webots R2025a projects path",
+          "exists": false
+        },
+        {
+          "path": "C:\\Users\\ziyan\\AppData\\Local\\Cyberbotics\\Webots\\cache\\assets\\b41d81bc0dae234b90eda9ef4a7d9c20ce9c1363",
+          "mapping": "Webots URL SHA-1 cache",
+          "exists": true
+        }
+      ],
+      "size_bytes": 156977,
+      "sha256": "98c602b4c9186d9a07fcbeadfc7c015729d378cce8e889e803dbc70fce0ce2ac",
+      "obtain_status": "PRESENT",
+      "preflight": {
+        "missing": false,
+        "unresolved": false
+      }
+    }
+  ],
+  "counts": {
+    "preflight_missing_rows": 0,
+    "static_required_direct_world_instances": 0,
+    "static_nested_proto_branch_pending": 0,
+    "static_known_inactive_conditionals": 0,
+    "derived_current_template_resources": 9,
+    "derived_template_resources_present": 9,
+    "derived_template_resources_missing": 0,
+    "static_missing_still_absent": 0
+  },
+  "no_external_resource_action": {
+    "download_started": false,
+    "download_resumed": false,
+    "asset_archive_or_model_copied": false,
+    "city_world_launched": false
+  }
+}

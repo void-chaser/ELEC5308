@@ -1,0 +1,163 @@
+{
+  "schema": "issue49_independent_search/v1",
+  "graph_sha256": "2dc9d502c04c9d56b2eed5e6ecbc10b71bbeb750928d0ae96874893fc64954b6",
+  "start_pose": [
+    -1.75,
+    -300.0,
+    1.5707963267948966
+  ],
+  "start_waypoint_id": "G_V_C_1_2:F0:00000",
+  "start_lane_id": "G_V_C_1_2:F0",
+  "edges_after_filter": 11831,
+  "destinations": [
+    {
+      "destination_id": "EXIT_G_V_B_1_2",
+      "start_waypoint_id": "G_V_C_1_2:F0:00000",
+      "goal_waypoint_id": "PARK_G_V_B_1_2_R_04:016",
+      "planner_cost_s": 144.97,
+      "independent_cost_s": 144.97,
+      "cost_delta_s": 0.004,
+      "planner_connectors": [
+        "G_C2:X08763026",
+        "G_C3:C00105",
+        "G_B3:C00043",
+        "G_B2:C00009"
+      ]
+    },
+    {
+      "destination_id": "EXIT_G_V_B_4_5",
+      "start_waypoint_id": "G_V_C_1_2:F0:00000",
+      "goal_waypoint_id": "PARK_G_V_B_4_5_L_04:016",
+      "planner_cost_s": 208.31,
+      "independent_cost_s": 208.31,
+      "cost_delta_s": -0.0,
+      "planner_connectors": [
+        "G_C2:C00077",
+        "G_D2:C00175",
+        "G_D3:C00191",
+        "G_C3:C00124",
+        "G_B3:C00041",
+        "G_B4:C00050"
+      ]
+    },
+    {
+      "destination_id": "EXIT_G_V_C_4_5",
+      "start_waypoint_id": "G_V_C_1_2:F0:00000",
+      "goal_waypoint_id": "PARK_G_V_C_4_5_L_04:016",
+      "planner_cost_s": 117.76,
+      "independent_cost_s": 117.76,
+      "cost_delta_s": -0.001,
+      "planner_connectors": [
+        "G_C2:X08763026",
+        "G_C3:C00104",
+        "G_C4:C00130"
+      ]
+    },
+    {
+      "destination_id": "EXIT_G_V_D_1_2",
+      "start_waypoint_id": "G_V_C_1_2:F0:00000",
+      "goal_waypoint_id": "PARK_G_V_D_1_2_R_04:016",
+      "planner_cost_s": 86.76,
+      "independent_cost_s": 86.76,
+      "cost_delta_s": -0.004,
+      "planner_connectors": [
+        "G_C2:C00074",
+        "G_D2:C00171"
+      ]
+    },
+    {
+      "destination_id": "EXIT_G_V_D_4_5",
+      "start_waypoint_id": "G_V_C_1_2:F0:00000",
+      "goal_waypoint_id": "PARK_G_V_D_4_5_L_04:016",
+      "planner_cost_s": 146.27,
+      "independent_cost_s": 146.27,
+      "cost_delta_s": -0.005,
+      "planner_connectors": [
+        "G_C2:C00077",
+        "G_D2:C00175",
+        "G_D3:C00190",
+        "G_D4:C00212"
+      ]
+    },
+    {
+      "destination_id": "EXIT_G_H_2_A_B",
+      "start_waypoint_id": "G_V_C_1_2:F0:00000",
+      "goal_waypoint_id": "PARK_G_H_2_A_B_R_04:016",
+      "planner_cost_s": 145.54,
+      "independent_cost_s": 145.54,
+      "cost_delta_s": -0.002,
+      "planner_connectors": [
+        "G_C2:X08763026",
+        "G_C3:C00105",
+        "G_B3:X06198433",
+        "G_B2:C00008"
+      ]
+    },
+    {
+      "destination_id": "EXIT_G_H_2_D_E",
+      "start_waypoint_id": "G_V_C_1_2:F0:00000",
+      "goal_waypoint_id": "PARK_G_H_2_D_E_L_04:016",
+      "planner_cost_s": 87.82,
+      "independent_cost_s": 87.82,
+      "cost_delta_s": -0.003,
+      "planner_connectors": [
+        "G_C2:C00077",
+        "G_D2:C00176"
+      ]
+    },
+    {
+      "destination_id": "EXIT_G_H_3_A_B",
+      "start_waypoint_id": "G_V_C_1_2:F0:00000",
+      "goal_waypoint_id": "PARK_G_H_3_A_B_R_04:016",
+      "planner_cost_s": 115.79,
+      "independent_cost_s": 115.79,
+      "cost_delta_s": -0.001,
+      "planner_connectors": [
+        "G_C2:X08763026",
+        "G_C3:C00105",
+        "G_B3:C00044"
+      ]
+    },
+    {
+      "destination_id": "EXIT_G_H_3_D_E",
+      "start_waypoint_id": "G_V_C_1_2:F0:00000",
+      "goal_waypoint_id": "PARK_G_H_3_D_E_L_04:016",
+      "planner_cost_s": 117.2,
+      "independent_cost_s": 117.2,
+      "cost_delta_s": -0.003,
+      "planner_connectors": [
+        "G_C2:C00073",
+        "G_C3:C00102",
+        "G_D3:X01647385"
+      ]
+    },
+    {
+      "destination_id": "EXIT_G_H_4_A_B",
+      "start_waypoint_id": "G_V_C_1_2:F0:00000",
+      "goal_waypoint_id": "PARK_G_H_4_A_B_R_04:016",
+      "planner_cost_s": 146.01,
+      "independent_cost_s": 146.01,
+      "cost_delta_s": -0.0,
+      "planner_connectors": [
+        "G_C2:X08763026",
+        "G_C3:C00104",
+        "G_C4:C00131",
+        "G_B4:C00072"
+      ]
+    },
+    {
+      "destination_id": "EXIT_G_H_4_D_E",
+      "start_waypoint_id": "G_V_C_1_2:F0:00000",
+      "goal_waypoint_id": "PARK_G_H_4_D_E_L_04:016",
+      "planner_cost_s": 148.16,
+      "independent_cost_s": 148.16,
+      "cost_delta_s": -0.005,
+      "planner_connectors": [
+        "G_C2:C00073",
+        "G_C3:C00101",
+        "G_C4:C00126",
+        "G_D4:C00222"
+      ]
+    }
+  ]
+}

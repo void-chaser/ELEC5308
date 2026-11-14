@@ -1,0 +1,206 @@
+[
+  {
+    "run": "ui-c2-right-01",
+    "frames": 12487,
+    "t_last": 124.87,
+    "final_state": "ARRIVED",
+    "final_phase": "ROAD_LANE_KEEP",
+    "destination_id": "C2_RIGHT",
+    "requests": [
+      {
+        "request_id": "ui-1",
+        "action": "navigate",
+        "accepted": true,
+        "reason": null,
+        "route_epoch": 1,
+        "kind": "road",
+        "at_s": 37.910000000000004
+      },
+      {
+        "request_id": "ui-2",
+        "action": "navigate",
+        "accepted": false,
+        "reason": "restart_requires_reset",
+        "at_s": 112.04
+      }
+    ],
+    "phases": [
+      "JUNCTION_APPROACH",
+      "JUNCTION_TRAVERSE",
+      "LANE_REACQUIRE",
+      "ROAD_LANE_KEEP"
+    ],
+    "final_speed_mps": 0.0,
+    "final_pose": [
+      94.633,
+      -148.122,
+      -0.00048
+    ],
+    "parking_bay_id": null,
+    "parking_phase": null,
+    "stop_latched": true,
+    "reason": "arrived; restart requires a simulator reset"
+  },
+  {
+    "run": "ui-parking-01",
+    "frames": 26745,
+    "t_last": 267.45,
+    "final_state": "PARKED",
+    "final_phase": "PARK_COMPLETE",
+    "destination_id": "PARK_G_V_D_3_4_L_03",
+    "requests": [
+      {
+        "request_id": "ui-1",
+        "action": "navigate",
+        "accepted": true,
+        "reason": null,
+        "route_epoch": 1,
+        "kind": "parking",
+        "at_s": 41.39
+      },
+      {
+        "request_id": "ui-2",
+        "action": "navigate",
+        "accepted": false,
+        "reason": "restart_requires_reset",
+        "at_s": 220.11
+      }
+    ],
+    "phases": [
+      "JUNCTION_APPROACH",
+      "JUNCTION_TRAVERSE",
+      "LANE_REACQUIRE",
+      "PARK_APPROACH",
+      "PARK_COMPLETE",
+      "PARK_CONFIRM",
+      "PARK_EXECUTE",
+      "ROAD_LANE_KEEP"
+    ],
+    "final_speed_mps": 0.0,
+    "final_pose": [
+      137.748,
+      79.7,
+      1.61985
+    ],
+    "parking_bay_id": "PARK_G_V_D_3_4_L_03",
+    "parking_phase": "PARK_COMPLETE",
+    "stop_latched": true,
+    "reason": "parked in the declared bay; restart requires a simulator reset",
+    "body_inside_bay": true,
+    "position_error_m": 0.0334,
+    "heading_error_deg": 2.811,
+    "clearances_m": {
+      "slot_1": 15.2311,
+      "slot_4": 3.0345
+    },
+    "accepted_ui_go": [
+      {
+        "request_id": "ui-1",
+        "action": "navigate",
+        "accepted": true,
+        "reason": null,
+        "route_epoch": 1,
+        "kind": "parking",
+        "at_s": 41.39
+      }
+    ],
+    "ui_stop": [],
+    "ui_late_go_refused": [
+      {
+        "request_id": "ui-2",
+        "action": "navigate",
+        "accepted": false,
+        "reason": "restart_requires_reset",
+        "at_s": 220.11
+      }
+    ]
+  },
+  {
+    "run": "ui-parking-stop-01",
+    "frames": 18961,
+    "t_last": 189.61,
+    "final_state": "STOPPED",
+    "final_phase": "PARK_EXECUTE",
+    "destination_id": "PARK_G_V_D_3_4_L_03",
+    "requests": [
+      {
+        "request_id": "ui-1",
+        "action": "navigate",
+        "accepted": true,
+        "reason": null,
+        "route_epoch": 1,
+        "kind": "parking",
+        "at_s": 20.740000000000002
+      },
+      {
+        "request_id": "ui-2",
+        "action": "stop",
+        "accepted": true,
+        "reason": "operator_stop",
+        "at_s": 152.79
+      },
+      {
+        "request_id": "ui-3",
+        "action": "navigate",
+        "accepted": false,
+        "reason": "restart_requires_reset",
+        "at_s": 170.49
+      }
+    ],
+    "phases": [
+      "JUNCTION_APPROACH",
+      "JUNCTION_TRAVERSE",
+      "LANE_REACQUIRE",
+      "PARK_APPROACH",
+      "PARK_CONFIRM",
+      "PARK_EXECUTE",
+      "ROAD_LANE_KEEP"
+    ],
+    "final_speed_mps": 0.0,
+    "final_pose": [
+      137.748,
+      79.689,
+      1.61952
+    ],
+    "parking_bay_id": "PARK_G_V_D_3_4_L_03",
+    "parking_phase": "PARK_EXECUTE",
+    "stop_latched": true,
+    "reason": "operator_stop",
+    "body_inside_bay": true,
+    "position_error_m": 0.0224,
+    "heading_error_deg": 2.792,
+    "clearances_m": {
+      "slot_1": 15.2204,
+      "slot_4": 3.0457
+    },
+    "accepted_ui_go": [
+      {
+        "request_id": "ui-1",
+        "action": "navigate",
+        "accepted": true,
+        "reason": null,
+        "route_epoch": 1,
+        "kind": "parking",
+        "at_s": 20.740000000000002
+      }
+    ],
+    "ui_stop": [
+      {
+        "request_id": "ui-2",
+        "action": "stop",
+        "accepted": true,
+        "reason": "operator_stop",
+        "at_s": 152.79
+      }
+    ],
+    "ui_late_go_refused": [
+      {
+        "request_id": "ui-3",
+        "action": "navigate",
+        "accepted": false,
+        "reason": "restart_requires_reset",
+        "at_s": 170.49
+      }
+    ]
+  }
+]

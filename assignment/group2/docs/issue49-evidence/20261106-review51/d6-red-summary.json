@@ -1,0 +1,345 @@
+{
+  "run_dir": "docs\\issue49-evidence\\20261106-review51\\webots-d6-p1-r2",
+  "run_id": "review51-d06-p1-r2",
+  "scenario": "original_exit_d06_p1",
+  "monitor_reason": "parked",
+  "t_last": 245.6,
+  "records": 24560,
+  "candidate_commit": null,
+  "final_state": "PARKED",
+  "final_phase": "PARK_COMPLETE",
+  "final_station_m": 64.02150638845562,
+  "events": [
+    {
+      "t": 16.2,
+      "kind": "release",
+      "state": "DRIVING",
+      "phase": "ROAD_LANE_KEEP",
+      "x_m": -1.773,
+      "y_m": -249.648,
+      "heading_rad": 1.5707,
+      "speed_mps": 4.92,
+      "latched": false,
+      "track_id": null,
+      "map_verified": false,
+      "cached_remaining_m": null,
+      "map_stop_line_position_m": null,
+      "map_stop_line_remaining_m": null,
+      "payload": {
+        "reason": "map_verified_same_signal_green",
+        "signal_id": 1012,
+        "cached_remaining_m": 63.55,
+        "observed_green_distance_m": 63.55
+      }
+    },
+    {
+      "t": 28.5,
+      "kind": "release",
+      "state": "DRIVING",
+      "phase": "JUNCTION_APPROACH",
+      "x_m": -1.768,
+      "y_m": -190.789,
+      "heading_rad": 1.56955,
+      "speed_mps": 2.623,
+      "latched": false,
+      "track_id": null,
+      "map_verified": false,
+      "cached_remaining_m": null,
+      "map_stop_line_position_m": null,
+      "map_stop_line_remaining_m": null,
+      "payload": {
+        "reason": "map_verified_same_signal_green",
+        "signal_id": 1012,
+        "cached_remaining_m": 4.69,
+        "observed_green_distance_m": 4.69
+      }
+    },
+    {
+      "t": 52.7,
+      "kind": "release",
+      "state": "DRIVING",
+      "phase": "ROAD_LANE_KEEP",
+      "x_m": -1.879,
+      "y_m": -74.138,
+      "heading_rad": 1.57027,
+      "speed_mps": 4.92,
+      "latched": false,
+      "track_id": null,
+      "map_verified": false,
+      "cached_remaining_m": null,
+      "map_stop_line_position_m": null,
+      "map_stop_line_remaining_m": null,
+      "payload": {
+        "reason": "map_verified_same_signal_green",
+        "signal_id": 1016,
+        "cached_remaining_m": 38.03,
+        "observed_green_distance_m": 38.04
+      }
+    },
+    {
+      "t": 66.5,
+      "kind": "release",
+      "state": "DRIVING",
+      "phase": "JUNCTION_TRAVERSE",
+      "x_m": -1.924,
+      "y_m": -38.937,
+      "heading_rad": 1.57038,
+      "speed_mps": 0.0,
+      "latched": false,
+      "track_id": null,
+      "map_verified": false,
+      "cached_remaining_m": null,
+      "map_stop_line_position_m": null,
+      "map_stop_line_remaining_m": null,
+      "payload": {
+        "reason": "map_verified_same_signal_green",
+        "signal_id": 1016,
+        "cached_remaining_m": 2.82,
+        "observed_green_distance_m": 2.84
+      }
+    },
+    {
+      "t": 87.3,
+      "kind": "release",
+      "state": "DRIVING",
+      "phase": "ROAD_LANE_KEEP",
+      "x_m": 55.847,
+      "y_m": 1.719,
+      "heading_rad": 0.00401,
+      "speed_mps": 4.92,
+      "latched": false,
+      "track_id": null,
+      "map_verified": false,
+      "cached_remaining_m": null,
+      "map_stop_line_position_m": null,
+      "map_stop_line_remaining_m": null,
+      "payload": {
+        "reason": "map_verified_same_signal_green",
+        "signal_id": 1030,
+        "cached_remaining_m": 58.05,
+        "observed_green_distance_m": 58.05
+      }
+    },
+    {
+      "t": 101.5,
+      "kind": "release",
+      "state": "DRIVING",
+      "phase": "JUNCTION_TRAVERSE",
+      "x_m": 111.078,
+      "y_m": 1.776,
+      "heading_rad": -0.00116,
+      "speed_mps": 0.0,
+      "latched": false,
+      "track_id": null,
+      "map_verified": false,
+      "cached_remaining_m": null,
+      "map_stop_line_position_m": null,
+      "map_stop_line_remaining_m": null,
+      "payload": {
+        "reason": "map_verified_same_signal_green",
+        "signal_id": 1030,
+        "cached_remaining_m": 2.82,
+        "observed_green_distance_m": 2.83
+      }
+    },
+    {
+      "t": 140.5,
+      "kind": "release",
+      "state": "DRIVING",
+      "phase": "JUNCTION_TRAVERSE",
+      "x_m": 151.887,
+      "y_m": -111.063,
+      "heading_rad": -1.58802,
+      "speed_mps": 0.0,
+      "latched": false,
+      "track_id": null,
+      "map_verified": false,
+      "cached_remaining_m": null,
+      "map_stop_line_position_m": null,
+      "map_stop_line_remaining_m": null,
+      "payload": {
+        "reason": "map_verified_same_signal_green",
+        "signal_id": 1025,
+        "cached_remaining_m": 2.82,
+        "observed_green_distance_m": 2.87
+      }
+    },
+    {
+      "t": 161.3,
+      "kind": "release",
+      "state": "DRIVING",
+      "phase": "ROAD_LANE_KEEP",
+      "x_m": 103.355,
+      "y_m": -162.105,
+      "heading_rad": 3.13621,
+      "speed_mps": 4.92,
+      "latched": false,
+      "track_id": null,
+      "map_verified": false,
+      "cached_remaining_m": null,
+      "map_stop_line_position_m": null,
+      "map_stop_line_remaining_m": null,
+      "payload": {
+        "reason": "map_verified_same_signal_green",
+        "signal_id": 1015,
+        "cached_remaining_m": 67.34,
+        "observed_green_distance_m": 67.32
+      }
+    },
+    {
+      "t": 175.5,
+      "kind": "release",
+      "state": "DRIVING",
+      "phase": "JUNCTION_TRAVERSE",
+      "x_m": 39.828,
+      "y_m": -162.14,
+      "heading_rad": -3.13151,
+      "speed_mps": 1.805,
+      "latched": false,
+      "track_id": null,
+      "map_verified": false,
+      "cached_remaining_m": null,
+      "map_stop_line_position_m": null,
+      "map_stop_line_remaining_m": null,
+      "payload": {
+        "reason": "map_verified_same_signal_green",
+        "signal_id": 1015,
+        "cached_remaining_m": 3.67,
+        "observed_green_distance_m": 3.61
+      }
+    },
+    {
+      "t": 190.1,
+      "kind": "release",
+      "state": "DRIVING",
+      "phase": "ROAD_LANE_KEEP",
+      "x_m": -28.409,
+      "y_m": -158.689,
+      "heading_rad": -3.13607,
+      "speed_mps": 4.573,
+      "latched": false,
+      "track_id": null,
+      "map_verified": false,
+      "cached_remaining_m": null,
+      "map_stop_line_position_m": null,
+      "map_stop_line_remaining_m": null,
+      "payload": {
+        "reason": "map_verified_same_signal_green",
+        "signal_id": 1003,
+        "cached_remaining_m": 85.49,
+        "observed_green_distance_m": 85.44
+      }
+    },
+    {
+      "t": 203.5,
+      "kind": "release",
+      "state": "DRIVING",
+      "phase": "ROAD_LANE_KEEP",
+      "x_m": -94.126,
+      "y_m": -158.654,
+      "heading_rad": -3.14147,
+      "speed_mps": 4.92,
+      "latched": false,
+      "track_id": null,
+      "map_verified": false,
+      "cached_remaining_m": null,
+      "map_stop_line_position_m": null,
+      "map_stop_line_remaining_m": null,
+      "payload": {
+        "reason": "map_verified_same_signal_green",
+        "signal_id": 1003,
+        "cached_remaining_m": 19.77,
+        "observed_green_distance_m": 19.78
+      }
+    },
+    {
+      "t": 208.3,
+      "kind": "ignored",
+      "state": "DRIVING",
+      "phase": "JUNCTION_TRAVERSE",
+      "x_m": -117.101,
+      "y_m": -158.735,
+      "heading_rad": -3.13399,
+      "speed_mps": 4.891,
+      "latched": false,
+      "track_id": null,
+      "map_verified": false,
+      "cached_remaining_m": null,
+      "map_stop_line_position_m": null,
+      "map_stop_line_remaining_m": null,
+      "payload": {
+        "reason": "map_stop_line_already_passed",
+        "signal_id": 1003,
+        "state": "yellow",
+        "map_stop_line_remaining_m": -3.27,
+        "observed_distance_m": 0.0,
+        "consistent": true
+      }
+    }
+  ],
+  "red_stops": [
+    {
+      "start_t": 62.08,
+      "start_x_m": -1.924,
+      "start_y_m": -38.948,
+      "start_heading_rad": 1.5706,
+      "track_id": 1016,
+      "map_verified": true,
+      "map_stop_line_position_m": [
+        0.0,
+        -32.42
+      ],
+      "map_remaining_min_m": 2.8233262223244546,
+      "map_remaining_max_m": 2.8342098255258614,
+      "cached_remaining_min_m": 2.823326222324453,
+      "cached_remaining_max_m": 2.83420982552586,
+      "frames": 442,
+      "end_t": 66.5,
+      "end_speed_mps": 0.0
+    },
+    {
+      "start_t": 100.08,
+      "start_x_m": 111.067,
+      "start_y_m": 1.776,
+      "start_heading_rad": -0.00114,
+      "track_id": 1030,
+      "map_verified": true,
+      "map_stop_line_position_m": [
+        117.58,
+        0.0
+      ],
+      "map_remaining_min_m": 2.823471193581729,
+      "map_remaining_max_m": 2.8347563078399496,
+      "cached_remaining_min_m": 2.823471193581735,
+      "cached_remaining_max_m": 2.834756307839956,
+      "frames": 142,
+      "end_t": 101.5,
+      "end_speed_mps": 0.0
+    },
+    {
+      "start_t": 135.1,
+      "start_x_m": 151.887,
+      "start_y_m": -111.051,
+      "start_heading_rad": -1.58797,
+      "track_id": 1025,
+      "map_verified": true,
+      "map_stop_line_position_m": [
+        150.0,
+        -117.58
+      ],
+      "map_remaining_min_m": 2.8236727332976495,
+      "map_remaining_max_m": 2.8347836825127066,
+      "cached_remaining_min_m": 2.823672733297653,
+      "cached_remaining_max_m": 2.834783682512711,
+      "frames": 540,
+      "end_t": 140.5,
+      "end_speed_mps": 0.0
+    }
+  ],
+  "checks": {
+    "geometric_releases": 0,
+    "false_release_before_line": 0,
+    "has_ignored_passed_line": true,
+    "has_estimated_anchor_hold": false
+  }
+}

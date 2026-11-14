@@ -1,0 +1,540 @@
+{
+  "run": "docs/issue29-evidence/issue29-round3-20261023-c1/phase4-neg-front-gap-below-15-F-left",
+  "console_verdict": null,
+  "runner_exit_code": null,
+  "analyzer": {
+    "status": null,
+    "safety_status": null,
+    "invariant_violation_count": null,
+    "sample_count": null
+  },
+  "verifier": {
+    "status": "PASS",
+    "complete": false,
+    "completion_time_s": null
+  },
+  "trace": {
+    "rows": 277,
+    "zero_speed_cycles": 77,
+    "zero_cycle_details": [
+      {
+        "simulation_time_s": 2.0100000000000002,
+        "obstacle_nearest": {
+          "class_name": "lidar_obstacle",
+          "distance_m": 7.83389831972012,
+          "lateral_bounds_m": [
+            2.527845059310426,
+            4.357565604142269
+          ],
+          "confidence": 1.0,
+          "ground_contact_visible": true,
+          "truncated_left": null,
+          "truncated_right": null,
+          "forward_m": 7.83389831972012,
+          "clearance_m": 4.15639831972012,
+          "geometry_source": "lidar",
+          "corridor_confirmed": true,
+          "overlapping_count": 3,
+          "detection_count": 4
+        },
+        "planner_state": "IDLE",
+        "lane_change_phase": "IDLE",
+        "fusion": {
+          "scan_timestamp_s": 2.0,
+          "beam_count": 180,
+          "usable_beams": 31,
+          "cluster_count": 3,
+          "in_corridor_count": 3,
+          "lidar_only_count": 3,
+          "associated_detections": 0,
+          "unassociated_camera_detections": 1,
+          "dropped_detections": 0,
+          "nearest_in_corridor": {
+            "forward_m": 7.83389831972012,
+            "lateral_m": 2.6432361126525854,
+            "lateral_bounds_m": [
+              2.527845059310426,
+              4.357565604142269
+            ],
+            "clearance_m": 4.15639831972012,
+            "point_count": 22,
+            "in_corridor": true,
+            "corridor_distance_m": null,
+            "associated": false
+          },
+          "corridor_half_width_m": 2.1,
+          "path_extension_m": 13.6775
+        }
+      },
+      {
+        "simulation_time_s": 2.02,
+        "obstacle_nearest": {
+          "class_name": "lidar_obstacle",
+          "distance_m": 7.83389831972012,
+          "lateral_bounds_m": [
+            2.527845059310426,
+            4.357565604142269
+          ],
+          "confidence": 1.0,
+          "ground_contact_visible": true,
+          "truncated_left": null,
+          "truncated_right": null,
+          "forward_m": 7.83389831972012,
+          "clearance_m": 4.15639831972012,
+          "geometry_source": "lidar",
+          "corridor_confirmed": true,
+          "overlapping_count": 4,
+          "detection_count": 5
+        },
+        "planner_state": "IDLE",
+        "lane_change_phase": "IDLE",
+        "fusion": {
+          "scan_timestamp_s": 2.0,
+          "beam_count": 180,
+          "usable_beams": 31,
+          "cluster_count": 4,
+          "in_corridor_count": 4,
+          "lidar_only_count": 4,
+          "associated_detections": 0,
+          "unassociated_camera_detections": 1,
+          "dropped_detections": 0,
+          "nearest_in_corridor": {
+            "forward_m": 7.83389831972012,
+            "lateral_m": 2.6432361126525854,
+            "lateral_bounds_m": [
+              2.527845059310426,
+              4.357565604142269
+            ],
+            "clearance_m": 4.15639831972012,
+            "point_count": 22,
+            "in_corridor": true,
+            "corridor_distance_m": null,
+            "associated": false
+          },
+          "corridor_half_width_m": 2.1,
+          "path_extension_m": 13.6775
+        }
+      },
+      {
+        "simulation_time_s": 2.0300000000000002,
+        "obstacle_nearest": {
+          "class_name": "lidar_obstacle",
+          "distance_m": 7.83389831972012,
+          "lateral_bounds_m": [
+            2.527845059310426,
+            4.357565604142269
+          ],
+          "confidence": 1.0,
+          "ground_contact_visible": true,
+          "truncated_left": null,
+          "truncated_right": null,
+          "forward_m": 7.83389831972012,
+          "clearance_m": 4.15639831972012,
+          "geometry_source": "lidar",
+          "corridor_confirmed": true,
+          "overlapping_count": 4,
+          "detection_count": 5
+        },
+        "planner_state": "IDLE",
+        "lane_change_phase": "IDLE",
+        "fusion": {
+          "scan_timestamp_s": 2.0,
+          "beam_count": 180,
+          "usable_beams": 31,
+          "cluster_count": 4,
+          "in_corridor_count": 4,
+          "lidar_only_count": 4,
+          "associated_detections": 0,
+          "unassociated_camera_detections": 1,
+          "dropped_detections": 0,
+          "nearest_in_corridor": {
+            "forward_m": 7.83389831972012,
+            "lateral_m": 2.6432361126525854,
+            "lateral_bounds_m": [
+              2.527845059310426,
+              4.357565604142269
+            ],
+            "clearance_m": 4.15639831972012,
+            "point_count": 22,
+            "in_corridor": true,
+            "corridor_distance_m": null,
+            "associated": false
+          },
+          "corridor_half_width_m": 2.1,
+          "path_extension_m": 13.6775
+        }
+      },
+      {
+        "simulation_time_s": 2.04,
+        "obstacle_nearest": {
+          "class_name": "lidar_obstacle",
+          "distance_m": 7.83389831972012,
+          "lateral_bounds_m": [
+            2.527845059310426,
+            4.357565604142269
+          ],
+          "confidence": 1.0,
+          "ground_contact_visible": true,
+          "truncated_left": null,
+          "truncated_right": null,
+          "forward_m": 7.83389831972012,
+          "clearance_m": 4.15639831972012,
+          "geometry_source": "lidar",
+          "corridor_confirmed": true,
+          "overlapping_count": 4,
+          "detection_count": 5
+        },
+        "planner_state": "IDLE",
+        "lane_change_phase": "IDLE",
+        "fusion": {
+          "scan_timestamp_s": 2.0,
+          "beam_count": 180,
+          "usable_beams": 31,
+          "cluster_count": 4,
+          "in_corridor_count": 4,
+          "lidar_only_count": 4,
+          "associated_detections": 0,
+          "unassociated_camera_detections": 1,
+          "dropped_detections": 0,
+          "nearest_in_corridor": {
+            "forward_m": 7.83389831972012,
+            "lateral_m": 2.6432361126525854,
+            "lateral_bounds_m": [
+              2.527845059310426,
+              4.357565604142269
+            ],
+            "clearance_m": 4.15639831972012,
+            "point_count": 22,
+            "in_corridor": true,
+            "corridor_distance_m": null,
+            "associated": false
+          },
+          "corridor_half_width_m": 2.1,
+          "path_extension_m": 13.6775
+        }
+      },
+      {
+        "simulation_time_s": 2.05,
+        "obstacle_nearest": {
+          "class_name": "lidar_obstacle",
+          "distance_m": 7.83389831972012,
+          "lateral_bounds_m": [
+            2.527833319026899,
+            4.357565604142269
+          ],
+          "confidence": 1.0,
+          "ground_contact_visible": true,
+          "truncated_left": null,
+          "truncated_right": null,
+          "forward_m": 7.83389831972012,
+          "clearance_m": 4.15639831972012,
+          "geometry_source": "lidar",
+          "corridor_confirmed": true,
+          "overlapping_count": 4,
+          "detection_count": 5
+        },
+        "planner_state": "IDLE",
+        "lane_change_phase": "IDLE",
+        "fusion": {
+          "scan_timestamp_s": 2.05,
+          "beam_count": 180,
+          "usable_beams": 31,
+          "cluster_count": 4,
+          "in_corridor_count": 4,
+          "lidar_only_count": 4,
+          "associated_detections": 0,
+          "unassociated_camera_detections": 1,
+          "dropped_detections": 0,
+          "nearest_in_corridor": {
+            "forward_m": 7.83389831972012,
+            "lateral_m": 2.643222427091491,
+            "lateral_bounds_m": [
+              2.527833319026899,
+              4.357565604142269
+            ],
+            "clearance_m": 4.15639831972012,
+            "point_count": 22,
+            "in_corridor": true,
+            "corridor_distance_m": null,
+            "associated": false
+          },
+          "corridor_half_width_m": 2.1,
+          "path_extension_m": 13.6775
+        }
+      },
+      {
+        "simulation_time_s": 2.06,
+        "obstacle_nearest": {
+          "class_name": "lidar_obstacle",
+          "distance_m": 7.83389831972012,
+          "lateral_bounds_m": [
+            2.527833319026899,
+            4.357565604142269
+          ],
+          "confidence": 1.0,
+          "ground_contact_visible": true,
+          "truncated_left": null,
+          "truncated_right": null,
+          "forward_m": 7.83389831972012,
+          "clearance_m": 4.15639831972012,
+          "geometry_source": "lidar",
+          "corridor_confirmed": true,
+          "overlapping_count": 4,
+          "detection_count": 5
+        },
+        "planner_state": "IDLE",
+        "lane_change_phase": "IDLE",
+        "fusion": {
+          "scan_timestamp_s": 2.05,
+          "beam_count": 180,
+          "usable_beams": 31,
+          "cluster_count": 4,
+          "in_corridor_count": 4,
+          "lidar_only_count": 4,
+          "associated_detections": 0,
+          "unassociated_camera_detections": 1,
+          "dropped_detections": 0,
+          "nearest_in_corridor": {
+            "forward_m": 7.83389831972012,
+            "lateral_m": 2.643222427091491,
+            "lateral_bounds_m": [
+              2.527833319026899,
+              4.357565604142269
+            ],
+            "clearance_m": 4.15639831972012,
+            "point_count": 22,
+            "in_corridor": true,
+            "corridor_distance_m": null,
+            "associated": false
+          },
+          "corridor_half_width_m": 2.1,
+          "path_extension_m": 13.6775
+        }
+      },
+      {
+        "simulation_time_s": 2.07,
+        "obstacle_nearest": {
+          "class_name": "lidar_obstacle",
+          "distance_m": 7.83389831972012,
+          "lateral_bounds_m": [
+            2.527833319026899,
+            4.357565604142269
+          ],
+          "confidence": 1.0,
+          "ground_contact_visible": true,
+          "truncated_left": null,
+          "truncated_right": null,
+          "forward_m": 7.83389831972012,
+          "clearance_m": 4.15639831972012,
+          "geometry_source": "lidar",
+          "corridor_confirmed": true,
+          "overlapping_count": 4,
+          "detection_count": 5
+        },
+        "planner_state": "IDLE",
+        "lane_change_phase": "IDLE",
+        "fusion": {
+          "scan_timestamp_s": 2.05,
+          "beam_count": 180,
+          "usable_beams": 31,
+          "cluster_count": 4,
+          "in_corridor_count": 4,
+          "lidar_only_count": 4,
+          "associated_detections": 0,
+          "unassociated_camera_detections": 1,
+          "dropped_detections": 0,
+          "nearest_in_corridor": {
+            "forward_m": 7.83389831972012,
+            "lateral_m": 2.643222427091491,
+            "lateral_bounds_m": [
+              2.527833319026899,
+              4.357565604142269
+            ],
+            "clearance_m": 4.15639831972012,
+            "point_count": 22,
+            "in_corridor": true,
+            "corridor_distance_m": null,
+            "associated": false
+          },
+          "corridor_half_width_m": 2.1,
+          "path_extension_m": 13.6775
+        }
+      },
+      {
+        "simulation_time_s": 2.08,
+        "obstacle_nearest": {
+          "class_name": "lidar_obstacle",
+          "distance_m": 7.83389831972012,
+          "lateral_bounds_m": [
+            2.527833319026899,
+            4.357565604142269
+          ],
+          "confidence": 1.0,
+          "ground_contact_visible": true,
+          "truncated_left": null,
+          "truncated_right": null,
+          "forward_m": 7.83389831972012,
+          "clearance_m": 4.15639831972012,
+          "geometry_source": "lidar",
+          "corridor_confirmed": true,
+          "overlapping_count": 4,
+          "detection_count": 5
+        },
+        "planner_state": "IDLE",
+        "lane_change_phase": "IDLE",
+        "fusion": {
+          "scan_timestamp_s": 2.05,
+          "beam_count": 180,
+          "usable_beams": 31,
+          "cluster_count": 4,
+          "in_corridor_count": 4,
+          "lidar_only_count": 4,
+          "associated_detections": 0,
+          "unassociated_camera_detections": 1,
+          "dropped_detections": 0,
+          "nearest_in_corridor": {
+            "forward_m": 7.83389831972012,
+            "lateral_m": 2.643222427091491,
+            "lateral_bounds_m": [
+              2.527833319026899,
+              4.357565604142269
+            ],
+            "clearance_m": 4.15639831972012,
+            "point_count": 22,
+            "in_corridor": true,
+            "corridor_distance_m": null,
+            "associated": false
+          },
+          "corridor_half_width_m": 2.1,
+          "path_extension_m": 13.6775
+        }
+      },
+      {
+        "simulation_time_s": 2.09,
+        "obstacle_nearest": {
+          "class_name": "lidar_obstacle",
+          "distance_m": 7.83389831972012,
+          "lateral_bounds_m": [
+            2.527833319026899,
+            4.357565604142269
+          ],
+          "confidence": 1.0,
+          "ground_contact_visible": true,
+          "truncated_left": null,
+          "truncated_right": null,
+          "forward_m": 7.83389831972012,
+          "clearance_m": 4.15639831972012,
+          "geometry_source": "lidar",
+          "corridor_confirmed": true,
+          "overlapping_count": 4,
+          "detection_count": 5
+        },
+        "planner_state": "IDLE",
+        "lane_change_phase": "IDLE",
+        "fusion": {
+          "scan_timestamp_s": 2.05,
+          "beam_count": 180,
+          "usable_beams": 31,
+          "cluster_count": 4,
+          "in_corridor_count": 4,
+          "lidar_only_count": 4,
+          "associated_detections": 0,
+          "unassociated_camera_detections": 1,
+          "dropped_detections": 0,
+          "nearest_in_corridor": {
+            "forward_m": 7.83389831972012,
+            "lateral_m": 2.643222427091491,
+            "lateral_bounds_m": [
+              2.527833319026899,
+              4.357565604142269
+            ],
+            "clearance_m": 4.15639831972012,
+            "point_count": 22,
+            "in_corridor": true,
+            "corridor_distance_m": null,
+            "associated": false
+          },
+          "corridor_half_width_m": 2.1,
+          "path_extension_m": 13.6775
+        }
+      },
+      {
+        "simulation_time_s": 2.1,
+        "obstacle_nearest": {
+          "class_name": "lidar_obstacle",
+          "distance_m": 7.833896648621071,
+          "lateral_bounds_m": [
+            2.5278218135490422,
+            4.357564197898252
+          ],
+          "confidence": 1.0,
+          "ground_contact_visible": true,
+          "truncated_left": null,
+          "truncated_right": null,
+          "forward_m": 7.833896648621071,
+          "clearance_m": 4.156396648621071,
+          "geometry_source": "lidar",
+          "corridor_confirmed": true,
+          "overlapping_count": 4,
+          "detection_count": 5
+        },
+        "planner_state": "IDLE",
+        "lane_change_phase": "IDLE",
+        "fusion": {
+          "scan_timestamp_s": 2.1,
+          "beam_count": 180,
+          "usable_beams": 31,
+          "cluster_count": 4,
+          "in_corridor_count": 4,
+          "lidar_only_count": 4,
+          "associated_detections": 0,
+          "unassociated_camera_detections": 1,
+          "dropped_detections": 0,
+          "nearest_in_corridor": {
+            "forward_m": 7.833896648621071,
+            "lateral_m": 2.6432082151626615,
+            "lateral_bounds_m": [
+              2.5278218135490422,
+              4.357564197898252
+            ],
+            "clearance_m": 4.156396648621071,
+            "point_count": 22,
+            "in_corridor": true,
+            "corridor_distance_m": null,
+            "associated": false
+          },
+          "corridor_half_width_m": 2.1,
+          "path_extension_m": 13.6775
+        }
+      }
+    ],
+    "hold_cycles": 0,
+    "completion_window_cycles": 0,
+    "completion_window_stops": [],
+    "range_fusion_cycles": 77,
+    "range_fusion_fields_complete": 77,
+    "range_fusion_totals": {
+      "associated_detections": 0,
+      "unassociated_camera_detections": 77,
+      "dropped_detections": 0,
+      "lidar_only_count": 307
+    }
+  },
+  "timing": {
+    "wall_time_s": 26.792190074920654,
+    "simulation_time_s": 2.77,
+    "realtime_factor": 0.10338833787958648,
+    "round2_realtime_factor": 0.204
+  },
+  "checks": {
+    "runner_final_pass_exit_zero": false,
+    "analyzer_pass_zero_invariants": false,
+    "verifier_complete": false,
+    "completion_window_no_stop_no_hold": false,
+    "no_hold_in_run": true,
+    "no_zero_speed_obstacle_cycles": false,
+    "range_fusion_in_trace": true,
+    "no_slowdown_against_round2": false
+  },
+  "overall": false
+}

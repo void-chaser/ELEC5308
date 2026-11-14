@@ -1,0 +1,994 @@
+{
+  "status": "PASS",
+  "runtime_status": "RUN",
+  "scenario_id": "front_gap_below_15_B_right",
+  "webots_process": {
+    "argv": [
+      "C:\\Users\\ziyan\\AppData\\Local\\Programs\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+      "--mode=fast",
+      "--batch",
+      "--stdout",
+      "--stderr",
+      "--heartbeat=1000",
+      "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\worlds\\group2_city_demo.wbt"
+    ],
+    "cwd": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo",
+    "started_at_utc": "2026-10-22T23:37:34.302810+00:00",
+    "wall_time_s": 30.184786796569824,
+    "wall_time_limit_s": 120.0,
+    "rendering_enabled": true,
+    "timed_out": false,
+    "exit_code": 0,
+    "root_pid": 50396,
+    "controller_pid_handshakes": [
+      18980,
+      41208
+    ],
+    "only_owned_process_tree_terminated": false,
+    "workstation_lock": {
+      "path": "D:\\Projects\\26-S2-Assignment2-Group2\\.webots_workstation.lock",
+      "owner": {
+        "schema": 1,
+        "issue": 22,
+        "run_id": "acb39cb9464e480e9012ce6122329729",
+        "pid": 39116,
+        "process_start_token": "134371858415506078",
+        "host": "Jackal-TX-AIR-2024",
+        "launcher": "run_issue22_scenario",
+        "argv": [
+          "examples/webots_demo/tools/run_issue22_scenario.py",
+          "--scenario",
+          "examples/webots_demo/scenarios/issue22_city_matrix.json",
+          "--case",
+          "front_gap_below_15_B_right",
+          "--output",
+          "docs/issue22-evidence/issue22-r1-20261023-c/front_gap_below_15_B_right",
+          "--mode",
+          "fast",
+          "--batch",
+          "--rendering",
+          "--controller-python",
+          "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe"
+        ],
+        "cwd": "D:\\Projects\\26-S2-Assignment2-Group2",
+        "acquired_utc": "2026-10-22T23:37:33.068139+00:00",
+        "preexisting_webots_processes": []
+      },
+      "release": "released",
+      "events": []
+    }
+  },
+  "publisher_packet_oracle": {
+    "valid_channel_42_coverage_packets": 276,
+    "longest_contiguous_rows": 276,
+    "span_s": 2.7500000000000004,
+    "source_timestamps_s": [
+      0.01,
+      2.7600000000000002
+    ],
+    "sequence_range": [
+      0,
+      275
+    ],
+    "session_id": "515d32c6d817460b973cda0279140989"
+  },
+  "receiver_publisher_correlation": {
+    "correlated_observation_rows": 77,
+    "longest_contiguous_correlated_rows": 77,
+    "span_s": 0.7600000000000002,
+    "session_id": "515d32c6d817460b973cda0279140989",
+    "sequence_range": [
+      199,
+      275
+    ],
+    "source_timestamp_range_s": [
+      2.0,
+      2.7600000000000002
+    ],
+    "age_min_s": 0.009999999999999787,
+    "age_max_s": 0.010000000000000231,
+    "correlation_failures": [],
+    "correlation_not_applicable_count": 200,
+    "correlation_not_applicable_samples": [
+      {
+        "trace_index": 0,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 1,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 2,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 3,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 4,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 5,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 6,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 7,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 8,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 9,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 10,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 11,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 12,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 13,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 14,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 15,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 16,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 17,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 18,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 19,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 20,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 21,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 22,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 23,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 24,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 25,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 26,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 27,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 28,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 29,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 30,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 31,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 32,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 33,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 34,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 35,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 36,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 37,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 38,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 39,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 40,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 41,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 42,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 43,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 44,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 45,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 46,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 47,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 48,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 49,
+        "reason": "no packet observed or claimed for this planning cycle"
+      }
+    ],
+    "status": "PASS"
+  },
+  "independent_traffic_geometry_oracle": {
+    "sample_count": 77,
+    "expected_actor_roles_observed": {
+      "front": [
+        "GRID_PARKED_001"
+      ],
+      "rear": []
+    },
+    "expected_front_and_rear_ids_observed": false,
+    "expected_adjacent_actor_excluded_from_target_lane": false,
+    "expected_actor_front_gap_below_15_matches": {
+      "count": 77,
+      "first": {
+        "simulation_time_s": 2.0100000000000002,
+        "trace_index": 200,
+        "role": "front",
+        "actor_id": "GRID_PARKED_001",
+        "gap_m": 10.001362506443755,
+        "closing_speed_mps": 0.000914386535545294,
+        "ttc_s": 10937.784096393596,
+        "trace_gap_m": 10.001362506443762,
+        "trace_closing_speed_mps": 0.000914386535545294,
+        "trace_ttc_s": 10937.784096393605,
+        "ego_speed_mps": 0.0009143865355452904,
+        "actor_speed_along_lane_mps": -3.588772222028928e-18,
+        "packet_session_id": "515d32c6d817460b973cda0279140989",
+        "packet_sequence": 199,
+        "packet_timestamp_s": 2.0,
+        "packet_age_s": 0.010000000000000231
+      }
+    },
+    "expected_actor_rear_gap_below_15_matches": [],
+    "expected_actor_far_no_ttc_matches": []
+  },
+  "dynamic_actor_motion_oracle": {
+    "applicable": false,
+    "status": "NOT_APPLICABLE"
+  },
+  "lane_change_completion_oracle": {
+    "route_contains_exact_edge": true,
+    "route_epoch": 1,
+    "edge_key": "1:1:G_V_B_2_3:B1:00016->G_V_B_2_3:B0:00018:change_right",
+    "exact_edge_acceptance_rows": 0,
+    "acceptance_precedes_completion_feedback": false,
+    "identity_completion_feedback_rows": 0,
+    "identity_completion_feedback_time_s": null,
+    "post_feedback_trace_rows": 0,
+    "stable_target_lane_samples": 0,
+    "stable_target_lane_span_s": 0.0,
+    "stable_target_lane_window_times_s": [],
+    "max_stable_lateral_error_m": null,
+    "stable_sample_gap_limit_s": 0.12,
+    "stable_window_model": "continuous original trace order; exact edge/epoch, IDLE, lateral bound, increasing nonnegative time, bounded sample gap",
+    "complete": false
+  },
+  "rejection_measurement_gate_oracle": {
+    "status": "PASS",
+    "expected_branch": "front_gap_below_minimum",
+    "required_edge_key": "1:1:G_V_B_2_3:B1:00016->G_V_B_2_3:B0:00018:change_right",
+    "route_epoch": 1,
+    "expected_actor_ids": [
+      "GRID_PARKED_001"
+    ],
+    "independent_danger_measurement_rows": 77,
+    "continuous_danger_window_sample_count": 77,
+    "continuous_danger_window_times_s": [
+      2.0100000000000002,
+      2.77
+    ],
+    "continuous_danger_window_span_s": 0.7599999999999998,
+    "required_denied_duration_s": 0.75,
+    "stable_sample_gap_limit_s": 0.12,
+    "final_gate_denied_rows_in_window": 77,
+    "all_window_gates_are_expected_denials": true,
+    "unsafe_accepted_or_maintained_rows": [],
+    "route_identity_errors": [],
+    "evidence": [
+      {
+        "trace_index": 200,
+        "simulation_time_s": 2.0100000000000002,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 201,
+        "simulation_time_s": 2.02,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 202,
+        "simulation_time_s": 2.0300000000000002,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 203,
+        "simulation_time_s": 2.04,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 204,
+        "simulation_time_s": 2.05,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 205,
+        "simulation_time_s": 2.06,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 206,
+        "simulation_time_s": 2.07,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 207,
+        "simulation_time_s": 2.08,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 208,
+        "simulation_time_s": 2.09,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 209,
+        "simulation_time_s": 2.1,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 210,
+        "simulation_time_s": 2.11,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 211,
+        "simulation_time_s": 2.12,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 212,
+        "simulation_time_s": 2.13,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 213,
+        "simulation_time_s": 2.14,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 214,
+        "simulation_time_s": 2.15,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 215,
+        "simulation_time_s": 2.16,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 216,
+        "simulation_time_s": 2.17,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 217,
+        "simulation_time_s": 2.18,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 218,
+        "simulation_time_s": 2.19,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 219,
+        "simulation_time_s": 2.2,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 220,
+        "simulation_time_s": 2.21,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 221,
+        "simulation_time_s": 2.22,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 222,
+        "simulation_time_s": 2.23,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 223,
+        "simulation_time_s": 2.24,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 224,
+        "simulation_time_s": 2.25,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 225,
+        "simulation_time_s": 2.2600000000000002,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 226,
+        "simulation_time_s": 2.27,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 227,
+        "simulation_time_s": 2.2800000000000002,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 228,
+        "simulation_time_s": 2.29,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 229,
+        "simulation_time_s": 2.3000000000000003,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 230,
+        "simulation_time_s": 2.31,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 231,
+        "simulation_time_s": 2.32,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 232,
+        "simulation_time_s": 2.33,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 233,
+        "simulation_time_s": 2.34,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 234,
+        "simulation_time_s": 2.35,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 235,
+        "simulation_time_s": 2.36,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 236,
+        "simulation_time_s": 2.37,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 237,
+        "simulation_time_s": 2.38,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 238,
+        "simulation_time_s": 2.39,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 239,
+        "simulation_time_s": 2.4,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 240,
+        "simulation_time_s": 2.41,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 241,
+        "simulation_time_s": 2.42,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 242,
+        "simulation_time_s": 2.43,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 243,
+        "simulation_time_s": 2.44,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 244,
+        "simulation_time_s": 2.45,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 245,
+        "simulation_time_s": 2.46,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 246,
+        "simulation_time_s": 2.47,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 247,
+        "simulation_time_s": 2.48,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 248,
+        "simulation_time_s": 2.49,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 249,
+        "simulation_time_s": 2.5,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 250,
+        "simulation_time_s": 2.5100000000000002,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 251,
+        "simulation_time_s": 2.52,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 252,
+        "simulation_time_s": 2.5300000000000002,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 253,
+        "simulation_time_s": 2.54,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 254,
+        "simulation_time_s": 2.5500000000000003,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 255,
+        "simulation_time_s": 2.56,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 256,
+        "simulation_time_s": 2.57,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 257,
+        "simulation_time_s": 2.58,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 258,
+        "simulation_time_s": 2.59,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 259,
+        "simulation_time_s": 2.6,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 260,
+        "simulation_time_s": 2.61,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 261,
+        "simulation_time_s": 2.62,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 262,
+        "simulation_time_s": 2.63,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 263,
+        "simulation_time_s": 2.64,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 264,
+        "simulation_time_s": 2.65,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 265,
+        "simulation_time_s": 2.66,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 266,
+        "simulation_time_s": 2.67,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 267,
+        "simulation_time_s": 2.68,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 268,
+        "simulation_time_s": 2.69,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 269,
+        "simulation_time_s": 2.7,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 270,
+        "simulation_time_s": 2.71,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 271,
+        "simulation_time_s": 2.72,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 272,
+        "simulation_time_s": 2.73,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 273,
+        "simulation_time_s": 2.74,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 274,
+        "simulation_time_s": 2.75,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 275,
+        "simulation_time_s": 2.7600000000000002,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      },
+      {
+        "trace_index": 276,
+        "simulation_time_s": 2.77,
+        "actor_id": "GRID_PARKED_001",
+        "final_gate_reason": "front_gap_below_minimum",
+        "final_gate_result": "denied",
+        "builder_denial_reason": null
+      }
+    ]
+  },
+  "fault_recovery_oracle": [],
+  "expected_gate_branch": "front_gap_below_minimum",
+  "expected_gate_branch_observed_by_log_or_oracle": true
+}

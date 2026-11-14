@@ -1,0 +1,6914 @@
+{
+ "p1": {
+  "lidar_only": {
+   "channel": "lidar",
+   "cycles": 4300,
+   "zero_speed_cycles": 0,
+   "first_zero": null,
+   "minimum_speed_mps": 25.0
+  },
+  "camera_only": {
+   "channel": "camera",
+   "cycles": 40,
+   "zero_speed_cycles": 0,
+   "first_zero": null,
+   "minimum_speed_mps": 25.0
+  },
+  "window_28_36": [
+   {
+    "simulation_time_s": 28.0,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.01,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.02,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.03,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.04,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.05,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.060000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.07,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.080000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.09,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.1,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.11,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.12,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.13,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.14,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.150000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.16,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.17,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.18,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.19,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.2,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.21,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.22,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.23,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.240000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.25,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.26,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.27,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.28,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.29,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.3,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.310000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.32,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.330000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.34,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.35,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.36,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.37,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.38,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.39,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.400000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.41,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.42,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.43,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.44,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.45,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.46,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.47,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.48,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.490000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.5,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.51,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.52,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.53,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.54,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.55,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.560000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.57,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.580000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.59,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.6,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.61,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.62,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.63,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.64,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.650000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.66,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.67,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.68,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.69,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.7,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.71,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.72,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.73,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.740000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.75,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.76,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.77,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.78,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.79,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.8,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.810000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.82,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.830000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.84,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.85,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.86,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.87,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.88,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.89,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.900000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.91,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.92,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.93,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.94,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.95,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.96,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.97,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.98,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 28.990000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.0,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.01,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.02,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.03,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.04,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.05,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.060000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.07,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.080000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.09,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.1,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.11,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.12,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.13,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.14,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.150000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.16,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.17,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.18,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.19,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.2,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.21,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.22,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.23,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.240000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.25,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.26,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.27,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.28,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.29,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.3,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.310000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.32,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.330000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.34,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.35,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.36,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.37,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.38,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.39,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.400000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.41,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.42,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.43,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.44,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.45,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.46,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.47,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.48,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.490000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.5,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.51,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.52,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.53,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.54,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.55,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.560000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.57,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.580000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.59,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.6,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.61,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.62,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.63,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.64,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.650000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.66,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.67,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.68,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.69,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.7,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.71,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.72,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.73,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.740000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.75,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.76,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.77,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.78,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.79,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.8,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.810000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.82,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.830000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.84,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.85,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.86,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.87,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.88,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.89,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.900000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.91,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.92,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.93,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.94,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.95,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.96,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.97,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.98,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 29.990000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.0,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.01,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.02,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.03,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.04,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.05,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.060000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.07,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.080000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.09,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.1,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.11,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.12,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.13,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.14,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.150000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.16,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.17,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.18,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.19,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.2,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.21,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.22,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.23,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.240000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.25,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.26,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.27,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.28,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.29,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.3,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.310000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.32,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.330000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.34,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.35,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.36,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.37,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.38,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.39,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.400000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.41,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.42,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.43,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.44,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.45,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.46,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.47,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.48,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.490000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.5,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.51,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.52,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.53,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.54,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.55,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.560000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.57,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.580000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.59,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.6,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.61,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.62,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.63,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.64,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.650000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.66,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.67,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.68,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.69,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.7,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.71,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.72,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.73,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.740000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.75,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.76,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.77,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.78,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.79,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.8,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.810000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.82,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.830000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.84,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.85,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.86,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.87,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.88,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.89,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.900000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.91,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.92,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.93,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.94,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.95,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.96,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.970000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.98,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 30.990000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.0,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.01,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.02,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.03,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.04,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.05,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.060000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.07,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.080000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.09,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.1,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.11,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.12,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.13,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.14,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.150000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.16,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.17,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.18,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.19,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.2,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.21,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.220000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.23,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.240000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.25,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.26,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.27,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.28,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.29,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.3,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.310000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.32,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.330000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.34,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.35,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.36,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.37,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.38,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.39,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.400000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.41,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.42,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.43,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.44,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.45,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.46,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.470000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.48,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.490000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.5,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.51,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.52,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.53,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.54,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.55,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.560000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.57,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.580000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.59,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.6,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.61,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.62,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.63,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.64,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.650000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.66,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.67,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.68,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.69,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.7,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.71,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.720000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.73,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.740000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.75,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.76,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.77,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.78,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.79,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.8,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.810000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.82,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.830000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.84,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.85,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.86,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.87,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.88,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.89,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.900000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.91,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.92,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.93,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.94,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.95,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.96,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.970000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.98,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 31.990000000000002,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.0,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.01,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.02,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.03,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.04,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.05,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.06,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.07,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.08,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.09,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.1,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.11,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.12,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.13,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.14,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.15,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.160000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.17,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.18,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.19,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.2,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.21,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.22,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.230000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.24,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.25,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.26,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.27,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.28,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.29,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.3,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.31,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.32,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.33,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.34,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.35,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.36,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.37,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.38,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.39,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.4,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.410000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.42,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.43,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.44,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.45,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.46,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.47,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.480000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.49,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.5,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.51,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.52,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.53,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.54,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.55,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.56,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.57,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.58,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.59,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.6,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.61,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.62,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.63,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.64,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.65,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.660000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.67,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.68,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.69,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.7,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.71,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.72,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.730000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.74,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.75,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.76,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.77,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.78,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.79,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.8,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.81,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.82,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.83,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.84,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.85,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.86,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.87,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.88,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.89,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.9,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.910000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.92,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.93,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.94,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.95,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.96,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.97,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.980000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 32.99,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.0,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.01,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.02,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.03,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.04,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.05,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.06,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.07,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.08,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.09,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.1,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.11,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.12,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.13,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.14,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.15,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.160000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.17,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.18,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.19,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.2,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.21,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.22,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.230000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.24,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.25,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.26,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.27,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.28,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.29,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.3,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.31,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.32,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.33,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.34,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.35,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.36,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.37,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.38,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.39,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.4,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.410000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.42,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.43,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.44,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.45,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.46,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.47,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.480000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.49,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.5,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.51,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.52,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.53,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.54,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.55,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.56,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.57,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.58,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.59,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.6,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.61,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.62,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.63,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.64,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.65,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.660000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.67,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.68,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.69,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.7,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.71,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.72,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.730000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.74,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.75,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.76,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.77,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.78,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.79,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.8,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.81,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.82,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.83,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.84,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.85,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.86,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.87,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.88,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.89,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.9,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.910000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.92,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.93,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.94,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.95,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.96,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.97,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.980000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 33.99,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.0,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.01,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.02,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.03,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.04,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.05,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.06,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.07,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.08,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.09,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.1,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.11,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.12,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.13,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.14,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.15,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.160000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.17,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.18,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.19,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.2,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.21,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.22,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.230000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.24,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.25,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.26,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.27,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.28,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.29,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.300000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.31,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.32,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.33,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.34,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.35,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.36,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.37,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.38,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.39,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.4,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.410000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.42,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.43,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.44,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.45,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.46,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.47,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.480000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.49,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.5,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.51,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.52,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.53,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.54,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.550000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.56,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.57,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.58,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.59,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.6,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.61,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.62,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.63,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.64,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.65,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.660000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.67,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.68,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.69,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.7,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.71,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.72,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.730000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.74,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.75,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.76,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.77,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.78,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.79,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.800000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.81,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.82,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.83,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.84,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.85,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.86,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.87,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.88,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.89,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.9,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.910000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.92,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.93,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.94,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.95,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.96,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.97,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.980000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 34.99,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.0,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.01,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.02,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.03,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.04,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.050000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.06,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.07,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.08,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.09,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.1,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.11,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.12,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.13,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.14,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.15,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.160000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.17,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.18,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.19,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.2,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.21,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.22,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.230000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.24,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.25,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.26,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.27,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.28,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.29,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.300000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.31,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.32,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.33,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.34,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.35,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.36,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.37,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.38,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.39,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.4,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.410000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.42,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.43,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.44,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.45,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.46,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.47,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.480000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.49,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.5,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.51,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.52,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.53,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.54,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.550000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.56,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.57,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.58,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.59,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.6,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.61,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.62,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.63,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.64,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.65,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.660000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.67,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.68,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.69,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.7,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.71,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.72,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.730000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.74,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.75,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.76,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.77,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.78,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.79,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.800000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.81,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.82,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.83,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.84,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.85,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.86,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.87,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.88,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.89,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.9,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.910000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.92,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.93,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.94,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.95,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.96,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.97,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.980000000000004,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 35.99,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   },
+   {
+    "simulation_time_s": 36.0,
+    "speed_mps": 25.0,
+    "in_corridor_count": 0,
+    "nearest_forward_m": null,
+    "nearest_clearance_m": null,
+    "nearest_point_count": null
+   }
+  ]
+ },
+ "p2": {
+  "lidar_only": {
+   "channel": "lidar",
+   "cycles": 1300,
+   "zero_speed_cycles": 1300,
+   "first_zero": {
+    "simulation_time_s": 2.0100000000000002,
+    "speed_mps": 0.0,
+    "in_corridor_count": 1,
+    "nearest_forward_m": 7.201863895409296,
+    "nearest_clearance_m": 3.524363895409296,
+    "nearest_point_count": 26
+   },
+   "minimum_speed_mps": 0.0
+  },
+  "camera_only": {
+   "channel": "camera",
+   "cycles": 1300,
+   "zero_speed_cycles": 1300,
+   "first_zero": {
+    "simulation_time_s": 2.0100000000000002,
+    "speed_mps": 0.0,
+    "forward_m": 7.201503979476161,
+    "clearance_m": 3.524003979476161
+   },
+   "minimum_speed_mps": 0.0
+  },
+  "first_zero": {
+   "simulation_time_s": 2.0100000000000002,
+   "speed_mps": 0.0,
+   "in_corridor_count": 1,
+   "nearest_forward_m": 7.201863895409296,
+   "nearest_clearance_m": 3.524363895409296,
+   "nearest_point_count": 26
+  },
+  "released_after_zero": null,
+  "stopping_distance_m": 1.0451284205678374e-07,
+  "speed_at_stop_mps": 0.0009143865355823378,
+  "predicted_final_gap_m": 3.5243637908964542
+ },
+ "p3": [
+  {
+   "lane": "ego",
+   "node_origin_forward_m": 2,
+   "true_clearance_m": -2.4474999999999945,
+   "corridor_distance_m": 0.4756833576248577,
+   "intersects_corridor": true,
+   "expected": "stop",
+   "observed": "stop",
+   "match": true,
+   "speed_mps": 0.0,
+   "bbox_px": null,
+   "camera_distance_m": null,
+   "camera_ground_contact_visible": null,
+   "associated": 0,
+   "lidar_only": 1,
+   "dropped": 0
+  },
+  {
+   "lane": "ego",
+   "node_origin_forward_m": 3,
+   "true_clearance_m": -1.4474999999999967,
+   "corridor_distance_m": 0.3428362940320018,
+   "intersects_corridor": true,
+   "expected": "stop",
+   "observed": "stop",
+   "match": true,
+   "speed_mps": 0.0,
+   "bbox_px": null,
+   "camera_distance_m": null,
+   "camera_ground_contact_visible": null,
+   "associated": 0,
+   "lidar_only": 1,
+   "dropped": 0
+  },
+  {
+   "lane": "ego",
+   "node_origin_forward_m": 4,
+   "true_clearance_m": -0.4475000000000029,
+   "corridor_distance_m": 0.20967253198273528,
+   "intersects_corridor": true,
+   "expected": "stop",
+   "observed": "stop",
+   "match": true,
+   "speed_mps": 0.0,
+   "bbox_px": null,
+   "camera_distance_m": null,
+   "camera_ground_contact_visible": null,
+   "associated": 0,
+   "lidar_only": 1,
+   "dropped": 0
+  },
+  {
+   "lane": "ego",
+   "node_origin_forward_m": 5,
+   "true_clearance_m": 0.5525000000000029,
+   "corridor_distance_m": 0.07650876993344054,
+   "intersects_corridor": true,
+   "expected": "stop",
+   "observed": "stop",
+   "match": true,
+   "speed_mps": 0.0,
+   "bbox_px": null,
+   "camera_distance_m": null,
+   "camera_ground_contact_visible": null,
+   "associated": 0,
+   "lidar_only": 1,
+   "dropped": 0
+  },
+  {
+   "lane": "ego",
+   "node_origin_forward_m": 6,
+   "true_clearance_m": 1.5525000000000029,
+   "corridor_distance_m": 0.056654992115825996,
+   "intersects_corridor": true,
+   "expected": "stop",
+   "observed": "stop",
+   "match": true,
+   "speed_mps": 0.0,
+   "bbox_px": [
+    97.42,
+    168.49,
+    222.58,
+    179.0
+   ],
+   "camera_distance_m": 7.372875161092404,
+   "camera_ground_contact_visible": false,
+   "associated": 1,
+   "lidar_only": 0,
+   "dropped": 0
+  },
+  {
+   "lane": "ego",
+   "node_origin_forward_m": 7,
+   "true_clearance_m": 2.552500000000001,
+   "corridor_distance_m": 0.18981875416512092,
+   "intersects_corridor": true,
+   "expected": "stop",
+   "observed": "stop",
+   "match": true,
+   "speed_mps": 0.0,
+   "bbox_px": [
+    111.3,
+    157.9,
+    208.7,
+    179.0
+   ],
+   "camera_distance_m": 7.372875161092404,
+   "camera_ground_contact_visible": false,
+   "associated": 1,
+   "lidar_only": 0,
+   "dropped": 0
+  },
+  {
+   "lane": "ego",
+   "node_origin_forward_m": 8,
+   "true_clearance_m": 3.552500000000002,
+   "corridor_distance_m": 0.0631923937285277,
+   "intersects_corridor": true,
+   "expected": "stop",
+   "observed": "stop",
+   "match": true,
+   "speed_mps": 0.0,
+   "bbox_px": [
+    120.13,
+    149.82,
+    199.87,
+    179.0
+   ],
+   "camera_distance_m": 7.372875161092404,
+   "camera_ground_contact_visible": false,
+   "associated": 1,
+   "lidar_only": 0,
+   "dropped": 0
+  },
+  {
+   "lane": "ego",
+   "node_origin_forward_m": 9,
+   "true_clearance_m": 4.5525,
+   "corridor_distance_m": 0.06997136832076703,
+   "intersects_corridor": true,
+   "expected": "stop",
+   "observed": "stop",
+   "match": true,
+   "speed_mps": 0.0,
+   "bbox_px": [
+    126.26,
+    143.47,
+    193.74,
+    167.28
+   ],
+   "camera_distance_m": 8.229999999999999,
+   "camera_ground_contact_visible": true,
+   "associated": 1,
+   "lidar_only": 0,
+   "dropped": 0
+  },
+  {
+   "lane": "ego",
+   "node_origin_forward_m": 10,
+   "true_clearance_m": 5.5525,
+   "corridor_distance_m": 0.20313513037003336,
+   "intersects_corridor": true,
+   "expected": "slow",
+   "observed": "slow",
+   "match": true,
+   "speed_mps": 2.762500000000001,
+   "bbox_px": [
+    130.75,
+    138.33,
+    189.25,
+    156.99
+   ],
+   "camera_distance_m": 9.230000000000002,
+   "camera_ground_contact_visible": true,
+   "associated": 1,
+   "lidar_only": 0,
+   "dropped": 0
+  },
+  {
+   "lane": "ego",
+   "node_origin_forward_m": 11,
+   "true_clearance_m": 6.552499999999998,
+   "corridor_distance_m": 0.3362988924193283,
+   "intersects_corridor": true,
+   "expected": "slow",
+   "observed": "slow",
+   "match": true,
+   "speed_mps": 7.762499999999983,
+   "bbox_px": [
+    134.19,
+    134.09,
+    185.81,
+    149.12
+   ],
+   "camera_distance_m": 10.229999999999997,
+   "camera_ground_contact_visible": true,
+   "associated": 1,
+   "lidar_only": 0,
+   "dropped": 0
+  },
+  {
+   "lane": "ego",
+   "node_origin_forward_m": 12,
+   "true_clearance_m": 7.552499999999998,
+   "corridor_distance_m": 0.4694626544685945,
+   "intersects_corridor": true,
+   "expected": "slow",
+   "observed": "slow",
+   "match": true,
+   "speed_mps": 12.762499999999982,
+   "bbox_px": [
+    136.9,
+    130.54,
+    183.1,
+    142.9
+   ],
+   "camera_distance_m": 11.229999999999999,
+   "camera_ground_contact_visible": true,
+   "associated": 1,
+   "lidar_only": 0,
+   "dropped": 0
+  },
+  {
+   "lane": "adjacent",
+   "node_origin_forward_m": 2,
+   "true_clearance_m": -2.4474999999999985,
+   "corridor_distance_m": 2.7111762780336655,
+   "intersects_corridor": false,
+   "expected": "no_effect",
+   "observed": "no_effect",
+   "match": true,
+   "speed_mps": 25.0,
+   "bbox_px": null,
+   "camera_distance_m": null,
+   "camera_ground_contact_visible": null,
+   "associated": 0,
+   "lidar_only": 0,
+   "dropped": 0
+  },
+  {
+   "lane": "adjacent",
+   "node_origin_forward_m": 3,
+   "true_clearance_m": -1.4475000000000002,
+   "corridor_distance_m": 2.7862307864105507,
+   "intersects_corridor": false,
+   "expected": "no_effect",
+   "observed": "no_effect",
+   "match": true,
+   "speed_mps": 25.0,
+   "bbox_px": null,
+   "camera_distance_m": null,
+   "camera_ground_contact_visible": null,
+   "associated": 0,
+   "lidar_only": 0,
+   "dropped": 0
+  },
+  {
+   "lane": "adjacent",
+   "node_origin_forward_m": 4,
+   "true_clearance_m": -0.44749999999999934,
+   "corridor_distance_m": 2.887905069444632,
+   "intersects_corridor": false,
+   "expected": "no_effect",
+   "observed": "no_effect",
+   "match": true,
+   "speed_mps": 25.0,
+   "bbox_px": null,
+   "camera_distance_m": null,
+   "camera_ground_contact_visible": null,
+   "associated": 0,
+   "lidar_only": 0,
+   "dropped": 0
+  },
+  {
+   "lane": "adjacent",
+   "node_origin_forward_m": 5,
+   "true_clearance_m": 0.5525000000000055,
+   "corridor_distance_m": 3.0080912595875815,
+   "intersects_corridor": false,
+   "expected": "no_effect",
+   "observed": "no_effect",
+   "match": true,
+   "speed_mps": 25.0,
+   "bbox_px": null,
+   "camera_distance_m": null,
+   "camera_ground_contact_visible": null,
+   "associated": 0,
+   "lidar_only": 0,
+   "dropped": 0
+  },
+  {
+   "lane": "adjacent",
+   "node_origin_forward_m": 6,
+   "true_clearance_m": 1.5525000000000064,
+   "corridor_distance_m": 3.139373846982032,
+   "intersects_corridor": false,
+   "expected": "no_effect",
+   "observed": "no_effect",
+   "match": true,
+   "speed_mps": 25.0,
+   "bbox_px": [
+    0.0,
+    168.49,
+    34.35,
+    179.0
+   ],
+   "camera_distance_m": 7.372875161092404,
+   "camera_ground_contact_visible": false,
+   "associated": 1,
+   "lidar_only": 0,
+   "dropped": 1
+  },
+  {
+   "lane": "adjacent",
+   "node_origin_forward_m": 7,
+   "true_clearance_m": 2.5525000000000038,
+   "corridor_distance_m": 3.2724730130977653,
+   "intersects_corridor": false,
+   "expected": "no_effect",
+   "observed": "no_effect",
+   "match": true,
+   "speed_mps": 25.0,
+   "bbox_px": [
+    0.0,
+    157.9,
+    51.31,
+    179.0
+   ],
+   "camera_distance_m": 7.372875161092404,
+   "camera_ground_contact_visible": false,
+   "associated": 1,
+   "lidar_only": 0,
+   "dropped": 1
+  },
+  {
+   "lane": "adjacent",
+   "node_origin_forward_m": 8,
+   "true_clearance_m": 3.5525000000000038,
+   "corridor_distance_m": 3.405636775147031,
+   "intersects_corridor": false,
+   "expected": "no_effect",
+   "observed": "no_effect",
+   "match": true,
+   "speed_mps": 25.0,
+   "bbox_px": [
+    0.0,
+    149.82,
+    64.23,
+    179.0
+   ],
+   "camera_distance_m": 7.372875161092404,
+   "camera_ground_contact_visible": false,
+   "associated": 1,
+   "lidar_only": 0,
+   "dropped": 1
+  },
+  {
+   "lane": "adjacent",
+   "node_origin_forward_m": 9,
+   "true_clearance_m": 4.552500000000002,
+   "corridor_distance_m": 3.5388005371963267,
+   "intersects_corridor": false,
+   "expected": "no_effect",
+   "observed": "no_effect",
+   "match": true,
+   "speed_mps": 25.0,
+   "bbox_px": [
+    0.0,
+    143.47,
+    74.41,
+    167.28
+   ],
+   "camera_distance_m": 8.230000000000002,
+   "camera_ground_contact_visible": true,
+   "associated": 1,
+   "lidar_only": 0,
+   "dropped": 1
+  },
+  {
+   "lane": "adjacent",
+   "node_origin_forward_m": 10,
+   "true_clearance_m": 5.552500000000004,
+   "corridor_distance_m": 3.6719642992455928,
+   "intersects_corridor": false,
+   "expected": "no_effect",
+   "observed": "no_effect",
+   "match": true,
+   "speed_mps": 25.0,
+   "bbox_px": [
+    0.0,
+    138.33,
+    82.63,
+    156.99
+   ],
+   "camera_distance_m": 9.230000000000002,
+   "camera_ground_contact_visible": true,
+   "associated": 1,
+   "lidar_only": 0,
+   "dropped": 1
+  },
+  {
+   "lane": "adjacent",
+   "node_origin_forward_m": 11,
+   "true_clearance_m": 6.5525,
+   "corridor_distance_m": 3.8051280612948872,
+   "intersects_corridor": false,
+   "expected": "no_effect",
+   "observed": "no_effect",
+   "match": true,
+   "speed_mps": 25.0,
+   "bbox_px": [
+    13.73,
+    134.09,
+    89.41,
+    149.12
+   ],
+   "camera_distance_m": 10.23,
+   "camera_ground_contact_visible": true,
+   "associated": 1,
+   "lidar_only": 0,
+   "dropped": 1
+  },
+  {
+   "lane": "adjacent",
+   "node_origin_forward_m": 12,
+   "true_clearance_m": 7.552500000000002,
+   "corridor_distance_m": 3.938291823344154,
+   "intersects_corridor": false,
+   "expected": "no_effect",
+   "observed": "no_effect",
+   "match": true,
+   "speed_mps": 25.0,
+   "bbox_px": [
+    29.11,
+    130.54,
+    95.1,
+    142.9
+   ],
+   "camera_distance_m": 11.230000000000004,
+   "camera_ground_contact_visible": true,
+   "associated": 1,
+   "lidar_only": 0,
+   "dropped": 1
+  }
+ ]
+}

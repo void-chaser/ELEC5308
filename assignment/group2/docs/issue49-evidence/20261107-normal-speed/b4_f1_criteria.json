@@ -1,0 +1,20 @@
+{
+  "schema": "vision_navigation_probe_criteria/v1",
+  "description": "B4 F1 west-approach red observation, stop and green release in the FORMAL normal entry: the probe world is a pose variant of group2_vision_navigation_b4.wbt, so the accepted TL_B4_W(1) head is part of the demo world. Channels and the dynamic speed profile are the normal entry's; no test-only switch is enabled.",
+  "channels": ["objects", "lidar", "lights", "signs"],
+  "speed_cap_mps": null,
+  "stopped_speed_mps": 0.05,
+  "idle_seconds": 2.0,
+  "scenarios": {
+    "b4_f1_red_wait": {
+      "destination_id": "PROBE:probe_G_B4_exit_straight_f1",
+      "request_at_s": 15.5,
+      "max_sim_s": 90.0
+    },
+    "b4_f1_green_arrival": {
+      "destination_id": "PROBE:probe_G_B4_exit_straight_f1",
+      "request_at_s": 7.0,
+      "max_sim_s": 90.0
+    }
+  }
+}

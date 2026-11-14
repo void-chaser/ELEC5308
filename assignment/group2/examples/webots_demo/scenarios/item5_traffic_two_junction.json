@@ -1,0 +1,9 @@
+{
+  "north_south_green_s": 40,
+  "east_west_green_s": 40,
+  "yellow_s": 2,
+  "all_red_s": 0,
+  "initial_phase_offset_s": 0,
+  "stagger_intersections": true,
+  "notes": "Item-5 B2/C stimulus: cycle 84 s. NS GREEN [0,40) covers the G_C2 arrival and traversal; G_C3 (layout offset 4 s) is RED from t=42 to t=80, so the second approach is held about 23 s and released at t=80. Test stimulus only; the production schedule is unchanged."
+}

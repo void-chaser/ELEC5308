@@ -1,0 +1,26 @@
+### group2_demo_startup.jsonl
+  python_script_started {}
+  before_production_module_imports {}
+  after_production_module_imports {}
+  before_controller_import {}
+  after_controller_import {}
+  before_driver_init {}
+  after_driver_init {'basic_timestep_ms': 10}
+  production_perception_initialized {'lane_backend': 'multitask_corridor', 'lane_detector_class': 'CorridorLaneDetector', 'lane_checkpoint': 'D:\\Projects\\26-S2-Assignment2-Group2\\checkpoints\\road_perception\\inference_fp32.pt', 'lane_model_loaded': True, 'object_detector_class': 'YOLOObjectDetector', 'object_model_path': 'D:\\Projects\\26-S2-Assignment2-Group2\\yolo26n.pt', 'object_model_loaded': True, 'traffic_sign_classifier_class': 'GTSRBTrafficSignClassifier', 'traffic_sign_weights': '', 'traffic_sign_model_loaded': True, 'object_tracker_class': 'DeepSORTObjectTracker'}
+  before_first_step {}
+  first_step_returned {'result': 0, 'simulation_time_s': 0.01}
+  first_camera_frame {'simulation_time_s': 0.01, 'shape': [180, 320, 3], 'byte_count': 172800}
+### lane_change_truth_startup.jsonl
+  python_script_started {}
+  production_module_imports_complete {}
+  before_controller_import {}
+  after_controller_import {}
+  before_scenario_runtime_import {}
+  after_scenario_runtime_import {}
+  before_supervisor_init {}
+  after_supervisor_init {'basic_timestep_ms': 10}
+  before_first_step {}
+  first_step_returned {'result': 0, 'simulation_time_s': 0.01}
+  first_runtime_tick_complete {'simulation_time_s': 0.01}
+  first_snapshot_complete {'simulation_time_s': 0.01, 'coverage_valid': True}
+  first_channel_42_send {'channel': 42, 'simulation_time_s': 0.01, 'payload_bytes': 9194}

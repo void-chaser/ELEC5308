@@ -1,0 +1,30 @@
+{
+  "requests": [
+    {
+      "request_id": "ui-1",
+      "action": "navigate",
+      "accepted": true,
+      "reason": null,
+      "route_epoch": 1,
+      "kind": "parking",
+      "at_s": 28.23
+    },
+    {
+      "request_id": "ui-2",
+      "action": "stop",
+      "accepted": true,
+      "reason": "operator_stop",
+      "at_s": 33.2
+    },
+    {
+      "request_id": "ui-3",
+      "action": "navigate",
+      "accepted": false,
+      "reason": "restart_requires_reset",
+      "at_s": 33.62
+    }
+  ],
+  "stop_latched": true,
+  "final_state": "STOPPED",
+  "final_speed_mps": 0.0
+}

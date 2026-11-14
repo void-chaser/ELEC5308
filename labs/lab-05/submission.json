@@ -1,0 +1,34 @@
+{
+  "task1": {
+    "profile_report": {
+      "model_name": "vit_b_16",
+      "n_params": 86567656,
+      "memory_mb": 330.2294006347656,
+      "mean_latency_ms": 8.398726000050374,
+      "std_latency_ms": 4.583510576341892,
+      "throughput_fps": 119.0656773413018,
+      "is_realtime": true
+    },
+    "q1_deploy_on_cpu": true,
+    "q2_optimisation": "quantisation"
+  },
+  "task2": {
+    "resnet_report": {
+      "model_name": "resnet50",
+      "n_params": 25557032,
+      "memory_mb": 97.69538116455078,
+      "mean_latency_ms": 6.2253420000342885,
+      "std_latency_ms": 7.814736883720567,
+      "throughput_fps": 160.63374510099078,
+      "is_realtime": true
+    }
+  },
+  "task3": {
+    "batch_results": {
+      "1": 66.75193113276715,
+      "2": 172.20393192670855,
+      "4": 170.3637009485881,
+      "8": 198.88444059756756
+    }
+  }
+}

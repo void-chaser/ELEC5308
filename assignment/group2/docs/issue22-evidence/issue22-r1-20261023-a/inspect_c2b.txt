@@ -1,0 +1,17 @@
+=== process.json ===
+{
+ "exit_code": 0,
+ "timed_out": false,
+ "wall_time_s": 34.54939675331116,
+ "wall_time_limit_s": 180.0,
+ "started_at_utc": "2026-10-22T00:54:16.869351+00:00"
+}
+=== supervisor_runtime events ===
+0.0 actor_placed {'def': 'GRID_PARKED_001', 'mode': 'physics_solid_constant_velocity', 'position': [-155.25001553674403, -121.05709885621502, 0.65], 'heading_rad': 1.570796, 'registered': True, 'physics_backed': True}
+0.0 scene_initialized {'ego_position': [-151.7500009803847, -82.45709999999984, 0.65], 'ego_heading_rad': 1.570796, 'ego_initial_speed_mps': 0.0, 'registered_actor_count': 58, 'runtime_actor_ids': ['GRID_PARKED_001']}
+0.0 scenario_started {'actor_count': 58, 'ego_initial_pose': {'heading_rad': 1.570796, 'x_m': -151.7500009803847, 'y_m': -82.45709999999984, 'z_m': 0.65}, 'ego_initial_speed_mps': 0.0, 'world_path': 'examples/webots_demo/worlds/group2_city_demo.wbt', 'world_sha256': 'a9de04d73d5b25c28fe3ced5e4c550bcea432b9e21955a278774e3d63671cf93', 'policy_path': 'examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json', 'policy_sha256': '753648b7b36e66dd4aeb85ff6fe7e9f7adc2dd440f9fb1cc362fef4dcf3a4b84', 'waypoint_graph_path': 'examples/webots_demo/waypoints/group2_city_navigation_waypoints.json', 'waypoint_graph_sha256': 'e0165de2064c664d39ffd477e5afe8a185d37d1f2771cbefc0d19710d82ec065'}
+0.59 scenario_controller_exit {'reason': 'controller_exit'}
+=== stdout tail ===
+
+=== stderr tail ===
+

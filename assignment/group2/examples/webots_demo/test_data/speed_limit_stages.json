@@ -1,0 +1,496 @@
+{
+  "world": "worlds/test_speed_limits.wbt",
+  "source_style": "Group 2 city-style road markings and parking",
+  "driving_side": "left (Australia)",
+  "lane_count_definition": "per direction",
+  "lane_width_m": 3.5,
+  "transition_taper_length_m": 60.0,
+  "stage_length_m": 240,
+  "stages": [
+    {
+      "stage": 1,
+      "x_start_m": -840.0,
+      "x_end_m": -600.0,
+      "lanes_per_direction": 1,
+      "total_lanes": 2,
+      "speed_limit_kmh": 30
+    },
+    {
+      "stage": 2,
+      "x_start_m": -600.0,
+      "x_end_m": -360.0,
+      "lanes_per_direction": 2,
+      "total_lanes": 4,
+      "speed_limit_kmh": 50
+    },
+    {
+      "stage": 3,
+      "x_start_m": -360.0,
+      "x_end_m": -120.0,
+      "lanes_per_direction": 3,
+      "total_lanes": 6,
+      "speed_limit_kmh": 60
+    },
+    {
+      "stage": 4,
+      "x_start_m": -120.0,
+      "x_end_m": 120.0,
+      "lanes_per_direction": 4,
+      "total_lanes": 8,
+      "speed_limit_kmh": 80
+    },
+    {
+      "stage": 5,
+      "x_start_m": 120.0,
+      "x_end_m": 360.0,
+      "lanes_per_direction": 3,
+      "total_lanes": 6,
+      "speed_limit_kmh": 60
+    },
+    {
+      "stage": 6,
+      "x_start_m": 360.0,
+      "x_end_m": 600.0,
+      "lanes_per_direction": 2,
+      "total_lanes": 4,
+      "speed_limit_kmh": 50
+    },
+    {
+      "stage": 7,
+      "x_start_m": 600.0,
+      "x_end_m": 840.0,
+      "lanes_per_direction": 1,
+      "total_lanes": 2,
+      "speed_limit_kmh": 30
+    }
+  ],
+  "speed_mark_count": 32,
+  "parking_strips": 12,
+  "parked_vehicles": 48,
+  "parking_positions": [
+    {
+      "stage": 1,
+      "side": 1,
+      "start": -781.0,
+      "end": -659.0,
+      "flat_start": -769.0,
+      "flat_end": -671.0
+    },
+    {
+      "stage": 2,
+      "side": -1,
+      "start": -541.0,
+      "end": -419.0,
+      "flat_start": -529.0,
+      "flat_end": -431.0
+    },
+    {
+      "stage": 2,
+      "side": 1,
+      "start": -541.0,
+      "end": -419.0,
+      "flat_start": -529.0,
+      "flat_end": -431.0
+    },
+    {
+      "stage": 3,
+      "side": -1,
+      "start": -301.0,
+      "end": -179.0,
+      "flat_start": -289.0,
+      "flat_end": -191.0
+    },
+    {
+      "stage": 3,
+      "side": 1,
+      "start": -301.0,
+      "end": -179.0,
+      "flat_start": -289.0,
+      "flat_end": -191.0
+    },
+    {
+      "stage": 4,
+      "side": -1,
+      "start": -61.0,
+      "end": 61.0,
+      "flat_start": -49.0,
+      "flat_end": 49.0
+    },
+    {
+      "stage": 4,
+      "side": 1,
+      "start": -61.0,
+      "end": 61.0,
+      "flat_start": -49.0,
+      "flat_end": 49.0
+    },
+    {
+      "stage": 5,
+      "side": -1,
+      "start": 179.0,
+      "end": 301.0,
+      "flat_start": 191.0,
+      "flat_end": 289.0
+    },
+    {
+      "stage": 5,
+      "side": 1,
+      "start": 179.0,
+      "end": 301.0,
+      "flat_start": 191.0,
+      "flat_end": 289.0
+    },
+    {
+      "stage": 6,
+      "side": -1,
+      "start": 419.0,
+      "end": 541.0,
+      "flat_start": 431.0,
+      "flat_end": 529.0
+    },
+    {
+      "stage": 6,
+      "side": 1,
+      "start": 419.0,
+      "end": 541.0,
+      "flat_start": 431.0,
+      "flat_end": 529.0
+    },
+    {
+      "stage": 7,
+      "side": -1,
+      "start": 659.0,
+      "end": 781.0,
+      "flat_start": 671.0,
+      "flat_end": 769.0
+    }
+  ],
+  "speed_markings": [
+    {
+      "id": "SPEED_SIGN_01",
+      "stage": 1,
+      "direction": "eastbound",
+      "lane_index": 1,
+      "speed_kmh": 30,
+      "x_m": -770.0,
+      "y_m": 1.75,
+      "rotation_radians": -1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_02",
+      "stage": 1,
+      "direction": "westbound",
+      "lane_index": 1,
+      "speed_kmh": 30,
+      "x_m": -670.0,
+      "y_m": -1.75,
+      "rotation_radians": 1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_03",
+      "stage": 2,
+      "direction": "eastbound",
+      "lane_index": 1,
+      "speed_kmh": 50,
+      "x_m": -530.0,
+      "y_m": 1.75,
+      "rotation_radians": -1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_04",
+      "stage": 2,
+      "direction": "eastbound",
+      "lane_index": 2,
+      "speed_kmh": 50,
+      "x_m": -530.0,
+      "y_m": 5.25,
+      "rotation_radians": -1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_05",
+      "stage": 2,
+      "direction": "westbound",
+      "lane_index": 1,
+      "speed_kmh": 50,
+      "x_m": -430.0,
+      "y_m": -1.75,
+      "rotation_radians": 1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_06",
+      "stage": 2,
+      "direction": "westbound",
+      "lane_index": 2,
+      "speed_kmh": 50,
+      "x_m": -430.0,
+      "y_m": -5.25,
+      "rotation_radians": 1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_07",
+      "stage": 3,
+      "direction": "eastbound",
+      "lane_index": 1,
+      "speed_kmh": 60,
+      "x_m": -290.0,
+      "y_m": 1.75,
+      "rotation_radians": -1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_08",
+      "stage": 3,
+      "direction": "eastbound",
+      "lane_index": 2,
+      "speed_kmh": 60,
+      "x_m": -290.0,
+      "y_m": 5.25,
+      "rotation_radians": -1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_09",
+      "stage": 3,
+      "direction": "eastbound",
+      "lane_index": 3,
+      "speed_kmh": 60,
+      "x_m": -290.0,
+      "y_m": 8.75,
+      "rotation_radians": -1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_10",
+      "stage": 3,
+      "direction": "westbound",
+      "lane_index": 1,
+      "speed_kmh": 60,
+      "x_m": -190.0,
+      "y_m": -1.75,
+      "rotation_radians": 1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_11",
+      "stage": 3,
+      "direction": "westbound",
+      "lane_index": 2,
+      "speed_kmh": 60,
+      "x_m": -190.0,
+      "y_m": -5.25,
+      "rotation_radians": 1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_12",
+      "stage": 3,
+      "direction": "westbound",
+      "lane_index": 3,
+      "speed_kmh": 60,
+      "x_m": -190.0,
+      "y_m": -8.75,
+      "rotation_radians": 1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_13",
+      "stage": 4,
+      "direction": "eastbound",
+      "lane_index": 1,
+      "speed_kmh": 80,
+      "x_m": -50.0,
+      "y_m": 1.75,
+      "rotation_radians": -1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_14",
+      "stage": 4,
+      "direction": "eastbound",
+      "lane_index": 2,
+      "speed_kmh": 80,
+      "x_m": -50.0,
+      "y_m": 5.25,
+      "rotation_radians": -1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_15",
+      "stage": 4,
+      "direction": "eastbound",
+      "lane_index": 3,
+      "speed_kmh": 80,
+      "x_m": -50.0,
+      "y_m": 8.75,
+      "rotation_radians": -1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_16",
+      "stage": 4,
+      "direction": "eastbound",
+      "lane_index": 4,
+      "speed_kmh": 80,
+      "x_m": -50.0,
+      "y_m": 12.25,
+      "rotation_radians": -1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_17",
+      "stage": 4,
+      "direction": "westbound",
+      "lane_index": 1,
+      "speed_kmh": 80,
+      "x_m": 50.0,
+      "y_m": -1.75,
+      "rotation_radians": 1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_18",
+      "stage": 4,
+      "direction": "westbound",
+      "lane_index": 2,
+      "speed_kmh": 80,
+      "x_m": 50.0,
+      "y_m": -5.25,
+      "rotation_radians": 1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_19",
+      "stage": 4,
+      "direction": "westbound",
+      "lane_index": 3,
+      "speed_kmh": 80,
+      "x_m": 50.0,
+      "y_m": -8.75,
+      "rotation_radians": 1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_20",
+      "stage": 4,
+      "direction": "westbound",
+      "lane_index": 4,
+      "speed_kmh": 80,
+      "x_m": 50.0,
+      "y_m": -12.25,
+      "rotation_radians": 1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_21",
+      "stage": 5,
+      "direction": "eastbound",
+      "lane_index": 1,
+      "speed_kmh": 60,
+      "x_m": 190.0,
+      "y_m": 1.75,
+      "rotation_radians": -1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_22",
+      "stage": 5,
+      "direction": "eastbound",
+      "lane_index": 2,
+      "speed_kmh": 60,
+      "x_m": 190.0,
+      "y_m": 5.25,
+      "rotation_radians": -1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_23",
+      "stage": 5,
+      "direction": "eastbound",
+      "lane_index": 3,
+      "speed_kmh": 60,
+      "x_m": 190.0,
+      "y_m": 8.75,
+      "rotation_radians": -1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_24",
+      "stage": 5,
+      "direction": "westbound",
+      "lane_index": 1,
+      "speed_kmh": 60,
+      "x_m": 290.0,
+      "y_m": -1.75,
+      "rotation_radians": 1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_25",
+      "stage": 5,
+      "direction": "westbound",
+      "lane_index": 2,
+      "speed_kmh": 60,
+      "x_m": 290.0,
+      "y_m": -5.25,
+      "rotation_radians": 1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_26",
+      "stage": 5,
+      "direction": "westbound",
+      "lane_index": 3,
+      "speed_kmh": 60,
+      "x_m": 290.0,
+      "y_m": -8.75,
+      "rotation_radians": 1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_27",
+      "stage": 6,
+      "direction": "eastbound",
+      "lane_index": 1,
+      "speed_kmh": 50,
+      "x_m": 430.0,
+      "y_m": 1.75,
+      "rotation_radians": -1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_28",
+      "stage": 6,
+      "direction": "eastbound",
+      "lane_index": 2,
+      "speed_kmh": 50,
+      "x_m": 430.0,
+      "y_m": 5.25,
+      "rotation_radians": -1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_29",
+      "stage": 6,
+      "direction": "westbound",
+      "lane_index": 1,
+      "speed_kmh": 50,
+      "x_m": 530.0,
+      "y_m": -1.75,
+      "rotation_radians": 1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_30",
+      "stage": 6,
+      "direction": "westbound",
+      "lane_index": 2,
+      "speed_kmh": 50,
+      "x_m": 530.0,
+      "y_m": -5.25,
+      "rotation_radians": 1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_31",
+      "stage": 7,
+      "direction": "eastbound",
+      "lane_index": 1,
+      "speed_kmh": 30,
+      "x_m": 670.0,
+      "y_m": 1.75,
+      "rotation_radians": -1.5707963267948966
+    },
+    {
+      "id": "SPEED_SIGN_32",
+      "stage": 7,
+      "direction": "westbound",
+      "lane_index": 1,
+      "speed_kmh": 30,
+      "x_m": 770.0,
+      "y_m": -1.75,
+      "rotation_radians": 1.5707963267948966
+    }
+  ],
+  "ego_start": {
+    "x_m": -814,
+    "y_m": 1.75,
+    "direction": "+x",
+    "controller": "<none>"
+  }
+}

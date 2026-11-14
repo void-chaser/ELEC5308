@@ -1,0 +1,71 @@
+{
+ "e1": {
+  "cycle_count": 1500,
+  "max_position_drift_m": 0.0040723927122030545,
+  "max_speed_mps_after_1s": 0.08875807964908103,
+  "after_2.01s_zero_obstacle_cycles": 1300,
+  "after_2.01s_cycles": 1300
+ },
+ "e2": {
+  "clearance_where_below_5mps": 5.6,
+  "clearance_where_below_8mps": 6.6
+ },
+ "e3": {
+  "overlap_ratio": 1.0,
+  "bbox_width_normalised_coverage": 0.02857142857142857
+ },
+ "e4": {
+  "age_0s": {
+   "diagnostics_present": true,
+   "skipped_reason": null,
+   "associated_detections": 0,
+   "lidar_only_count": 1,
+   "fusion_speed_mps": 9.112499999999999
+  },
+  "age_1s": {
+   "diagnostics_present": true,
+   "skipped_reason": null,
+   "associated_detections": 0,
+   "lidar_only_count": 1,
+   "fusion_speed_mps": 9.112499999999999
+  },
+  "age_100s": {
+   "diagnostics_present": true,
+   "skipped_reason": null,
+   "associated_detections": 0,
+   "lidar_only_count": 1,
+   "fusion_speed_mps": 9.112499999999999
+  }
+ },
+ "e5": {
+  "denied_rows": 2038,
+  "denied_min_margin_m": -2.7447576004906864,
+  "denied_negative_margin_rows": [
+   {
+    "t": 33.67,
+    "final_gate_reason": "change_completed_progress_feedback_pending",
+    "body_signed_margin_to_boundary_m": -2.7447576004906864,
+    "completed_lane_change_identity": [
+     1,
+     "1:13:G_V_B_2_3:F0:00015->G_V_B_2_3:F1:00017:change_left"
+    ],
+    "completion_feedback": null,
+    "edge_key": "1:13:G_V_B_2_3:F0:00015->G_V_B_2_3:F1:00017:change_left",
+    "route_epoch": 1,
+    "planner_state": "IDLE"
+   }
+  ],
+  "completion_handshake_rows": [
+   {
+    "t": 33.67,
+    "final_gate_result": "denied",
+    "completed_lane_change_identity": [
+     1,
+     "1:13:G_V_B_2_3:F0:00015->G_V_B_2_3:F1:00017:change_left"
+    ],
+    "completion_feedback": null,
+    "body_signed_margin_to_boundary_m": -2.7447576004906864
+   }
+  ]
+ }
+}

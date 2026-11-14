@@ -1,0 +1,133 @@
+# branch: fix/issue29-lane-change-obstacle-stop   run id: issue29-round4-20261023-d1
+# start head: f29fbcc (PR #30 head 5eaf69e + docs commit f29fbcc)
+# python: C:\Users\ziyan\miniconda3\envs\elec5308\python.exe
+# note: this host's workspace ACL denies child-process writes under the
+# default sandbox; the run was executed with the session's full-access file
+# policy (the policy changed to danger-full-access during the run).
+
+# ---------------------------------------------------------------- phase 0 ----
+# E1-E5 re-verified before touching code; output phase0_facts.json
+& $py docs/issue29-evidence/issue29-round4-20261023-d1/phase0_verify.py
+#   -> E1 N1: 1500 cycles, max position drift 0.0041 m, max speed after 1 s
+#      0.0888 m/s (the only >1 m/s reading is the <=0.24 s spawn drop,
+#      2.2563 m/s, zero translation); t<2 s navigation_not_active, t>=2.01 s
+#      1300/1300 cycles have obstacles_mps == 0 from the lidar channel
+#   -> E2 clearance where obstacle speed drops below 5 m/s = 5.6 m,
+#      below 8 m/s = 6.6 m (cruise 25, stop 5, slow 10)
+#   -> E3 a 4 px cluster inside a 140 px bbox scores overlap 1.0
+#      (bbox-width-normalised coverage 0.029)
+#   -> E4 a scan 0 s / 1 s / 100 s old is fused identically
+#      (diagnostics present, skipped_reason None, lidar_only 1)
+#   -> E5 2038 denied rows, exactly one negative body margin:
+#      t=33.67, reason change_completed_progress_feedback_pending,
+#      margin -2.7448 m, completed_lane_change_identity
+#      [1, 1:13:...F0:00015->F1:00017:change_left]; the round-3 analyzer
+#      reports wait_before_boundary FAIL (denied_sample_count 2038)
+
+# ---------------------------------------------------------------- phase 1 ----
+& $py .pytest-workaround/run_pytest.py -q -p no:cacheprovider tests/unit/test_issue29_completion_label.py
+#   -> 8 passed (labeler + analyzer + real-row negative controls)
+& $py .pytest-workaround/run_pytest.py -q -p no:cacheprovider
+#   -> 1051 passed (1043 + 8)
+& $py -m ruff check --no-cache .
+#   -> All checks passed
+# 2026-10-23  git commit 4f830dc  fix(issue21): label the completion handshake row as completed
+#   -> group2_demo._gate_result_label: change_completed_progress_feedback_pending +
+#      matching completed_lane_change_identity -> "completed"; missing/mismatched -> "denied"
+#   -> analyzer accepts "completed" (identity required), never counts it as denied or
+#      as an authorization; verifier excludes it from unsafe authorizations and from
+#      the all-rows-denied test
+#   -> fixture tests/unit/fixtures/issue29_round4_completion_rows.json = 4 real rows of
+#      phase4-issue21-deny (t=5.51, 5.71 denied; 25.88 accepted; 33.67 completion)
+
+# ---------------------------------------------------------------- phase 2 ----
+& $py docs/issue29-evidence/issue29-round4-20261023-d1/phase2_drop_replay.py     --trace .../phase4-normal-F-left-run/webots/ego_trace.jsonl     --out .../issue29-round4-20261023-d1/phase2_drop_replay.json
+#   -> 410 recorded dropped cycles replayed with the new bbox-width coverage rule:
+#      cluster box +0/+5 px 410/410 still dropped; +10 px 395; +20 px 275; +30 px 150
+#      union box   +0/+5 px 400/353 still dropped; +10 px 306; +20 px 151; +30 px 125
+& $py docs/issue29-evidence/issue29-round3-20261023-c1/phase3_replay.py     --p1-trace .../normal-F-left-run/webots/ego_trace.jsonl     --p2-trace .../neg-adjacent-lane-actor-F-left/ego_trace.jsonl     --out .../issue29-round4-20261023-d1/phase2_replay_post_fusion.json
+#   -> P1 lidar 4300 cycles, 0 zero-speed; camera 315/75 (unchanged); P3 22/22
+& $py .pytest-workaround/run_pytest.py -q -p no:cacheprovider
+#   -> 1059 passed
+& $py -m ruff check --no-cache .
+#   -> All checks passed
+# 2026-10-23  git commit be6a4d0  fix(perception): only drop a camera detection when
+#   the range cluster explains the box
+
+# ---------------------------------------------------------------- phase 3 ----
+& $py docs/issue29-evidence/issue29-round4-20261023-d1/derive_approach_geometry.py
+#   -> ego start s=44.0429 (y=-82.9571), actor s=85.4204 (y=-41.5796),
+#      completion s=69.0429, stop s=76.0429; all 5 geometric checks pass
+& $py docs/issue29-evidence/issue29-round4-20261023-d1/build_approach_matrix.py
+#   -> approach_matrix.json: approach_static_F_left_5mps / _8mps, goal F1:00035,
+#      limits 30 s / 500 s, stop_condition simulation_time @ 30 s
+& $py examples/webots_demo/tools/run_issue22_scenario.py --scenario .../approach_matrix.json     --case approach_static_F_left_5mps --output .../approach-5mps-check --check-only
+& $py ... --case approach_static_F_left_8mps --output .../approach-8mps-check --check-only
+#   -> both CHECKED, errors []
+& $py docs/issue29-evidence/issue29-round4-20261023-d1/calibrate_longitudinal.py     --trace .../phase4-normal-F-left-run/webots/ego_trace.jsonl     --out .../longitudinal_calibration.json
+#   -> A=2.32 m/s^2 per throttle, B=5.38 m/s^2 per brake (command>=0.7, v<5 m/s)
+& $py docs/issue29-evidence/issue29-round4-20261023-d1/approach_model.py     --out .../approach_model_none.json
+#   -> 5 m/s: final/min gap 2.908 m (A1/A2 PASS); 8 m/s: final gap -0.201 m
+#      (A1/A2 FAIL) -> the pre-registered rule triggers the envelope
+& $py docs/issue29-evidence/issue29-round4-20261023-d1/approach_model.py --envelope 2.5     --out .../approach_model_envelope.json
+#   -> 5 m/s final 4.202 m; 8 m/s final 4.141 m; A1/A2/A3 PASS at both speeds
+& $py docs/issue29-evidence/issue29-round4-20261023-d1/phase3b_envelope_replay.py     --p1-trace .../normal-F-left-run/webots/ego_trace.jsonl     --p2-trace .../neg-adjacent-lane-actor-F-left/ego_trace.jsonl     --out .../phase3b_replay_envelope.json
+#   -> P1 lidar 4300 cycles, 0 zero-speed; P3 22/22 with the envelope enabled
+& $py .pytest-workaround/run_pytest.py -q -p no:cacheprovider
+#   -> 1069 passed (1059 + 10 envelope tests)
+# 2026-10-23  git commit f86dda8  feat(planner): add the optional kinematic obstacle envelope
+# 2026-10-23 06:45  ROUND4_ANALYSIS.md pre-registered (A1-A4 + envelope trigger + P1/P3)
+
+# ---------------------------------------------------------------- phase 3 ----
+& $py examples/webots_demo/tools/run_issue22_scenario.py --scenario .../approach_matrix.json \
+    --case approach_static_F_left_5mps --output .../approach-5mps --mode fast --batch --rendering
+#   -> runner exit 0, #22 verifier PASS, Webots child 136.3 s / 30 s = 0.220x
+& $py examples/webots_demo/tools/run_issue22_scenario.py --scenario .../approach_matrix.json \
+    --case approach_static_F_left_8mps --output .../approach-8mps --mode fast --batch --rendering
+#   -> runner exit 0, #22 verifier PASS, Webots child 153.0 s / 30 s = 0.196x
+& $py .../approach_oracle.py --trace .../approach-5mps/ego_trace.jsonl \
+    --scenario .../approach-5mps/scenario.json --packets .../approach-5mps/publisher_packets.jsonl \
+    --out .../approach_5mps_oracle.json --plot .../approach_5mps_gap_speed.png
+& $py .../approach_oracle.py --trace .../approach-8mps/ego_trace.jsonl \
+    --scenario .../approach-8mps/scenario.json --packets .../approach-8mps/publisher_packets.jsonl \
+    --out .../approach_8mps_oracle.json --plot .../approach_8mps_gap_speed.png
+#   -> 5 m/s: completion 10.18 s, first stop 14.35 s @ 4.957 m, final 4.758 m,
+#      A1/A2/A3 PASS, A4 yes, approach peak 3.98 m/s
+#   -> 8 m/s: completion 7.91 s, first stop 10.85 s @ 4.997 m, final 4.764 m,
+#      A1/A2/A3 PASS, A4 yes, approach peak 5.78 m/s
+#   -> actor truth drift 0.000 m; footprint = imported 4.2 x 1.8 m physics Solid box
+#      (rear face 2.1 m behind the node origin, not the parked PROTO's 0.70 m)
+& $py .../approach_model.py --actor-rear-m 2.1 --out .../approach_model_none_physics_box.json
+& $py .../approach_model.py --actor-rear-m 2.1 --envelope 2.5 --out .../approach_model_envelope_physics_box.json
+#   -> without envelope: 5 m/s final 2.858 m, 8 m/s final -0.229 m (contact)
+#   -> with envelope: 4.189 / 4.151 m, A1/A2/A3 PASS
+#   -> measured - model = +0.57 / +0.61 m, explained by the curvature cap
+
+# ---------------------------------------------------------------- phase 4 ----
+& $py examples/webots_demo/tools/issue21_runtime_adapter.py --case normal_F_left \
+    --output .../phase4-normal-F-left-run --mode fast --batch --rendering \
+    --simulation-time-s 45 --wall-time-s 300
+#   -> runner FINAL_PASS, bounded_runner_exit_code 0, final_analysis_status PASS,
+#      all three assertions PASS; analyzer PASS/PASS/0 (4500 samples);
+#      verifier lane_change_complete PASS at 33.68 s; completion x=-155.2548
+#      (0.0048 m from the target lane centre); 0 emergency stops / 0 HOLD in +-1 s;
+#      0 obstacles_mps==0 cycles; dropped_detections 335; 0 skipped fusion cycles;
+#      one final_gate_result=="completed" row at t=33.67; 202.0 s / 45 s = 0.2228x
+& $py examples/webots_demo/tools/issue21_runtime_adapter.py --case no_permission_runtime_deny \
+    --output .../phase4-issue21-deny
+#   -> runner RUNNER_FAILED, exit 2, final_analysis_status PASS,
+#      gate_denies_missing_map_authorization PASS, wait_before_boundary PASS,
+#      no_takeover_during_fault PASS; analyzer PASS/PASS/0 (4433 samples);
+#      minimum_waiting_body_clearance 0.88499 m; denied samples 2037;
+#      one final_gate_result=="completed" row at t=33.67
+#   -> exit 2 comes from the #22 verifier independent_traffic_geometry_oracle:
+#      sample_count 0, 100 rows "trace row has no valid packet identity" after
+#      trace_index 4333 (truth stream ends at t~44.3 s)
+& $py .../phase4_check.py --normal .../phase4-normal-F-left-run --deny .../phase4-issue21-deny \
+    --out .../phase4_final_check.json
+& $py .pytest-workaround/run_pytest.py -q -p no:cacheprovider
+#   -> 1069 passed
+& $py -m ruff check --no-cache .
+#   -> All checks passed
+# encoding: 5 console logs were written as UTF-16 by "*>", converted to UTF-8
+#   (BOM check: 0 remaining non-UTF-8 text files in the run directory)

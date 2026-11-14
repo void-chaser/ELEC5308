@@ -1,0 +1,60 @@
+# The city map assets form a hash chain: the policy records the SHA-256 of the
+# world, both waypoint graphs record the SHA-256 of the policy, and
+# issue22_city_matrix.json records the SHA-256 of the world, the policy and the
+# navigation graph. Every digest in that chain was taken from a CRLF checkout,
+# so every file whose digest is recorded must be pinned to CRLF here. Without
+# the pin a Linux or macOS checkout (including CI) hashes different bytes: the
+# policy check reports world_hash_mismatch and fails closed, and the matrix
+# check reports a false scene hash mismatch.
+#
+# Pinned because a digest of it is recorded:
+#   worlds/group2_city_demo_baseline.wbt   -> policy.source_world_sha256,
+#                                           graph lane_change_map.source_world_sha256,
+#                                           matrix scene.world_sha256
+#   worlds/group2_city_demo_baseline.lane_change_policy.json
+#                                        -> graph lane_change_map.policy_sha256,
+#                                           matrix scene.policy_sha256
+#   group2_city_navigation_waypoints.json -> matrix scene.waypoint_graph_sha256
+# Pinned for chain consistency even though no digest of it is recorded:
+#   group2_city_demo_waypoints.json      (input of the navigation merge; its
+#                                         lane_change_map is copied forward)
+#
+# The authored grid map is preserved byte-for-byte at
+# worlds/group2_city_demo_baseline.wbt as the compatibility baseline for the
+# lane-change chain and the issue22 matrix. The
+# promoted demo world (worlds/group2_city_demo.wbt) is a scene derivative of the
+# B4 vision-navigation world; it is pinned so a direct Webots open always reads
+# the same bytes, but no digest in the chain refers to it.
+examples/webots_demo/worlds/group2_city_demo.wbt text eol=crlf
+examples/webots_demo/worlds/group2_city_demo_baseline.wbt text eol=crlf
+examples/webots_demo/worlds/group2_city_demo_baseline.lane_change_policy.json text eol=crlf
+examples/webots_demo/waypoints/group2_city_demo_waypoints.json text eol=crlf
+examples/webots_demo/waypoints/group2_city_navigation_waypoints.json text eol=crlf
+# Derived junction test worlds: their SHA-256 is recorded in every run record and meta file,
+# so pin them to the CRLF bytes the derivation tool actually wrote.
+examples/webots_demo/worlds/group2_junction_f0.wbt text eol=crlf
+examples/webots_demo/worlds/group2_junction_f1.wbt text eol=crlf
+
+# Derived vision-navigation worlds: their SHA-256 is recorded in the world meta
+# file (and, for the base, in that meta as base_world_sha256).  A Linux or macOS
+# checkout without these pins hashes the LF blob and reports a false mismatch.
+# The base world is pinned too because the vision meta records its digest.
+examples/webots_demo/worlds/group2_road_only_test.wbt text eol=crlf
+examples/webots_demo/worlds/group2_vision_navigation.wbt text eol=crlf
+# B4 world metadata records CRLF world bytes and LF signal JSON bytes.
+examples/webots_demo/worlds/group2_vision_navigation_b4.wbt text eol=crlf
+examples/webots_demo/config/vision_navigation_signal_heads.json text eol=lf
+examples/webots_demo/controllers/city_traffic_lights/traffic_light_positions_vision_navigation.json text eol=lf
+examples/webots_demo/worlds/group2_vision_navigation_city_start.wbt text eol=crlf
+examples/webots_demo/worlds/group2_vision_navigation_parking_blocked.wbt text eol=crlf
+
+# Issue #49 item-5 derived worlds: the accepted runs recorded the mixed-byte
+# digests, and the current metas record the all-CRLF contract.  Pin the current
+# bytes so a Linux or macOS checkout reproduces the meta digest instead of
+# hashing the LF blob.  The bases are already pinned above.
+examples/webots_demo/worlds/group2_item5_combined_single.wbt text eol=crlf
+examples/webots_demo/worlds/group2_item5_combined_two_junction.wbt text eol=crlf
+examples/webots_demo/worlds/group2_item5_obstacle_adjacent.wbt text eol=crlf
+examples/webots_demo/worlds/group2_item5_obstacle_connector.wbt text eol=crlf
+examples/webots_demo/worlds/group2_item5_obstacle_path.wbt text eol=crlf
+examples/webots_demo/worlds/group2_item5_obstacle_release.wbt text eol=crlf

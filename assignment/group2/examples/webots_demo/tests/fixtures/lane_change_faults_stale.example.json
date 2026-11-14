@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "test_only": true,
+  "enabled": true,
+  "windows": [
+    {
+      "start_s": 10.0,
+      "end_s": 11.0,
+      "edge_key": "route2:4:a->b",
+      "fault": "stale_observation"
+    }
+  ]
+}

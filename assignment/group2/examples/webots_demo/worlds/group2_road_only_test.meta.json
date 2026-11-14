@@ -1,0 +1,50 @@
+{
+  "schema": "road_only_test_world/v1",
+  "derived_world": "examples/webots_demo/worlds/group2_road_only_test.wbt",
+  "derived_world_sha256": "700b38ccd6d00a60",
+  "source_world": "examples/webots_demo/worlds/group2_city_demo_baseline.wbt",
+  "source_world_sha256": "0d0abc9255e97af9",
+  "production_world_modified": false,
+  "production_hash_chain_applies_to_derived_world": false,
+  "derivation": [
+    {
+      "change": "ego translation",
+      "lines": "9131 (source)",
+      "from": "-301.68114796640856 -148.19999999925815 0.33092150050271635",
+      "to": "-1.75 -300.0 0.33092150050271635",
+      "reason": "start on lane G_V_C_1_2:F0 at its first waypoint"
+    },
+    {
+      "change": "ego rotation",
+      "lines": "9132 (source)",
+      "from": "-4.22010520482486e-07 -0.9999999999999081 7.51134277005896e-08 0.004493937375851026",
+      "to": "0 0 1 1.5707963267948966",
+      "reason": "heading +90 deg (world yaw from +X counterclockwise), matching lane heading 90.0 deg"
+    },
+    {
+      "change": "ego controllerArgs",
+      "lines": "9136 (source)",
+      "from": "navigation_guidance",
+      "to": "road_only_test",
+      "reason": "selects the road-only mode in the demo; navigation_guidance would enable map-following and lane-change paths"
+    },
+    {
+      "change": "remove node GRID_LANE_CHANGE_TRUTH_SUPERVISOR",
+      "lines": "9189-9260 (source)",
+      "reason": "lane-change truth supervisor is isolated from the road-only test; it is referenced by production tests and tools which keep using the production world"
+    }
+  ],
+  "unchanged": "every other line of the source world is byte-identical (verified by line diff: changed head lines only 9131, 9132, 9136; tail after the removed block identical)",
+  "map_check": {
+    "method": "start pose equals lane G_V_C_1_2:F0 first waypoint; road and junction geometry untouched",
+    "ego_start_distance_to_lane_start_m": 0,
+    "ego_heading_deg": 90,
+    "lane_heading_deg": 90,
+    "checked_against": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json (source hash 0d0abc92...)"
+  },
+  "limits": [
+    "The derived world is a test artefact. It must not replace group2_city_demo.wbt or be cited as a validated production map.",
+    "Traffic lights, parked vehicles and the speed-limit signs remain in the derived world. The road-only mode isolates their processing; it does not remove them from the scene.",
+    "No Webots run has been made on this world yet in this round."
+  ]
+}

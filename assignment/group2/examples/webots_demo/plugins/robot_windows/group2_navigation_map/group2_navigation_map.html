@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Group 2 — Navigation Map</title>
+<style>
+  :root { color-scheme: dark; font-family: Arial, Helvetica, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 12px; background: #131b27; color: #ebf2fa; font-size: 13px; }
+  header { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  h1 { font-size: 17px; margin: 0 0 6px; letter-spacing: .15px; }
+  .subtitle, #info, .hint { color: #a3b1c2; font-size: 11px; line-height: 1.5; }
+  #status { padding: 4px 9px; background: #303947; border-radius: 20px; font-size: 11px; font-weight: bold; }
+  .map-box { position: relative; border: 1px solid #3c4b60; border-radius: 9px; overflow: hidden; margin: 10px 0; background: #182334; }
+  #map { display: block; width: 100%; height: 330px; cursor: crosshair; }
+  .legend { display: flex; gap: 12px; padding: 7px 10px; background: #1c2838; flex-wrap: wrap; font-size: 11px; }
+  .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 5px; }
+  .route { background: #ff4f70; } .car { background: #ffc351; } .exit { background: #55cf9b; }
+  label { display: block; margin-bottom: 5px; color: #bcccdc; font-size: 12px; }
+  select { width: 100%; min-width: 0; background: #243247; color: #eff6ff; padding: 9px;
+    border: 1px solid #52647c; border-radius: 6px; font-size: 12px; }
+  select:focus { outline: 2px solid #81b9f6; }
+  button { border: none; padding: 10px 13px; border-radius: 6px; color: white; font-weight: bold; cursor: pointer; }
+  button:active { transform: translateY(1px); }
+  #go { background: #23855f; } #stop { background: #bd354a; }
+  .controls { display: flex; gap: 8px; margin-top: 9px; }
+  .controls button { flex: 1; }
+  #detail { color: #cad6e7; min-height: 32px; margin: 8px 0; line-height: 1.45; overflow-wrap: anywhere; }
+  .feedback { background: #223044; border-radius: 5px; padding: 8px; }
+  @media (min-width: 700px) { #map { height: 420px; } }
+</style>
+</head>
+<body>
+<header><h1>Group 2 · Navigation</h1><span id="status">CONNECTING</span></header>
+<div class="subtitle">Webots embedded map · Australian left-hand traffic</div>
+<div class="map-box">
+  <canvas id="map" aria-label="Road map with vehicle and selected route"></canvas>
+  <div class="legend">
+    <span><i class="dot route"></i>A* route</span>
+    <span><i class="dot car"></i>BMW</span>
+    <span><i class="dot exit"></i>Exit goals (click)</span>
+  </div>
+</div>
+<label for="destination">Destination</label>
+<select id="destination"><option value="">Waiting for Webots controller...</option></select>
+<div class="controls">
+  <button id="go" type="button">GO · PLAN & DRIVE</button>
+  <button id="stop" type="button">STOP</button>
+</div>
+<div id="detail" class="feedback">Waiting for map data. Select the vehicle's Robot Window in Webots if this panel is hidden.</div>
+<div class="hint">The car is braked until GO and plans from the lane it actually occupies. STOP latches in every phase, including parking; restart requires a simulator reset. Ordinary road driving uses vision and the declared junction connectors. A supported parking bay is a separate bounded phase: approach lane, bay confirmation, forward-in manoeuvre, and a whole-body completion check. Lane changes, overtaking and unvalidated bays are not supported.</div>
+<script type="module">
+  import RobotWindow from 'https://cyberbotics.com/wwi/R2025a/RobotWindow.js';
+  const robotWindow = new RobotWindow();
+  window.robotWindow = robotWindow;
+  const canvas = document.getElementById('map');
+  const ctx = canvas.getContext('2d');
+  const destinationInput = document.getElementById('destination');
+  const info = document.getElementById('detail');
+  const status = document.getElementById('status');
+  let graph = null, pose = null, route = null, goalId = null, viewport = null;
+  let currentStatus = 'CONNECTING';
+
+  function send(action, destinationId = null) {
+    robotWindow.send(JSON.stringify({action, destination_id: destinationId}));
+  }
+  function message(text) { info.textContent = text; }
+  const STATE_COLOURS = {
+    DRIVING: '#1e674f', TRAFFIC_WAIT: '#7a5a17', ARRIVED: '#1d5f8a',
+    STOPPED: '#963b43', ERROR: '#963b43', RUNNING: '#1e674f',
+    OFF_ROUTE: '#963b43', PREPARING: '#4a4f7a',
+    PARKING_APPROACH: '#7a5a17', PARKING_CONFIRM: '#8a6a12',
+    PARKING_EXECUTE: '#4a4f7a', PARKED: '#1d5f8a', PARKING_FAILED: '#963b43'
+  };
+  function allDestinations() {
+    if (!graph) return [];
+    if (graph.destinations) return graph.destinations;
+    return [...(graph.exits || []), ...(graph.parking || [])];
+  }
+  function destinationById(id) {
+    return allDestinations().find(d => d.id === id) || null;
+  }
+  function reasonText(reason) {
+    const text = {
+      occupied: 'occupied', blocked_approach: 'approach blocked',
+      unsupported_bay: 'not validated for this delivery',
+      unavailable: 'unavailable'
+    };
+    return text[reason] || reason || 'unavailable';
+  }
+  function setStatus(s) {
+    currentStatus = s;
+    status.textContent = s;
+    status.style.background = STATE_COLOURS[s] || '#303947';
+  }
+  function tripLine(msg) {
+    const parts = [];
+    if (msg.destination_id) parts.push('Destination ' + msg.destination_id);
+    if (msg.phase) parts.push('Phase ' + msg.phase);
+    if (msg.path_source) parts.push('Path ' + msg.path_source);
+    return parts.join(' · ');
+  }
+  function populateGoals() {
+    destinationInput.innerHTML = '';
+    const prompt = new Option('Select a supported destination...', '');
+    destinationInput.add(prompt);
+    const usable = allDestinations().filter(d => d.available);
+    const groups = [
+      ['road', 'Supported road destinations'],
+      ['new_parking', 'New validated parking bay'],
+      ['original_exit', 'Original city exits (EXIT_*)']
+    ];
+    for (const [key, title] of groups) {
+      const rows = usable.filter(d => (d.group || d.kind) === key);
+      if (!rows.length) continue;
+      const group = document.createElement('optgroup'); group.label = title;
+      rows.forEach((d) => {
+        const text = key === 'original_exit'
+          ? (d.label || d.id)
+          : ((d.label || d.id) + ' · ' + d.id);
+        group.appendChild(new Option(text, d.id));
+      });
+      destinationInput.appendChild(group);
+    }
+    const blocked = allDestinations().filter(d => !d.available);
+    if (blocked.length) {
+      const off = document.createElement('optgroup'); off.label = 'Unavailable (not selectable)';
+      blocked.forEach(d => {
+        const option = new Option((d.label || d.id) + ' — ' + reasonText(d.reason), d.id);
+        option.disabled = true;
+        off.appendChild(option);
+      });
+      destinationInput.appendChild(off);
+    }
+  }
+  robotWindow.receive = raw => {
+    let msg;
+    try { msg = JSON.parse(raw); } catch (_) { return; }
+    if (!msg || typeof msg !== 'object') return;
+    if (msg.kind === 'map') {
+      graph = msg;
+      populateGoals();
+      setStatus(currentStatus === 'CONNECTING' ? 'IDLE' : currentStatus);
+      const usable = allDestinations().filter(d => d.available).length;
+      const profile = graph.profile ? graph.profile.label : 'unknown start profile';
+      message('Map ready: ' + graph.roads.length + ' roads, ' + usable + ' selectable destinations ('
+        + graph.exits.length + ' road goals, ' + graph.parking.length + ' new parking bays, '
+        + (graph.original_exits || []).length + ' original exits). Start: ' + profile + '.');
+      draw();
+    } else if (msg.kind === 'pose') {
+      pose = msg;
+      draw();
+    } else if (msg.kind === 'route') {
+      route = msg.points || [];
+      goalId = msg.destination_id;
+      draw();
+      if (goalId) message(`Planned route to ${goalId} · ${route.length} waypoints · estimated ${msg.estimated_travel_time_s ?? '?'} s`);
+    } else if (msg.kind === 'status') {
+      setStatus(msg.status || 'UNKNOWN');
+      const trip = tripLine(msg);
+      if (msg.message) message((trip ? trip + ' — ' : '') + msg.message);
+      else if (trip) message(trip);
+      else if (msg.status === 'ARRIVED') message(`Arrived at ${msg.destination_id || goalId}. Brake held.`);
+      else if (msg.status === 'PARKED') message(`Parked in ${msg.parking_bay_id || goalId}. Brake held.`);
+      else if (msg.status === 'PARKING_FAILED') message(`Parking failed: ${msg.message || 'bounded stop held'}.`);
+      else if (msg.status === 'WAITING_FOR_DESTINATION' && graph) message('Ready. Choose a destination and press GO.');
+    }
+  };
+  document.getElementById('go').addEventListener('click', () => {
+    if (!graph) { message('Waiting for map data from Webots.'); return; }
+    const id = destinationInput.value;
+    const chosen = destinationById(id);
+    if (!chosen) { message('Choose a destination from the list or map.'); return; }
+    if (!chosen.available) {
+      message((chosen.label || chosen.id) + ' is unavailable: ' + reasonText(chosen.reason) + '.');
+      return;
+    }
+    send('navigate', id);
+    message('Planning from CURRENT vehicle GPS / heading toward ' + id + '...');
+  });
+  document.getElementById('stop').addEventListener('click', () => {
+    send('stop');
+    message('STOP requested; waiting for vehicle controller.');
+  });
+  canvas.addEventListener('click', ev => {
+    if (!graph || !viewport) return;
+    const rect = canvas.getBoundingClientRect();
+    const px = ev.clientX - rect.left, py = ev.clientY - rect.top;
+    let closest = null, distance = 1000;
+    for (const d of allDestinations()) {
+      if (!d.available) continue;
+      const pt = project(d.x, d.y), dist = Math.hypot(px-pt[0],py-pt[1]);
+      if (dist < distance) { distance = dist; closest = d; }
+    }
+    if (closest && distance < 16) {
+      destinationInput.value = closest.id;
+      message('Selected ' + closest.id + '. Press GO to plan and start driving.');
+      draw();
+    }
+  });
+  function sizeCanvas() {
+    const dpr = window.devicePixelRatio || 1;
+    const r = canvas.getBoundingClientRect();
+    const w = Math.max(100, Math.round(r.width * dpr));
+    const h = Math.max(100, Math.round(r.height * dpr));
+    if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    return {w:r.width,h:r.height};
+  }
+  function project(x,y) {
+    const v=viewport; return [(x-v.minX)*v.scale+v.offX, v.h-(y-v.minY)*v.scale-v.offY];
+  }
+  function polyline(points, width, color, dash=[]) {
+    if (!points || points.length < 2) return;
+    ctx.beginPath();
+    points.forEach((p,i) => { const v=project(p[0],p[1]); if(i === 0) ctx.moveTo(...v); else ctx.lineTo(...v); });
+    ctx.lineWidth=width; ctx.lineJoin='round'; ctx.lineCap='round'; ctx.strokeStyle=color; ctx.setLineDash(dash); ctx.stroke(); ctx.setLineDash([]);
+  }
+  function draw() {
+    const {w,h} = sizeCanvas();
+    ctx.fillStyle='#182334'; ctx.fillRect(0,0,w,h);
+    if (!graph) { ctx.fillStyle='#a8b7cb'; ctx.font='13px Arial'; ctx.fillText('Waiting for Webots map...',18,32); return; }
+    const all=[];
+    graph.roads.forEach(r => r.points.forEach(p=>all.push(p)));
+    if (!all.length) return;
+    const xs=all.map(p=>p[0]), ys=all.map(p=>p[1]);
+    const minX=Math.min(...xs)-28, maxX=Math.max(...xs)+28, minY=Math.min(...ys)-28, maxY=Math.max(...ys)+28;
+    const scale=Math.min((w-20)/(maxX-minX),(h-20)/(maxY-minY));
+    viewport={minX,minY,scale,offX:(w-(maxX-minX)*scale)/2,offY:(h-(maxY-minY)*scale)/2,h};
+    // Road widths are real world metres, rendered to the same map scale.
+    graph.roads.forEach(r=>polyline(r.points,Math.max(2,r.width*scale),'#536175'));
+    graph.roads.forEach(r=>polyline(r.points,Math.max(.6,1.2*scale),'#e0b54c'));
+    graph.lanes.forEach(p=>polyline(p,.75,'#8b99a9'));
+    if (route && route.length > 1) {
+      polyline(route,4,'#ff4f70');
+      const end=project(...route[route.length-1]);
+      ctx.beginPath();ctx.arc(...end,5,0,Math.PI*2);ctx.fillStyle='#ff4f70';ctx.fill();
+    }
+    graph.exits.forEach((d,i)=>{
+      if (!d.available) return;
+      const [x,y]=project(d.x,d.y);
+      const chosen=d.id===destinationInput.value;
+      ctx.beginPath(); ctx.arc(x,y,chosen?8:6,0,Math.PI*2);
+      ctx.fillStyle=chosen?'#a4fbd0':'#55cf9b';ctx.fill();
+      ctx.lineWidth=1.5;ctx.strokeStyle='#102c26';ctx.stroke();
+      const label = graph.original_exits?.length ? 'R' : String(i + 1);
+      ctx.fillStyle='#f0faf5';ctx.font='bold 10px Arial';ctx.fillText(label,x+8,y-5);
+    });
+    (graph.parking || []).forEach((d)=>{
+      if (!d.available) return;
+      const [x,y]=project(d.x,d.y);
+      const chosen=d.id===destinationInput.value;
+      ctx.beginPath(); ctx.rect(x-5,y-5,10,10);
+      ctx.fillStyle=chosen?'#ffd36b':'#d99a2b';ctx.fill();
+      ctx.lineWidth=1.5;ctx.strokeStyle='#3a2703';ctx.stroke();
+      ctx.fillStyle='#1b1405';ctx.font='bold 9px Arial';ctx.fillText('P',x-3,y+3);
+    });
+    (graph.original_exits || []).forEach((d)=>{
+      if (!d.available) return;
+      const [x,y]=project(d.x,d.y);
+      const chosen=d.id===destinationInput.value;
+      ctx.beginPath(); ctx.arc(x,y,chosen?7:5,0,Math.PI*2);
+      ctx.fillStyle=chosen?'#c4b5fd':'#8b5cf6';ctx.fill();
+      ctx.lineWidth=1.3;ctx.strokeStyle='#2e1065';ctx.stroke();
+      ctx.fillStyle='#f5f3ff';ctx.font='bold 10px Arial';
+      ctx.fillText(d.main_index ? 'D' + d.main_index : 'E',x+8,y-5);
+    });
+    if (pose) {
+      const [x,y]=project(pose.x,pose.y), a=pose.heading_rad;
+      ctx.save();ctx.translate(x,y);ctx.rotate(-a);
+      ctx.beginPath();ctx.moveTo(12,0);ctx.lineTo(-8,-6);ctx.lineTo(-4,0);ctx.lineTo(-8,6);ctx.closePath();
+      ctx.fillStyle='#ffc351';ctx.strokeStyle='#12171e';ctx.lineWidth=1.5;ctx.fill();ctx.stroke();ctx.restore();
+      ctx.fillStyle='#dfeaf6';ctx.font='11px Arial';ctx.fillText(Math.round(pose.speed_mps*3.6)+' km/h',x+13,y+16);
+    }
+  }
+  destinationInput.addEventListener('change', draw);
+  window.addEventListener('resize', draw);
+  send('hello');
+  // Webots may initialize the dock later than the HTML page.
+  setInterval(() => { if (!graph) send('hello'); }, 1800);
+  draw();
+</script>
+</body>
+</html>

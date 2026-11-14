@@ -1,0 +1,40 @@
+{
+  "classes": [
+    "speed limit 50",
+    "yield",
+    "stop",
+    "priority road",
+    "no entry",
+    "general caution",
+    "turn right ahead",
+    "ahead only"
+  ],
+  "dataset_source": "gtsrb",
+  "num_train_images": 480,
+  "num_val_images": 120,
+  "resnet18_linear_probe": {
+    "val_accuracy": 0.875,
+    "trainable_params": 4104,
+    "total_params": 11180616,
+    "latency_ms_per_image": 1.4400933333187518,
+    "epochs": 10
+  },
+  "clip_zero_shot": {
+    "val_accuracy": 0.5,
+    "latency_ms_per_image": 5.537886666691823,
+    "model_id": "openai/clip-vit-base-patch32"
+  },
+  "distilled_student": {
+    "val_accuracy": 0.9666666666666667,
+    "total_params": 145992,
+    "latency_ms_per_image": 0.22343999999066,
+    "epochs": 20,
+    "kd_temperature": 4.0,
+    "kd_alpha": 0.5
+  },
+  "submission_meta": {
+    "student_name": "void-chaser",
+    "sid": "540212916",
+    "notebook_version": "1.0"
+  }
+}

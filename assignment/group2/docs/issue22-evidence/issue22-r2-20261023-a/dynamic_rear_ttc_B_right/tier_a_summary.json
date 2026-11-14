@@ -1,0 +1,74 @@
+{
+  "actor_motion_oracle": {
+    "applicable": true,
+    "max_abs_getvelocity_vs_derivative_error_mps": 0.3263618302783815,
+    "mean_abs_getvelocity_vs_derivative_error_mps": 0.0406408330728542,
+    "mean_measured_speed_mps": 11.713152581790649,
+    "packet_correlated_sample_count": 32,
+    "packet_correlation_failures": [],
+    "sample_count": 32,
+    "stable_window_s": 1.17,
+    "stable_window_sample_count": 22,
+    "status": "PASS",
+    "target_speed_mps": 12.0
+  },
+  "dynamic": {
+    "branch_row_count": 77,
+    "first_branch_row_time_s": 0.96,
+    "last_rear_gap_m": 22.11688662145363,
+    "longest_branch_span_s": 0.76,
+    "min_rear_gap_m": 22.11688662145363,
+    "trigger_time_s": 0.9500000000000001
+  },
+  "exit_code": 0,
+  "expected_gate_branch_observed": true,
+  "first_denied": {
+    "builder_denial_reason": null,
+    "coverage_valid": true,
+    "final_gate_reason": "rear_ttc_below_3s",
+    "front_closing_speed_mps": null,
+    "front_gap_m": null,
+    "front_ttc_s": null,
+    "observation_timestamp_s": 0.9500000000000001,
+    "packet_age_s": 0.009999999999999898,
+    "packet_timestamp_s": 0.9500000000000001,
+    "rear_closing_speed_mps": 11.632299490619253,
+    "rear_gap_m": 30.988221158162375,
+    "rear_ttc_s": 2.6639806843997182,
+    "simulation_time_s": 0.96
+  },
+  "oracles": {
+    "communication_smoke": null,
+    "dynamic_actor_motion_oracle": "PASS",
+    "independent_traffic_geometry_oracle": null,
+    "lane_change_completion_oracle": null,
+    "publisher_packet_oracle": null,
+    "receiver_publisher_correlation": "PASS",
+    "rejection_measurement_gate_oracle": "PASS"
+  },
+  "r1": {
+    "max_abs_getvelocity_vs_derivative_mps": 0.3903968487762466,
+    "max_abs_packet_vs_motion_speed_mps": 0.0,
+    "motion_rows": 32,
+    "packet_matched_rows": 32,
+    "packet_speed_matches_1e-4": 32
+  },
+  "runtime_status": "RUN",
+  "scenario_id": "dynamic_rear_ttc_B_right",
+  "simulation_time_s": 1.72,
+  "status": "PASS",
+  "timed_out": false,
+  "trace_rows": 172,
+  "traffic": {
+    "expected_actor_roles_observed": {
+      "front": [],
+      "rear": [
+        "GRID_PARKED_001"
+      ]
+    },
+    "expected_adjacent_actor_excluded_from_target_lane": false,
+    "expected_front_and_rear_ids_observed": false,
+    "sample_count": 77
+  },
+  "wall_time_s": 30.945745944976807
+}

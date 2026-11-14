@@ -1,0 +1,48 @@
+{
+  "model": "fake Supervisor Solid; setVelocity is echoed by getVelocity until the next step; physics = 0.98 x command",
+  "oracle_tolerance_mps": 0.0001,
+  "rows": [
+    {
+      "simulation_time_s": 0.06,
+      "commanded_mps": 15.0,
+      "legacy_packet_mps": 15.0,
+      "legacy_motion_mps": 14.7,
+      "legacy_abs_error_mps": 0.3,
+      "fixed_packet_mps": 14.7,
+      "fixed_motion_mps": 14.7,
+      "fixed_abs_error_mps": 0.0
+    },
+    {
+      "simulation_time_s": 0.12,
+      "commanded_mps": 15.0,
+      "legacy_packet_mps": 15.0,
+      "legacy_motion_mps": 14.7,
+      "legacy_abs_error_mps": 0.3,
+      "fixed_packet_mps": 14.7,
+      "fixed_motion_mps": 14.7,
+      "fixed_abs_error_mps": 0.0
+    },
+    {
+      "simulation_time_s": 0.18,
+      "commanded_mps": 15.0,
+      "legacy_packet_mps": 15.0,
+      "legacy_motion_mps": 14.7,
+      "legacy_abs_error_mps": 0.3,
+      "fixed_packet_mps": 14.7,
+      "fixed_motion_mps": 14.7,
+      "fixed_abs_error_mps": 0.0
+    },
+    {
+      "simulation_time_s": 0.24,
+      "commanded_mps": 15.0,
+      "legacy_packet_mps": 15.0,
+      "legacy_motion_mps": 14.7,
+      "legacy_abs_error_mps": 0.3,
+      "fixed_packet_mps": 14.7,
+      "fixed_motion_mps": 14.7,
+      "fixed_abs_error_mps": 0.0
+    }
+  ],
+  "legacy_correlated_samples": 0,
+  "fixed_correlated_samples": 4
+}

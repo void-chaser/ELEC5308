@@ -1,0 +1,11 @@
+{
+  "request_id": "fc945b79adad49af8318d151ae74344b",
+  "action": "navigate",
+  "destination_id": "ISSUE22_GOAL:G_V_B_2_3:F1:00028",
+  "goal_waypoint_id": "G_V_B_2_3:F1:00028",
+  "scenario_run_id": "492e1abb01b54a36a4b1c3ac9513c596",
+  "required_lane_change_edge": {
+    "from_waypoint_id": "G_V_B_2_3:F0:00016",
+    "to_waypoint_id": "G_V_B_2_3:F1:00018"
+  }
+}

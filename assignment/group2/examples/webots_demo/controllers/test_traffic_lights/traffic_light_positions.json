@@ -1,0 +1,80 @@
+{
+  "schema": "traffic_light_test_layout",
+  "controller": "test_traffic_lights",
+  "coordinate_system": "local XY road plane, Z is height",
+  "lights_at": "far side of intersections (opposite arriving vehicle)",
+  "traffic_side": "left-hand",
+  "junctions": [
+    {
+      "id": "J_705p6_m280",
+      "index": 14,
+      "center": [
+        705.6,
+        -280.0
+      ],
+      "offset_s": 0,
+      "signals": [
+        {
+          "road_id": "CUSTOM_R_0078",
+          "road_width": 7.0,
+          "axis": "NS",
+          "approach": "N",
+          "facing_rad": 1.5707963267948966,
+          "position": [
+            712.25,
+            -299.06,
+            0.0
+          ],
+          "far_side_distance_m": 19.06,
+          "from_center_dot": -19.06,
+          "name_prefix": "TL_14_N"
+        },
+        {
+          "road_id": "CUSTOM_R_0077",
+          "road_width": 7.0,
+          "axis": "NS",
+          "approach": "S",
+          "facing_rad": -1.5707963267948966,
+          "position": [
+            698.95,
+            -260.94,
+            0.0
+          ],
+          "far_side_distance_m": 19.06,
+          "from_center_dot": -19.06,
+          "name_prefix": "TL_14_S"
+        },
+        {
+          "road_id": "CUSTOM_R_0087",
+          "road_width": 14.0,
+          "axis": "EW",
+          "approach": "E",
+          "facing_rad": 0.0,
+          "position": [
+            690.04,
+            -290.15,
+            0.0
+          ],
+          "far_side_distance_m": 15.56,
+          "from_center_dot": -15.56,
+          "name_prefix": "TL_14_E"
+        },
+        {
+          "road_id": "CUSTOM_R_0015",
+          "road_width": 14.0,
+          "axis": "EW",
+          "approach": "W",
+          "facing_rad": 3.141592653589793,
+          "position": [
+            721.16,
+            -269.85,
+            0.0
+          ],
+          "far_side_distance_m": 15.56,
+          "from_center_dot": -15.56,
+          "name_prefix": "TL_14_W"
+        }
+      ]
+    }
+  ]
+}

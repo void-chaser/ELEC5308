@@ -1,0 +1,11 @@
+{
+  "schema": "probe_run_record/v1",
+  "world": "examples/webots_demo/worlds/group2_road_only_camera_probe.wbt",
+  "world_sha256": "899540969d95601a3c36bebcf424ae25eef400c1a89fb066653d3158a46c03e2",
+  "webots": "D:\\Apps\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+  "created_at_utc": "2026-11-05T01:10:00.786143+00:00",
+  "markers": [
+    "done.json",
+    "camera_measurement.json"
+  ]
+}

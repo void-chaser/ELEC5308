@@ -1,0 +1,42 @@
+# Issue #22 round-1 commands (branch fix/issue22-clearance-validation, baseline e3225bc)
+# All commands run from D:\Projects\26-S2-Assignment2-Group2
+# Python: C:\Users\ziyan\miniconda3\envs\elec5308\python.exe (3.12)
+# NOTE: the DSH file sandbox denies every write under .git; fetch/switch needed one
+# widened execution. Recorded here because it explains the two timeouts in session history.
+
+git status --short | Measure-Object                     # 163 untracked evidence entries, no tracked changes
+git rev-parse --abbrev-ref HEAD                          # fix/issue29-lane-change-obstacle-stop (4904285)
+$env:GIT_TERMINAL_PROMPT=0; git fetch upstream           # exit 255 in-sandbox: ".git/FETCH_HEAD: Permission denied"
+                                                         # -> widened execution: fetch OK, upstream/main = e3225bc
+git switch -c fix/issue22-clearance-validation upstream/main   # exit 0, HEAD = e3225bc50b062ad346a4c2b930acc517e9e358a3
+git diff --name-only 2997a18e2b0e e3225bc50b06           # only docs/ai-journal/* (3 files) -> code identical to PR #30
+git cat-file -e e9bb67d:examples/webots_demo/controllers/lane_change_truth/lane_change_scenario_runtime.py
+                                                         # exit 128 -> the C2-b manifest head predates that file
+
+& $py .pytest-workaround/run_pytest.py -q -p no:cacheprovider
+                                                         # 1069 passed (38.65 s in the recorded run); the harness
+                                                         # interrupts long foreground shells after the child exits, so the
+                                                         # exit status is captured inside pytest by exitcode_plugin.py:
+                                                         #   pytest_session_exitstatus=0   (pytest_exit.txt, baseline_pytest.log)
+
+gh issue view 22 --repo USYD-ELEC5308/26-S2-Assignment2-Group2 --json body,title,state
+                                                         # issue body archived as issue22_body.json
+
+# isolation red line: no Webots controller imports and no truth tag inside src/
+Get-ChildItem src -Recurse -Filter *.py | Select-String -Pattern '^\s*(import|from)\s+(controller|vehicle|supervisor)'
+                                                         # 0 matches
+Get-ChildItem src -Recurse -Filter *.py | Select-String -Pattern 'webots_supervisor_world_truth'
+                                                         # 0 matches
+
+# offline analyses (no Webots started in this phase)
+& $py docs/issue22-evidence/issue22-r1-20261023-a/analyze_issue22_offline.py                # -> offline_gap_sign_check.json
+& $py docs/issue22-evidence/issue22-r1-20261023-a/analyze_dynamic_rear_feasibility.py       # -> dynamic_rear_feasibility.json
+& $py docs/issue22-evidence/issue22-r1-20261023-a/compute_corridor_exit.py                  # -> 16.84 m corridor exit, 21.84 m bumper requirement
+& $py docs/issue22-evidence/issue22-r1-20261023-a/scan_unsafe_authorizations.py             # -> unsafe_authorization_scan.json (24 runs, 0 unsafe)
+& $py docs/issue22-evidence/issue22-r1-20261023-a/probe_latency.py                          # request -> first gate = 0.01 s (deny geometry)
+& $py docs/issue22-evidence/issue22-r1-20261023-a/probe_normal_fl.py                        # normal_F_left: 4500 rows, 1133 tail rows not_applicable
+& $py docs/issue22-evidence/issue22-r1-20261023-a/probe_completion.py                       # acceptance 25.88 s, EXECUTING 25.88-33.66, completion 33.67 s
+& $py docs/issue22-evidence/issue22-r1-20261023-a/probe_deny_row.py                         # first deny row: sim 2.01, packet 2.00, observation 2.00
+& $py docs/issue22-evidence/issue22-r1-20261023-a/probe_first_packet.py                     # first packet-bearing trace row 5.51 s / 2.01 s
+& $py docs/issue22-evidence/issue22-r1-20261023-a/inspect_c2b.py / inspect_c2b_trace.py / inspect_stages.py / inspect_runs_meta.py
+& $py docs/issue22-evidence/issue22-r1-20261023-a/inspect_adjacent_run.py                   # adjacent case: 1300 EXECUTING rows, speed -> 0, no completion

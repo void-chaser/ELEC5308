@@ -1,0 +1,41 @@
+{
+  "schema": "reference_isolation/v1",
+  "runs": {
+    "diag-ref-centre": {
+      "records": 1949,
+      "initial_lateral_m": -0.0,
+      "entry_t": 0.01,
+      "sustained_window_s": 0.0,
+      "max_abs_after_entry_m": 0.0,
+      "opposite_peak_m": -0.0,
+      "late_median_m": -0.0,
+      "late_max_abs_m": 0.0,
+      "late_heading_deg_max": 0.0,
+      "reference_source": "map_straight_synthetic"
+    },
+    "diag-ref-left": {
+      "records": 1880,
+      "initial_lateral_m": 0.5,
+      "entry_t": 3.94,
+      "sustained_window_s": 14.86,
+      "max_abs_after_entry_m": 0.1,
+      "opposite_peak_m": 0.0487,
+      "late_median_m": -0.0001,
+      "late_max_abs_m": 0.0003,
+      "late_heading_deg_max": 0.0028647889756541166,
+      "reference_source": "map_straight_synthetic"
+    },
+    "diag-ref-right": {
+      "records": 1920,
+      "initial_lateral_m": -0.5,
+      "entry_t": 3.95,
+      "sustained_window_s": 15.25,
+      "max_abs_after_entry_m": 0.0985,
+      "opposite_peak_m": 0.0487,
+      "late_median_m": -0.0,
+      "late_max_abs_m": 0.0003,
+      "late_heading_deg_max": 0.0028647889756541166,
+      "reference_source": "map_straight_synthetic"
+    }
+  }
+}

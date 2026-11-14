@@ -1,0 +1,7 @@
+The raw frames.jsonl files were analysed and removed to keep this evidence directory small.
+Their SHA-256 values and sizes are recorded below; the compact red-light summaries and the run records/results remain.
+
+webots-d6-p1/frames.jsonl  216627354 bytes  sha256 6d977000d2379b4085947f61d8d59a0bb78a20df0e2890cd71154504e08f5820
+webots-d6-p1-r2/frames.jsonl  232296224 bytes  sha256 690e10a4ce939773380bc69c21ac0c244b5ca527e23737108c00c4b130d1c3c1
+webots-d8-p1/frames.jsonl  279021494 bytes  sha256 9059623a79fdc32da25cadb41aa750f95477a05532e5a1b03d7c227cb6eb1606
+webots-light-straight-r2/frames.jsonl  41435609 bytes  sha256 7cc887fedfeabf31d8995e8f035fda90cf61046a5aa340d7da78ac78ab473c1b

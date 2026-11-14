@@ -1,0 +1,54 @@
+{
+  "case": "publisher_pause_during_execution_B_left",
+  "reviewedCommit": "fd2b4707c720b715dd39cc4c920d18f369ab5551",
+  "analyzerPath": "examples/webots_demo/tools/analyze_issue24_offset_trace.py",
+  "analyzerGitBlob": "2963ce9b816cf098c7a5234e9d5e4af0dcaa857a",
+  "analyzerSha256": "804983a02b4fb3b9785dba4ae6cbd6b780a0fafc1e40f4241bc130c522531268",
+  "command": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe -B examples\\webots_demo\\tools\\analyze_issue24_offset_trace.py docs\\issue24-evidence\\issue24-r1-20261024-c1\\publisher_pause_during_execution_B_left --output docs\\issue24-evidence\\issue24-r1-20261024-d1\\publisher_pause_during_execution_B_left\\issue24_offset_analysis.json --convergence-mode report",
+  "commandArgv": [
+    "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe",
+    "-B",
+    "examples\\webots_demo\\tools\\analyze_issue24_offset_trace.py",
+    "docs\\issue24-evidence\\issue24-r1-20261024-c1\\publisher_pause_during_execution_B_left",
+    "--output",
+    "docs\\issue24-evidence\\issue24-r1-20261024-d1\\publisher_pause_during_execution_B_left\\issue24_offset_analysis.json",
+    "--convergence-mode",
+    "report"
+  ],
+  "startedAt": "2026-10-23T17:00:37.637Z",
+  "finishedAt": "2026-10-23T17:00:37.897Z",
+  "exitCode": 0,
+  "convergenceMode": "report",
+  "convergenceModeRationale": "interrupted mid-manoeuvre: acceptance requires checks 3 and 5, not convergence",
+  "convergenceRequired": false,
+  "inputSha256": {
+    "ego_trace.jsonl": "9654ce2351e9221e6f75476daffd002a99ab5cd6a0da3ca59fa8c43bd1e73c3e",
+    "group2_city_navigation_waypoints.json": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+    "ego_trace_bytes": 10750777
+  },
+  "outputSha256": {
+    "issue24_offset_analysis.json": "30a6e338196ebc43fe6eb34c1b7087729d84e6c0eb2d05dbe99c2eccf229cc5c"
+  },
+  "overall": "PASS",
+  "checks": {
+    "offset_consistency": "PASS",
+    "execution_convergence": "FAIL",
+    "authorized_freshness": "PASS",
+    "authorized_clearance": "PASS",
+    "null_semantics": "PASS"
+  },
+  "matchesCommittedPhaseC": true,
+  "committedComparison": {
+    "committedOverall": "PASS",
+    "differences": [],
+    "differenceCount": 0
+  },
+  "phaseCCommitedExitCode": {
+    "present": true,
+    "case": "publisher_pause_during_execution_B_left",
+    "check": 0,
+    "run": 0,
+    "verify": 0,
+    "analyzer": 1
+  }
+}

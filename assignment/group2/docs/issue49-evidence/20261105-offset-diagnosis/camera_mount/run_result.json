@@ -1,0 +1,12 @@
+{
+  "schema": "probe_run_result/v1",
+  "exit_code": 1,
+  "reason": "markers present",
+  "wall_s": 17.769,
+  "markers_present": {
+    "done.json": true,
+    "camera_measurement.json": true
+  },
+  "stdout_bytes": 0,
+  "stderr_bytes": 0
+}

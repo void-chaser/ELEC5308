@@ -1,0 +1,79 @@
+{
+  "schema": "local_ci_snapshot/v2",
+  "base_head": "18851c3455b61be23ba77c866c639bb79fd93d48",
+  "working_tree_overlay": [
+    {
+      "path": ".gitattributes",
+      "sha256": "ac58d7334ffda6dad67446aba822db6e50e2846bc8cac509da42ca324ef16dca",
+      "bytes": 2374
+    },
+    {
+      "path": "docs/ai-journal/2026-11-06-issue49-route-graph-and-local-ci.json",
+      "sha256": "270ddf3fac0b5b40ed15563d58b15f8bcb44b8006d5165da73ca0a1a4db1cf9b",
+      "bytes": 10510
+    },
+    {
+      "path": "docs/issue49-evidence/20261106-final-local-review/build_time_analysis.py",
+      "sha256": "365c1c08bb19f00bbacd60dfc8bcfa0d761e2c41ed7674fda0a725fb0708c173",
+      "bytes": 6132
+    },
+    {
+      "path": "docs/issue49-evidence/20261106-final-local-review/build_ui_manifest.py",
+      "sha256": "b1841f1a5e8e1b6f81d88a3e0f64c06ad4bae24a87261257fff13798baddd4c7",
+      "bytes": 4816
+    },
+    {
+      "path": "docs/issue49-evidence/20261106-final-local-review/launch_ui_realtime.py",
+      "sha256": "7126e982a3deee1ee93308fe703b7230192406eb26a2604156bcd130a9491225",
+      "bytes": 1360
+    },
+    {
+      "path": "docs/issue49-route-graph-design.md",
+      "sha256": "8aabbe0ec0fb288d13a0e8f700b0031c7aa8abcde43ee99d485b3cccf7b13cb8",
+      "bytes": 9845
+    },
+    {
+      "path": "examples/webots_demo/tests/test_check_lane_change_map.py",
+      "sha256": "771b0aaef674bf92446e9c2198ae2f922174df1d5985aa4bc67010529160c60b",
+      "bytes": 7948
+    },
+    {
+      "path": "examples/webots_demo/tests/test_junction_connection_audit.py",
+      "sha256": "8e412a7770f9482abb46aba0141083b08af21082a909eb03fe2208c0494809ff",
+      "bytes": 6546
+    },
+    {
+      "path": "examples/webots_demo/tests/test_vision_navigation_wiring.py",
+      "sha256": "4a7ae2a02183b8393532896e15393d5492018a22c55147b5f0ebc63f1fcd91a0",
+      "bytes": 6630
+    },
+    {
+      "path": "examples/webots_demo/tools/audit_junction_connections.py",
+      "sha256": "03ac1118cc2cffeb5697470abb848825ee22f8ba17bfa82b3ed13ff9bb820b1a",
+      "bytes": 36018
+    },
+    {
+      "path": "examples/webots_demo/tools/derive_integration_world.py",
+      "sha256": "88f6631c6fc335d2153bf8563dbd9efb71c7cf0802618b64184ab62a091b4468",
+      "bytes": 6498
+    },
+    {
+      "path": "examples/webots_demo/worlds/group2_vision_navigation.meta.json",
+      "sha256": "ceee365357f1463682a8b1a7a0babdd2e105765b6d6d8f009b5c8343e6a81662",
+      "bytes": 1223
+    },
+    {
+      "path": "examples/webots_demo/worlds/group2_vision_navigation_city_start.meta.json",
+      "sha256": "fd7bc7044b6852e2fa817633e23e67043675e3172af342450617f90fb0dbe245",
+      "bytes": 1998
+    },
+    {
+      "path": "examples/webots_demo/worlds/group2_vision_navigation_parking_blocked.meta.json",
+      "sha256": "c3550d3c7a938d79aca8259bbd092ac14641d34cbab2d6cf221d7118eb27800d",
+      "bytes": 1615
+    }
+  ],
+  "tracked_file_count": 2939,
+  "note": "Shallow clone of HEAD (so .gitattributes applies on checkout) with every tracked working-tree modification and this round's new files copied over. No user scratch content is included. CI job A and job B both ran inside this snapshot.",
+  "snapshot_path": "D:/Projects/ELEC5308_Assignment2/_ci-snapshot-20261106"
+}

@@ -1,0 +1,17 @@
+controller start
+supervisor=True timestep=10.0
+camera device=<controller.camera.Camera object at 0x000001E67E2596D0>
+stepped 25 times, t=0.250
+image saved
+section start: camera
+section done: camera
+section start: ego
+section done: ego
+section start: parked_car
+section done: parked_car
+section start: ground
+section done: ground
+section start: parked_bounding
+section failed: parked_bounding: AttributeError("'NoneType' object has no attribute 'getSFNode'")
+record written
+simulationQuit called

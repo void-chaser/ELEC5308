@@ -1,0 +1,90 @@
+{
+  "actor_registry": {
+    "expected_count": 58,
+    "source": "city_world_controllerArgs"
+  },
+  "actors": [
+    {
+      "control_mode": "physics_solid_stationary",
+      "def": "GRID_PARKED_001",
+      "position": {
+        "heading_rad": 1.570796,
+        "x_m": -151.75000619041074,
+        "y_m": -92.4571011437808,
+        "z_m": 0.65
+      }
+    }
+  ],
+  "ego": {
+    "initial_pose": {
+      "heading_rad": 1.570796,
+      "x_m": -155.2500009803847,
+      "y_m": -82.45709999999984,
+      "z_m": 0.65
+    },
+    "initial_speed_mps": 0.0,
+    "target_speed_mps": 5.0
+  },
+  "expected": {
+    "expected_actor_id": "GRID_PARKED_001",
+    "gate_branch": "rear_gap_below_minimum",
+    "outcome": "deny"
+  },
+  "faults": [],
+  "lane_change": {
+    "direction": "F",
+    "from_lane_id": "G_V_B_2_3:F1",
+    "from_waypoint_id": "G_V_B_2_3:F1:00016",
+    "goal_waypoint_id": "G_V_B_2_3:F0:00028",
+    "lane_tangent_xy": [
+      3.2679489653813835e-07,
+      0.9999999999999466
+    ],
+    "road_id": "G_V_B_2_3",
+    "side": "right",
+    "target_lane_reference_xy_m": [
+      -151.75,
+      -73.5143
+    ],
+    "to_lane_id": "G_V_B_2_3:F0",
+    "to_waypoint_id": "G_V_B_2_3:F0:00018"
+  },
+  "limits": {
+    "simulation_time_s": 10.0,
+    "wall_time_s": 120.0
+  },
+  "navigation_request": {
+    "from_waypoint_id": "G_V_B_2_3:F1:00016",
+    "goal_waypoint_id": "G_V_B_2_3:F0:00028",
+    "to_waypoint_id": "G_V_B_2_3:F0:00018"
+  },
+  "request_trigger": {
+    "at_s": 2.0,
+    "type": "simulation_time"
+  },
+  "scenario_id": "rear_gap_below_15_F_right",
+  "scene": {
+    "policy": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+    "policy_sha256": "753648b7b36e66dd4aeb85ff6fe7e9f7adc2dd440f9fb1cc362fef4dcf3a4b84",
+    "waypoint_graph": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+    "waypoint_graph_sha256": "e0165de2064c664d39ffd477e5afe8a185d37d1f2771cbefc0d19710d82ec065",
+    "world": "examples/webots_demo/worlds/group2_city_demo.wbt",
+    "world_sha256": "a9de04d73d5b25c28fe3ced5e4c550bcea432b9e21955a278774e3d63671cf93"
+  },
+  "schema_version": 1,
+  "stop_condition": {
+    "duration_s": 0.75,
+    "equals": "rear_gap_below_minimum",
+    "type": "gate_branch_duration"
+  },
+  "test_only": true,
+  "tolerances": {
+    "actor_velocity_derivative_mps": 1.0,
+    "closing_speed_mps": 1.0,
+    "gap_m": 1.0,
+    "lane_center_error_m": 0.75,
+    "speed_mps": 0.75,
+    "stable_window_s": 0.75,
+    "ttc_s": 0.35
+  }
+}

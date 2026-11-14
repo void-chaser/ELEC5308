@@ -1,0 +1,38 @@
+{
+  "schema": "robot_window_session/v1",
+  "session": "ui-vision-d45",
+  "profile": "vision_default",
+  "start_lane": "G_V_C_1_2:F0",
+  "destination_id": "EXIT_G_V_D_4_5",
+  "exit_number": 6,
+  "parking_space_id": "PARK_G_V_D_4_5_L_04",
+  "page_url": "http://localhost:1234/robot_windows/group2_navigation_map/group2_navigation_map.html?name=vehicle",
+  "screenshots": [
+    {
+      "file": "01-destination-selected.png",
+      "shows": "dropdown selected Exit 6; map and GO button"
+    },
+    {
+      "file": "02-route-driving.png",
+      "shows": "accepted GO; route drawn; 18 km/h"
+    },
+    {
+      "file": "03-parked.png",
+      "shows": "final bay; 0 km/h"
+    }
+  ],
+  "final_status": "PARKED",
+  "final_phase": "PARK_COMPLETE",
+  "status_text": [
+    "Robot Window session",
+    "URL: http://localhost:1234/robot_windows/group2_navigation_map/group2_navigation_map.html?name=vehicle",
+    "Start profile: vision_default (G_V_C_1_2:F0)",
+    "Selected destination: EXIT_G_V_D_4_5 (Exit 6)",
+    "Associated bay: PARK_G_V_D_4_5_L_04",
+    "Final status: PARKED",
+    "Final phase: PARK_COMPLETE",
+    "Final detail: Destination EXIT_G_V_D_4_5 · Phase PARK_COMPLETE · Path none — parked in the declared bay; restart requires a simulator reset",
+    "Map speed at completion: 0 km/h"
+  ],
+  "captured_at_local": "2026-11-05T12:29:16.840Z"
+}

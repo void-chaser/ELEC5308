@@ -1,0 +1,314 @@
+{
+  "measured": {
+    "camera_world_z_m": 1.7388,
+    "road_surface_z_m": 0.021,
+    "camera_height_above_road_m": 1.7178,
+    "adapter_published_height_m": 1.4,
+    "height_ratio_true_over_published": 1.227,
+    "camera_forward_offset_m": 1.72,
+    "camera_pitch_rad": -2.5072175238727285e-19,
+    "adapter_published_pitch_rad": 0.0,
+    "focal_length_px": 292.878,
+    "vertical_fov_rad": 0.596272,
+    "horizontal_half_angle_deg": 28.65
+  },
+  "A3_rows": {
+    "R0_baseline_recorded": {
+      "distance_m": 4.877,
+      "lateral_m": [
+        0.74,
+        2.663
+      ],
+      "bbox_reconstructed": {
+        "y_max_row": 174.08,
+        "x_columns": [
+          0.05,
+          115.56
+        ]
+      }
+    },
+    "R1_reference_point": {
+      "node_origin_forward_m": 7.498,
+      "nearest_face_forward_m": 6.492,
+      "geometric_centre_forward_m": 8.742,
+      "delta_centre_to_nearest_face_m": 2.25
+    },
+    "R2_camera_to_ego_origin_offset": {
+      "forward_m": 1.72,
+      "distance_without_offset_m": 4.828,
+      "distance_with_offset_m": 7.644,
+      "lateral_effect_m": 0.0
+    },
+    "R3_camera_height_calibration": {
+      "published_m": 1.4,
+      "true_m": 1.7178,
+      "pitch_published_rad": 0.0,
+      "pitch_true_rad": -0.0,
+      "ratio": 1.227,
+      "distance_published_m": 4.828,
+      "distance_corrected_m": 5.924,
+      "lateral_near_published_m": 0.734,
+      "lateral_near_corrected_m": 0.901,
+      "lateral_far_published_m": 2.632,
+      "lateral_far_corrected_m": 3.23
+    },
+    "R4_bbox_bottom_edge_error": {
+      "yolo_y_max_row": 174.93,
+      "projected_lowest_row": 180.94,
+      "pixel_gap_rows": 6.01,
+      "depth_bias_m": -0.391
+    },
+    "R5_image_truncation": {
+      "horizontal_half_angle_deg": 28.65,
+      "projected_x_min_px": -61.02,
+      "projected_x_max_px": 117.3,
+      "visible_x_min_px": 0.32,
+      "clipped_columns": 61.02,
+      "visible_bbox_centre_col": 57.88,
+      "full_silhouette_centre_col": 28.14,
+      "far_bound_underestimate_m": -0.301
+    },
+    "R6_corridor_rule": {
+      "half_width_m": 1.75,
+      "margin_m": 0.35,
+      "width_m": 2.1,
+      "path_end_m": 5.555,
+      "object_station_m": 7.644,
+      "path_covered": false,
+      "path_final_tangent_slope": -0.14781
+    },
+    "R7_truth_geometry": {
+      "nearest_face_corner_forward_m": 6.492,
+      "nearest_face_corner_lateral_m": 2.029,
+      "footprint_corners_forward_left": [
+        [
+          6.492,
+          2.029
+        ],
+        [
+          6.766,
+          3.808
+        ],
+        [
+          10.939,
+          1.344
+        ],
+        [
+          11.213,
+          3.123
+        ]
+      ]
+    }
+  },
+  "verdict_matrix": {
+    "V0_baseline_recorded": {
+      "distance_m": 4.877,
+      "lateral_m": [
+        0.74,
+        2.663
+      ],
+      "above_stop_threshold": false,
+      "recorded_path": {
+        "overlaps_path": true,
+        "obstacle_speed_mps": 0.0,
+        "stops": true
+      },
+      "path_extended_to_slow_horizon": {
+        "overlaps_path": true,
+        "obstacle_speed_mps": 0.0,
+        "stops": true
+      }
+    },
+    "V1_R3_height_only": {
+      "distance_m": 5.924,
+      "lateral_m": [
+        0.901,
+        3.23
+      ],
+      "above_stop_threshold": true,
+      "recorded_path": {
+        "overlaps_path": true,
+        "obstacle_speed_mps": 4.619,
+        "stops": false
+      },
+      "path_extended_to_slow_horizon": {
+        "overlaps_path": true,
+        "obstacle_speed_mps": 4.619,
+        "stops": false
+      }
+    },
+    "V2_R2_offset_only": {
+      "distance_m": 6.548,
+      "lateral_m": [
+        0.734,
+        2.632
+      ],
+      "above_stop_threshold": true,
+      "recorded_path": {
+        "overlaps_path": true,
+        "obstacle_speed_mps": 7.739,
+        "stops": false
+      },
+      "path_extended_to_slow_horizon": {
+        "overlaps_path": true,
+        "obstacle_speed_mps": 7.739,
+        "stops": false
+      }
+    },
+    "V3_R2_plus_R3": {
+      "distance_m": 7.644,
+      "lateral_m": [
+        0.901,
+        3.23
+      ],
+      "above_stop_threshold": true,
+      "recorded_path": {
+        "overlaps_path": true,
+        "obstacle_speed_mps": 13.219,
+        "stops": false
+      },
+      "path_extended_to_slow_horizon": {
+        "overlaps_path": true,
+        "obstacle_speed_mps": 13.219,
+        "stops": false
+      }
+    },
+    "V4_truth_footprint": {
+      "distance_m": 6.492,
+      "lateral_m": [
+        2.029,
+        2.029
+      ],
+      "above_stop_threshold": true,
+      "recorded_path": {
+        "overlaps_path": true,
+        "obstacle_speed_mps": 7.459,
+        "stops": false
+      },
+      "path_extended_to_slow_horizon": {
+        "overlaps_path": false,
+        "obstacle_speed_mps": 25.0,
+        "stops": false
+      }
+    }
+  },
+  "A4_negative_control": {
+    "target_lane_car_ahead_08_m": {
+      "node_world": [
+        -155.25,
+        -59.988,
+        0.4
+      ],
+      "node_forward_m": 7.967,
+      "node_lateral_m": -0.829,
+      "projected_bbox": {
+        "x_min": 149.68,
+        "x_max": 248.58,
+        "y_min": 133.65,
+        "y_max": 172.83,
+        "clipped": false
+      },
+      "fixed_estimate": {
+        "bbox": [
+          149.68,
+          133.65,
+          248.58,
+          172.83
+        ],
+        "ego_forward_m": 7.794,
+        "lateral_m": [
+          -1.837,
+          0.214
+        ]
+      },
+      "recorded_path": {
+        "overlaps_path": true,
+        "obstacle_speed_mps": 13.971,
+        "stops": false
+      },
+      "path_extended_to_slow_horizon": {
+        "overlaps_path": true,
+        "obstacle_speed_mps": 13.971,
+        "stops": false
+      }
+    },
+    "target_lane_car_ahead_06_m": {
+      "node_world": [
+        -155.25,
+        -61.988,
+        0.4
+      ],
+      "node_forward_m": 5.99,
+      "node_lateral_m": -0.525,
+      "projected_bbox": {
+        "x_min": 118.71,
+        "x_max": 274.92,
+        "y_min": 144.41,
+        "y_max": 222.9,
+        "clipped": true
+      },
+      "fixed_estimate": {
+        "bbox": [
+          118.71,
+          144.41,
+          274.92,
+          180
+        ],
+        "ego_forward_m": 7.31,
+        "lateral_m": [
+          -2.194,
+          0.788
+        ]
+      },
+      "recorded_path": {
+        "overlaps_path": true,
+        "obstacle_speed_mps": 11.551,
+        "stops": false
+      },
+      "path_extended_to_slow_horizon": {
+        "overlaps_path": true,
+        "obstacle_speed_mps": 11.551,
+        "stops": false
+      }
+    },
+    "target_lane_car_ahead_04_m": {
+      "node_world": [
+        -155.25,
+        -63.988,
+        0.4
+      ],
+      "node_forward_m": 4.013,
+      "node_lateral_m": -0.221,
+      "projected_bbox": {
+        "x_min": 9.29,
+        "x_max": 382.24,
+        "y_min": 162.26,
+        "y_max": 426.85,
+        "clipped": true
+      },
+      "fixed_estimate": {
+        "bbox": [
+          9.29,
+          162.26,
+          320,
+          180
+        ],
+        "ego_forward_m": 7.31,
+        "lateral_m": [
+          -3.054,
+          2.877
+        ]
+      },
+      "recorded_path": {
+        "overlaps_path": true,
+        "obstacle_speed_mps": 11.551,
+        "stops": false
+      },
+      "path_extended_to_slow_horizon": {
+        "overlaps_path": true,
+        "obstacle_speed_mps": 11.551,
+        "stops": false
+      }
+    }
+  }
+}

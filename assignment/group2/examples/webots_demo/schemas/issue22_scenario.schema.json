@@ -1,0 +1,333 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "issue22_scenario.schema.json",
+  "title": "Issue #22 Webots city acceptance scenario",
+  "type": "object",
+  "required": [
+    "schema_version", "test_only", "scenario_id", "scene", "actor_registry",
+    "lane_change", "ego", "actors", "navigation_request", "request_trigger",
+    "faults", "limits", "expected", "tolerances"
+  ],
+  "properties": {
+    "schema_version": {"const": 1},
+    "test_only": {"const": true},
+    "scenario_id": {"type": "string", "minLength": 1},
+    "scene": {
+      "type": "object",
+      "required": ["world", "world_sha256", "policy", "policy_sha256", "waypoint_graph", "waypoint_graph_sha256"],
+      "properties": {
+        "world": {"type": "string"},
+        "world_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "policy": {"type": "string"},
+        "policy_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "waypoint_graph": {"type": "string"},
+        "waypoint_graph_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      },
+      "additionalProperties": false
+    },
+    "actor_registry": {
+      "type": "object",
+      "required": ["source", "expected_count"],
+      "properties": {
+        "source": {"const": "city_world_controllerArgs"},
+        "expected_count": {"const": 58}
+      },
+      "additionalProperties": false
+    },
+    "lane_change": {
+      "type": "object",
+      "required": ["road_id", "from_lane_id", "to_lane_id", "direction", "side",
+        "from_waypoint_id", "to_waypoint_id", "goal_waypoint_id", "lane_tangent_xy",
+        "target_lane_reference_xy_m"],
+      "properties": {
+        "road_id": {"type": "string"},
+        "from_lane_id": {"type": "string"},
+        "to_lane_id": {"type": "string"},
+        "direction": {"enum": ["F", "B"]},
+        "side": {"enum": ["left", "right"]},
+        "from_waypoint_id": {"type": "string"},
+        "to_waypoint_id": {"type": "string"},
+        "goal_waypoint_id": {"type": "string"},
+        "lane_tangent_xy": {"$ref": "#/$defs/vec2"},
+        "target_lane_reference_xy_m": {"$ref": "#/$defs/vec2"}
+      },
+      "additionalProperties": false
+    },
+    "ego": {
+      "type": "object",
+      "required": ["initial_pose", "initial_speed_mps", "target_speed_mps"],
+      "properties": {
+        "initial_pose": {
+          "type": "object",
+          "required": ["x_m", "y_m", "z_m", "heading_rad"],
+          "properties": {
+            "x_m": {"type": "number"}, "y_m": {"type": "number"},
+            "z_m": {"type": "number"}, "heading_rad": {"type": "number"}
+          },
+          "additionalProperties": false
+        },
+        "initial_speed_mps": {"type": "number", "minimum": 0, "maximum": 8},
+        "target_speed_mps": {"type": "number", "exclusiveMinimum": 0, "maximum": 8}
+      },
+      "additionalProperties": false
+    },
+    "actors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["def", "control_mode", "position"],
+        "properties": {
+          "def": {"type": "string"},
+          "control_mode": {"enum": ["parked_proto", "physics_solid_stationary", "physics_solid_constant_velocity"]},
+          "position": {
+            "type": "object",
+            "required": ["x_m", "y_m", "z_m", "heading_rad"],
+            "properties": {
+              "x_m": {"type": "number"}, "y_m": {"type": "number"},
+              "z_m": {"type": "number"}, "heading_rad": {"type": "number"}
+            },
+            "additionalProperties": false
+          },
+          "velocity": {
+            "type": "object",
+            "required": ["speed_mps", "lane_tangent_xy"],
+            "properties": {
+              "speed_mps": {"type": "number", "minimum": 0, "maximum": 30},
+              "lane_tangent_xy": {"$ref": "#/$defs/vec2"}
+            },
+            "additionalProperties": false
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "navigation_request": {
+      "type": "object",
+      "required": ["from_waypoint_id", "to_waypoint_id", "goal_waypoint_id"],
+      "properties": {
+        "from_waypoint_id": {"type": "string"},
+        "to_waypoint_id": {"type": "string"},
+        "goal_waypoint_id": {"type": "string"},
+        "required_lane_change_edges": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": ["from_waypoint_id", "to_waypoint_id"],
+            "properties": {
+              "from_waypoint_id": {"type": "string", "minLength": 1},
+              "to_waypoint_id": {"type": "string", "minLength": 1}
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "request_trigger": {
+      "oneOf": [
+        {
+          "type": "object", "required": ["type", "at_s"],
+          "properties": {"type": {"const": "simulation_time"},
+            "at_s": {"type": "number", "minimum": 0}},
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": ["type", "actor_def", "lane_tangent_xy", "gap_window_m",
+            "ego_speed_window_mps", "rear_speed_mps", "stable_window_s",
+            "speed_tolerance_mps", "derivative_tolerance_mps"],
+          "properties": {"type": {"const": "actor_gap_window"},
+            "actor_def": {"type": "string"},
+            "lane_tangent_xy": {"$ref": "#/$defs/vec2"},
+            "gap_window_m": {"$ref": "#/$defs/vec2"},
+            "ego_speed_window_mps": {"$ref": "#/$defs/vec2"},
+            "rear_speed_mps": {"type": "number", "minimum": 0, "maximum": 30},
+            "stable_window_s": {"type": "number", "exclusiveMinimum": 0},
+            "speed_tolerance_mps": {"type": "number", "exclusiveMinimum": 0},
+            "derivative_tolerance_mps": {"type": "number", "exclusiveMinimum": 0}},
+          "additionalProperties": false
+        }
+      ]
+    },
+    "issue21_actions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["action", "start_condition"],
+        "properties": {
+          "action": {"enum": ["cancel_navigation", "request_new_destination"]},
+          "start_condition": {
+            "oneOf": [
+              {
+                "type": "object", "required": ["type", "at_s"],
+                "properties": {"type": {"const": "simulation_time"},
+                  "at_s": {"type": "number", "minimum": 0}},
+                "additionalProperties": false
+              },
+              {
+                "type": "object", "required": ["type", "equals"],
+                "properties": {"type": {"const": "planner_state"},
+                  "equals": {"const": "EXECUTING"}},
+                "additionalProperties": false
+              },
+              {
+                "type": "object", "required": ["type", "action", "delay_s"],
+                "properties": {"type": {"const": "after_action"},
+                  "action": {"enum": ["cancel_navigation", "request_new_destination"]},
+                  "delay_s": {"type": "number", "minimum": 0}},
+                "additionalProperties": false
+              }
+            ]
+          },
+          "destination_id": {"type": "string", "minLength": 1}
+        },
+        "additionalProperties": false
+      }
+    },
+    "issue21_fault_windows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["fault", "edge_key"],
+        "properties": {
+          "fault": {"enum": ["drop_observation", "stale_observation",
+            "wrong_edge_identity", "deny_boundary"]},
+          "start_s": {"type": "number", "minimum": 0},
+          "end_s": {"type": "number", "exclusiveMinimum": 0},
+          "start_condition": {
+            "type": "object", "required": ["type", "equals"],
+            "properties": {"type": {"const": "planner_state"},
+              "equals": {"const": "EXECUTING"}},
+            "additionalProperties": false
+          },
+          "duration_s": {"type": "number", "exclusiveMinimum": 0},
+          "edge_key": {"type": "string", "minLength": 1}
+        },
+        "additionalProperties": false
+      }
+    },
+    "stop_condition": {
+      "oneOf": [
+        {
+          "type": "object", "required": ["type", "equals", "duration_s"],
+          "properties": {"type": {"const": "gate_branch_duration"},
+            "equals": {"type": "string"},
+            "duration_s": {"type": "number", "exclusiveMinimum": 0}},
+          "additionalProperties": false
+        },
+        {
+          "type": "object", "required": ["type", "lateral_tolerance_m", "stable_window_s"],
+          "properties": {"type": {"const": "completion_feedback_and_lane_stable"},
+            "lateral_tolerance_m": {"type": "number", "exclusiveMinimum": 0},
+            "stable_window_s": {"type": "number", "exclusiveMinimum": 0}},
+          "additionalProperties": false
+        },
+        {
+          "type": "object", "required": ["type", "stable_window_s"],
+          "properties": {"type": {"const": "faults_recovered_fresh_packets"},
+            "stable_window_s": {"type": "number", "exclusiveMinimum": 0}},
+          "additionalProperties": false
+        },
+        {
+          "type": "object", "required": ["type", "at_s"],
+          "properties": {"type": {"const": "simulation_time"},
+            "at_s": {"type": "number", "minimum": 0}},
+          "additionalProperties": false
+        }
+      ]
+    },
+    "faults": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "layer", "fault", "start_condition", "duration_s", "recovery"],
+        "properties": {
+          "id": {"type": "string"},
+          "layer": {"enum": ["publisher", "supervisor_scene_topology"]},
+          "fault": {"enum": ["pause_publisher", "change_emitter_channel", "out_of_order_sequence",
+            "conflicting_duplicate_sequence", "remove_registered_actor", "insert_unregistered_vehicle"]},
+        "start_condition": {
+          "oneOf": [
+            {
+              "type": "object", "required": ["type", "at_s"],
+              "properties": {"type": {"const": "simulation_time"},
+                "at_s": {"type": "number", "minimum": 0}},
+              "additionalProperties": false
+            },
+            {
+              "type": "object", "required": ["type", "equals"],
+              "properties": {"type": {"const": "planner_state"},
+                "equals": {"const": "EXECUTING"}},
+              "additionalProperties": false
+            },
+            {
+              "type": "object", "required": ["type", "actor_def", "lane_tangent_xy",
+                "gap_window_m", "ego_speed_window_mps", "rear_speed_mps",
+                "stable_window_s", "speed_tolerance_mps", "derivative_tolerance_mps"],
+              "properties": {"type": {"const": "actor_gap_window"},
+                "actor_def": {"type": "string"},
+                "lane_tangent_xy": {"$ref": "#/$defs/vec2"},
+                "gap_window_m": {"$ref": "#/$defs/vec2"},
+                "ego_speed_window_mps": {"$ref": "#/$defs/vec2"},
+                "rear_speed_mps": {"type": "number", "minimum": 0, "maximum": 30},
+                "stable_window_s": {"type": "number", "exclusiveMinimum": 0},
+                "speed_tolerance_mps": {"type": "number", "exclusiveMinimum": 0},
+                "derivative_tolerance_mps": {"type": "number", "exclusiveMinimum": 0}},
+              "additionalProperties": false
+            }
+          ]
+        },
+          "duration_s": {"type": "number", "exclusiveMinimum": 0},
+          "recovery": {"type": "string"},
+          "actor_def": {"type": "string"},
+          "channel": {"type": "integer", "minimum": 1},
+          "offset": {"type": "integer", "minimum": 1}
+        },
+        "additionalProperties": false
+      }
+    },
+    "limits": {
+      "type": "object",
+      "required": ["simulation_time_s", "wall_time_s"],
+      "properties": {
+        "simulation_time_s": {"type": "number", "exclusiveMinimum": 0},
+        "wall_time_s": {"type": "number", "exclusiveMinimum": 0}
+      },
+      "additionalProperties": false
+    },
+    "expected": {
+      "type": "object",
+      "required": ["gate_branch", "outcome"],
+      "properties": {
+        "gate_branch": {"type": "string"},
+        "outcome": {"enum": ["lane_change_complete", "deny", "recover"]},
+        "expected_actor_id": {"type": "string"},
+        "expected_actor_ids": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+        "traffic_oracle_condition": {"enum": ["no_ttc", "adjacent_lane_excluded",
+          "front_and_rear_ids"]},
+        "measured_ego_speed_window_mps": {"$ref": "#/$defs/vec2"}
+      },
+      "additionalProperties": false
+    },
+    "tolerances": {
+      "type": "object",
+      "required": ["lane_center_error_m", "speed_mps", "gap_m", "closing_speed_mps",
+        "ttc_s", "actor_velocity_derivative_mps", "stable_window_s"],
+      "properties": {
+        "lane_center_error_m": {"type": "number", "exclusiveMinimum": 0},
+        "speed_mps": {"type": "number", "exclusiveMinimum": 0},
+        "gap_m": {"type": "number", "exclusiveMinimum": 0},
+        "closing_speed_mps": {"type": "number", "exclusiveMinimum": 0},
+        "ttc_s": {"type": "number", "exclusiveMinimum": 0},
+        "actor_velocity_derivative_mps": {"type": "number", "exclusiveMinimum": 0},
+        "stable_window_s": {"type": "number", "exclusiveMinimum": 0}
+      },
+      "additionalProperties": false
+    }
+  },
+  "$defs": {
+    "vec2": {"type": "array", "prefixItems": [{"type": "number"}, {"type": "number"}], "minItems": 2, "maxItems": 2}
+  },
+  "additionalProperties": false
+}

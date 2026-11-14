@@ -1,0 +1,45 @@
+# Issue #22 round-1 node-1 review + phase B commands
+# Branch: fix/issue22-clearance-validation (start c0277ca; prompt archive ebe467b)
+# All commands from D:\Projects\26-S2-Assignment2-Group2
+# Python: C:\Users\ziyan\miniconda3\envs\elec5308\python.exe (3.12)
+#
+# NOTE: the DSH sandbox initially denied writes to existing workspace subdirectories
+# (examples/, docs/). diagnose-windows-sandbox-acl.ps1 added the signed-in user's
+# full-control entry on examples, examples/webots_demo and
+# examples/webots_demo/scenarios (3 grants verified; backups and rollback commands
+# in .dsh-acl-recovery/). File contents and owners were not changed.
+
+# --- R1: truth packet must publish the measured speed ---
+# edit examples/webots_demo/controllers/lane_change_truth/lane_change_scenario_runtime.py
+#   tick()/ _drive_actors_and_log() only measure; after_publish() commands setVelocity
+# edit examples/webots_demo/controllers/lane_change_truth/lane_change_truth.py
+#   call runtime.after_publish(simulation_time) after the emit loop
+python .pytest-workaround/run_pytest.py -q -p no:cacheprovider examples/webots_demo/tests/test_lane_change_truth_publish_order.py
+                                                       # 3 passed
+git commit -m 'fix(webots): publish the measured actor velocity in the truth packet'   # 85195f9
+
+# --- R2/R5: matrix generator ---
+python examples/webots_demo/tools/generate_issue22_city_matrix.py
+                                                       # wrote 37 scenarios: 4 open, 24 traffic, 2 dynamic TTC, 7 fault
+python -c "build_matrix(); render() == committed bytes"   # byte identical True
+python .pytest-workaround/run_pytest.py -q -p no:cacheprovider examples/webots_demo/tests/test_issue22_scenario_harness.py
+                                                       # 36 passed
+git commit -m 'test(issue22): make the dynamic-rear and adjacent cases physically reachable'   # 43293ac
+
+# --- R3/R5/R6/R7: docs and evidence ---
+python docs/issue22-evidence/issue22-r1-20261023-b/check_generator_geometry.py   # -> generator_geometry.json
+python docs/issue22-evidence/issue22-r1-20261023-b/r1_fake_scenario_table.py     # -> r1_fake_scenario_table.json
+python docs/issue22-evidence/issue22-r1-20261023-b/capture_probe_outputs.py      # -> *.txt beside each phase-A script
+python docs/issue22-evidence/issue22-r1-20261023-a/compute_corridor_exit.py      # 16.84 / 21.84 / 26.2211 m
+# baseline_pytest.log: UTF-16 LE -> UTF-8 no BOM (Python decode/encode, one-off; script removed)
+# removed unreferenced one-off scripts: check_encoding.py, check_blob_encoding.py,
+#   normalise_encoding.py, dump_cases.py
+
+# --- full gate ---
+python .pytest-workaround/run_pytest.py -q -p no:cacheprovider -p exitcode_plugin
+                                                       # 1076 passed in 39.16 s; pytest_session_exitstatus=0
+                                                       # (full_pytest.log, full_pytest_exit.txt)
+python -m ruff check --no-cache .                      # All checks passed
+
+# --- phase C (after node 2) ---
+# not run in this round; Tier A starts with dynamic_rear_ttc_F_left

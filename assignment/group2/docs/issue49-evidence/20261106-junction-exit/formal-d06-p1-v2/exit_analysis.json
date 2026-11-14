@@ -1,0 +1,179 @@
+{
+  "checks": {
+    "channels": {
+      "lidar": true,
+      "lidar_enabled": true,
+      "lights": true,
+      "objects": true,
+      "obstacle_decisions": true,
+      "status": "PASS"
+    },
+    "connectivity": {
+      "planned": [
+        "G_C2:X08763026",
+        "G_C3:C00105",
+        "G_B3:X06198433",
+        "G_B2:C00008"
+      ],
+      "required": [],
+      "required_present": true,
+      "status": "PASS",
+      "windows": [
+        {
+          "action": "straight",
+          "connector_id": "G_C2:X08763026",
+          "entered": true,
+          "entry_station_m": 127.0,
+          "exit_station_m": 173.76837341823358,
+          "junction_id": "G_C2",
+          "left": true,
+          "passed": true,
+          "station_coverage": 1.0,
+          "traverse_frames": 1303
+        },
+        {
+          "action": "left",
+          "connector_id": "G_C3:C00105",
+          "entered": true,
+          "entry_station_m": 277.76837341823364,
+          "exit_station_m": 304.4296456101225,
+          "junction_id": "G_C3",
+          "left": true,
+          "passed": true,
+          "station_coverage": 1.0,
+          "traverse_frames": 1979
+        },
+        {
+          "action": "left",
+          "connector_id": "G_B3:X06198433",
+          "entered": true,
+          "entry_station_m": 408.42964561012286,
+          "exit_station_m": 440.8625634122786,
+          "junction_id": "G_B3",
+          "left": true,
+          "passed": true,
+          "station_coverage": 1.0,
+          "traverse_frames": 1560
+        },
+        {
+          "action": "right",
+          "connector_id": "G_B2:C00008",
+          "entered": true,
+          "entry_station_m": 544.8625634122789,
+          "exit_station_m": 588.8586357204877,
+          "junction_id": "G_B2",
+          "left": true,
+          "passed": true,
+          "station_coverage": 1.0,
+          "traverse_frames": 2229
+        }
+      ]
+    },
+    "exit_handover": {
+      "connectors": [
+        {
+          "connector_id": "G_C2:X08763026",
+          "exit_lane_id": "G_V_C_2_3:F2",
+          "exit_lane_match_frames": 31,
+          "first_vision_distance_past_m": 3.429,
+          "first_vision_time_past_s": 0.31,
+          "passed": true,
+          "reacquire_frames": 123,
+          "vision_stable_frames": 5529
+        },
+        {
+          "connector_id": "G_C3:C00105",
+          "exit_lane_id": "G_H_3_B_C:B1",
+          "exit_lane_match_frames": 31,
+          "first_vision_distance_past_m": 3.147,
+          "first_vision_time_past_s": 0.31,
+          "passed": true,
+          "reacquire_frames": 92,
+          "vision_stable_frames": 3872
+        },
+        {
+          "connector_id": "G_B3:X06198433",
+          "exit_lane_id": "G_V_B_2_3:B0",
+          "exit_lane_match_frames": 31,
+          "first_vision_distance_past_m": 3.257,
+          "first_vision_time_past_s": 0.31,
+          "passed": true,
+          "reacquire_frames": 61,
+          "vision_stable_frames": 2201
+        },
+        {
+          "connector_id": "G_B2:C00008",
+          "exit_lane_id": "G_H_2_A_B:B1",
+          "exit_lane_match_frames": 30,
+          "first_vision_distance_past_m": 3.344,
+          "first_vision_time_past_s": 0.3,
+          "passed": true,
+          "reacquire_frames": 30,
+          "vision_stable_frames": 537
+        }
+      ],
+      "status": "PASS"
+    },
+    "final": {
+      "effective_stop_reason": "parking_complete",
+      "expected_state": true,
+      "failure": null,
+      "no_failure": true,
+      "no_unexpected_stop": true,
+      "state": "PARKED",
+      "status": "PASS"
+    },
+    "merge": {
+      "merge_conflict_observation_frames": 28,
+      "merge_conflict_wait_s": null,
+      "merge_unknown_observation_frames": 27,
+      "merge_unknown_wait_s": null,
+      "merge_yield_frames": 55,
+      "note": "a merge connector is only committed on a covered, fresh observation; held frames are reported, not failed",
+      "status": "PASS"
+    },
+    "motion": {
+      "braking_samples": 2918,
+      "emergency_samples": 0,
+      "legal_wait_total_s": 13.12,
+      "max_speed_mps": 5.669,
+      "moving_samples": 15985,
+      "moving_time_s": 159.85,
+      "route_length_m": 652.88,
+      "sample_period_s": 0.01,
+      "samples": 18088,
+      "status": "PASS",
+      "stopped_samples": 1837,
+      "stopped_time_s": 18.37,
+      "t_first": 0.01,
+      "t_last": 180.88
+    },
+    "provenance": {
+      "candidate_commit": "6710abe607afabbfdb216a606d87ab869073e827",
+      "config_hashed": true,
+      "graph_file_hashed": true,
+      "monitor_reason": "parked",
+      "records_present": true,
+      "source_clean": true,
+      "source_unchanged": true,
+      "status": "PASS",
+      "t_last": 180.88,
+      "wall_duration_s": 221.394
+    },
+    "sources": {
+      "forbidden": [],
+      "sources": [
+        "ego_corridor",
+        "junction_connector",
+        "junction_exit_lane",
+        "none",
+        "parking_approach",
+        "parking_trajectory"
+      ],
+      "status": "PASS"
+    }
+  },
+  "overall": "PASS",
+  "run_dir": "docs\\issue49-evidence\\20261106-junction-exit\\formal-d06-p1-v2",
+  "schema": "junction_exit_run_analysis/v1"
+}

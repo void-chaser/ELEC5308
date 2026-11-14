@@ -1,0 +1,1682 @@
+{
+ "inputs": {
+  "round4_trace": "docs/issue29-evidence/issue29-round4-20261023-d1/phase4-normal-F-left-run/webots/ego_trace.jsonl",
+  "round3_trace": "docs/issue29-evidence/issue29-round3-20261023-c1/phase4-normal-F-left-run/webots/ego_trace.jsonl"
+ },
+ "parameters": {
+  "envelope_decel_mps2": 2.5,
+  "envelope_stop_distance_m": 5.0,
+  "navigation_speed_cap_mps": 8.0,
+  "limit_threshold_mps": 25.0
+ },
+ "summary": {
+  "round4_rows": 4500,
+  "round3_rows": 4500,
+  "limited_cycles": 45,
+  "first_time_s": 13.05,
+  "last_time_s": 24.94,
+  "geometry_sources": [
+   "camera"
+  ],
+  "forward_m": {
+   "min": 27.15669096573445,
+   "max": 41.40674289518391
+  },
+  "clearance_m": {
+   "min": 23.479190965734453,
+   "max": 37.72924289518391
+  },
+  "planned_path_length_m": {
+   "min": 1.7465802627620548,
+   "max": 19.316951539112594
+  },
+  "all_beyond_path_end": true,
+  "max_envelope_delta_mps": 0.0,
+  "envelope_matches_all_cycles": true,
+  "round3_obstacles_mps_histogram": {
+   "25.0": 45
+  },
+  "round3_same_nearest_cycles": 40,
+  "round3_nearest_missing_cycles": 5,
+  "cycles_below_target_speed": 0,
+  "dropped_detections_round4_total": 335,
+  "dropped_detections_round3_total": 410,
+  "slow_distance_at_nav_cap_m": 17.8,
+  "envelope_limit_range_mps": {
+   "min": 9.612281458044821,
+   "max": 12.792428013317862
+  }
+ },
+ "cycles": [
+  {
+   "simulation_time_s": 13.05,
+   "obstacles_mps": 12.42588169531643,
+   "target_speed_mps": 5.0,
+   "ego_speed_mps": 2.5289395167833058,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 39.55800718119998,
+    "clearance_m": 35.88050718119998,
+    "lateral_bounds_m": [
+     4.911988724757197,
+     7.022875880980552
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 19.316951539112594,
+   "forward_beyond_path_end_m": 20.24105564208739,
+   "beyond_path_end": true,
+   "envelope_mps": 12.42588169531643,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 39.55800718119998,
+     "clearance_m": 35.88050718119998,
+     "lateral_bounds_m": [
+      4.911988724757197,
+      7.022875880980552
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 13.06,
+   "obstacles_mps": 12.42588169531643,
+   "target_speed_mps": 1.0,
+   "ego_speed_mps": 2.547339437486583,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 39.55800718119998,
+    "clearance_m": 35.88050718119998,
+    "lateral_bounds_m": [
+     4.911988724757197,
+     7.022875880980552
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 19.291478146596493,
+   "forward_beyond_path_end_m": 20.26652903460349,
+   "beyond_path_end": true,
+   "envelope_mps": 12.42588169531643,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 39.55800718119998,
+     "clearance_m": 35.88050718119998,
+     "lateral_bounds_m": [
+      4.911988724757197,
+      7.022875880980552
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 13.07,
+   "obstacles_mps": 12.42588169531643,
+   "target_speed_mps": 1.0,
+   "ego_speed_mps": 2.4841553795166225,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 39.55800718119998,
+    "clearance_m": 35.88050718119998,
+    "lateral_bounds_m": [
+     4.911988724757197,
+     7.022875880980552
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 19.266637690838895,
+   "forward_beyond_path_end_m": 20.291369490361088,
+   "beyond_path_end": true,
+   "envelope_mps": 12.42588169531643,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 39.55800718119998,
+     "clearance_m": 35.88050718119998,
+     "lateral_bounds_m": [
+      4.911988724757197,
+      7.022875880980552
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 13.08,
+   "obstacles_mps": 12.42588169531643,
+   "target_speed_mps": 1.0,
+   "ego_speed_mps": 2.4163451661615807,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 39.55800718119998,
+    "clearance_m": 35.88050718119998,
+    "lateral_bounds_m": [
+     4.911988724757197,
+     7.022875880980552
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 19.242478193531227,
+   "forward_beyond_path_end_m": 20.315528987668756,
+   "beyond_path_end": true,
+   "envelope_mps": 12.42588169531643,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 39.55800718119998,
+     "clearance_m": 35.88050718119998,
+     "lateral_bounds_m": [
+      4.911988724757197,
+      7.022875880980552
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 13.09,
+   "obstacles_mps": 12.42588169531643,
+   "target_speed_mps": 1.0,
+   "ego_speed_mps": 2.352616717220884,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 39.55800718119998,
+    "clearance_m": 35.88050718119998,
+    "lateral_bounds_m": [
+     4.911988724757197,
+     7.022875880980552
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 19.218959925719105,
+   "forward_beyond_path_end_m": 20.339047255480878,
+   "beyond_path_end": true,
+   "envelope_mps": 12.42588169531643,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 39.55800718119998,
+     "clearance_m": 35.88050718119998,
+     "lateral_bounds_m": [
+      4.911988724757197,
+      7.022875880980552
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.1,
+   "obstacles_mps": 12.69016120395905,
+   "target_speed_mps": 1.0,
+   "ego_speed_mps": 1.0081908711932288,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 40.885538276493484,
+    "clearance_m": 37.20803827649348,
+    "lateral_bounds_m": [
+     5.217506501744372,
+     7.555474721773807
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.92059871550019,
+   "forward_beyond_path_end_m": 22.964939560993294,
+   "beyond_path_end": true,
+   "envelope_mps": 12.69016120395905,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 40.885538276493484,
+     "clearance_m": 37.20803827649348,
+     "lateral_bounds_m": [
+      5.217506501744372,
+      7.555474721773807
+     ]
+    },
+    "dropped_detections": 1,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.11,
+   "obstacles_mps": 12.69016120395905,
+   "target_speed_mps": 1.0,
+   "ego_speed_mps": 1.0075554065103363,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 40.885538276493484,
+    "clearance_m": 37.20803827649348,
+    "lateral_bounds_m": [
+     5.217506501744372,
+     7.555474721773807
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.910523162959137,
+   "forward_beyond_path_end_m": 22.975015113534347,
+   "beyond_path_end": true,
+   "envelope_mps": 12.69016120395905,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 40.885538276493484,
+     "clearance_m": 37.20803827649348,
+     "lateral_bounds_m": [
+      5.217506501744372,
+      7.555474721773807
+     ]
+    },
+    "dropped_detections": 1,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.120000000000001,
+   "obstacles_mps": 12.69016120395905,
+   "target_speed_mps": 1.0,
+   "ego_speed_mps": 1.0069499999329572,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 40.885538276493484,
+    "clearance_m": 37.20803827649348,
+    "lateral_bounds_m": [
+     5.217506501744372,
+     7.555474721773807
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.900453666458898,
+   "forward_beyond_path_end_m": 22.985084610034587,
+   "beyond_path_end": true,
+   "envelope_mps": 12.69016120395905,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 40.885538276493484,
+     "clearance_m": 37.20803827649348,
+     "lateral_bounds_m": [
+      5.217506501744372,
+      7.555474721773807
+     ]
+    },
+    "dropped_detections": 1,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.13,
+   "obstacles_mps": 12.69016120395905,
+   "target_speed_mps": 1.0,
+   "ego_speed_mps": 1.0063732223007527,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 40.885538276493484,
+    "clearance_m": 37.20803827649348,
+    "lateral_bounds_m": [
+     5.217506501744372,
+     7.555474721773807
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.89038994005277,
+   "forward_beyond_path_end_m": 22.995148336440714,
+   "beyond_path_end": true,
+   "envelope_mps": 12.69016120395905,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 40.885538276493484,
+     "clearance_m": 37.20803827649348,
+     "lateral_bounds_m": [
+      5.217506501744372,
+      7.555474721773807
+     ]
+    },
+    "dropped_detections": 1,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.14,
+   "obstacles_mps": 12.69016120395905,
+   "target_speed_mps": 1.0,
+   "ego_speed_mps": 1.0058236928105089,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 40.885538276493484,
+    "clearance_m": 37.20803827649348,
+    "lateral_bounds_m": [
+     5.217506501744372,
+     7.555474721773807
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.880331711290594,
+   "forward_beyond_path_end_m": 23.00520656520289,
+   "beyond_path_end": true,
+   "envelope_mps": 12.69016120395905,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 40.885538276493484,
+     "clearance_m": 37.20803827649348,
+     "lateral_bounds_m": [
+      5.217506501744372,
+      7.555474721773807
+     ]
+    },
+    "dropped_detections": 1,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.15,
+   "obstacles_mps": 12.783981112715983,
+   "target_speed_mps": 1.0,
+   "ego_speed_mps": 1.005300080862482,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 41.363534618055795,
+    "clearance_m": 37.68603461805579,
+    "lateral_bounds_m": [
+     5.297463168051481,
+     7.6429558332596885
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.870278720779663,
+   "forward_beyond_path_end_m": 23.493255897276132,
+   "beyond_path_end": true,
+   "envelope_mps": 12.783981112715983,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 41.363534618055795,
+     "clearance_m": 37.68603461805579,
+     "lateral_bounds_m": [
+      5.297463168051481,
+      7.6429558332596885
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.16,
+   "obstacles_mps": 12.783981112715983,
+   "target_speed_mps": 1.0,
+   "ego_speed_mps": 1.0048011072861955,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 41.363534618055795,
+    "clearance_m": 37.68603461805579,
+    "lateral_bounds_m": [
+     5.297463168051481,
+     7.6429558332596885
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.860230721737285,
+   "forward_beyond_path_end_m": 23.50330389631851,
+   "beyond_path_end": true,
+   "envelope_mps": 12.783981112715983,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 41.363534618055795,
+     "clearance_m": 37.68603461805579,
+     "lateral_bounds_m": [
+      5.297463168051481,
+      7.6429558332596885
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.17,
+   "obstacles_mps": 12.783981112715983,
+   "target_speed_mps": 1.0,
+   "ego_speed_mps": 1.0043255449860204,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 41.363534618055795,
+    "clearance_m": 37.68603461805579,
+    "lateral_bounds_m": [
+     5.297463168051481,
+     7.6429558332596885
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.85018747953567,
+   "forward_beyond_path_end_m": 23.513347138520125,
+   "beyond_path_end": true,
+   "envelope_mps": 12.783981112715983,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 41.363534618055795,
+     "clearance_m": 37.68603461805579,
+     "lateral_bounds_m": [
+      5.297463168051481,
+      7.6429558332596885
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.18,
+   "obstacles_mps": 12.783981112715983,
+   "target_speed_mps": 1.0,
+   "ego_speed_mps": 1.003872219066538,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 41.363534618055795,
+    "clearance_m": 37.68603461805579,
+    "lateral_bounds_m": [
+     5.297463168051481,
+     7.6429558332596885
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.840148771241076,
+   "forward_beyond_path_end_m": 23.52338584681472,
+   "beyond_path_end": true,
+   "envelope_mps": 12.783981112715983,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 41.363534618055795,
+     "clearance_m": 37.68603461805579,
+     "lateral_bounds_m": [
+      5.297463168051481,
+      7.6429558332596885
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.19,
+   "obstacles_mps": 12.783981112715983,
+   "target_speed_mps": 1.0,
+   "ego_speed_mps": 1.0034400065135187,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 41.363534618055795,
+    "clearance_m": 37.68603461805579,
+    "lateral_bounds_m": [
+     5.297463168051481,
+     7.6429558332596885
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.830114385148626,
+   "forward_beyond_path_end_m": 23.53342023290717,
+   "beyond_path_end": true,
+   "envelope_mps": 12.783981112715983,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 41.363534618055795,
+     "clearance_m": 37.68603461805579,
+     "lateral_bounds_m": [
+      5.297463168051481,
+      7.6429558332596885
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.200000000000001,
+   "obstacles_mps": 12.792428013317862,
+   "target_speed_mps": 1.0,
+   "ego_speed_mps": 1.0030278355134632,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 41.40674289518391,
+    "clearance_m": 37.72924289518391,
+    "lateral_bounds_m": [
+     5.307816841218353,
+     7.655952747187936
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.820084120314274,
+   "forward_beyond_path_end_m": 23.586658774869637,
+   "beyond_path_end": true,
+   "envelope_mps": 12.792428013317862,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 41.40674289518391,
+     "clearance_m": 37.72924289518391,
+     "lateral_bounds_m": [
+      5.307816841218353,
+      7.655952747187936
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.21,
+   "obstacles_mps": 12.792428013317862,
+   "target_speed_mps": 1.0,
+   "ego_speed_mps": 1.0026346844934586,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 41.40674289518391,
+    "clearance_m": 37.72924289518391,
+    "lateral_bounds_m": [
+     5.307816841218353,
+     7.655952747187936
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.81005778608591,
+   "forward_beyond_path_end_m": 23.596685109098,
+   "beyond_path_end": true,
+   "envelope_mps": 12.792428013317862,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 41.40674289518391,
+     "clearance_m": 37.72924289518391,
+     "lateral_bounds_m": [
+      5.307816841218353,
+      7.655952747187936
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.22,
+   "obstacles_mps": 12.792428013317862,
+   "target_speed_mps": 5.0,
+   "ego_speed_mps": 1.0022595809591253,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 41.40674289518391,
+    "clearance_m": 37.72924289518391,
+    "lateral_bounds_m": [
+     5.307816841218353,
+     7.655952747187936
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.800035198148954,
+   "forward_beyond_path_end_m": 23.606707697034956,
+   "beyond_path_end": true,
+   "envelope_mps": 12.792428013317862,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 41.40674289518391,
+     "clearance_m": 37.72924289518391,
+     "lateral_bounds_m": [
+      5.307816841218353,
+      7.655952747187936
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.23,
+   "obstacles_mps": 12.792428013317862,
+   "target_speed_mps": 5.0,
+   "ego_speed_mps": 1.0205619884570067,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 41.40674289518391,
+    "clearance_m": 37.72924289518391,
+    "lateral_bounds_m": [
+     5.307816841218353,
+     7.655952747187936
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.789829645189155,
+   "forward_beyond_path_end_m": 23.616913249994756,
+   "beyond_path_end": true,
+   "envelope_mps": 12.792428013317862,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 41.40674289518391,
+     "clearance_m": 37.72924289518391,
+     "lateral_bounds_m": [
+      5.307816841218353,
+      7.655952747187936
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.24,
+   "obstacles_mps": 12.792428013317862,
+   "target_speed_mps": 5.0,
+   "ego_speed_mps": 1.040141931588474,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 41.40674289518391,
+    "clearance_m": 37.72924289518391,
+    "lateral_bounds_m": [
+     5.307816841218353,
+     7.655952747187936
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.7794285728789,
+   "forward_beyond_path_end_m": 23.62731432230501,
+   "beyond_path_end": true,
+   "envelope_mps": 12.792428013317862,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 41.40674289518391,
+     "clearance_m": 37.72924289518391,
+     "lateral_bounds_m": [
+      5.307816841218353,
+      7.655952747187936
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.3,
+   "obstacles_mps": 12.644805526738185,
+   "target_speed_mps": 5.0,
+   "ego_speed_mps": 1.1546553610957913,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 40.65572136180571,
+    "clearance_m": 36.97822136180571,
+    "lateral_bounds_m": [
+     5.170910273257599,
+     7.485313195720459
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.71300743109696,
+   "forward_beyond_path_end_m": 22.942713930708752,
+   "beyond_path_end": true,
+   "envelope_mps": 12.644805526738185,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 40.65572136180571,
+     "clearance_m": 36.97822136180571,
+     "lateral_bounds_m": [
+      5.170910273257599,
+      7.485313195720459
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.31,
+   "obstacles_mps": 12.644805526738185,
+   "target_speed_mps": 5.0,
+   "ego_speed_mps": 1.1734843982032557,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 40.65572136180571,
+    "clearance_m": 36.97822136180571,
+    "lateral_bounds_m": [
+     5.170910273257599,
+     7.485313195720459
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.701275674745723,
+   "forward_beyond_path_end_m": 22.954445687059987,
+   "beyond_path_end": true,
+   "envelope_mps": 12.644805526738185,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 40.65572136180571,
+     "clearance_m": 36.97822136180571,
+     "lateral_bounds_m": [
+      5.170910273257599,
+      7.485313195720459
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.32,
+   "obstacles_mps": 12.644805526738185,
+   "target_speed_mps": 5.0,
+   "ego_speed_mps": 1.1922576804938325,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 40.65572136180571,
+    "clearance_m": 36.97822136180571,
+    "lateral_bounds_m": [
+     5.170910273257599,
+     7.485313195720459
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.689356249042554,
+   "forward_beyond_path_end_m": 22.966365112763157,
+   "beyond_path_end": true,
+   "envelope_mps": 12.644805526738185,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 40.65572136180571,
+     "clearance_m": 36.97822136180571,
+     "lateral_bounds_m": [
+      5.170910273257599,
+      7.485313195720459
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.33,
+   "obstacles_mps": 12.644805526738185,
+   "target_speed_mps": 5.0,
+   "ego_speed_mps": 1.2109792435986544,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 40.65572136180571,
+    "clearance_m": 36.97822136180571,
+    "lateral_bounds_m": [
+     5.170910273257599,
+     7.485313195720459
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.677249563742883,
+   "forward_beyond_path_end_m": 22.978471798062827,
+   "beyond_path_end": true,
+   "envelope_mps": 12.644805526738185,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 40.65572136180571,
+     "clearance_m": 36.97822136180571,
+     "lateral_bounds_m": [
+      5.170910273257599,
+      7.485313195720459
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.34,
+   "obstacles_mps": 12.644805526738185,
+   "target_speed_mps": 5.0,
+   "ego_speed_mps": 1.2296539883002482,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 40.65572136180571,
+    "clearance_m": 36.97822136180571,
+    "lateral_bounds_m": [
+     5.170910273257599,
+     7.485313195720459
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.66495599222633,
+   "forward_beyond_path_end_m": 22.990765369579382,
+   "beyond_path_end": true,
+   "envelope_mps": 12.644805526738185,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 40.65572136180571,
+     "clearance_m": 36.97822136180571,
+     "lateral_bounds_m": [
+      5.170910273257599,
+      7.485313195720459
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.5,
+   "obstacles_mps": 12.262806562713918,
+   "target_speed_mps": 5.0,
+   "ego_speed_mps": 1.5263893851813404,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 38.75278495890791,
+    "clearance_m": 35.07528495890791,
+    "lateral_bounds_m": [
+     5.013519348469226,
+     7.151378050933696
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.44299627488617,
+   "forward_beyond_path_end_m": 21.30978868402174,
+   "beyond_path_end": true,
+   "envelope_mps": 12.262806562713918,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 38.75278495890791,
+     "clearance_m": 35.07528495890791,
+     "lateral_bounds_m": [
+      5.013519348469226,
+      7.151378050933696
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.51,
+   "obstacles_mps": 12.262806562713918,
+   "target_speed_mps": 5.0,
+   "ego_speed_mps": 1.544978315353686,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 38.75278495890791,
+    "clearance_m": 35.07528495890791,
+    "lateral_bounds_m": [
+     5.013519348469226,
+     7.151378050933696
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.42754656585692,
+   "forward_beyond_path_end_m": 21.325238393050988,
+   "beyond_path_end": true,
+   "envelope_mps": 12.262806562713918,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 38.75278495890791,
+     "clearance_m": 35.07528495890791,
+     "lateral_bounds_m": [
+      5.013519348469226,
+      7.151378050933696
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.52,
+   "obstacles_mps": 12.262806562713918,
+   "target_speed_mps": 5.0,
+   "ego_speed_mps": 1.56357809554491,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 38.75278495890791,
+    "clearance_m": 35.07528495890791,
+    "lateral_bounds_m": [
+     5.013519348469226,
+     7.151378050933696
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.411910902550552,
+   "forward_beyond_path_end_m": 21.340874056357357,
+   "beyond_path_end": true,
+   "envelope_mps": 12.262806562713918,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 38.75278495890791,
+     "clearance_m": 35.07528495890791,
+     "lateral_bounds_m": [
+      5.013519348469226,
+      7.151378050933696
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.530000000000001,
+   "obstacles_mps": 12.262806562713918,
+   "target_speed_mps": 5.0,
+   "ego_speed_mps": 1.582187955485219,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 38.75278495890791,
+    "clearance_m": 35.07528495890791,
+    "lateral_bounds_m": [
+     5.013519348469226,
+     7.151378050933696
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.3960891846194,
+   "forward_beyond_path_end_m": 21.35669577428851,
+   "beyond_path_end": true,
+   "envelope_mps": 12.262806562713918,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 38.75278495890791,
+     "clearance_m": 35.07528495890791,
+     "lateral_bounds_m": [
+      5.013519348469226,
+      7.151378050933696
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.540000000000001,
+   "obstacles_mps": 12.262806562713918,
+   "target_speed_mps": 5.0,
+   "ego_speed_mps": 1.6008069748903577,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 38.75278495890791,
+    "clearance_m": 35.07528495890791,
+    "lateral_bounds_m": [
+     5.013519348469226,
+     7.151378050933696
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.380081316846532,
+   "forward_beyond_path_end_m": 21.372703642061378,
+   "beyond_path_end": true,
+   "envelope_mps": 12.262806562713918,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 38.75278495890791,
+     "clearance_m": 35.07528495890791,
+     "lateral_bounds_m": [
+      5.013519348469226,
+      7.151378050933696
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.55,
+   "obstacles_mps": 12.280902673179588,
+   "target_speed_mps": 5.0,
+   "ego_speed_mps": 1.6194341253469213,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 38.841614093621914,
+    "clearance_m": 35.16411409362191,
+    "lateral_bounds_m": [
+     5.023980467764425,
+     7.16493258560679
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.363887211254923,
+   "forward_beyond_path_end_m": 21.47772688236699,
+   "beyond_path_end": true,
+   "envelope_mps": 12.280902673179588,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 38.841614093621914,
+     "clearance_m": 35.16411409362191,
+     "lateral_bounds_m": [
+      5.023980467764425,
+      7.16493258560679
+     ]
+    },
+    "dropped_detections": 1,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.56,
+   "obstacles_mps": 12.280902673179588,
+   "target_speed_mps": 5.0,
+   "ego_speed_mps": 1.6380683053153158,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 38.841614093621914,
+    "clearance_m": 35.16411409362191,
+    "lateral_bounds_m": [
+     5.023980467764425,
+     7.16493258560679
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.347506788865584,
+   "forward_beyond_path_end_m": 21.49410730475633,
+   "beyond_path_end": true,
+   "envelope_mps": 12.280902673179588,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 38.841614093621914,
+     "clearance_m": 35.16411409362191,
+     "lateral_bounds_m": [
+      5.023980467764425,
+      7.16493258560679
+     ]
+    },
+    "dropped_detections": 1,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.57,
+   "obstacles_mps": 12.280902673179588,
+   "target_speed_mps": 5.0,
+   "ego_speed_mps": 1.6567083686620272,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 38.841614093621914,
+    "clearance_m": 35.16411409362191,
+    "lateral_bounds_m": [
+     5.023980467764425,
+     7.16493258560679
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.330939981108774,
+   "forward_beyond_path_end_m": 21.51067411251314,
+   "beyond_path_end": true,
+   "envelope_mps": 12.280902673179588,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 38.841614093621914,
+     "clearance_m": 35.16411409362191,
+     "lateral_bounds_m": [
+      5.023980467764425,
+      7.16493258560679
+     ]
+    },
+    "dropped_detections": 1,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.58,
+   "obstacles_mps": 12.280902673179588,
+   "target_speed_mps": 5.0,
+   "ego_speed_mps": 1.6753531474170216,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 38.841614093621914,
+    "clearance_m": 35.16411409362191,
+    "lateral_bounds_m": [
+     5.023980467764425,
+     7.16493258560679
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.31418673090569,
+   "forward_beyond_path_end_m": 21.527427362716224,
+   "beyond_path_end": true,
+   "envelope_mps": 12.280902673179588,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 38.841614093621914,
+     "clearance_m": 35.16411409362191,
+     "lateral_bounds_m": [
+      5.023980467764425,
+      7.16493258560679
+     ]
+    },
+    "dropped_detections": 1,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.59,
+   "obstacles_mps": 12.280902673179588,
+   "target_speed_mps": 5.0,
+   "ego_speed_mps": 1.6940014696232586,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 38.841614093621914,
+    "clearance_m": 35.16411409362191,
+    "lateral_bounds_m": [
+     5.023980467764425,
+     7.16493258560679
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 17.297246993416792,
+   "forward_beyond_path_end_m": 21.544367100205122,
+   "beyond_path_end": true,
+   "envelope_mps": 12.280902673179588,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 38.841614093621914,
+     "clearance_m": 35.16411409362191,
+     "lateral_bounds_m": [
+      5.023980467764425,
+      7.16493258560679
+     ]
+    },
+    "dropped_detections": 1,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.85,
+   "obstacles_mps": 12.455771345742338,
+   "target_speed_mps": 5.0,
+   "ego_speed_mps": 2.1773152065897485,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 39.70674796348318,
+    "clearance_m": 36.02924796348318,
+    "lateral_bounds_m": [
+     5.185982736023503,
+     7.4406384049079755
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 16.791457765781566,
+   "forward_beyond_path_end_m": 22.915290197701616,
+   "beyond_path_end": true,
+   "envelope_mps": 12.455771345742338,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 39.70674796348318,
+     "clearance_m": 36.02924796348318,
+     "lateral_bounds_m": [
+      5.185982736023503,
+      7.4406384049079755
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.86,
+   "obstacles_mps": 12.455771345742338,
+   "target_speed_mps": 5.0,
+   "ego_speed_mps": 2.19579971574271,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 39.70674796348318,
+    "clearance_m": 36.02924796348318,
+    "lateral_bounds_m": [
+     5.185982736023503,
+     7.4406384049079755
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 16.769499791914477,
+   "forward_beyond_path_end_m": 22.937248171568704,
+   "beyond_path_end": true,
+   "envelope_mps": 12.455771345742338,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 39.70674796348318,
+     "clearance_m": 36.02924796348318,
+     "lateral_bounds_m": [
+      5.185982736023503,
+      7.4406384049079755
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.870000000000001,
+   "obstacles_mps": 12.455771345742338,
+   "target_speed_mps": 5.0,
+   "ego_speed_mps": 2.214277590713153,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 39.70674796348318,
+    "clearance_m": 36.02924796348318,
+    "lateral_bounds_m": [
+     5.185982736023503,
+     7.4406384049079755
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 16.747357037493593,
+   "forward_beyond_path_end_m": 22.959390925989588,
+   "beyond_path_end": true,
+   "envelope_mps": 12.455771345742338,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 39.70674796348318,
+     "clearance_m": 36.02924796348318,
+     "lateral_bounds_m": [
+      5.185982736023503,
+      7.4406384049079755
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.88,
+   "obstacles_mps": 12.455771345742338,
+   "target_speed_mps": 5.0,
+   "ego_speed_mps": 2.2327492076594413,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 39.70674796348318,
+    "clearance_m": 36.02924796348318,
+    "lateral_bounds_m": [
+     5.185982736023503,
+     7.4406384049079755
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 16.72502956464408,
+   "forward_beyond_path_end_m": 22.981718398839103,
+   "beyond_path_end": true,
+   "envelope_mps": 12.455771345742338,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 39.70674796348318,
+     "clearance_m": 36.02924796348318,
+     "lateral_bounds_m": [
+      5.185982736023503,
+      7.4406384049079755
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 14.89,
+   "obstacles_mps": 12.455771345742338,
+   "target_speed_mps": 5.0,
+   "ego_speed_mps": 2.2512149329539204,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 39.70674796348318,
+    "clearance_m": 36.02924796348318,
+    "lateral_bounds_m": [
+     5.185982736023503,
+     7.4406384049079755
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 16.70251743199203,
+   "forward_beyond_path_end_m": 23.00423053149115,
+   "beyond_path_end": true,
+   "envelope_mps": 12.455771345742338,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": {
+     "forward_m": 39.70674796348318,
+     "clearance_m": 36.02924796348318,
+     "lateral_bounds_m": [
+      5.185982736023503,
+      7.4406384049079755
+     ]
+    },
+    "dropped_detections": 0,
+    "same_nearest_detection": true
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 24.900000000000002,
+   "obstacles_mps": 9.612281458044821,
+   "target_speed_mps": 2.054858800973159,
+   "ego_speed_mps": 1.7905686268831837,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 27.15669096573445,
+    "clearance_m": 23.479190965734453,
+    "lateral_bounds_m": [
+     5.2645808419867,
+     7.942639019919459
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 1.8184533241847176,
+   "forward_beyond_path_end_m": 25.338237641549735,
+   "beyond_path_end": true,
+   "envelope_mps": 9.612281458044821,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": null,
+    "dropped_detections": 1,
+    "same_nearest_detection": false
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 24.91,
+   "obstacles_mps": 9.612281458044821,
+   "target_speed_mps": 2.043408380437387,
+   "ego_speed_mps": 1.7932398775826683,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 27.15669096573445,
+    "clearance_m": 23.479190965734453,
+    "lateral_bounds_m": [
+     5.2645808419867,
+     7.942639019919459
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 1.8005209458458786,
+   "forward_beyond_path_end_m": 25.356170019888573,
+   "beyond_path_end": true,
+   "envelope_mps": 9.612281458044821,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": null,
+    "dropped_detections": 1,
+    "same_nearest_detection": false
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 24.92,
+   "obstacles_mps": 9.612281458044821,
+   "target_speed_mps": 2.031885633095394,
+   "ego_speed_mps": 1.7957434850762697,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 27.15669096573445,
+    "clearance_m": 23.479190965734453,
+    "lateral_bounds_m": [
+     5.2645808419867,
+     7.942639019919459
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 1.7825635352900697,
+   "forward_beyond_path_end_m": 25.374127430444382,
+   "beyond_path_end": true,
+   "envelope_mps": 9.612281458044821,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": null,
+    "dropped_detections": 1,
+    "same_nearest_detection": false
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 24.93,
+   "obstacles_mps": 9.612281458044821,
+   "target_speed_mps": 2.0202905573051932,
+   "ego_speed_mps": 1.7980806628101085,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 27.15669096573445,
+    "clearance_m": 23.479190965734453,
+    "lateral_bounds_m": [
+     5.2645808419867,
+     7.942639019919459
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 1.7645827567843964,
+   "forward_beyond_path_end_m": 25.392108208950056,
+   "beyond_path_end": true,
+   "envelope_mps": 9.612281458044821,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": null,
+    "dropped_detections": 1,
+    "same_nearest_detection": false
+   },
+   "limit_below_target_speed": false
+  },
+  {
+   "simulation_time_s": 24.94,
+   "obstacles_mps": 9.612281458044821,
+   "target_speed_mps": 2.008623136904891,
+   "ego_speed_mps": 1.8002525823251005,
+   "obstacle_nearest": {
+    "class_name": "vehicle",
+    "forward_m": 27.15669096573445,
+    "clearance_m": 23.479190965734453,
+    "lateral_bounds_m": [
+     5.2645808419867,
+     7.942639019919459
+    ],
+    "geometry_source": "camera"
+   },
+   "planned_path_length_m": 1.7465802627620548,
+   "forward_beyond_path_end_m": 25.410110702972396,
+   "beyond_path_end": true,
+   "envelope_mps": 9.612281458044821,
+   "envelope_minus_limit_mps": 0.0,
+   "envelope_matches_limit": true,
+   "round3": {
+    "present": true,
+    "obstacles_mps": 25.0,
+    "obstacle_nearest": null,
+    "dropped_detections": 1,
+    "same_nearest_detection": false
+   },
+   "limit_below_target_speed": false
+  }
+ ]
+}

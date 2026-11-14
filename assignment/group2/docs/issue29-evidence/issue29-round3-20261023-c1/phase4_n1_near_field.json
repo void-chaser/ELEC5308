@@ -1,0 +1,30 @@
+{
+ "trace": "docs/issue29-evidence/issue29-round3-20261023-c1/phase4-neg-adjacent-lane-actor-F-left/ego_trace.jsonl",
+ "actor": "GRID_PARKED_001",
+ "proto": "ToyotaPriusSimple",
+ "footprint": {
+  "rear": -0.7,
+  "front": 3.5,
+  "half_width": 0.9
+ },
+ "cycles": 1500,
+ "last_time_s": 15.0,
+ "minimum_bumper_gap_m": 3.621703319669362,
+ "minimum_gap_at_s": 0.6900000000000001,
+ "first_stop": {
+  "simulation_time_s": 2.0100000000000002,
+  "obstacles_mps": 0.0,
+  "ego_speed_mps": 0.0009143865355823378,
+  "along_to_actor_origin_m": 8.001361406442046,
+  "lateral_m": -2.736149608464996e-09,
+  "rear_face_m": 7.301361406442045,
+  "bumper_gap_m": 3.623861406442045,
+  "corridor_clearance_m": 3.623861406442045
+ },
+ "released_after_stop": null,
+ "verdicts": {
+  "no_contact": true,
+  "stop_gap_at_least_2m": true,
+  "stop_not_released": true
+ }
+}

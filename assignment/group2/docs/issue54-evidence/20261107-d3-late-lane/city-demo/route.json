@@ -1,0 +1,69 @@
+{
+  "schema": "issue54_city_demo_run/v1",
+  "entry": {
+    "world": "examples/webots_demo/worlds/group2_city_demo.wbt",
+    "controller_args": [
+      "vision_navigation",
+      "demo"
+    ],
+    "robot_window": "group2_navigation_map",
+    "graph": "default exit-selection configuration (no override, no request injection)",
+    "diagnostic": "GROUP2_FRAME_TRACE=runs/city-demo-d3/frames.jsonl (frame recorder only)"
+  },
+  "destination": "EXIT_G_V_C_4_5",
+  "parking_bay": "PARK_G_V_C_4_5_L_04",
+  "parking_approach_lane": "G_V_C_4_5:F2",
+  "parking_stop_waypoint": "PARK_G_V_C_4_5_L_04:016",
+  "connectors": [
+    {
+      "junction": "G_C2",
+      "connector": "G_C2:X02727882",
+      "exit_lane": "G_V_C_2_3:F1",
+      "first_phase": "JUNCTION_APPROACH"
+    },
+    {
+      "junction": "G_C3",
+      "connector": "G_C3:C00103",
+      "exit_lane": "G_V_C_3_4:F2",
+      "first_phase": "JUNCTION_APPROACH"
+    },
+    {
+      "junction": "G_C4",
+      "connector": "G_C4:X03283745",
+      "exit_lane": "G_V_C_4_5:F2",
+      "first_phase": "JUNCTION_TRAVERSE"
+    }
+  ],
+  "phases": [
+    "ROAD_LANE_KEEP",
+    "JUNCTION_APPROACH",
+    "JUNCTION_TRAVERSE",
+    "LANE_REACQUIRE",
+    "ROAD_LANE_KEEP",
+    "JUNCTION_APPROACH",
+    "JUNCTION_TRAVERSE",
+    "LANE_REACQUIRE",
+    "ROAD_LANE_KEEP",
+    "JUNCTION_TRAVERSE",
+    "LANE_REACQUIRE",
+    "ROAD_LANE_KEEP",
+    "PARK_APPROACH",
+    "PARK_CONFIRM",
+    "PARK_EXECUTE",
+    "PARK_COMPLETE"
+  ],
+  "frames": 19689,
+  "final": {
+    "phase": "PARK_COMPLETE",
+    "speed_mps": 0.0,
+    "pose": [
+      -12.252,
+      236.533,
+      1.65706
+    ],
+    "distance_to_bay_stop_m": 0.033,
+    "heading_delta_deg": 4.94
+  },
+  "verdict": "PARKED",
+  "derived_graph_sha256": "d59a2fdce910df66fcf284a3ebc83edc875c48bd1afd0656c41f0387aa32acf9"
+}

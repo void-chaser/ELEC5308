@@ -1,0 +1,120 @@
+{
+  "artifact": "a2_freshness_chain",
+  "clock_sources": {
+    "driver.getTime": "Webots simulation clock; read in WebotsAdapter.read_vehicle_state:577 and in every read_frame/read_range_scan call",
+    "VehicleState.timestamp": "assigned float(driver.getTime()) at the moment read_vehicle_state is called (adapter.py:577,604-610)",
+    "GPS/IMU sample time": "not exposed; devices are enabled at the basic timestep and return the latest sample of the current step",
+    "truth packet timestamp": "Supervisor getTime() at publish time (lane_change_truth.py:353); re-validated against now_s, never restamped (observation.py:367-387)",
+    "camera frame timestamp": "most recent camera sampling boundary, not the current control step (adapter.py:298-304,396)",
+    "builder now_s": "group2_demo.py:1534 passes float(state.timestamp)",
+    "bridge gate_time_s": "navigation_planner_bridge.py:407 uses vehicle_state.timestamp",
+    "BasicPlanner start clock": "basic_planner.py:564 uses float(vehicle_state.timestamp)",
+    "BasicPlanner hold clock": "basic_planner.py:811 uses float(state.timestamp)"
+  },
+  "structurally_vacuous_checks": [
+    "observation.py:1193 abs(now_s - state_time) > MAX_STATE_SKEW_S is always 0.0 because the only production caller passes now_s=state.timestamp"
+  ],
+  "case_results": [
+    {
+      "case": "baseline_all_clocks_equal",
+      "now_s": 10.0,
+      "state_timestamp_s": 10.0,
+      "truth_timestamp_s": 10.0,
+      "packet_age_s": 0.0,
+      "observation_age_s": 0.0,
+      "denial": null,
+      "lateral_offset_m": 3.5,
+      "expected": "qualified",
+      "matches_expectation": true
+    },
+    {
+      "case": "state_frozen_truth_plus_0.10_now_state",
+      "now_s": 10.0,
+      "state_timestamp_s": 10.0,
+      "truth_timestamp_s": 10.1,
+      "packet_age_s": -0.09999999999999964,
+      "observation_age_s": null,
+      "denial": "truth_snapshot_stale",
+      "lateral_offset_m": 3.5,
+      "expected": "truth_snapshot_stale",
+      "matches_expectation": true
+    },
+    {
+      "case": "state_frozen_truth_plus_0.02_now_state",
+      "now_s": 10.0,
+      "state_timestamp_s": 10.0,
+      "truth_timestamp_s": 10.02,
+      "packet_age_s": -0.019999999999999574,
+      "observation_age_s": 0.0,
+      "denial": null,
+      "lateral_offset_m": 3.5,
+      "expected": "qualified",
+      "matches_expectation": true
+    },
+    {
+      "case": "state_frozen_truth_frozen_now_state",
+      "now_s": 10.0,
+      "state_timestamp_s": 10.0,
+      "truth_timestamp_s": 10.0,
+      "packet_age_s": 0.0,
+      "observation_age_s": 0.0,
+      "denial": null,
+      "lateral_offset_m": 3.5,
+      "expected": "qualified",
+      "matches_expectation": true
+    },
+    {
+      "case": "state_advanced_truth_frozen_now_state",
+      "now_s": 10.2,
+      "state_timestamp_s": 10.2,
+      "truth_timestamp_s": 10.0,
+      "packet_age_s": 0.1999999999999993,
+      "observation_age_s": null,
+      "denial": "truth_snapshot_stale",
+      "lateral_offset_m": 3.5,
+      "expected": "truth_snapshot_stale",
+      "matches_expectation": true
+    },
+    {
+      "case": "state_frozen_now_real_time_plus_0.20",
+      "now_s": 10.2,
+      "state_timestamp_s": 10.0,
+      "truth_timestamp_s": 10.0,
+      "packet_age_s": 0.1999999999999993,
+      "observation_age_s": null,
+      "denial": "vehicle_pose_stale",
+      "lateral_offset_m": 0.0,
+      "expected": "vehicle_pose_stale",
+      "matches_expectation": true
+    }
+  ],
+  "planner_age_results": [
+    {
+      "current_time_s": 10.0,
+      "denial": null
+    },
+    {
+      "current_time_s": 10.1,
+      "denial": null
+    },
+    {
+      "current_time_s": 10.16,
+      "denial": "observation_stale"
+    },
+    {
+      "current_time_s": 10.2,
+      "denial": "observation_stale"
+    },
+    {
+      "current_time_s": 9.9,
+      "denial": "observation_from_future"
+    }
+  ],
+  "answers": {
+    "state_stops_updating_but_truth_advances": "Rejected as truth_snapshot_stale once the packet is more than 0.02 s newer than the frozen state time, because age = now_s - packet_time < -0.02.",
+    "both_state_and_truth_stop": "Accepted indefinitely: every timestamp in the chain freezes together. The shipped controller rebuilds VehicleState from driver.getTime() every cycle, so this can only happen if a caller reuses a cached state object.",
+    "production_state_is_fresh": "run_autonomy_step calls adapter.read_vehicle_state() once per cycle (demo_pipeline.py:93), and that method stamps timestamp from driver.getTime() (adapter.py:577). The state cannot silently age while the simulation advances.",
+    "residual_gap": "There is no sensor acquisition timestamp in VehicleState, so a GPS/IMU device that stops refreshing while driver.getTime() advances cannot be detected by this chain. Webots GPS/IMU are enabled at the basic step, so this is a device fault mode, not a normal-cycle behaviour.",
+    "conclusion_h1": "H1 is confirmed only in the narrow sense that the skew guard is a tautology in the shipped wiring; it is not confirmed that a stale state can be consumed in normal operation. No production clock change is justified by evidence."
+  }
+}

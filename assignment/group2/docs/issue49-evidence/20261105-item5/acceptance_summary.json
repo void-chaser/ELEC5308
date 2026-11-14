@@ -1,0 +1,270 @@
+{
+  "overall": "PASS",
+  "runs": [
+    {
+      "scenario": "obstacle_path",
+      "run_id": "item5-obstacle_path-accept",
+      "status": "PASS",
+      "candidate_commit": "e199ce8da5307817f65f3479bc54ef3fab9a09f8",
+      "world": "examples/webots_demo/worlds/group2_item5_obstacle_path.wbt",
+      "world_sha256": "0f9b057d90fa155003600e778f5a2b8a9c0500ff34c6734f7ba1c80f16b6678f",
+      "criteria_sha256": "024d97a1139f31aadeb526419d98ab9d65bcbf5aa272cbee3eefb07d277c9a72",
+      "traffic_schedule_sha256": null,
+      "channels": [
+        "objects",
+        "lidar"
+      ],
+      "route_id": null,
+      "records": 1180,
+      "t_last": 11.8,
+      "wall_duration_s": 23.93,
+      "source_unchanged": true,
+      "measured": {
+        "obstacle_hold_s": 3.79,
+        "stop_clearance_m": 5.070190678233262,
+        "stop_forward_m": 8.747690678233262,
+        "overlap_reason": "corridor_confirmed",
+        "phase_at_stop": null,
+        "path_source_at_stop": "none",
+        "vision_valid_at_stop": false,
+        "stop_mechanism": "vision_loss_at_obstacle"
+      },
+      "failed_checks": []
+    },
+    {
+      "scenario": "obstacle_adjacent",
+      "run_id": "item5-obstacle_adjacent-accept",
+      "status": "PASS",
+      "candidate_commit": "e199ce8da5307817f65f3479bc54ef3fab9a09f8",
+      "world": "examples/webots_demo/worlds/group2_item5_obstacle_adjacent.wbt",
+      "world_sha256": "c5c7cec98b9f95cb2dfced0bf682d67011477eb04a11a0cc98ee268b8fb2e8e2",
+      "criteria_sha256": "024d97a1139f31aadeb526419d98ab9d65bcbf5aa272cbee3eefb07d277c9a72",
+      "traffic_schedule_sha256": null,
+      "channels": [
+        "objects",
+        "lidar"
+      ],
+      "route_id": null,
+      "records": 1499,
+      "t_last": 14.99,
+      "wall_duration_s": 26.304,
+      "source_unchanged": true,
+      "measured": {
+        "window_rows": 498,
+        "min_speed_in_window_mps": 4.204,
+        "stopped_cycles": 0,
+        "obstacle_hold_cycles": 0,
+        "y_last": -236.557
+      },
+      "failed_checks": []
+    },
+    {
+      "scenario": "obstacle_connector",
+      "run_id": "item5-obstacle_connector-accept",
+      "status": "PASS",
+      "candidate_commit": "e199ce8da5307817f65f3479bc54ef3fab9a09f8",
+      "world": "examples/webots_demo/worlds/group2_item5_obstacle_connector.wbt",
+      "world_sha256": "2aa616125c41695a78c848bc9da632638fc65473cca0e1a0c508fb42074da1eb",
+      "criteria_sha256": "024d97a1139f31aadeb526419d98ab9d65bcbf5aa272cbee3eefb07d277c9a72",
+      "traffic_schedule_sha256": null,
+      "channels": [
+        "objects",
+        "lidar"
+      ],
+      "route_id": "j-straight",
+      "records": 5273,
+      "t_last": 52.73,
+      "wall_duration_s": 64.13,
+      "source_unchanged": true,
+      "measured": {
+        "obstacle_hold_s": 20.63,
+        "hold_phases": [
+          "JUNCTION_TRAVERSE"
+        ],
+        "legal_wait_total_s": 21.24,
+        "connector_id": "G_C2:C00073",
+        "failure": null,
+        "t_last": 52.73
+      },
+      "failed_checks": []
+    },
+    {
+      "scenario": "obstacle_release",
+      "run_id": "item5-obstacle_release-accept",
+      "status": "PASS",
+      "candidate_commit": "e199ce8da5307817f65f3479bc54ef3fab9a09f8",
+      "world": "examples/webots_demo/worlds/group2_item5_obstacle_release.wbt",
+      "world_sha256": "ea0c149cc74a83773acd978831287945ba10ec0e7fdaeac2cc230cca746eb051",
+      "criteria_sha256": "024d97a1139f31aadeb526419d98ab9d65bcbf5aa272cbee3eefb07d277c9a72",
+      "traffic_schedule_sha256": null,
+      "channels": [
+        "objects",
+        "lidar"
+      ],
+      "route_id": null,
+      "records": 3449,
+      "t_last": 34.49,
+      "wall_duration_s": 42.376,
+      "source_unchanged": true,
+      "measured": {
+        "obstacle_hold_s": 4.08,
+        "resumed": true,
+        "max_speed_after_release_mps": 4.92,
+        "end_rest_s": 3.55,
+        "y_last": -203.624
+      },
+      "failed_checks": []
+    },
+    {
+      "scenario": "light_straight",
+      "run_id": "item5-light_straight-accept",
+      "status": "PASS",
+      "candidate_commit": "e199ce8da5307817f65f3479bc54ef3fab9a09f8",
+      "world": "examples/webots_demo/worlds/group2_junction_f0.wbt",
+      "world_sha256": "f783ceff5548680d2fc67da04f4e793afb07f3dc0cdc21685414c6e52de64dad",
+      "criteria_sha256": "024d97a1139f31aadeb526419d98ab9d65bcbf5aa272cbee3eefb07d277c9a72",
+      "traffic_schedule_sha256": "be2417de3fe0de56b6039728a43ab694b98ff60d419c4799a6f0b6c7e2e02697",
+      "channels": [
+        "lights"
+      ],
+      "route_id": "j-straight",
+      "records": 6429,
+      "t_last": 64.29,
+      "wall_duration_s": 60.007,
+      "source_unchanged": true,
+      "measured": {
+        "red_hold_s": 8.39,
+        "red_track_id": 1012,
+        "red_release_reason": "map_verified_same_signal_green",
+        "release_signal_id": 1012,
+        "release_t": 34.5,
+        "latched_heads": [
+          "TL_C2_S"
+        ],
+        "release_head": "TL_C2_S",
+        "sibling_release": false,
+        "verified_physical_heads": [
+          "TL_C2_S",
+          "TL_C3_S",
+          "TL_C3_S(2)"
+        ],
+        "legal_wait_total_s": 9.02,
+        "connectors": [
+          "G_C2:C00073"
+        ],
+        "expected_route": "j-straight",
+        "end_rest_s": 2.71,
+        "t_last": 64.29
+      },
+      "failed_checks": []
+    },
+    {
+      "scenario": "light_two_junction",
+      "run_id": "item5-light_two_junction-accept",
+      "status": "PASS",
+      "candidate_commit": "e199ce8da5307817f65f3479bc54ef3fab9a09f8",
+      "world": "examples/webots_demo/worlds/group2_junction_f0.wbt",
+      "world_sha256": "f783ceff5548680d2fc67da04f4e793afb07f3dc0cdc21685414c6e52de64dad",
+      "criteria_sha256": "024d97a1139f31aadeb526419d98ab9d65bcbf5aa272cbee3eefb07d277c9a72",
+      "traffic_schedule_sha256": "93b6e13ca142334c549237f4c651ae445461a516800edd0d09956308958d9d4a",
+      "channels": [
+        "lights"
+      ],
+      "route_id": "j-two-junction",
+      "records": 11394,
+      "t_last": 113.94,
+      "wall_duration_s": 102.25,
+      "source_unchanged": true,
+      "measured": {
+        "red_hold_s": 25.84,
+        "red_track_id": 1016,
+        "red_release_reason": "map_verified_same_signal_green",
+        "release_signal_id": 1016,
+        "release_t": 80.5,
+        "latched_heads": [
+          "TL_C3_S"
+        ],
+        "release_head": "TL_C3_S(2)",
+        "sibling_release": true,
+        "verified_physical_heads": [
+          "TL_C2_S",
+          "TL_C3_S",
+          "TL_C3_S(2)",
+          "TL_D3_W"
+        ],
+        "legal_wait_total_s": 23.73,
+        "connectors": [
+          "G_C2:C00073",
+          "G_C3:C00102"
+        ],
+        "expected_route": "j-two-junction",
+        "end_rest_s": 2.73,
+        "t_last": 113.94
+      },
+      "failed_checks": []
+    },
+    {
+      "scenario": "combined_single",
+      "run_id": "item5-combined_single-accept",
+      "status": "PASS",
+      "candidate_commit": "e199ce8da5307817f65f3479bc54ef3fab9a09f8",
+      "world": "examples/webots_demo/worlds/group2_item5_combined_single.wbt",
+      "world_sha256": "85b891b5e2cfd29e7f790aa25cb8db8c2c7e3d7a359afe5f10a467f5e65f13c5",
+      "criteria_sha256": "024d97a1139f31aadeb526419d98ab9d65bcbf5aa272cbee3eefb07d277c9a72",
+      "traffic_schedule_sha256": "93b6e13ca142334c549237f4c651ae445461a516800edd0d09956308958d9d4a",
+      "channels": [
+        "objects",
+        "lidar",
+        "lights"
+      ],
+      "route_id": "j-straight",
+      "records": 11399,
+      "t_last": 113.99,
+      "wall_duration_s": 103.875,
+      "source_unchanged": true,
+      "measured": {
+        "green_obstacle_hold_s": 18.06,
+        "red_clear_hold_s": 27.27,
+        "obstacle_hold_s": 27.86,
+        "connectors": [
+          "G_C2:C00073"
+        ],
+        "end_rest_s": 2.41,
+        "t_last": 113.99
+      },
+      "failed_checks": []
+    },
+    {
+      "scenario": "combined_two_junction",
+      "run_id": "item5-combined_two_junction-accept",
+      "status": "PASS",
+      "candidate_commit": "e199ce8da5307817f65f3479bc54ef3fab9a09f8",
+      "world": "examples/webots_demo/worlds/group2_item5_combined_two_junction.wbt",
+      "world_sha256": "1826acdac211c4f90ffab4b602e516470f650f7e016e1393fcc26bf7eb66527a",
+      "criteria_sha256": "024d97a1139f31aadeb526419d98ab9d65bcbf5aa272cbee3eefb07d277c9a72",
+      "traffic_schedule_sha256": "93b6e13ca142334c549237f4c651ae445461a516800edd0d09956308958d9d4a",
+      "channels": [
+        "objects",
+        "lidar",
+        "lights"
+      ],
+      "route_id": "j-two-junction",
+      "records": 11409,
+      "t_last": 114.09,
+      "wall_duration_s": 109.391,
+      "source_unchanged": true,
+      "measured": {
+        "green_obstacle_hold_s": 0.0,
+        "red_clear_hold_s": 16.34,
+        "obstacle_hold_s": 6.4,
+        "connectors": [
+          "G_C2:C00073",
+          "G_C3:C00102"
+        ],
+        "end_rest_s": 2.88,
+        "t_last": 114.09
+      },
+      "failed_checks": []
+    }
+  ]
+}

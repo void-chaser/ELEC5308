@@ -1,0 +1,617 @@
+{
+  "artifact": "a6_real_scene_metrics",
+  "runs": {
+    "normal_F_left": {
+      "trace": "docs/issue22-evidence/issue22-r3-20261023-a/normal_F_left/webots/ego_trace.jsonl",
+      "execution": {
+        "execution_rows": 779,
+        "start_time_s": 25.88,
+        "end_time_s": 33.660000000000004,
+        "offset_start_m": 3.5000033348170234,
+        "offset_quarter_m": 3.271004949181247,
+        "offset_middle_m": 1.7677117461982732,
+        "offset_three_quarter_m": 0.5446563987563025,
+        "offset_end_m": -0.002267169532586877,
+        "arrival_residual_mean_last5_m": 0.0003503591180958665,
+        "max_abs_offset_m": 3.5000033348170234,
+        "max_abs_heading_error_deg": 2.156177053138924,
+        "offset_growth_violations": [
+          {
+            "time_s": 33.660000000000004,
+            "previous_time_s": 33.65,
+            "offset_m": -0.002267169532586877,
+            "previous_offset_m": -0.0009961512385530114,
+            "abs_increase_m": 0.0012710182940338655,
+            "heading_rad": 1.6065655924144737,
+            "heading_change_deg": -0.07296822024346415,
+            "heading_error_deg": 1.28056125805956,
+            "speed_mps": 3.552386815084593,
+            "in_arrival_segment": true,
+            "crossed_target": true,
+            "cause": "post_arrival_overshoot"
+          }
+        ]
+      },
+      "gaps": {
+        "rows_with_front_gap": 0,
+        "min_front_centre_gap_m": null,
+        "min_front_bumper_gap_m": null,
+        "rows_with_rear_gap": 0,
+        "min_rear_centre_gap_m": null,
+        "min_rear_bumper_gap_m": null,
+        "centre_gap_semantics": "nearest target-lane actor centre to ego origin along the lane; actor origins are rear-axle poses as well",
+        "bumper_conversion": {
+          "ego_front_overhang_m": 3.6775,
+          "ego_rear_overhang_m": 0.8775,
+          "prius_front_overhang_m": 3.5,
+          "prius_rear_overhang_m": 0.7,
+          "source": "examples/webots_demo/tools/generate_issue22_city_matrix.py:40-47",
+          "fifteen_metre_centre_front_bumper_gap_m": 10.6225,
+          "fifteen_metre_centre_rear_bumper_gap_m": 10.6225,
+          "ego_length_m": 4.555,
+          "prius_length_m": 4.2
+        }
+      },
+      "direction": "F",
+      "side": "left"
+    },
+    "front_and_rear_far_B_right": {
+      "trace": "docs/issue22-evidence/issue22-r3-20261023-a/front_and_rear_far_B_right/ego_trace.jsonl",
+      "execution": {
+        "execution_rows": 822,
+        "start_time_s": 2.0100000000000002,
+        "end_time_s": 10.22,
+        "offset_start_m": -3.4999990200537354,
+        "offset_quarter_m": -3.371265299821914,
+        "offset_middle_m": -2.0012920535782257,
+        "offset_three_quarter_m": -0.584609703757252,
+        "offset_end_m": 0.002990294720092379,
+        "arrival_residual_mean_last5_m": 0.0019001513154137228,
+        "max_abs_offset_m": 3.4999990200537354,
+        "max_abs_heading_error_deg": 2.1620922082187026,
+        "offset_growth_violations": []
+      },
+      "gaps": {
+        "rows_with_front_gap": 823,
+        "min_front_centre_gap_m": 14.489115394995377,
+        "min_front_bumper_gap_m": 10.111615394995377,
+        "rows_with_rear_gap": 823,
+        "min_rear_centre_gap_m": 37.998637493556245,
+        "min_rear_bumper_gap_m": 33.62113749355625,
+        "centre_gap_semantics": "nearest target-lane actor centre to ego origin along the lane; actor origins are rear-axle poses as well",
+        "bumper_conversion": {
+          "ego_front_overhang_m": 3.6775,
+          "ego_rear_overhang_m": 0.8775,
+          "prius_front_overhang_m": 3.5,
+          "prius_rear_overhang_m": 0.7,
+          "source": "examples/webots_demo/tools/generate_issue22_city_matrix.py:40-47",
+          "fifteen_metre_centre_front_bumper_gap_m": 10.6225,
+          "fifteen_metre_centre_rear_bumper_gap_m": 10.6225,
+          "ego_length_m": 4.555,
+          "prius_length_m": 4.2
+        }
+      },
+      "direction": "B",
+      "side": "right"
+    },
+    "open_lane_B_left": {
+      "trace": "docs/issue22-evidence/issue22-r2-20261023-a/open_lane_B_left/ego_trace.jsonl",
+      "execution": {
+        "execution_rows": 858,
+        "start_time_s": 10.03,
+        "end_time_s": 18.6,
+        "offset_start_m": 3.500103348474397,
+        "offset_quarter_m": 3.1853812183182413,
+        "offset_middle_m": 1.6488780712112998,
+        "offset_three_quarter_m": 0.5893352093440569,
+        "offset_end_m": -0.00420235938244673,
+        "arrival_residual_mean_last5_m": -0.001566329545607914,
+        "max_abs_offset_m": 3.500103348474397,
+        "max_abs_heading_error_deg": 2.1407173299237363,
+        "offset_growth_violations": [
+          {
+            "time_s": 18.580000000000002,
+            "previous_time_s": 18.57,
+            "offset_m": -0.0016016952498603132,
+            "previous_offset_m": -0.0002477749323190892,
+            "abs_increase_m": 0.001353920317541224,
+            "heading_rad": -1.5318752325086904,
+            "heading_change_deg": -0.0692913446102411,
+            "heading_error_deg": 1.392560913605047,
+            "speed_mps": 3.4870610146577636,
+            "in_arrival_segment": true,
+            "crossed_target": true,
+            "cause": "post_arrival_overshoot"
+          },
+          {
+            "time_s": 18.59,
+            "previous_time_s": 18.580000000000002,
+            "offset_m": -0.002920245952395817,
+            "previous_offset_m": -0.0016016952498603132,
+            "abs_increase_m": 0.0013185507025355037,
+            "heading_rad": -1.533099607618117,
+            "heading_change_deg": -0.07015152631100811,
+            "heading_error_deg": 1.3568613511074776,
+            "speed_mps": 3.5046267302888285,
+            "in_arrival_segment": true,
+            "crossed_target": true,
+            "cause": "post_arrival_overshoot"
+          },
+          {
+            "time_s": 18.6,
+            "previous_time_s": 18.59,
+            "offset_m": -0.00420235938244673,
+            "previous_offset_m": -0.002920245952395817,
+            "abs_increase_m": 0.001282113430050913,
+            "heading_rad": -1.534339402623882,
+            "heading_change_deg": -0.07103502129173135,
+            "heading_error_deg": 1.3198297705269606,
+            "speed_mps": 3.5220187727361565,
+            "in_arrival_segment": true,
+            "crossed_target": true,
+            "cause": "post_arrival_overshoot"
+          }
+        ]
+      },
+      "gaps": {
+        "rows_with_front_gap": 0,
+        "min_front_centre_gap_m": null,
+        "min_front_bumper_gap_m": null,
+        "rows_with_rear_gap": 0,
+        "min_rear_centre_gap_m": null,
+        "min_rear_bumper_gap_m": null,
+        "centre_gap_semantics": "nearest target-lane actor centre to ego origin along the lane; actor origins are rear-axle poses as well",
+        "bumper_conversion": {
+          "ego_front_overhang_m": 3.6775,
+          "ego_rear_overhang_m": 0.8775,
+          "prius_front_overhang_m": 3.5,
+          "prius_rear_overhang_m": 0.7,
+          "source": "examples/webots_demo/tools/generate_issue22_city_matrix.py:40-47",
+          "fifteen_metre_centre_front_bumper_gap_m": 10.6225,
+          "fifteen_metre_centre_rear_bumper_gap_m": 10.6225,
+          "ego_length_m": 4.555,
+          "prius_length_m": 4.2
+        }
+      },
+      "direction": "B",
+      "side": "left"
+    },
+    "front_and_rear_far_F_left": {
+      "missing": "docs/issue22-evidence/issue22-r3-20261023-a/front_and_rear_far_F_left/webots/ego_trace.jsonl"
+    },
+    "front_gap_below_15_B_right": {
+      "missing": "docs/issue22-evidence/issue22-r3-20261023-a/front_gap_below_15_B_right/webots/ego_trace.jsonl"
+    },
+    "issue29_approach_8mps": {
+      "trace": "docs/issue29-evidence/issue29-round4-20261023-d1/approach-8mps/ego_trace.jsonl",
+      "execution": {
+        "execution_rows": 589,
+        "start_time_s": 2.0100000000000002,
+        "end_time_s": 7.890000000000001,
+        "offset_start_m": 3.4999990182861893,
+        "offset_quarter_m": 3.4641376229944,
+        "offset_middle_m": 2.9605105874611013,
+        "offset_three_quarter_m": 1.1855060496096428,
+        "offset_end_m": -0.054092453664082996,
+        "arrival_residual_mean_last5_m": -0.049180078743523835,
+        "max_abs_offset_m": 3.500000248933901,
+        "max_abs_heading_error_deg": 2.877266415581076,
+        "offset_growth_violations": [
+          {
+            "time_s": 7.74,
+            "previous_time_s": 7.73,
+            "offset_m": -0.0038849812898149594,
+            "previous_offset_m": 0.0005714638635367919,
+            "abs_increase_m": 0.0033135174262781675,
+            "heading_rad": 1.645732181647368,
+            "heading_change_deg": -0.12294679851990553,
+            "heading_error_deg": 2.465900769410153,
+            "speed_mps": 5.844178168968475,
+            "in_arrival_segment": true,
+            "crossed_target": true,
+            "cause": "post_arrival_overshoot"
+          },
+          {
+            "time_s": 7.75,
+            "previous_time_s": 7.74,
+            "offset_m": -0.008220127987073056,
+            "previous_offset_m": -0.0038849812898149594,
+            "abs_increase_m": 0.0043351466972580965,
+            "heading_rad": 1.64355282336346,
+            "heading_change_deg": -0.12486803171480386,
+            "heading_error_deg": 2.4193376453684476,
+            "speed_mps": 5.8507291028561905,
+            "in_arrival_segment": true,
+            "crossed_target": true,
+            "cause": "post_arrival_overshoot"
+          },
+          {
+            "time_s": 7.76,
+            "previous_time_s": 7.75,
+            "offset_m": -0.012434662163883559,
+            "previous_offset_m": -0.008220127987073056,
+            "abs_increase_m": 0.004214534176810503,
+            "heading_rad": 1.6413362108933738,
+            "heading_change_deg": -0.12700253935200764,
+            "heading_error_deg": 2.369439185988613,
+            "speed_mps": 5.855318843945029,
+            "in_arrival_segment": true,
+            "crossed_target": true,
+            "cause": "post_arrival_overshoot"
+          },
+          {
+            "time_s": 7.7700000000000005,
+            "previous_time_s": 7.76,
+            "offset_m": -0.01652305072963145,
+            "previous_offset_m": -0.012434662163883559,
+            "abs_increase_m": 0.004088388565747891,
+            "heading_rad": 1.6390827083503303,
+            "heading_change_deg": -0.1291161848383885,
+            "heading_error_deg": 2.3161891424738523,
+            "speed_mps": 5.8596672289373295,
+            "in_arrival_segment": true,
+            "crossed_target": true,
+            "cause": "post_arrival_overshoot"
+          },
+          {
+            "time_s": 7.78,
+            "previous_time_s": 7.7700000000000005,
+            "offset_m": -0.020481393487727928,
+            "previous_offset_m": -0.01652305072963145,
+            "abs_increase_m": 0.003958342758096478,
+            "heading_rad": 1.636791531023548,
+            "heading_change_deg": -0.13127479094069844,
+            "heading_error_deg": 2.2595068814043,
+            "speed_mps": 5.863911354795083,
+            "in_arrival_segment": true,
+            "crossed_target": true,
+            "cause": "post_arrival_overshoot"
+          },
+          {
+            "time_s": 7.79,
+            "previous_time_s": 7.78,
+            "offset_m": -0.02430700236899952,
+            "previous_offset_m": -0.020481393487727928,
+            "abs_increase_m": 0.0038256088812715916,
+            "heading_rad": 1.6344609357167073,
+            "heading_change_deg": -0.1335332748349666,
+            "heading_error_deg": 2.199256330412229,
+            "speed_mps": 5.8680373127102055,
+            "in_arrival_segment": true,
+            "crossed_target": true,
+            "cause": "post_arrival_overshoot"
+          },
+          {
+            "time_s": 7.8,
+            "previous_time_s": 7.79,
+            "offset_m": -0.02799755652949898,
+            "previous_offset_m": -0.02430700236899952,
+            "abs_increase_m": 0.0036905541604994596,
+            "heading_rad": 1.632088724535826,
+            "heading_change_deg": -0.13591768877824173,
+            "heading_error_deg": 2.135274937548537,
+            "speed_mps": 5.872029613167894,
+            "in_arrival_segment": true,
+            "crossed_target": true,
+            "cause": "post_arrival_overshoot"
+          },
+          {
+            "time_s": 7.8100000000000005,
+            "previous_time_s": 7.8,
+            "offset_m": -0.0315214236931638,
+            "previous_offset_m": -0.02799755652949898,
+            "abs_increase_m": 0.0035238671636648178,
+            "heading_rad": 1.62969464145075,
+            "heading_change_deg": -0.13717085657851083,
+            "heading_error_deg": 2.067776955733801,
+            "speed_mps": 5.801990636247858,
+            "in_arrival_segment": true,
+            "crossed_target": true,
+            "cause": "post_arrival_overshoot"
+          },
+          {
+            "time_s": 7.82,
+            "previous_time_s": 7.8100000000000005,
+            "offset_m": -0.03486145467491042,
+            "previous_offset_m": -0.0315214236931638,
+            "abs_increase_m": 0.0033400309817466223,
+            "heading_rad": 1.6272877367711116,
+            "heading_change_deg": -0.13790547983357035,
+            "heading_error_deg": 1.9972347638401369,
+            "speed_mps": 5.726235716403577,
+            "in_arrival_segment": true,
+            "crossed_target": true,
+            "cause": "post_arrival_overshoot"
+          },
+          {
+            "time_s": 7.83,
+            "previous_time_s": 7.82,
+            "offset_m": -0.03803887002061401,
+            "previous_offset_m": -0.03486145467491042,
+            "abs_increase_m": 0.0031774153457035936,
+            "heading_rad": 1.6248460052453904,
+            "heading_change_deg": -0.13990091112786665,
+            "heading_error_deg": 1.923280335389872,
+            "speed_mps": 5.726303600111989,
+            "in_arrival_segment": true,
+            "crossed_target": true,
+            "cause": "post_arrival_overshoot"
+          },
+          {
+            "time_s": 7.84,
+            "previous_time_s": 7.83,
+            "offset_m": -0.04107128801754811,
+            "previous_offset_m": -0.03803887002061401,
+            "abs_increase_m": 0.0030324179969341003,
+            "heading_rad": 1.6223547151669053,
+            "heading_change_deg": -0.1427404070400079,
+            "heading_error_deg": 1.8451011650113354,
+            "speed_mps": 5.732060246706009,
+            "in_arrival_segment": true,
+            "crossed_target": true,
+            "cause": "post_arrival_overshoot"
+          },
+          {
+            "time_s": 7.8500000000000005,
+            "previous_time_s": 7.84,
+            "offset_m": -0.043964633085380456,
+            "previous_offset_m": -0.04107128801754811,
+            "abs_increase_m": 0.0028933450678323425,
+            "heading_rad": 1.6198059245624472,
+            "heading_change_deg": -0.14603494449804813,
+            "heading_error_deg": 1.7621987309750269,
+            "speed_mps": 5.737106554656855,
+            "in_arrival_segment": true,
+            "crossed_target": true,
+            "cause": "post_arrival_overshoot"
+          },
+          {
+            "time_s": 7.86,
+            "previous_time_s": 7.8500000000000005,
+            "offset_m": -0.04672080022095315,
+            "previous_offset_m": -0.043964633085380456,
+            "abs_increase_m": 0.0027561671355726958,
+            "heading_rad": 1.6171937307821704,
+            "heading_change_deg": -0.14966767888018298,
+            "heading_error_deg": 1.674171875727414,
+            "speed_mps": 5.7395427080943815,
+            "in_arrival_segment": true,
+            "crossed_target": true,
+            "cause": "post_arrival_overshoot"
+          },
+          {
+            "time_s": 7.87,
+            "previous_time_s": 7.86,
+            "offset_m": -0.04933177733255434,
+            "previous_offset_m": -0.04672080022095315,
+            "abs_increase_m": 0.002610977111601187,
+            "heading_rad": 1.614517742352169,
+            "heading_change_deg": -0.15332284306491872,
+            "heading_error_deg": 1.5809601707005607,
+            "speed_mps": 5.741475204089202,
+            "in_arrival_segment": true,
+            "crossed_target": true,
+            "cause": "post_arrival_overshoot"
+          },
+          {
+            "time_s": 7.88,
+            "previous_time_s": 7.87,
+            "offset_m": -0.05179072941464824,
+            "previous_offset_m": -0.04933177733255434,
+            "abs_increase_m": 0.0024589520820939015,
+            "heading_rad": 1.6117765136987274,
+            "heading_change_deg": -0.15706083252253453,
+            "heading_error_deg": 1.4824456216785282,
+            "speed_mps": 5.743164476680313,
+            "in_arrival_segment": true,
+            "crossed_target": true,
+            "cause": "post_arrival_overshoot"
+          },
+          {
+            "time_s": 7.890000000000001,
+            "previous_time_s": 7.88,
+            "offset_m": -0.054092453664082996,
+            "previous_offset_m": -0.05179072941464824,
+            "abs_increase_m": 0.0023017242494347556,
+            "heading_rad": 1.6089672106961086,
+            "heading_change_deg": -0.16096120542348888,
+            "heading_error_deg": 1.3784307709682047,
+            "speed_mps": 5.744626010467571,
+            "in_arrival_segment": true,
+            "crossed_target": true,
+            "cause": "post_arrival_overshoot"
+          }
+        ]
+      },
+      "gaps": {
+        "rows_with_front_gap": 590,
+        "min_front_centre_gap_m": 17.866110905576264,
+        "min_front_bumper_gap_m": 13.488610905576264,
+        "rows_with_rear_gap": 0,
+        "min_rear_centre_gap_m": null,
+        "min_rear_bumper_gap_m": null,
+        "centre_gap_semantics": "nearest target-lane actor centre to ego origin along the lane; actor origins are rear-axle poses as well",
+        "bumper_conversion": {
+          "ego_front_overhang_m": 3.6775,
+          "ego_rear_overhang_m": 0.8775,
+          "prius_front_overhang_m": 3.5,
+          "prius_rear_overhang_m": 0.7,
+          "source": "examples/webots_demo/tools/generate_issue22_city_matrix.py:40-47",
+          "fifteen_metre_centre_front_bumper_gap_m": 10.6225,
+          "fifteen_metre_centre_rear_bumper_gap_m": 10.6225,
+          "ego_length_m": 4.555,
+          "prius_length_m": 4.2
+        }
+      },
+      "direction": "F",
+      "side": "left"
+    }
+  },
+  "all_issue22_runs_with_execution": {
+    "F_left": {
+      "runs": [
+        {
+          "path": "docs\\issue22-evidence\\issue22-postmerge-20261023-a\\normal_F_left\\webots\\ego_trace.jsonl",
+          "scenario_id": "normal_F_left",
+          "execution_rows": 779,
+          "offset_first_m": 3.5000033348170234,
+          "offset_last_m": -0.002267169532586877
+        },
+        {
+          "path": "docs\\issue22-evidence\\issue22-r1-20261023-c\\front_and_rear_far_F_left\\ego_trace.jsonl",
+          "scenario_id": "front_and_rear_far_F_left",
+          "execution_rows": 829,
+          "offset_first_m": 3.4999990182861893,
+          "offset_last_m": -0.0015693027543477456
+        },
+        {
+          "path": "docs\\issue22-evidence\\issue22-r2-20261023-a\\adjacent_lane_actor_F_left\\ego_trace.jsonl",
+          "scenario_id": "adjacent_lane_actor_F_left",
+          "execution_rows": 823,
+          "offset_first_m": 3.4999990182861893,
+          "offset_last_m": -0.0012266494080677148
+        },
+        {
+          "path": "docs\\issue22-evidence\\issue22-r2-20261023-a\\out_of_order_sequence_F_left\\ego_trace.jsonl",
+          "scenario_id": "out_of_order_sequence_F_left",
+          "execution_rows": 96,
+          "offset_first_m": 3.499903811009318,
+          "offset_last_m": 3.496069434185074
+        },
+        {
+          "path": "docs\\issue22-evidence\\issue22-r2-20261023-a\\publisher_pause_before_edge_execution_F\\ego_trace.jsonl",
+          "scenario_id": "publisher_pause_before_edge_execution_F",
+          "execution_rows": 816,
+          "offset_first_m": 3.4999990183303282,
+          "offset_last_m": -0.002936826763203726
+        },
+        {
+          "path": "docs\\issue22-evidence\\issue22-r3-20261023-a\\front_and_rear_far_F_left\\ego_trace.jsonl",
+          "scenario_id": "front_and_rear_far_F_left",
+          "execution_rows": 829,
+          "offset_first_m": 3.4999990182861893,
+          "offset_last_m": -0.0015693027543477456
+        },
+        {
+          "path": "docs\\issue22-evidence\\issue22-r3-20261023-a\\normal_F_left\\webots\\ego_trace.jsonl",
+          "scenario_id": "normal_F_left",
+          "execution_rows": 779,
+          "offset_first_m": 3.5000033348170234,
+          "offset_last_m": -0.002267169532586877
+        },
+        {
+          "path": "docs\\issue22-evidence\\runs\\city-after-active-heading-fix-20261022-a\\ego_trace.jsonl",
+          "scenario_id": "open_lane_F_left",
+          "execution_rows": 254,
+          "offset_first_m": 3.499903811009318,
+          "offset_last_m": 2.956651380940059
+        },
+        {
+          "path": "docs\\issue22-evidence\\runs\\city-after-startup-fixes-full-20261022-a\\ego_trace.jsonl",
+          "scenario_id": "open_lane_F_left",
+          "execution_rows": 74,
+          "offset_first_m": 3.499903811009318,
+          "offset_last_m": 3.4894650158798584
+        },
+        {
+          "path": "docs\\issue22-evidence\\runs\\city-lane-completion-long-20261022-a\\ego_trace.jsonl",
+          "scenario_id": "open_lane_F_left",
+          "execution_rows": 1571,
+          "offset_first_m": 3.499903811009318,
+          "offset_last_m": 2.2702302211843914
+        }
+      ],
+      "total_execution_rows": 6850
+    },
+    "B_right": {
+      "runs": [
+        {
+          "path": "docs\\issue22-evidence\\issue22-r1-20261023-c\\front_and_rear_far_B_right\\ego_trace.jsonl",
+          "scenario_id": "front_and_rear_far_B_right",
+          "execution_rows": 822,
+          "offset_first_m": -3.4999990200537354,
+          "offset_last_m": 0.002990294720092379
+        },
+        {
+          "path": "docs\\issue22-evidence\\issue22-r2-20261023-a\\wrong_channel_during_execution_B_right\\ego_trace.jsonl",
+          "scenario_id": "wrong_channel_during_execution_B_right",
+          "execution_rows": 138,
+          "offset_first_m": -3.499896651525603,
+          "offset_last_m": -3.4960484640430423
+        },
+        {
+          "path": "docs\\issue22-evidence\\issue22-r3-20261023-a\\front_and_rear_far_B_right\\ego_trace.jsonl",
+          "scenario_id": "front_and_rear_far_B_right",
+          "execution_rows": 822,
+          "offset_first_m": -3.4999990200537354,
+          "offset_last_m": 0.002990294720092379
+        }
+      ],
+      "total_execution_rows": 1782
+    },
+    "B_left": {
+      "runs": [
+        {
+          "path": "docs\\issue22-evidence\\issue22-r1-20261023-c\\publisher_pause_during_execution_B_left\\ego_trace.jsonl",
+          "scenario_id": "publisher_pause_during_execution_B_left",
+          "execution_rows": 138,
+          "offset_first_m": 3.500103348474397,
+          "offset_last_m": 3.4959823456709103
+        },
+        {
+          "path": "docs\\issue22-evidence\\issue22-r1-20261023-c\\remove_registered_actor_during_execution_B_left\\ego_trace.jsonl",
+          "scenario_id": "remove_registered_actor_during_execution_B_left",
+          "execution_rows": 1276,
+          "offset_first_m": 3.500103348474397,
+          "offset_last_m": 3.499807596981242
+        },
+        {
+          "path": "docs\\issue22-evidence\\issue22-r2-20261023-a\\conflicting_duplicate_sequence_B_left\\ego_trace.jsonl",
+          "scenario_id": "conflicting_duplicate_sequence_B_left",
+          "execution_rows": 98,
+          "offset_first_m": 3.500103348474397,
+          "offset_last_m": 3.4975158491565423
+        },
+        {
+          "path": "docs\\issue22-evidence\\issue22-r2-20261023-a\\open_lane_B_left\\ego_trace.jsonl",
+          "scenario_id": "open_lane_B_left",
+          "execution_rows": 858,
+          "offset_first_m": 3.500103348474397,
+          "offset_last_m": -0.00420235938244673
+        },
+        {
+          "path": "docs\\issue22-evidence\\issue22-r2-20261023-a\\remove_registered_actor_during_execution_B_left\\ego_trace.jsonl",
+          "scenario_id": "remove_registered_actor_during_execution_B_left",
+          "execution_rows": 138,
+          "offset_first_m": 3.500103348474397,
+          "offset_last_m": 3.4970921883987387
+        },
+        {
+          "path": "docs\\issue22-evidence\\issue22-r3-20261023-a\\publisher_pause_during_execution_B_left\\ego_trace.jsonl",
+          "scenario_id": "publisher_pause_during_execution_B_left",
+          "execution_rows": 138,
+          "offset_first_m": 3.500103348474397,
+          "offset_last_m": 3.4959823456709103
+        }
+      ],
+      "total_execution_rows": 2646
+    },
+    "F_right": {
+      "runs": [
+        {
+          "path": "docs\\issue22-evidence\\issue22-r2-20261023-a\\insert_unregistered_vehicle_during_execution_F_right\\ego_trace.jsonl",
+          "scenario_id": "insert_unregistered_vehicle_during_execution_F_right",
+          "execution_rows": 138,
+          "offset_first_m": -3.500096188990682,
+          "offset_last_m": -3.497098871361743
+        }
+      ],
+      "total_execution_rows": 138
+    }
+  },
+  "notes": {
+    "arrival_residual": "mean of the last five EXECUTING lateral_offset_m values",
+    "offset_growth_threshold_m": 0.001,
+    "arrival_tolerance_m": 1.5
+  }
+}

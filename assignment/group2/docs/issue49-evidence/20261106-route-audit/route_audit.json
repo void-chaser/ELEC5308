@@ -1,0 +1,405 @@
+{
+  "schema": "issue49_route_audit/v1",
+  "baseline_commit": "2fab1ac",
+  "candidate_commit": {
+    "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+    "sha256": "95b39c21b327bf7f1b027b6c6fdbd158ae0bdbd59f41ab1d69d242547ebfdabb"
+  },
+  "graph_sha256": "95b39c21b327bf7f1b027b6c6fdbd158ae0bdbd59f41ab1d69d242547ebfdabb",
+  "rows": [
+    {
+      "destination": "EXIT_G_V_B_1_2",
+      "bay": "PARK_G_V_B_1_2_R_04",
+      "approach_lane": "G_V_B_1_2:B0",
+      "before_length_m": 965.72,
+      "now_length_m": 965.7,
+      "delta_length_m": -0.0,
+      "before_estimated_s": 99.91,
+      "now_estimated_s": 210.03,
+      "junctions_before": 6,
+      "junctions_now": 6,
+      "turns_before": {
+        "straight": 2,
+        "right": 3,
+        "left": 1
+      },
+      "turns_now": {
+        "straight": 2,
+        "right": 3,
+        "left": 1
+      },
+      "repeated_junctions_before": [
+        "G_C2"
+      ],
+      "repeated_junctions_now": [
+        "G_C2"
+      ],
+      "route_changed": false,
+      "class": "shorter_rejected_candidate_exists",
+      "shortest_rejected_alternative": {
+        "junction": "G_C2",
+        "maneuver": "straight",
+        "entry_lane": "G_V_C_1_2:F0",
+        "exit_lane": "G_V_C_2_3:F2",
+        "saving_m": 313.7,
+        "reasons": [
+          "exit_not_the_generator_straight_mapping",
+          "lane_change_inside_the_junction",
+          "conflicts_with_a_permitted_path"
+        ]
+      }
+    },
+    {
+      "destination": "EXIT_G_V_B_4_5",
+      "bay": "PARK_G_V_B_4_5_L_04",
+      "approach_lane": "G_V_B_4_5:F1",
+      "before_length_m": 946.69,
+      "now_length_m": 946.7,
+      "delta_length_m": 0.0,
+      "before_estimated_s": 95.47,
+      "now_estimated_s": 208.31,
+      "junctions_before": 6,
+      "junctions_now": 6,
+      "turns_before": {
+        "right": 2,
+        "left": 2,
+        "straight": 2
+      },
+      "turns_now": {
+        "right": 2,
+        "left": 2,
+        "straight": 2
+      },
+      "repeated_junctions_before": [],
+      "repeated_junctions_now": [],
+      "route_changed": false,
+      "class": "shorter_rejected_candidate_exists",
+      "shortest_rejected_alternative": {
+        "junction": "G_C4",
+        "maneuver": "left",
+        "entry_lane": "G_V_C_3_4:F3",
+        "exit_lane": "G_H_4_B_C:B0",
+        "saving_m": 16.9,
+        "reasons": [
+          "left_exit_not_the_leftmost_lane",
+          "lane_change_inside_the_junction"
+        ]
+      }
+    },
+    {
+      "destination": "EXIT_G_V_C_4_5",
+      "bay": "PARK_G_V_C_4_5_L_04",
+      "approach_lane": "G_V_C_4_5:F2",
+      "before_length_m": 800.02,
+      "now_length_m": 800.0,
+      "delta_length_m": -0.0,
+      "before_estimated_s": 80.93,
+      "now_estimated_s": 177.96,
+      "junctions_before": 5,
+      "junctions_now": 5,
+      "turns_before": {
+        "right": 2,
+        "left": 2,
+        "straight": 1
+      },
+      "turns_now": {
+        "right": 2,
+        "left": 2,
+        "straight": 1
+      },
+      "repeated_junctions_before": [],
+      "repeated_junctions_now": [],
+      "route_changed": false,
+      "class": "shorter_rejected_candidate_exists",
+      "shortest_rejected_alternative": {
+        "junction": "G_C4",
+        "maneuver": "straight",
+        "entry_lane": "G_V_C_3_4:F0",
+        "exit_lane": "G_V_C_4_5:F2",
+        "saving_m": 262.2,
+        "reasons": [
+          "exit_not_the_generator_straight_mapping",
+          "lane_change_inside_the_junction",
+          "conflicts_with_a_permitted_path"
+        ]
+      }
+    },
+    {
+      "destination": "EXIT_G_V_D_1_2",
+      "bay": "PARK_G_V_D_1_2_R_04",
+      "approach_lane": "G_V_D_1_2:B2",
+      "before_length_m": 383.2,
+      "now_length_m": 383.2,
+      "delta_length_m": 0.0,
+      "before_estimated_s": 43.0,
+      "now_estimated_s": 86.76,
+      "junctions_before": 2,
+      "junctions_now": 2,
+      "turns_before": {
+        "right": 2
+      },
+      "turns_now": {
+        "right": 2
+      },
+      "repeated_junctions_before": [],
+      "repeated_junctions_now": [],
+      "route_changed": false,
+      "class": "no_legal_shorter_candidate",
+      "shortest_rejected_alternative": null
+    },
+    {
+      "destination": "EXIT_G_V_D_4_5",
+      "bay": "PARK_G_V_D_4_5_L_04",
+      "approach_lane": "G_V_D_4_5:F1",
+      "before_length_m": 663.7,
+      "now_length_m": 663.7,
+      "delta_length_m": 0.0,
+      "before_estimated_s": 62.0,
+      "now_estimated_s": 146.27,
+      "junctions_before": 4,
+      "junctions_now": 4,
+      "turns_before": {
+        "right": 1,
+        "left": 1,
+        "straight": 2
+      },
+      "turns_now": {
+        "right": 1,
+        "left": 1,
+        "straight": 2
+      },
+      "repeated_junctions_before": [],
+      "repeated_junctions_now": [],
+      "route_changed": false,
+      "class": "no_legal_shorter_candidate",
+      "shortest_rejected_alternative": null
+    },
+    {
+      "destination": "EXIT_G_H_2_A_B",
+      "bay": "PARK_G_H_2_A_B_R_04",
+      "approach_lane": "G_H_2_A_B:B1",
+      "before_length_m": 981.91,
+      "now_length_m": 981.9,
+      "delta_length_m": -0.0,
+      "before_estimated_s": 97.79,
+      "now_estimated_s": 211.13,
+      "junctions_before": 6,
+      "junctions_now": 6,
+      "turns_before": {
+        "straight": 3,
+        "right": 3
+      },
+      "turns_now": {
+        "straight": 3,
+        "right": 3
+      },
+      "repeated_junctions_before": [
+        "G_C2"
+      ],
+      "repeated_junctions_now": [
+        "G_C2"
+      ],
+      "route_changed": false,
+      "class": "shorter_rejected_candidate_exists",
+      "shortest_rejected_alternative": {
+        "junction": "G_C3",
+        "maneuver": "left",
+        "entry_lane": "G_H_3_C_D:B0",
+        "exit_lane": "G_V_C_2_3:B0",
+        "saving_m": 46.0,
+        "reasons": [
+          "left_exit_not_the_leftmost_lane"
+        ]
+      }
+    },
+    {
+      "destination": "EXIT_G_H_2_D_E",
+      "bay": "PARK_G_H_2_D_E_L_04",
+      "approach_lane": "G_H_2_D_E:F2",
+      "before_length_m": 391.73,
+      "now_length_m": 391.7,
+      "delta_length_m": -0.0,
+      "before_estimated_s": 41.77,
+      "now_estimated_s": 87.82,
+      "junctions_before": 2,
+      "junctions_now": 2,
+      "turns_before": {
+        "right": 1,
+        "straight": 1
+      },
+      "turns_now": {
+        "right": 1,
+        "straight": 1
+      },
+      "repeated_junctions_before": [],
+      "repeated_junctions_now": [],
+      "route_changed": false,
+      "class": "shorter_rejected_candidate_exists",
+      "shortest_rejected_alternative": {
+        "junction": "G_D2",
+        "maneuver": "straight",
+        "entry_lane": "G_H_2_C_D:F0",
+        "exit_lane": "G_H_2_D_E:F2",
+        "saving_m": 8.9,
+        "reasons": [
+          "exit_not_the_generator_straight_mapping",
+          "lane_change_inside_the_junction",
+          "conflicts_with_a_permitted_path"
+        ]
+      }
+    },
+    {
+      "destination": "EXIT_G_H_3_A_B",
+      "bay": "PARK_G_H_3_A_B_R_04",
+      "approach_lane": "G_H_3_A_B:B2",
+      "before_length_m": 1100.66,
+      "now_length_m": 1100.7,
+      "delta_length_m": 0.0,
+      "before_estimated_s": 110.14,
+      "now_estimated_s": 238.53,
+      "junctions_before": 7,
+      "junctions_now": 7,
+      "turns_before": {
+        "straight": 2,
+        "right": 4,
+        "left": 1
+      },
+      "turns_now": {
+        "straight": 2,
+        "right": 4,
+        "left": 1
+      },
+      "repeated_junctions_before": [
+        "G_C2"
+      ],
+      "repeated_junctions_now": [
+        "G_C2"
+      ],
+      "route_changed": false,
+      "class": "shorter_rejected_candidate_exists",
+      "shortest_rejected_alternative": {
+        "junction": "G_C2",
+        "maneuver": "straight",
+        "entry_lane": "G_V_C_1_2:F0",
+        "exit_lane": "G_V_C_2_3:F2",
+        "saving_m": 582.0,
+        "reasons": [
+          "exit_not_the_generator_straight_mapping",
+          "lane_change_inside_the_junction",
+          "conflicts_with_a_permitted_path"
+        ]
+      }
+    },
+    {
+      "destination": "EXIT_G_H_3_D_E",
+      "bay": "PARK_G_H_3_D_E_L_04",
+      "approach_lane": "G_H_3_D_E:F1",
+      "before_length_m": 813.86,
+      "now_length_m": 813.9,
+      "delta_length_m": 0.0,
+      "before_estimated_s": 79.37,
+      "now_estimated_s": 177.83,
+      "junctions_before": 5,
+      "junctions_now": 5,
+      "turns_before": {
+        "straight": 2,
+        "right": 2,
+        "left": 1
+      },
+      "turns_now": {
+        "straight": 2,
+        "right": 2,
+        "left": 1
+      },
+      "repeated_junctions_before": [],
+      "repeated_junctions_now": [],
+      "route_changed": false,
+      "class": "shorter_rejected_candidate_exists",
+      "shortest_rejected_alternative": {
+        "junction": "G_D2",
+        "maneuver": "left",
+        "entry_lane": "G_H_2_C_D:F3",
+        "exit_lane": "G_V_D_2_3:F0",
+        "saving_m": 292.3,
+        "reasons": [
+          "left_exit_not_the_leftmost_lane",
+          "lane_change_inside_the_junction"
+        ]
+      }
+    },
+    {
+      "destination": "EXIT_G_H_4_A_B",
+      "bay": "PARK_G_H_4_A_B_R_04",
+      "approach_lane": "G_H_4_A_B:B3",
+      "before_length_m": 944.56,
+      "now_length_m": 921.4,
+      "delta_length_m": -23.2,
+      "before_estimated_s": 84.79,
+      "now_estimated_s": 205.52,
+      "junctions_before": 6,
+      "junctions_now": 6,
+      "turns_before": {
+        "right": 1,
+        "left": 2,
+        "straight": 3
+      },
+      "turns_now": {
+        "right": 2,
+        "left": 3,
+        "straight": 1
+      },
+      "repeated_junctions_before": [],
+      "repeated_junctions_now": [],
+      "route_changed": true,
+      "class": "shorter_rejected_candidate_exists",
+      "shortest_rejected_alternative": {
+        "junction": "G_C2",
+        "maneuver": "straight",
+        "entry_lane": "G_V_C_1_2:F0",
+        "exit_lane": "G_V_C_2_3:F2",
+        "saving_m": 258.3,
+        "reasons": [
+          "exit_not_the_generator_straight_mapping",
+          "lane_change_inside_the_junction",
+          "conflicts_with_a_permitted_path"
+        ]
+      }
+    },
+    {
+      "destination": "EXIT_G_H_4_D_E",
+      "bay": "PARK_G_H_4_D_E_L_04",
+      "approach_lane": "G_H_4_D_E:F0",
+      "before_length_m": 682.01,
+      "now_length_m": 682.0,
+      "delta_length_m": -0.0,
+      "before_estimated_s": 67.64,
+      "now_estimated_s": 148.16,
+      "junctions_before": 4,
+      "junctions_now": 4,
+      "turns_before": {
+        "straight": 3,
+        "right": 1
+      },
+      "turns_now": {
+        "straight": 3,
+        "right": 1
+      },
+      "repeated_junctions_before": [],
+      "repeated_junctions_now": [],
+      "route_changed": false,
+      "class": "shorter_rejected_candidate_exists",
+      "shortest_rejected_alternative": {
+        "junction": "G_D3",
+        "maneuver": "straight",
+        "entry_lane": "G_V_D_2_3:F3",
+        "exit_lane": "G_V_D_3_4:F0",
+        "saving_m": 22.0,
+        "reasons": [
+          "exit_not_the_generator_straight_mapping",
+          "lane_change_inside_the_junction",
+          "conflicts_with_a_permitted_path"
+        ]
+      }
+    }
+  ]
+}

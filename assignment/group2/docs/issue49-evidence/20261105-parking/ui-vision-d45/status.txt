@@ -1,0 +1,9 @@
+Robot Window session
+URL: http://localhost:1234/robot_windows/group2_navigation_map/group2_navigation_map.html?name=vehicle
+Start profile: vision_default (G_V_C_1_2:F0)
+Selected destination: EXIT_G_V_D_4_5 (Exit 6)
+Associated bay: PARK_G_V_D_4_5_L_04
+Final status: PARKED
+Final phase: PARK_COMPLETE
+Final detail: Destination EXIT_G_V_D_4_5 · Phase PARK_COMPLETE · Path none — parked in the declared bay; restart requires a simulator reset
+Map speed at completion: 0 km/h

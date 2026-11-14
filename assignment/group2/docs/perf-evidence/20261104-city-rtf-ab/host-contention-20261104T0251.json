@@ -1,0 +1,30 @@
+{
+  "observed_at_local": "2026-11-04T02:51:00+11:00",
+  "observation": "A release-evaluation job owned by another session saturated the host during loop-opt-01.",
+  "total_cpu_percent_samples": [
+    60.3,
+    58.1,
+    58.5
+  ],
+  "logical_cpus": 24,
+  "heavy_processes": [
+    {
+      "pid": 60640,
+      "command": "python.exe runs/threelane_dashed_release_r3/baseline/eval_baseline.py ...",
+      "started": "2026-11-04T02:26:40",
+      "cpu_percent_of_one_core": 914
+    },
+    {
+      "pid": 60100,
+      "command": "python.exe examples/webots_demo/tools/audit_road_masks_by_distance.py --run ... --vehicle-to-ground",
+      "started": "2026-11-04T02:04:52",
+      "note": "~0.6 core, present during the gate runs as well"
+    }
+  ],
+  "effect_on_runs": {
+    "run": "loop-opt-01",
+    "symptom": "profile windows measured 0.62-0.74 interval RTF while the wall clock advanced ~20x slower: the GPU stayed at 210 MHz / 14% and the Webots controller received ~20% of one core",
+    "verdict": "discarded, not evidence"
+  },
+  "decision": "no RTF number is reported from any run taken while the host was contended"
+}

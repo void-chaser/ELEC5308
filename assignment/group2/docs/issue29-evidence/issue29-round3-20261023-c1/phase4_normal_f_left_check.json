@@ -1,0 +1,72 @@
+{
+  "run": "docs/issue29-evidence/issue29-round3-20261023-c1/phase4-normal-F-left-run",
+  "console_verdict": {
+    "output": "D:\\Projects\\26-S2-Assignment2-Group2\\docs\\issue29-evidence\\issue29-round3-20261023-c1\\phase4-normal-F-left-run",
+    "status": "FINAL_PASS",
+    "scenario_id": "normal_F_left",
+    "bounded_runner_exit_code": 0,
+    "final_analysis_status": "PASS",
+    "assertions": [
+      {
+        "assertion": "expected_edge_in_a_star_route",
+        "checker": "preflight_and_actual_route:exact_edge_identity",
+        "status": "PASS"
+      },
+      {
+        "assertion": "exact_permission_identity",
+        "checker": "actual_route+map+trace:permission_record_hash_and_scope",
+        "status": "PASS"
+      },
+      {
+        "assertion": "lane_change_complete",
+        "checker": "ego_trace:matching_completion_feedback",
+        "status": "PASS"
+      }
+    ]
+  },
+  "runner_exit_code": 0,
+  "analyzer": {
+    "status": "PASS",
+    "safety_status": "PASS",
+    "invariant_violation_count": 0,
+    "sample_count": 4500
+  },
+  "verifier": {
+    "status": "PASS",
+    "complete": true,
+    "completion_time_s": 33.67
+  },
+  "trace": {
+    "rows": 4500,
+    "zero_speed_cycles": 0,
+    "zero_cycle_details": [],
+    "hold_cycles": 0,
+    "completion_window_cycles": 201,
+    "completion_window_stops": [],
+    "range_fusion_cycles": 4300,
+    "range_fusion_fields_complete": 4300,
+    "range_fusion_totals": {
+      "associated_detections": 410,
+      "unassociated_camera_detections": 2931,
+      "dropped_detections": 410,
+      "lidar_only_count": 0
+    }
+  },
+  "timing": {
+    "wall_time_s": 195.99303126335144,
+    "simulation_time_s": 45.0,
+    "realtime_factor": 0.22960000011191475,
+    "round2_realtime_factor": 0.204
+  },
+  "checks": {
+    "runner_final_pass_exit_zero": true,
+    "analyzer_pass_zero_invariants": true,
+    "verifier_complete": true,
+    "completion_window_no_stop_no_hold": true,
+    "no_hold_in_run": true,
+    "no_zero_speed_obstacle_cycles": true,
+    "range_fusion_in_trace": true,
+    "no_slowdown_against_round2": true
+  },
+  "overall": true
+}

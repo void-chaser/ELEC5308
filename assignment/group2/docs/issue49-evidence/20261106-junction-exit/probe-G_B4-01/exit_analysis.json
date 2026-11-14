@@ -1,0 +1,115 @@
+{
+  "checks": {
+    "channels": {
+      "lidar": true,
+      "lidar_enabled": true,
+      "lights": true,
+      "objects": true,
+      "obstacle_decisions": true,
+      "status": "PASS"
+    },
+    "connectivity": {
+      "planned": [
+        "G_B4:X06825087"
+      ],
+      "required": [],
+      "required_present": true,
+      "status": "FAIL",
+      "windows": [
+        {
+          "action": "straight",
+          "connector_id": "G_B4:X06825087",
+          "entered": true,
+          "entry_station_m": 35.441900000000004,
+          "exit_station_m": 81.63531194014287,
+          "junction_id": "G_B4",
+          "left": false,
+          "passed": false,
+          "station_coverage": 0.024,
+          "traverse_frames": 2007
+        }
+      ]
+    },
+    "exit_handover": {
+      "connectors": [
+        {
+          "connector_id": "G_B4:X06825087",
+          "exit_lane_id": "G_H_4_B_C:F0",
+          "exit_lane_match_frames": 0,
+          "first_vision_distance_past_m": null,
+          "first_vision_time_past_s": null,
+          "passed": false,
+          "reacquire_frames": 0,
+          "vision_stable_frames": 0
+        }
+      ],
+      "status": "FAIL"
+    },
+    "final": {
+      "effective_stop_reason": "traverse_timeout",
+      "expected_state": false,
+      "failure": {
+        "at_s": 29.87,
+        "connector_id": "G_B4:X06825087",
+        "detail": {
+          "elapsed_s": 20.009999999999998
+        },
+        "junction_id": "G_B4",
+        "lateral_m": -0.02387313239114519,
+        "phase_before": "JUNCTION_TRAVERSE",
+        "reason": "traverse_timeout",
+        "station_m": 19.51956497190514
+      },
+      "no_failure": false,
+      "no_unexpected_stop": true,
+      "state": "ERROR",
+      "status": "FAIL"
+    },
+    "merge": {
+      "merge_yield_frames": 0,
+      "note": "a clear merge lane must not hold; a held run is reported, not failed",
+      "status": "PASS"
+    },
+    "motion": {
+      "braking_samples": 879,
+      "emergency_samples": 0,
+      "legal_wait_total_s": 0.06,
+      "max_speed_mps": 4.827,
+      "moving_samples": 612,
+      "moving_time_s": 6.12,
+      "route_length_m": 108.378,
+      "sample_period_s": 0.01,
+      "samples": 3019,
+      "status": "PASS",
+      "stopped_samples": 2349,
+      "stopped_time_s": 23.49,
+      "t_first": 0.01,
+      "t_last": 30.19
+    },
+    "provenance": {
+      "candidate_commit": "e721221065ffe979d9fbcab6ccb4a73c7bd6284b",
+      "config_hashed": true,
+      "graph_file_hashed": true,
+      "monitor_reason": "terminal state ERROR",
+      "records_present": true,
+      "source_clean": true,
+      "source_unchanged": true,
+      "status": "PASS",
+      "t_last": 30.19,
+      "wall_duration_s": 43.104
+    },
+    "sources": {
+      "forbidden": [],
+      "sources": [
+        "ego_corridor",
+        "junction_connector",
+        "junction_exit_lane",
+        "none"
+      ],
+      "status": "PASS"
+    }
+  },
+  "overall": "FAIL",
+  "run_dir": "docs\\issue49-evidence\\20261106-junction-exit\\probe-G_B4-01",
+  "schema": "junction_exit_run_analysis/v1"
+}

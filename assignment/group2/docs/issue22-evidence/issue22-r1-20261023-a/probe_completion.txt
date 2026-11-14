@@ -1,0 +1,4 @@
+complete True feedback t 33.67 stable span 11.329999999999998 stable window [33.67, 45.0]
+accept rows 1 edge 1:13:G_V_B_2_3:F0:00015->G_V_B_2_3:F1:00017:change_left
+first acceptance t 25.88 count 1
+executing from 25.88 to 33.660000000000004 rows 779

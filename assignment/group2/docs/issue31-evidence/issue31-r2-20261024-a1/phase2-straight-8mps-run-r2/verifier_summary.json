@@ -1,0 +1,37 @@
+{
+ "issue": 22,
+ "run_id": "60345fa4a932473d9bd0e68990f37b67",
+ "scenario_id": "straight_080mps_F0",
+ "status": "PASS",
+ "runtime_status": "RUN",
+ "preflight_check_result": "CHECKED",
+ "expected_gate_branch": "planner_accepted_exact_edge",
+ "expected_gate_branch_observed_by_log_or_oracle": true,
+ "scene_loaded_and_supervisor_started": true,
+ "camera_frame_received_by_production_pipeline": true,
+ "production_perception_initialized": true,
+ "lane_change_completion_oracle": {
+  "route_contains_exact_edge": true,
+  "route_epoch": 1,
+  "edge_key": "1:1:G_V_D_4_5:F1:00020->G_V_D_4_5:F0:00022:change_right",
+  "exact_edge_acceptance_rows": 1,
+  "acceptance_precedes_completion_feedback": true,
+  "identity_completion_feedback_rows": 2,
+  "identity_completion_feedback_time_s": 7.82,
+  "post_feedback_trace_rows": 1719,
+  "stable_target_lane_samples": 1719,
+  "stable_target_lane_span_s": 17.18,
+  "max_stable_lateral_error_m": 0.07847377621092733,
+  "stable_sample_gap_limit_s": 0.12,
+  "stable_window_model": "continuous original trace order; exact edge/epoch, IDLE, lateral bound, increasing nonnegative time, bounded sample gap",
+  "complete": true
+ },
+ "independent_traffic_geometry_oracle": {
+  "sample_count": 582,
+  "packet_correlated_trace_row_count": 582,
+  "expected_actor_id": "GRID_PARKED_001",
+  "expected_front_and_rear_ids_observed": false,
+  "packet_target_lane_membership_sample_count": 2500,
+  "expected_adjacent_actor_excluded_from_target_lane": false
+ }
+}

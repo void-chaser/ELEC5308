@@ -1,0 +1,452 @@
+{
+  "mode": "stop",
+  "destination": "EXIT_G_V_B_1_2",
+  "url": "http://127.0.0.1:1234/robot_windows/group2_navigation_map/group2_navigation_map.html?name=vehicle",
+  "samples": [
+    {
+      "at": "2026-11-06T12:41:47.209Z",
+      "label": "driving",
+      "status": "DRIVING",
+      "detail": "Destination EXIT_G_V_B_1_2 · Phase ROAD_LANE_KEEP · Path ego_corridor"
+    },
+    {
+      "at": "2026-11-06T12:41:53.260Z",
+      "label": "stopped",
+      "status": "DRIVING",
+      "detail": "STOP requested; waiting for vehicle controller."
+    },
+    {
+      "at": "2026-11-06T12:41:55.265Z",
+      "label": "stopped",
+      "status": "STOPPED",
+      "detail": "Destination EXIT_G_V_B_1_2 · Phase STOP · Path none — operator_stop"
+    }
+  ],
+  "screenshots": [
+    "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261106-ui\\ui-stop-v2\\01-ready.png",
+    "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261106-ui\\ui-stop-v2\\02-go-clicked.png",
+    "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261106-ui\\ui-stop-v2\\03-driving.png",
+    "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261106-ui\\ui-stop-v2\\04-stopped.png",
+    "D:\\Projects\\ELEC5308_Assignment2\\26-S2-Assignment2-Group2\\docs\\issue49-evidence\\20261106-ui\\ui-stop-v2\\05-late-go.png"
+  ],
+  "menu": [
+    {
+      "text": "Select a supported destination...",
+      "value": "",
+      "disabled": false,
+      "group": null
+    },
+    {
+      "text": "D1 u00b7 EXIT_G_V_B_1_2 (old Exit 1)",
+      "value": "EXIT_G_V_B_1_2",
+      "disabled": false,
+      "group": "Original city exits (EXIT_*)"
+    },
+    {
+      "text": "D2 u00b7 EXIT_G_V_B_4_5 (old Exit 2)",
+      "value": "EXIT_G_V_B_4_5",
+      "disabled": false,
+      "group": "Original city exits (EXIT_*)"
+    },
+    {
+      "text": "D3 u00b7 EXIT_G_V_C_4_5 (old Exit 4)",
+      "value": "EXIT_G_V_C_4_5",
+      "disabled": false,
+      "group": "Original city exits (EXIT_*)"
+    },
+    {
+      "text": "D4 u00b7 EXIT_G_V_D_1_2 (old Exit 5)",
+      "value": "EXIT_G_V_D_1_2",
+      "disabled": false,
+      "group": "Original city exits (EXIT_*)"
+    },
+    {
+      "text": "D5 u00b7 EXIT_G_V_D_4_5 (old Exit 6)",
+      "value": "EXIT_G_V_D_4_5",
+      "disabled": false,
+      "group": "Original city exits (EXIT_*)"
+    },
+    {
+      "text": "D6 u00b7 EXIT_G_H_2_A_B (old Exit 7)",
+      "value": "EXIT_G_H_2_A_B",
+      "disabled": false,
+      "group": "Original city exits (EXIT_*)"
+    },
+    {
+      "text": "D7 u00b7 EXIT_G_H_2_D_E (old Exit 8)",
+      "value": "EXIT_G_H_2_D_E",
+      "disabled": false,
+      "group": "Original city exits (EXIT_*)"
+    },
+    {
+      "text": "D8 u00b7 EXIT_G_H_3_A_B (old Exit 9)",
+      "value": "EXIT_G_H_3_A_B",
+      "disabled": false,
+      "group": "Original city exits (EXIT_*)"
+    },
+    {
+      "text": "D9 u00b7 EXIT_G_H_3_D_E (old Exit 10)",
+      "value": "EXIT_G_H_3_D_E",
+      "disabled": false,
+      "group": "Original city exits (EXIT_*)"
+    },
+    {
+      "text": "D10 u00b7 EXIT_G_H_4_A_B (old Exit 11)",
+      "value": "EXIT_G_H_4_A_B",
+      "disabled": false,
+      "group": "Original city exits (EXIT_*)"
+    },
+    {
+      "text": "D11 u00b7 EXIT_G_H_4_D_E (old Exit 12)",
+      "value": "EXIT_G_H_4_D_E",
+      "disabled": false,
+      "group": "Original city exits (EXIT_*)"
+    },
+    {
+      "text": "Straight through G_C2, stop on the exit lane — plan_only_not_drive_verified",
+      "value": "C2_STRAIGHT",
+      "disabled": true,
+      "group": "Unavailable (not selectable)"
+    },
+    {
+      "text": "Right at G_C2 onto G_H_2_C_D — plan_only_not_drive_verified",
+      "value": "C2_RIGHT",
+      "disabled": true,
+      "group": "Unavailable (not selectable)"
+    },
+    {
+      "text": "G_C2 straight then G_C3 right — plan_only_not_drive_verified",
+      "value": "C3_RIGHT",
+      "disabled": true,
+      "group": "Unavailable (not selectable)"
+    },
+    {
+      "text": "Left exit B2 via the legal C2->C3->D3->D2->C2 detour — plan_only_not_drive_verified",
+      "value": "LEFT_EXIT_DETOUR",
+      "disabled": true,
+      "group": "Unavailable (not selectable)"
+    },
+    {
+      "text": "Park: G_V_D_3_4 left kerb, bay 0 — not validated for this delivery",
+      "value": "PARK_G_V_D_3_4_L_00",
+      "disabled": true,
+      "group": "Unavailable (not selectable)"
+    },
+    {
+      "text": "Park: G_V_D_3_4 left kerb, bay 1 — occupied",
+      "value": "PARK_G_V_D_3_4_L_01",
+      "disabled": true,
+      "group": "Unavailable (not selectable)"
+    },
+    {
+      "text": "Park: G_V_D_3_4 left kerb, bay 2 — approach blocked",
+      "value": "PARK_G_V_D_3_4_L_02",
+      "disabled": true,
+      "group": "Unavailable (not selectable)"
+    },
+    {
+      "text": "Park: G_V_D_3_4 left kerb, bay 3 — plan_only_not_drive_verified",
+      "value": "PARK_G_V_D_3_4_L_03",
+      "disabled": true,
+      "group": "Unavailable (not selectable)"
+    },
+    {
+      "text": "Park: G_V_D_3_4 left kerb, bay 4 — occupied",
+      "value": "PARK_G_V_D_3_4_L_04",
+      "disabled": true,
+      "group": "Unavailable (not selectable)"
+    },
+    {
+      "text": "Park: G_V_D_3_4 left kerb, bay 5 — approach blocked",
+      "value": "PARK_G_V_D_3_4_L_05",
+      "disabled": true,
+      "group": "Unavailable (not selectable)"
+    }
+  ],
+  "ready": {
+    "status": "WAITING_FOR_DESTINATION",
+    "detail": "Path none"
+  },
+  "go_click": "clicked",
+  "stop_click": "clicked",
+  "stopped": {
+    "status": "STOPPED",
+    "detail": "Destination EXIT_G_V_B_1_2 · Phase STOP · Path none — operator_stop",
+    "options": [
+      {
+        "text": "Select a supported destination...",
+        "value": "",
+        "disabled": false,
+        "group": null
+      },
+      {
+        "text": "D1 u00b7 EXIT_G_V_B_1_2 (old Exit 1)",
+        "value": "EXIT_G_V_B_1_2",
+        "disabled": false,
+        "group": "Original city exits (EXIT_*)"
+      },
+      {
+        "text": "D2 u00b7 EXIT_G_V_B_4_5 (old Exit 2)",
+        "value": "EXIT_G_V_B_4_5",
+        "disabled": false,
+        "group": "Original city exits (EXIT_*)"
+      },
+      {
+        "text": "D3 u00b7 EXIT_G_V_C_4_5 (old Exit 4)",
+        "value": "EXIT_G_V_C_4_5",
+        "disabled": false,
+        "group": "Original city exits (EXIT_*)"
+      },
+      {
+        "text": "D4 u00b7 EXIT_G_V_D_1_2 (old Exit 5)",
+        "value": "EXIT_G_V_D_1_2",
+        "disabled": false,
+        "group": "Original city exits (EXIT_*)"
+      },
+      {
+        "text": "D5 u00b7 EXIT_G_V_D_4_5 (old Exit 6)",
+        "value": "EXIT_G_V_D_4_5",
+        "disabled": false,
+        "group": "Original city exits (EXIT_*)"
+      },
+      {
+        "text": "D6 u00b7 EXIT_G_H_2_A_B (old Exit 7)",
+        "value": "EXIT_G_H_2_A_B",
+        "disabled": false,
+        "group": "Original city exits (EXIT_*)"
+      },
+      {
+        "text": "D7 u00b7 EXIT_G_H_2_D_E (old Exit 8)",
+        "value": "EXIT_G_H_2_D_E",
+        "disabled": false,
+        "group": "Original city exits (EXIT_*)"
+      },
+      {
+        "text": "D8 u00b7 EXIT_G_H_3_A_B (old Exit 9)",
+        "value": "EXIT_G_H_3_A_B",
+        "disabled": false,
+        "group": "Original city exits (EXIT_*)"
+      },
+      {
+        "text": "D9 u00b7 EXIT_G_H_3_D_E (old Exit 10)",
+        "value": "EXIT_G_H_3_D_E",
+        "disabled": false,
+        "group": "Original city exits (EXIT_*)"
+      },
+      {
+        "text": "D10 u00b7 EXIT_G_H_4_A_B (old Exit 11)",
+        "value": "EXIT_G_H_4_A_B",
+        "disabled": false,
+        "group": "Original city exits (EXIT_*)"
+      },
+      {
+        "text": "D11 u00b7 EXIT_G_H_4_D_E (old Exit 12)",
+        "value": "EXIT_G_H_4_D_E",
+        "disabled": false,
+        "group": "Original city exits (EXIT_*)"
+      },
+      {
+        "text": "Straight through G_C2, stop on the exit lane — plan_only_not_drive_verified",
+        "value": "C2_STRAIGHT",
+        "disabled": true,
+        "group": "Unavailable (not selectable)"
+      },
+      {
+        "text": "Right at G_C2 onto G_H_2_C_D — plan_only_not_drive_verified",
+        "value": "C2_RIGHT",
+        "disabled": true,
+        "group": "Unavailable (not selectable)"
+      },
+      {
+        "text": "G_C2 straight then G_C3 right — plan_only_not_drive_verified",
+        "value": "C3_RIGHT",
+        "disabled": true,
+        "group": "Unavailable (not selectable)"
+      },
+      {
+        "text": "Left exit B2 via the legal C2->C3->D3->D2->C2 detour — plan_only_not_drive_verified",
+        "value": "LEFT_EXIT_DETOUR",
+        "disabled": true,
+        "group": "Unavailable (not selectable)"
+      },
+      {
+        "text": "Park: G_V_D_3_4 left kerb, bay 0 — not validated for this delivery",
+        "value": "PARK_G_V_D_3_4_L_00",
+        "disabled": true,
+        "group": "Unavailable (not selectable)"
+      },
+      {
+        "text": "Park: G_V_D_3_4 left kerb, bay 1 — occupied",
+        "value": "PARK_G_V_D_3_4_L_01",
+        "disabled": true,
+        "group": "Unavailable (not selectable)"
+      },
+      {
+        "text": "Park: G_V_D_3_4 left kerb, bay 2 — approach blocked",
+        "value": "PARK_G_V_D_3_4_L_02",
+        "disabled": true,
+        "group": "Unavailable (not selectable)"
+      },
+      {
+        "text": "Park: G_V_D_3_4 left kerb, bay 3 — plan_only_not_drive_verified",
+        "value": "PARK_G_V_D_3_4_L_03",
+        "disabled": true,
+        "group": "Unavailable (not selectable)"
+      },
+      {
+        "text": "Park: G_V_D_3_4 left kerb, bay 4 — occupied",
+        "value": "PARK_G_V_D_3_4_L_04",
+        "disabled": true,
+        "group": "Unavailable (not selectable)"
+      },
+      {
+        "text": "Park: G_V_D_3_4 left kerb, bay 5 — approach blocked",
+        "value": "PARK_G_V_D_3_4_L_05",
+        "disabled": true,
+        "group": "Unavailable (not selectable)"
+      }
+    ],
+    "manual": "EXIT_G_V_B_1_2"
+  },
+  "late_go_click": "clicked",
+  "late_go": {
+    "status": "STOPPED",
+    "detail": "Destination EXIT_G_V_B_1_2 · Phase STOP · Path none — operator_stop",
+    "options": [
+      {
+        "text": "Select a supported destination...",
+        "value": "",
+        "disabled": false,
+        "group": null
+      },
+      {
+        "text": "D1 u00b7 EXIT_G_V_B_1_2 (old Exit 1)",
+        "value": "EXIT_G_V_B_1_2",
+        "disabled": false,
+        "group": "Original city exits (EXIT_*)"
+      },
+      {
+        "text": "D2 u00b7 EXIT_G_V_B_4_5 (old Exit 2)",
+        "value": "EXIT_G_V_B_4_5",
+        "disabled": false,
+        "group": "Original city exits (EXIT_*)"
+      },
+      {
+        "text": "D3 u00b7 EXIT_G_V_C_4_5 (old Exit 4)",
+        "value": "EXIT_G_V_C_4_5",
+        "disabled": false,
+        "group": "Original city exits (EXIT_*)"
+      },
+      {
+        "text": "D4 u00b7 EXIT_G_V_D_1_2 (old Exit 5)",
+        "value": "EXIT_G_V_D_1_2",
+        "disabled": false,
+        "group": "Original city exits (EXIT_*)"
+      },
+      {
+        "text": "D5 u00b7 EXIT_G_V_D_4_5 (old Exit 6)",
+        "value": "EXIT_G_V_D_4_5",
+        "disabled": false,
+        "group": "Original city exits (EXIT_*)"
+      },
+      {
+        "text": "D6 u00b7 EXIT_G_H_2_A_B (old Exit 7)",
+        "value": "EXIT_G_H_2_A_B",
+        "disabled": false,
+        "group": "Original city exits (EXIT_*)"
+      },
+      {
+        "text": "D7 u00b7 EXIT_G_H_2_D_E (old Exit 8)",
+        "value": "EXIT_G_H_2_D_E",
+        "disabled": false,
+        "group": "Original city exits (EXIT_*)"
+      },
+      {
+        "text": "D8 u00b7 EXIT_G_H_3_A_B (old Exit 9)",
+        "value": "EXIT_G_H_3_A_B",
+        "disabled": false,
+        "group": "Original city exits (EXIT_*)"
+      },
+      {
+        "text": "D9 u00b7 EXIT_G_H_3_D_E (old Exit 10)",
+        "value": "EXIT_G_H_3_D_E",
+        "disabled": false,
+        "group": "Original city exits (EXIT_*)"
+      },
+      {
+        "text": "D10 u00b7 EXIT_G_H_4_A_B (old Exit 11)",
+        "value": "EXIT_G_H_4_A_B",
+        "disabled": false,
+        "group": "Original city exits (EXIT_*)"
+      },
+      {
+        "text": "D11 u00b7 EXIT_G_H_4_D_E (old Exit 12)",
+        "value": "EXIT_G_H_4_D_E",
+        "disabled": false,
+        "group": "Original city exits (EXIT_*)"
+      },
+      {
+        "text": "Straight through G_C2, stop on the exit lane — plan_only_not_drive_verified",
+        "value": "C2_STRAIGHT",
+        "disabled": true,
+        "group": "Unavailable (not selectable)"
+      },
+      {
+        "text": "Right at G_C2 onto G_H_2_C_D — plan_only_not_drive_verified",
+        "value": "C2_RIGHT",
+        "disabled": true,
+        "group": "Unavailable (not selectable)"
+      },
+      {
+        "text": "G_C2 straight then G_C3 right — plan_only_not_drive_verified",
+        "value": "C3_RIGHT",
+        "disabled": true,
+        "group": "Unavailable (not selectable)"
+      },
+      {
+        "text": "Left exit B2 via the legal C2->C3->D3->D2->C2 detour — plan_only_not_drive_verified",
+        "value": "LEFT_EXIT_DETOUR",
+        "disabled": true,
+        "group": "Unavailable (not selectable)"
+      },
+      {
+        "text": "Park: G_V_D_3_4 left kerb, bay 0 — not validated for this delivery",
+        "value": "PARK_G_V_D_3_4_L_00",
+        "disabled": true,
+        "group": "Unavailable (not selectable)"
+      },
+      {
+        "text": "Park: G_V_D_3_4 left kerb, bay 1 — occupied",
+        "value": "PARK_G_V_D_3_4_L_01",
+        "disabled": true,
+        "group": "Unavailable (not selectable)"
+      },
+      {
+        "text": "Park: G_V_D_3_4 left kerb, bay 2 — approach blocked",
+        "value": "PARK_G_V_D_3_4_L_02",
+        "disabled": true,
+        "group": "Unavailable (not selectable)"
+      },
+      {
+        "text": "Park: G_V_D_3_4 left kerb, bay 3 — plan_only_not_drive_verified",
+        "value": "PARK_G_V_D_3_4_L_03",
+        "disabled": true,
+        "group": "Unavailable (not selectable)"
+      },
+      {
+        "text": "Park: G_V_D_3_4 left kerb, bay 4 — occupied",
+        "value": "PARK_G_V_D_3_4_L_04",
+        "disabled": true,
+        "group": "Unavailable (not selectable)"
+      },
+      {
+        "text": "Park: G_V_D_3_4 left kerb, bay 5 — approach blocked",
+        "value": "PARK_G_V_D_3_4_L_05",
+        "disabled": true,
+        "group": "Unavailable (not selectable)"
+      }
+    ],
+    "manual": "EXIT_G_V_B_1_2"
+  },
+  "late_go_refused": false
+}

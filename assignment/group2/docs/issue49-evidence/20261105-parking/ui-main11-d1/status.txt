@@ -1,0 +1,10 @@
+Robot Window session
+URL: http://localhost:1234/robot_windows/group2_navigation_map/group2_navigation_map.html?name=vehicle
+Start profile: vision_default (G_V_C_1_2:F0)
+Invalid manual input before GO: EXIT_G_V_C_1_2 (retained C12, not a main destination)
+Invalid input result: request refused; state remains WAITING_FOR_DESTINATION; no route/plan accepted
+Selected: D1 · EXIT_G_V_B_1_2 (old Exit 1)
+Associated bay: PARK_G_V_B_1_2_R_04
+Final status: PARKED
+Final phase: PARK_COMPLETE
+Final detail: Destination EXIT_G_V_B_1_2 · Phase PARK_COMPLETE · Path none — parked in the declared bay; restart requires a simulator reset

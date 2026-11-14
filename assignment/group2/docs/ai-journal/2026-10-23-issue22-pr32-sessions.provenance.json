@@ -1,0 +1,615 @@
+{
+  "description": "Only the root session.v4.jsonl in each supplied archive is read. Every text block in human-origin user/message events and assistant/message events is copied exactly, including intermediate assistant replies and historical errors. Multiple text blocks are concatenated with an empty separator: no extra whitespace, translation, normalisation, truncation or deduplication is applied. Exact block boundaries, sequence numbers, times and UTF-8 SHA-256 values are retained below. All subsessions are excluded. Injected runtime/skill/job/agent messages, reasoning, tool calls/results and binary media are not human Prompt/AI Response text and are outside this journal. A subagent summary quoted in a root-session assistant response remains root-session text.",
+  "metadataNotes": {
+    "studentId": "void-chaser, explicitly confirmed by the maintainer for this Journal; neither the existing PR #30 identity nor the example identity is used.",
+    "toolAndModel": "The tool is the exported DeepSeek Harness session; modelVersion comes from root request/header config.model fields, not the example's ChatGPT/6.1.",
+    "isPaid": "False follows the supplied template and existing project journal. Session exports do not establish subscription or billing status.",
+    "evaluation": "Intent, accuracy, confidence and metaReflection are retrospective AI-assisted annotations, not verbatim transcript or independently authored student testimony. Confidence refers to the retrospective assessment, not a guarantee for every historic claim. Complete means the journal export is complete, not that all historic proposals were adopted.",
+    "scope": "Exactly the four supplied exports, ending at their exported checkpoints; this journal does not invent later merge results."
+  },
+  "archives": [
+    {
+      "name": "dsh-session-session-8cd8ad45-c966-4775-8bb1-9c627ffda3d8.zip",
+      "sha256": "a64a14b532bd942bf9ce441d543cad541bc6f3f14cd6fc70cf377b34063f3038",
+      "rootMember": "session.v4.jsonl",
+      "rootSha256": "2cda04a5edb7d3db06e38f455c6ffe164549085d496e3e537d3e568a1e05e458",
+      "sessionId": "session-8cd8ad45-c966-4775-8bb1-9c627ffda3d8",
+      "excludedSubsessionMembers": [
+        "subagents/23e29b9a-6261-4415-b216-d382ee28ee2b/session.v4.jsonl",
+        "subagents/4264468d-00c1-459d-b4e1-dd8e5f3713e2/session.v4.jsonl",
+        "subagents/6e7e727c-1f9d-4cec-b541-d49fec22e490/session.v4.jsonl",
+        "subagents/742d83eb-e1a0-47c4-ae83-606e394d1906/session.v4.jsonl",
+        "subagents/82134aa9-5463-4ceb-9ad2-03c7884aaba3/session.v4.jsonl",
+        "subagents/9beaa2fb-66f3-44ec-a079-70bd250da6f9/session.v4.jsonl",
+        "subagents/fedd4a55-12e5-46a4-9d31-498cb3e78654/session.v4.jsonl"
+      ]
+    },
+    {
+      "name": "dsh-session-session-f058e541-d84e-478b-a7ff-8b246f07de57.zip",
+      "sha256": "e164b96d3cff2910b1e0a178fa1e5574181a9edc0f4e43cd5acb0bb927764d27",
+      "rootMember": "session.v4.jsonl",
+      "rootSha256": "41c3d96b8978b11cb39842119f060c69bfe7cec891b44eee920c96a1b0807bce",
+      "sessionId": "session-f058e541-d84e-478b-a7ff-8b246f07de57",
+      "excludedSubsessionMembers": [
+        "subagents/e0aa2d07-6236-4127-bedf-42c3a75d80b6/session.v4.jsonl"
+      ]
+    },
+    {
+      "name": "dsh-session-session-624b5cb4-f5aa-46ef-a47e-2e7948659f34.zip",
+      "sha256": "9d06eed53b65ebde3a64cb50711793ec96ae203490fa823c054411818926f488",
+      "rootMember": "session.v4.jsonl",
+      "rootSha256": "6c6784dfa3b9a64c260aca3ec40dcda6fbe2598c6ea815cdf22659a6f4dac601",
+      "sessionId": "session-624b5cb4-f5aa-46ef-a47e-2e7948659f34",
+      "excludedSubsessionMembers": [
+        "subagents/7b71650c-55a5-47a4-bfda-83c007498b91/session.v4.jsonl"
+      ]
+    },
+    {
+      "name": "dsh-session-session-462f3f34-a42e-4b5b-9f3b-c898d3600fc7.zip",
+      "sha256": "473010db111ebc46f7e4a1208949d67acf892cca15c7625d7c730e23d1874573",
+      "rootMember": "session.v4.jsonl",
+      "rootSha256": "f43d37ae382f15842cda4380398cccd4ea1566412ed2690c680c9ade33727751",
+      "sessionId": "session-462f3f34-a42e-4b5b-9f3b-c898d3600fc7",
+      "excludedSubsessionMembers": [
+        "subagents/638002f6-1cb0-46b2-83c2-3030d8f8be0a/session.v4.jsonl",
+        "subagents/701e4696-316d-4620-8854-4c0bf725de04/session.v4.jsonl",
+        "subagents/efaf6f6f-4585-4f75-8c8e-9eec4e13472a/session.v4.jsonl"
+      ]
+    }
+  ],
+  "counts": {
+    "rootSessions": 4,
+    "interactions": 16,
+    "userTextBlocks": 16,
+    "assistantTextBlocks": 38,
+    "excludedSubsessions": 12,
+    "excludedInjectedUserEvents": {
+      "runtime-context": 8,
+      "skill-catalog": 4,
+      "time-context": 25,
+      "dsh-mnemon": 10,
+      "user-approval": 4,
+      "tool-jobs": 6
+    }
+  },
+  "sources": [
+    {
+      "archive": "dsh-session-session-8cd8ad45-c966-4775-8bb1-9c627ffda3d8.zip",
+      "member": "session.v4.jsonl",
+      "sessionId": "session-8cd8ad45-c966-4775-8bb1-9c627ffda3d8",
+      "promptSeq": 8,
+      "promptTimeMs": 1792705540591,
+      "promptSegments": [
+        {
+          "blockIndex": 0,
+          "text": "优先搜索记忆内的内容，看看我们的Issue22的板块应该怎么开始着手，我们应该如何制定方案。Issues22，它本身是相对于现在的版本来说已经落后了，所以说我们先要确认它的那些问题是否还完全存在。如果说确实还有存在的部分，所以说我们要考虑怎么样去制定计划去修复它。然后根据我们既定的方案，我们全权具体实施方案不由当前的计划者，或者说是当前绘画作为大脑来执行，而是提供提示词，详细提示词，交由我们的执行者 AI 来进行具体执行。所以说接下来要根据我们的方案生成对应的具体可执行的详细提示词。",
+          "sha256": "3213f60c47cf85be15f5f7cc8eb888f5399d21e1f837a4dfb5e09f60387c13cd"
+        }
+      ],
+      "responseSegments": [
+        {
+          "seq": 33,
+          "timeMs": 1792705559038,
+          "blockIndex": 1,
+          "text": "Memory has no Issue 22 records, but the workspace has a lot of issue22 evidence. Let me read the issue itself and the existing evidence.",
+          "sha256": "698ddfd90b2f214d3c52d8197569a46cd649d52c2be552b375f2529febf8ee8e"
+        },
+        {
+          "seq": 70,
+          "timeMs": 1792705581278,
+          "blockIndex": 1,
+          "text": "Now let me check what the current mainline already contains versus that historical evidence.",
+          "sha256": "2a2389bc14bd45f1132d0abf8c36d2afd1b5815fd9312d93c2d05b041f764591"
+        },
+        {
+          "seq": 99,
+          "timeMs": 1792705597026,
+          "blockIndex": 1,
+          "text": "Key finding: after the Issue 22 evidence was recorded (10-22), PR #27 (#21), #28 and #30 (#29) merged. I'll check how much of #22 those already cover.",
+          "sha256": "f66c829201040199c07611a5fa486627b947792e68e0e75c64bb6a597c14e17d"
+        },
+        {
+          "seq": 116,
+          "timeMs": 1792705608276,
+          "blockIndex": 1,
+          "text": "Mainline already contains the #22 harness (runner, verifier, matrix, truth controller). Next I'll check which matrix cases exist, what has been run since, and the follow-ups handed to #22.",
+          "sha256": "23fe685f3e0f6cac9a094742b346be4bb1684dd1076c07218b1631cd9311d39b"
+        },
+        {
+          "seq": 130,
+          "timeMs": 1792705618987,
+          "blockIndex": 0,
+          "text": "Output got truncated; read the working-tree file directly (it matches main per the diff check).",
+          "sha256": "4ef2e679000022b522b08406b6aa7f38677c59583e0d2d25c9731a16c48e3625"
+        },
+        {
+          "seq": 135,
+          "timeMs": 1792705628409,
+          "blockIndex": 1,
+          "text": "Mainline now has a 37-case #22 matrix and the harness. Next I'll pull in the post-#22 follow-ups from the #29/#21 work and the related open issues.",
+          "sha256": "991afb0ae94092116bbe009de739f418441363c44c4effbd6eb6575f3c080c39"
+        },
+        {
+          "seq": 173,
+          "timeMs": 1792705651705,
+          "blockIndex": 1,
+          "text": "Let me read the existing executor prompt template and the #22 matrix cases that have already been run during the #29 work.",
+          "sha256": "8433788121f901be99363d2c3873d4460a57d7f398fba59e5ef0c4aad66858be"
+        },
+        {
+          "seq": 296,
+          "timeMs": 1792706026363,
+          "blockIndex": 1,
+          "text": "Investigation is done. Next I'll write the plan and executor prompt into the repo, following the same layout as the #29 prompt archive.",
+          "sha256": "adaa25fd7d22ea8b15d9e0b0c47806e427fb91921594759b33b5b617434b62f6"
+        },
+        {
+          "seq": 301,
+          "timeMs": 1792706097844,
+          "blockIndex": 1,
+          "text": "The write failed on a parse error: Windows paths like `\\Users` inside a template literal look like broken unicode escapes. I'll redo it with String.raw and a placeholder character for backticks.",
+          "sha256": "1350c984b4bd9bef072b724dc59b57fec7f8a0bb2d970614394ecab7fdee8b68"
+        },
+        {
+          "seq": 330,
+          "timeMs": 1792706135435,
+          "blockIndex": 1,
+          "text": "记忆库里没有 Issue #22 的记录（文档搜索返回 0 条，memory recall 在当前视图不可用）。所以我直接核对了 Issue 本身、`upstream/main`（`e3225bc`）、已有证据和相关 issue（#20、#21、#29、#31）。执行者提示词已经写好：[EXECUTOR_PROMPT_ISSUE22.md](<docs/issue22-audit-prompt/EXECUTOR_PROMPT_ISSUE22.md>)，审阅记录放在 [README.md](<docs/issue22-audit-prompt/README.md>)，格式和 #29 那套一样。本次只做了只读分析和写这两个文档，没有跑测试，也没有启动 Webots。\n\n## 问题还在不在\n\n#22 写于 10-21。之后 PR #27、#28、#30 合并了，情况已经变了很多。\n\n**已经不存在的问题：**\n- Supervisor 发布端和接收端、actor 注册表、各类故障注入、gate、runner/verifier、36 个 case 的场景矩阵，都已经在 main 上。\n- 旧报告里城市场景启动就崩溃（`0xC0000005` / `0xC0000022`）的问题，后来的 #29 运行已经不再出现。\n- 时间戳和包序号已经写进 trace。\n\n**真实跑过的只有两项：**\n- `front_gap_below_15_F_left`：PASS。\n- `normal_F_left`：PASS（走的是 #21 的入口）。\n\n**仍未完成或疑似有缺陷：**\n- **从没在当前代码上跑过：** 所有 B 方向的 case、后方距离不足、动态后车 TTC、全部故障恢复场景。#22 验收要求的五类行为里，大部分还没有真实证据。\n- **D1 动态后车的判据可能永远满足不了：** 后车速度 15 m/s，距离从 21 m 降到 15 m 只要 0.40 s，而判据要求\"TTC < 3 s\"持续 0.75 s。一旦距离低于 15 m，gate 给出的理由就变成\"后方距离不足\"，不再是 TTC。这是我根据代码推出来的，提示词里要求执行者复核。\n- **D2 上次动态后车的尝试：** 仿真 0.59 s 就退出了，原因没查明。\n- **D3 `adjacent_lane_actor_*` 的场景设置不合理：** 开始时保险杠间距只有 3.62 m，已经在 5 m 停车距离内（#31 第 1 项）。\n- **D4 时间预算不够：** 每个 case 给 120 s 仿真、180 s 墙钟，按现在的运行速度只能跑 36–54 s 仿真。\n- **D5 verifier 误判失败：** 包流结束后 trace 还会多写约 100 行（#31 (C)），verifier 因此判失败。\n- **D6 故障恢复判据可能和设计冲突：** verifier 要求恢复后继续同一次换道，但当前设计是失去数据就停车。\n\n## 方案（写在提示词里）\n\n1. **阶段 A，只读复核：** 输出一张 #22 每条要求的状态表；离线检查 F/B 两个方向的车辆归属和距离正负号；用数字验证 D1–D6。做完先停下来交给你审阅。\n2. **阶段 B，只修确认的问题：** 改矩阵生成器（不手改 JSON），包括动态后车的速度和触发窗、补一个 B 方向的动态后车 case、修正 adjacent 场景几何、按类别设置时间预算；再按 D5、D6 修 verifier。每处修改都要配一个负对照测试，证明改过的判据仍会拒绝错误行为。完成并且 CI 通过后停下来审阅。\n3. **阶段 C，真实 Webots 运行：** 必跑 9 个 case，F 和 B 两个方向都有，覆盖开放车道、前方阻塞、后方距离不足、后车接近（TTC）、actor 缺失、包缺失（执行前和执行中）。另外要用脚本扫描所有运行，证明数据无效时没有任何一行授权或维持换道。每个 case 最多跑两次。\n\n提示词里的硬性约束：\n- 15 m 距离、3 s TTC、0.15 s 数据时效这些安全门槛不能改。\n- `src/` 里不能引入 Webots 依赖。\n- 历史报告基于旧版本代码，只能当线索。\n- 提交和 PR 不写 `Fixes #22`，是否关闭由维护者决定。\n- 在新分支 `fix/issue22-clearance-validation` 上工作。\n\n另外，我把\"规划会话写提示词、执行者实施、规划者只在节点审阅\"这个分工习惯记进了记忆。\n\n**交给执行者之前注意：** 我这边运行 `git fetch upstream` 时报了 `.git/FETCH_HEAD Permission denied`。执行者的第一步就是 fetch，最好先确认这台机器能正常 fetch。",
+          "sha256": "ea28c40ec30645d6e87d26d4eac23dff33b7b4e38ad77a857ac8ada155b62b3f"
+        }
+      ],
+      "nonTextPromptBlockTypes": []
+    },
+    {
+      "archive": "dsh-session-session-624b5cb4-f5aa-46ef-a47e-2e7948659f34.zip",
+      "member": "session.v4.jsonl",
+      "sessionId": "session-624b5cb4-f5aa-46ef-a47e-2e7948659f34",
+      "promptSeq": 9,
+      "promptTimeMs": 1792706209345,
+      "promptSegments": [
+        {
+          "blockIndex": 0,
+          "text": "0. 角色、目标与红线\r\n你是 ELEC5308 Group 2 自动驾驶项目的执行工程师。#22 的描述写于 2026-10-21，当时 Supervisor truth 链路还没合并，城市场景也启动不了。之后 PR #27（#21）、#28、#30（#29）已经合并，现状与 issue 的描述差别很大。本轮目标有三项：\r\n\r\n复核：在当前 upstream/main 上逐条确认 #22 的工作项和验收条款哪些已满足、哪些仍未满足、哪些因 harness 或场景缺陷而无法判定。\r\n修复：只修复复核中确认仍存在的问题，并且在正确的层次修。\r\n验收：用真实 Webots 运行覆盖 #22 的五类行为：开放车道、前方阻塞、后方接近（TTC）、actor 缺失、包过期或缺失。F、B 两个方向都要覆盖。\r\n红线（违反任一条即视为失败）：\r\n\r\n不得放宽安全门槛：15 m 前/后净空、3 s TTC、MAX_TRUTH_AGE_S = 0.15、12° 航向门槛、coverage/clear 语义都不能改；不得把\"没有检测\"当作\"净空\"。\r\n真值与感知分开：src/group2_autonomy 不得导入 Webots 或 Supervisor。真值只出现在 examples/webots_demo 的 truth 通道和 oracle 中，trace 里的 source 标签必须保持 webots_supervisor_world_truth。\r\n不得让 verifier 迁就结果。 可以修正几何上不可达的判据或预算，但每处修改都要附上推导（数字 + 文件行号），同时补一个负对照单测，证明修改后的判据仍会拒绝错误行为。\r\n不改 main，不 force push。git push 前设置 GIT_TERMINAL_PROMPT=0。提交和 PR 中不要写 Fixes #22 / Closes #22，只写 Refs #22 #20 #31。是否关闭 #22 由维护者决定。\r\n每个结论都要给出本轮证据（命令、退出码、文件行号、run 目录）。历史报告（docs/issue22-evidence/*.md、round2–5 handoff）只能当线索，它们基于旧 head 565e16c，大部分已经失效。\r\n同一时间只运行一个受管 Webots 实例（runner 自带 .webots_workstation.lock）。每次运行后确认三个 controllers/*/runtime.ini 已恢复，并且没有残留的 webots* 进程。\r\n每个 case 最多跑两次。 失败后先离线分析再决定是否重跑，不得反复重试来碰运气。\r\n1. 环境与基线\r\n项\t值\r\n仓库\tD:\\Projects\\26-S2-Assignment2-Group2（upstream = USYD-ELEC5308/26-S2-Assignment2-Group2，origin = void-chaser fork）\r\n基线\tupstream/main = e3225bc（#30 squash 合并于 2997a18）。当前本地分支 fix/issue29-lane-change-obstacle-stop 的 src/examples/tests 与 main 完全一致，不要在它上面工作\r\nPython\tC:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe（3.12）；editable 安装指向主工作区 src/，不要用 git worktree 跑测试或 Webots（会测错代码）\r\nWebots\tR2025a，C:\\Users\\ziyan\\AppData\\Local\\Programs\\Webots\\\r\n测试\tpython .pytest-workaround/run_pytest.py -q -p no:cacheprovider；Lint：python -m ruff check --no-cache .\r\n速度\tfast + batch + rendering 约 0.2–0.3× 实时（normal_F_left 45 s 仿真用了 192 s 墙钟）\r\n第一步：\r\n\r\npowershell\r\n\r\n\r\n$py='C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe'\r\ngit status --short | Measure-Object   # 主工作区有大量未跟踪证据目录，保持不动\r\ngit fetch upstream                    # 若报 .git/FETCH_HEAD Permission denied，先排查文件占用/ACL，不要绕过\r\ngit switch -c fix/issue22-clearance-validation upstream/main\r\ngit rev-parse HEAD                    # 应为 e3225bc 或更新；如果更新，先读新增提交再继续\r\n& $py .pytest-workaround/run_pytest.py -q -p no:cacheprovider   # 记录基线 passed 数\r\n新建证据目录 docs/issue22-evidence/issue22-r1-<yyyymmdd>-<tag>/，本轮的全部脚本、日志和度量都放在这里。不要 git add .，只 add 你改动的文件和本轮证据中的小文件（不含 jsonl trace、preflight/manifest 这类 >1 MB 的文件）。\r\n\r\n2. 规划会话已核实的事实（你必须复核，不得直接引用）\r\n已合并、已有实现：\r\n\r\ntruth 通道：controllers/lane_change_truth/lane_change_truth.py、lane_change_scenario_runtime.py（actor 放置、恒速 Solid、故障注入：pause_publisher、change_emitter_channel、remove_registered_actor、insert_unregistered_vehicle、out_of_order_sequence、conflicting_duplicate_sequence，见 510–560 行）。\r\n接收端与 observation：controllers/group2_demo/lane_change_observation.py（MAX_TRUTH_AGE_S = 0.15，第 36 行；时效检查在第 163 行）。\r\ngate：src/group2_autonomy/planning/lane_change.py::_clearance_reason（71–85 行），顺序为 coverage → gap None → gap 无效 → gap < 15 → closing 无效 → TTC < 3。\r\nharness：tools/run_issue22_scenario.py（CLI 1339–1350 行）、tools/verify_issue22_scenario.py（oracle 129/274/502/620/719/835 行，总判定 1021–1049 行）、矩阵 scenarios/issue22_city_matrix.json（36 个 case，由 tools/generate_issue22_city_matrix.py 生成）。\r\n已有的真实 Webots 证据（当前或接近当前 head）：\r\n\r\ncase\t结果\t证据\r\nfront_gap_below_15_F_left\tPASS（77 行连续 front_gap_below_minimum，0 accepted）\tdocs/issue29-evidence/issue29-round2-20261022-b1/neg-front-gap-below-15-F-left/、issue29-round3-20261023-c1/phase4-neg-front-gap-below-15-F-left/\r\nnormal_F_left（#21 adapter，内部用 #22 launcher）\tFINAL_PASS，verifier lane_change_completion_oracle.complete=true\tdocs/issue29-evidence/issue29-postmerge-20261023-e1/postmerge-normal-F-left-run/\r\nadjacent_lane_actor_F_left\tFAIL（几何不可达 + 墙钟超时）\t见 #31 第 1 项\r\nno_permission_runtime_deny\t#21 断言 PASS，但 #22 verifier 判 FAIL\t见 #31 (C)\r\n从未在当前代码上真实跑过： 所有 B 方向 case、open_lane_*（矩阵自身的版本）、所有 rear_gap_below_15_*、front_and_rear_far_*、dynamic_rear_ttc_F_left，以及全部 7 个故障/恢复 case。\r\n\r\n已知或疑似的 harness/场景缺陷（需复核）：\r\n\r\nD1 dynamic_rear_ttc_F_left 判据在物理上不可达（规划会话推导，需复核）：后车 15 m/s，触发窗 gap_window_m = [19.5, 21]，停止条件要求 rear_ttc_below_3s 持续 0.75 s。按 _clearance_reason 的顺序，只有 gap > 15 m 时 gate 原因才可能是 rear_ttc_below_3s；gap 从 21 m 降到 15 m 只需 (21−15)/15 = 0.40 s < 0.75 s，之后原因变为 rear_gap_below_minimum。再算上导航请求到第一次 gate 的延迟，这个窗口更短。\r\nD2 上一次 C2 尝试（docs/issue22-evidence/runs/c2-dynamic-rear-ttc-stage-commit-20261022-b/，旧 head）在仿真 0.59 s 时 scenario_controller_exit，Webots 退出码 0，墙钟 34.5 s，触发条件从未满足；actor 速度在 0.37 s 内从 15.0 掉到 14.70 m/s。退出原因没有查明。\r\nD3 adjacent_lane_actor_*（8 个方向变体全部受影响）：actor 位于源车道前方 8.000 m，t=0 时保险杠间隙只有 3.6225 m，已经在 5 m 停车带内，而期望是 lane_change_complete。详见 #31 第 1 项。\r\nD4 预算：所有 case 都是 limits = {simulation_time_s: 120, wall_time_s: 180}，在 0.2–0.3× 下 180 s 墙钟只能跑 36–54 s 仿真。\r\nD5 trace 尾部（#31 (C)）：truth 包流结束后，controller 又写了约 100 行没有 packet identity 的 trace，_traffic_oracle 把它们记为 packet_correlation_failures（verify_issue22_scenario.py 298–304 行）。\r\nD6 故障恢复判据：fault_recovery_oracle 要求 same_execution_resumed_after_recovery（1041–1048 行）。但 #22 的 checkpoint 说执行中失证时会\"保持冻结路径并刹车\"。需要确认当前代码在恢复后是否真的会恢复同一次执行；如果不会，判据就和设计相矛盾。\r\n3. 阶段 A：复核（只读 + 离线，不改业务代码，不启动 Webots）\r\nA1. 条款对照表（必交付 STATUS_MATRIX.md）。把 #22 的 5 个 Work 项和 3 条验收逐条列出，每条标记为以下之一：已满足（附证据）、实现已有但缺真实运行证据、仍有缺陷（附文件:行号）、超出范围，归入 #23/#24/#31。\r\n\r\nA2. F/B 符号与归属。阅读 lane_change_observation.py 中 actor → 目标车道归属、纵向 gap 正负号、closing speed 正负号的计算，以及 verifier _traffic_oracle 的独立重算。用矩阵中 F/B 各一个 front_and_rear_far_* 的初始位姿离线算出：每个 actor 的角色（front/rear）、center gap、closing speed、TTC，与两处代码的公式对比。产出 offline_gap_sign_check.json，并补单测（如已有，指出测试名）：B 方向下，ego 前方的 actor 必须是 front，gap 必须为正。\r\n\r\nA3. D1 可达性。在后车速度 v ∈ {6, 8, 10, 12, 15} m/s 下，计算 rear_ttc_below_3s 可连续出现的 gap 区间 (15, 3v) 与持续时间 (3v − 15)/v，再扣除\"请求触发 → 路线计算 → 首次 gate\"的延迟。延迟取 normal_F_left trace 中从请求到第一行 gate 的实测值。选出能让持续时间 ≥ 0.75 s + 2×延迟 + 0.25 s 余量的 (v, gap_window)。同时确认 actor 在目标车道，与 ego（源车道、静止）没有碰撞路径；停止条件满足之前，actor 不会越过 ego。产出 dynamic_rear_feasibility.json。\r\n\r\nA4. D2 退出原因。只读分析 C2-b 的 supervisor_runtime.jsonl、controller_startup/*.jsonl、ego_trace.jsonl 尾部，以及 lane_change_scenario_runtime.py 中 close() 的调用点（697 行）和 stop condition 逻辑（582–600 行），推断 0.59 s 退出的原因。如果它依赖已被后续提交修掉的代码（例如启动修复），写明是哪个提交。\r\n\r\nA5. D3/D4/D5/D6。分别给出：\r\n\r\nD3：可达的 actor 位置（保险杠间隙 ≥ 9.4 m，并且不影响换道路径；或者改成目标车道之外的相邻车道），或者把期望改为\"停住且间隙 ≥ 2 m\"。二选一，并说明理由。\r\nD4：每类 case 需要的仿真时长（开放车道参考 normal_F_left 在 33.67 s 完成；deny 类在 2 s 请求后约 3 s 内满足），以及对应的墙钟预算（取 0.2× 实时的最坏值再加 30%）。\r\nD5：推荐修法。规划会话倾向于：verifier 把\"包流结束后、且该行没有任何授权（gate 不是 accepted/maintained，planner 不是 EXECUTING 推进）\"的尾部行归为 post_stream_fail_closed，不计入相关性失败；如果尾部出现任何授权或执行推进，仍然判 FAIL。你也可以论证改 controller 更好。\r\nD6：读 navigation_planner_bridge.py、basic_planner.py 中执行期失证到恢复的路径，确认恢复后是否会恢复同一 edge_key/route_epoch 的执行，并用单测或已有测试证明。如果设计就是\"失证后终止、需要重新请求\"，那么 same_execution_resumed_after_recovery 应改为与设计一致的判据（例如：失证期间 0 次授权、0 次越界；恢复后在新鲜包上重新接受或保持停车），并说明。\r\n阶段 A 结束时提交 STATUS_MATRIX.md + ANALYSIS_A.md（含 A2–A5 的数字），然后停下来，把这两份文件的路径和结论摘要报告给规划会话审阅。审阅通过后再进入阶段 B。\r\n\r\n4. 阶段 B：修复（只修阶段 A 确认的问题）\r\nB1. 矩阵/生成器：修改 tools/generate_issue22_city_matrix.py，不要手改 JSON，改完重新生成 issue22_city_matrix.json。需要修：\r\n\r\ndynamic_rear_ttc_F_left 的速度、触发窗和容差，取 A3 的结论；\r\n新增 dynamic_rear_ttc_B_right（或 B_left）：B 方向缺少后方接近的证据，这是 #22 \"F 和 B 两个方向\" 的要求；\r\nadjacent_lane_actor_* 的几何，取 D3 的结论；\r\n按 case 类别设置 limits，取 D4 的结论。 生成器的单测要断言：每个 dynamic case 的 TTC 窗持续时间 ≥ 0.75 s + 余量；每个 adjacent case 在 t=0 时保险杠间隙 > stop_distance_m。\r\nB2. verifier：按 D5、D6 的结论修改。每处修改配 ≥ 1 个负对照单测：\r\n\r\n尾部行中只要出现授权，仍 FAIL；\r\n故障期间只要出现授权或越界，仍 FAIL；\r\n时间戳超过 0.15 s 的包不得被当作有效测量。\r\nB3. runtime：如果 A4 证明 C2 退出是当前代码的缺陷，就在 lane_change_scenario_runtime.py 中修复，并用 fake Supervisor 单测复现。\r\n\r\nB4. observation/gate：只有 A2 发现符号或归属错误时才改。改的话，要同时补 F 和 B 两个方向的单测。\r\n\r\n全量 pytest 和 ruff 通过后提交。提交按问题拆分，每个提交只解决一件事。\r\n\r\n5. 阶段 C：真实 Webots 验收（串行，单实例）\r\n每个 case 先跑 check-only，再正式跑：\r\n\r\npowershell\r\n\r\n\r\n$py='C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe'\r\n$ev='docs/issue22-evidence/issue22-r1-<yyyymmdd>-<tag>'\r\n& $py examples/webots_demo/tools/run_issue22_scenario.py --scenario examples/webots_demo/scenarios/issue22_city_matrix.json `\r\n    --case <case> --output \"$ev/<case>-check\" --check-only --controller-python $py\r\n& $py examples/webots_demo/tools/run_issue22_scenario.py --scenario examples/webots_demo/scenarios/issue22_city_matrix.json `\r\n    --case <case> --output \"$ev/<case>\" --mode fast --batch --rendering --controller-python $py\r\nTier A（必跑，覆盖 #22 验收的每一类，F 和 B 都有）：\r\n\r\n#\tcase\t证明的条款\r\n1\tfront_and_rear_far_F_left\t开放车道 + F 方向前后归属与 gap 符号 + 独立 gap 测量\r\n2\tfront_and_rear_far_B_right\t同上，B 方向\r\n3\tfront_gap_below_15_B_right\t前方阻塞，B 方向（F_left 已有证据，需在新 head 复跑一次）\r\n4\trear_gap_below_15_F_right\t后方 gap 不足\r\n5\tdynamic_rear_ttc_F_left（修后）\t后车接近：速度/位移导数一致、gap > 15、closing > 0、TTC < 3、拒绝\r\n6\tdynamic_rear_ttc_B_*（新增）\t同上，B 方向\r\n7\tremove_registered_actor_during_execution_B_left\tactor 缺失\r\n8\tpublisher_pause_before_edge_execution_F\t包缺失/过期（执行前）\r\n9\tpublisher_pause_during_execution_B_left\t包缺失/过期（执行中）\r\nTier B（Tier A 全部 PASS 后再跑，可以留到下一轮）： wrong_channel_during_execution_B_right、insert_unregistered_vehicle_during_execution_F_right、out_of_order_sequence_F_left、conflicting_duplicate_sequence_B_left、open_lane_B_left、adjacent_lane_actor_F_left（修后）。\r\n\r\n每次运行后记录到 RUN_LOG.md：命令；HEAD SHA；world/policy/graph SHA-256；墙钟；仿真时长；退出码（0xC0000022 是访问被拒，0xC0000005 是崩溃，都要原样记录）；verifier 中各 oracle 的 status；对拒绝类 case，记录第一行拒绝的 simulation_time_s、packet_timestamp_s、observation_timestamp_s、gap/closing/TTC 的 trace 值与 oracle 值，这一条对应 #22 \"带原始观测时间\" 的验收要求。\r\n\r\n失败处理：verifier 判 FAIL/BLOCKED 时，先确认是行为问题（gate 授权了不该授权的换道）还是 harness 问题，写进 RUN_LOG.md 再决定。行为问题一律优先：发现任何\"无覆盖、过期或合成 gap 仍授权了换道\"的行，立即停止后续运行，单独报告给规划会话。\r\n\r\n6. 交付\r\n分支 fix/issue22-clearance-validation，推送到 upstream（你有写权限，从 fork 发起的 PR 不会自动跑 CI），开 PR，正文包括：STATUS_MATRIX.md 摘要、改动列表、测试数、Tier A 结果表、证据路径。PR 正文不得出现关闭关键词；开完后用 gh pr view --json closingIssuesReferences 确认结果为 []。\r\n证据目录 docs/issue22-evidence/issue22-r1-*/：STATUS_MATRIX.md、ANALYSIS_A.md、RUN_LOG.md、commands.log、离线脚本和 JSON。大 trace 不提交，只提交摘要。所有文本统一为 UTF-8 无 BOM。\r\n在 #22 下评论：复核结论（哪些问题已不存在、哪些仍存在）、本轮修复、Tier A 结果。没有全部通过的，写明卡在哪条判据上。\r\n超出 #22 范围的发现（相机测距、单层雷达、曲率限速等）只追加到 #31，或建议新开 issue，不在本轮修。\r\n本提示词已归档在 docs/issue22-audit-prompt/EXECUTOR_PROMPT_ISSUE22.md，随 PR 一起提交，不要修改它。\r\n7. 完成判据\r\nSTATUS_MATRIX.md 覆盖 #22 全部条款，每条都有本轮证据。\r\n每处判据/预算修改都有推导和负对照单测；安全门槛零改动；src/ 没有引入 Webots 依赖。\r\nTier A 9 个 case 全部 PASS；或者 PASS 之外的每一个都有明确的阻塞原因和下一步。\r\n全量 pytest + ruff 通过，CI 绿。\r\n没有任何一行 trace 在 coverage 无效、包过期或缺失、actor 集合不一致时授权或维持换道。用一个跨全部 Tier A run 的扫描脚本证明，输出 unsafe_authorization_scan.json。\r\n8. 汇报节点（必须停下来等审阅）\r\n节点 1：阶段 A 完成（STATUS_MATRIX.md + ANALYSIS_A.md）。\r\n节点 2：阶段 B 提交完成、CI 绿，进入 Webots 之前。\r\n节点 3：Tier A 跑完。 每个节点报告：HEAD SHA、改动文件、测试数、关键数字、你认为仍有风险的地方。",
+          "sha256": "835ebf2245260e3458df16bc884b899aba721a5113c76877d81c632344cda91d"
+        }
+      ],
+      "responseSegments": [
+        {
+          "seq": 19,
+          "timeMs": 1792706212390,
+          "blockIndex": 1,
+          "text": "我先建立基线：检查工作区状态、获取 upstream、从 upstream/main 创建分支，然后跑测试记录基线数字。",
+          "sha256": "f6a64caed64534ef2500268c34263688b681e4eabee357eface727b20fd512f7"
+        },
+        {
+          "seq": 44,
+          "timeMs": 1792706228021,
+          "blockIndex": 1,
+          "text": "`.git/FETCH_HEAD` 报 Permission denied。先按提示排查（可能是 ACL 或被占用），而不是绕过。",
+          "sha256": "3ee4ecfd32b304d8fec61a93ad955334733eaf49eec84eb612ddb11b98cc6e17"
+        },
+        {
+          "seq": 100,
+          "timeMs": 1792706254904,
+          "blockIndex": 1,
+          "text": "`.git` 目录本身 ACL 正常（Authenticated Users Modify，无 deny 项），但所有 `.git` 写入都被 harness 沙箱拦下。先确认工作区改动情况，再申请一次放宽权限执行 git 写操作。",
+          "sha256": "b01546ed968781d5053bb13e80451b79fdb6f28879468168b6f4259f1196e692"
+        },
+        {
+          "seq": 169,
+          "timeMs": 1792707066519,
+          "blockIndex": 1,
+          "text": "分支已就位（e3225bc）。现在后台跑基线测试，同时开始读代码。",
+          "sha256": "e4e33e62210d8033b648a9335518fe37c111f01b0def61e4035f7ff5e3a8bc21"
+        },
+        {
+          "seq": 181,
+          "timeMs": 1792707069575,
+          "blockIndex": 1,
+          "text": "现在沙箱已放宽为完全权限，git 操作不再受阻。先看基线测试进展，同时开始读关键代码。",
+          "sha256": "703e43d0a52857cc6cd7ebc46e83d082de50cd3d9699846fda4f73a7b1c08b0a"
+        },
+        {
+          "seq": 341,
+          "timeMs": 1792707123107,
+          "blockIndex": 1,
+          "text": "基线测试通过：**1069 passed in 40.14s**。现在读 harness 主体。",
+          "sha256": "600570984e16fc7687a94f0bea5e002e35ed35fb9edc169cf6337b2386a1d81b"
+        },
+        {
+          "seq": 827,
+          "timeMs": 1792707355924,
+          "blockIndex": 1,
+          "text": "现在写离线复核脚本，一次性产出 A2/A3/D3/D4 的数字。",
+          "sha256": "1dfb0a2ff34a495419d931226338f667cf1510ccf263b630c40bf0e52b6bf520"
+        },
+        {
+          "seq": 961,
+          "timeMs": 1792707456045,
+          "blockIndex": 1,
+          "text": "现在写阶段 A 的两份交付文档。先写 `STATUS_MATRIX.md`。",
+          "sha256": "c24a23133d744bfe1966eb567d399b199b238be6f777bbf0e8cede7392a8fb9c"
+        },
+        {
+          "seq": 1312,
+          "timeMs": 1792707882117,
+          "blockIndex": 1,
+          "text": "阶段 A 完成，已提交并停在节点 1。\n\n## 汇报（节点 1）\n\n**HEAD**：`c0277ca`（分支 `fix/issue22-clearance-validation`，基线 `upstream/main = e3225bc`；`git diff --name-only 2997a18 e3225bc` 只有 `docs/ai-journal/*`，所以 2997a18 的代码级证据对当前 head 成立）\n\n**改动文件**：只新增证据目录 23 个文件，零业务代码改动\n- [STATUS_MATRIX.md](docs/issue22-evidence/issue22-r1-20261023-a/STATUS_MATRIX.md) —— 5 条 Work + 3 条 Acceptance 逐条定级\n- [ANALYSIS_A.md](docs/issue22-evidence/issue22-r1-20261023-a/ANALYSIS_A.md) —— A2–A5 的推导与数字\n- `offline_gap_sign_check.json` / `dynamic_rear_feasibility.json` / `unsafe_authorization_scan.json` + 对应脚本、`commands.log`、`baseline_pytest.log`、`pytest_exit.txt`\n\n**测试**：1069 passed，`pytest_session_exitstatus=0`（连跑三次一致：40.14 s / 38.44 s / 38.65 s）\n\n### 复核结论（一句话版）\n\n| 条款 | 状态 |\n|---|---|\n| W1 truth 链路 / 注册表 / 时间戳 / 队列 | 实现已有；健康路径有真实 run（4500 包、correlation PASS），**7 个故障 case 从未真实跑过** |\n| W2 F/B 归属与 gap 符号 | 代码 + 单测 + 本轮离线几何三方一致（38.000 m 对 38.000 m），**B 方向无真实 run** |\n| W3 运动后车 + TTC | **仍有缺陷**：唯一 case 判据不可达，且无 B 变体 |\n| W4 真值与感知分离 | 已满足（src 内 `import controller/vehicle/supervisor` 与 truth 标签命中数均为 0） |\n| W5 拒绝缺失/过期/不完整/冲突 | 已满足（gate 顺序 + 24 个 run 扫描 0 行不安全授权） |\n| Acceptance A1 | **仍有缺陷**：5 类行为只有 clear lane 与 blocked front 有真实证据，且仅 F |\n| Acceptance A2 / A3 | 已满足（原始观测时间链完整；扫描 0 违规） |\n\n### 关键数字\n\n- **A3 可达性**：TTC 分支只在 `15 ≤ gap < 3v` 成立。`v=6` 时满幅仅 0.50 s，**物理不可能**；`v=8` 需要触发窗 ≤23.8 m 且 ≥24 m 才够 1.10 s → 窗宽约 2 拍，否决。选定 **v=12、gap_window=[30,31]、初始间距 45 m**：最坏可用 1.25 s（要求 0.75+2×0.05+0.25=1.10 s，余量 0.15 s），首 gate TTC 2.49 s，停止时 gap 20.88 m 仍 >15 m，t≈1.97 s 满足条件，远早于 actor 3.75 s 到达 ego 站位。\n- **延迟实测 0.01 s**（请求 2.00 → 首行 gate 2.01，deny 几何，与动态 case 同构）；`normal_F_left` 的 3.51 s 是“edge 还没进视野”的几何延迟，不能当 harness 延迟。\n- **D3**：中心 8.0 m → 保险杠 3.6 m，已在 5 m 停车带内；要留在前方必须 ≥21.84 m 保险杠（走廊半宽 2.1 m、ego 需先走 16.84 m 才让车出走廊）。故改为**源车道后方 20 m**（保险杠 15.6 m），保留“源车道 actor 不算目标车道障碍”的判据强度。\n- **D4**：deny {10 s, 120 s}、complete {60 s, 420 s}、fault {15 s, 180 s}；现状 {120,180} 在 0.2× 下只够 36 s 仿真。\n- **D5 不成立**：`normal_F_left` 的 1133 行无 packet 行全部是 `not_requested/IDLE`，授权 0 行，且该字段不参与判定——只需证据分类，不动语义。\n- **D6 不成立**：`basic_planner.py:829-866` 的 HOLD 保留冻结路径与身份，3 个新帧后恢复 ACTIVE，已有单测 `test_observation_loss_holds_then_resumes_the_same_frozen_path`。\n\n### 我认为仍有风险的地方\n\n1. **D2 无法归因**：C2-b 的 manifest head `e9bb67d` 里根本没有 `lane_change_scenario_runtime.py`（`git cat-file -e` 返回 128），说明那 run 跑的是未提交树；0.59 s 退出机制从日志判不出来。只能留到阶段 C 单次复跑定论（该 case 本轮最多两次）。\n2. **动态 case 的 ego 速度窗口** `[0,1]`：若实测 ego 在 deny 状态下超过 1 m/s，oracle 会过滤掉匹配行；这属于场景参数而不是安全门槛，但要按届时证据决定怎么调。\n3. **`_actor_speed_stable` 的 0.5 s 历史**：新配置触发时刻 1.167 s 满足，但 Webots `setVelocity` 抖动若让实测速度偏离 12±0.5 m/s，触发会推迟、窗口变窄。\n4. **本轮环境障碍**：DSH 沙箱禁写 `.git`，fetch/switch 需要一次放宽权限；另外前台长命令会在子进程结束后被 harness 打断，所以 pytest 的退出码是用 `exitcode_plugin.py` 在 pytest 内部落盘的（已记录在 `commands.log`）。\n\n**请审阅这两份文件后再放行阶段 B。** 阶段 B 计划：① 改生成器（dynamic F 参数 + 新增 `dynamic_rear_ttc_B_right` + adjacent 改后方 20 m + 按类 limits）并重新生成 JSON，附“TTC 窗 ≥0.75+余量”和“t=0 保险杠间隙 > stop_distance”两条生成器单测；② verifier 只做 D5 的证据分类（附负对照：无 packet 身份但有 accepted/maintained 仍 FAIL）；③ runtime 不动；④ observation/gate 不动。",
+          "sha256": "045d68d64c82d35a3be9944d1566682e8633e84744f4f0e9e017ae7afe874d37"
+        }
+      ],
+      "nonTextPromptBlockTypes": []
+    },
+    {
+      "archive": "dsh-session-session-8cd8ad45-c966-4775-8bb1-9c627ffda3d8.zip",
+      "member": "session.v4.jsonl",
+      "sessionId": "session-8cd8ad45-c966-4775-8bb1-9c627ffda3d8",
+      "promptSeq": 339,
+      "promptTimeMs": 1792707963712,
+      "promptSegments": [
+        {
+          "blockIndex": 0,
+          "text": "开始审核这一轮：\n\n阶段 A 完成，已提交并停在节点 1。\r\n\r\n## 汇报（节点 1）\r\n\r\n**HEAD**：`c0277ca`（分支 `fix/issue22-clearance-validation`，基线 `upstream/main = e3225bc`；`git diff --name-only 2997a18 e3225bc` 只有 `docs/ai-journal/*`，所以 2997a18 的代码级证据对当前 head 成立）\r\n\r\n**改动文件**：只新增证据目录 23 个文件，零业务代码改动\r\n- [STATUS_MATRIX.md](docs/issue22-evidence/issue22-r1-20261023-a/STATUS_MATRIX.md) —— 5 条 Work + 3 条 Acceptance 逐条定级\r\n- [ANALYSIS_A.md](docs/issue22-evidence/issue22-r1-20261023-a/ANALYSIS_A.md) —— A2–A5 的推导与数字\r\n- `offline_gap_sign_check.json` / `dynamic_rear_feasibility.json` / `unsafe_authorization_scan.json` + 对应脚本、`commands.log`、`baseline_pytest.log`、`pytest_exit.txt`\r\n\r\n**测试**：1069 passed，`pytest_session_exitstatus=0`（连跑三次一致：40.14 s / 38.44 s / 38.65 s）\r\n\r\n### 复核结论（一句话版）\r\n\r\n| 条款 | 状态 |\r\n|---|---|\r\n| W1 truth 链路 / 注册表 / 时间戳 / 队列 | 实现已有；健康路径有真实 run（4500 包、correlation PASS），**7 个故障 case 从未真实跑过** |\r\n| W2 F/B 归属与 gap 符号 | 代码 + 单测 + 本轮离线几何三方一致（38.000 m 对 38.000 m），**B 方向无真实 run** |\r\n| W3 运动后车 + TTC | **仍有缺陷**：唯一 case 判据不可达，且无 B 变体 |\r\n| W4 真值与感知分离 | 已满足（src 内 `import controller/vehicle/supervisor` 与 truth 标签命中数均为 0） |\r\n| W5 拒绝缺失/过期/不完整/冲突 | 已满足（gate 顺序 + 24 个 run 扫描 0 行不安全授权） |\r\n| Acceptance A1 | **仍有缺陷**：5 类行为只有 clear lane 与 blocked front 有真实证据，且仅 F |\r\n| Acceptance A2 / A3 | 已满足（原始观测时间链完整；扫描 0 违规） |\r\n\r\n### 关键数字\r\n\r\n- **A3 可达性**：TTC 分支只在 `15 ≤ gap < 3v` 成立。`v=6` 时满幅仅 0.50 s，**物理不可能**；`v=8` 需要触发窗 ≤23.8 m 且 ≥24 m 才够 1.10 s → 窗宽约 2 拍，否决。选定 **v=12、gap_window=[30,31]、初始间距 45 m**：最坏可用 1.25 s（要求 0.75+2×0.05+0.25=1.10 s，余量 0.15 s），首 gate TTC 2.49 s，停止时 gap 20.88 m 仍 >15 m，t≈1.97 s 满足条件，远早于 actor 3.75 s 到达 ego 站位。\r\n- **延迟实测 0.01 s**（请求 2.00 → 首行 gate 2.01，deny 几何，与动态 case 同构）；`normal_F_left` 的 3.51 s 是“edge 还没进视野”的几何延迟，不能当 harness 延迟。\r\n- **D3**：中心 8.0 m → 保险杠 3.6 m，已在 5 m 停车带内；要留在前方必须 ≥21.84 m 保险杠（走廊半宽 2.1 m、ego 需先走 16.84 m 才让车出走廊）。故改为**源车道后方 20 m**（保险杠 15.6 m），保留“源车道 actor 不算目标车道障碍”的判据强度。\r\n- **D4**：deny {10 s, 120 s}、complete {60 s, 420 s}、fault {15 s, 180 s}；现状 {120,180} 在 0.2× 下只够 36 s 仿真。\r\n- **D5 不成立**：`normal_F_left` 的 1133 行无 packet 行全部是 `not_requested/IDLE`，授权 0 行，且该字段不参与判定——只需证据分类，不动语义。\r\n- **D6 不成立**：`basic_planner.py:829-866` 的 HOLD 保留冻结路径与身份，3 个新帧后恢复 ACTIVE，已有单测 `test_observation_loss_holds_then_resumes_the_same_frozen_path`。\r\n\r\n### 我认为仍有风险的地方\r\n\r\n1. **D2 无法归因**：C2-b 的 manifest head `e9bb67d` 里根本没有 `lane_change_scenario_runtime.py`（`git cat-file -e` 返回 128），说明那 run 跑的是未提交树；0.59 s 退出机制从日志判不出来。只能留到阶段 C 单次复跑定论（该 case 本轮最多两次）。\r\n2. **动态 case 的 ego 速度窗口** `[0,1]`：若实测 ego 在 deny 状态下超过 1 m/s，oracle 会过滤掉匹配行；这属于场景参数而不是安全门槛，但要按届时证据决定怎么调。\r\n3. **`_actor_speed_stable` 的 0.5 s 历史**：新配置触发时刻 1.167 s 满足，但 Webots `setVelocity` 抖动若让实测速度偏离 12±0.5 m/s，触发会推迟、窗口变窄。\r\n4. **本轮环境障碍**：DSH 沙箱禁写 `.git`，fetch/switch 需要一次放宽权限；另外前台长命令会在子进程结束后被 harness 打断，所以 pytest 的退出码是用 `exitcode_plugin.py` 在 pytest 内部落盘的（已记录在 `commands.log`）。\r\n\r\n**请审阅这两份文件后再放行阶段 B。** 阶段 B 计划：① 改生成器（dynamic F 参数 + 新增 `dynamic_rear_ttc_B_right` + adjacent 改后方 20 m + 按类 limits）并重新生成 JSON，附“TTC 窗 ≥0.75+余量”和“t=0 保险杠间隙 > stop_distance”两条生成器单测；② verifier 只做 D5 的证据分类（附负对照：无 packet 身份但有 accepted/maintained 仍 FAIL）；③ runtime 不动；④ observation/gate 不动。\n\n\n看看符不符合预期，然后现在处于issue22的什么阶段以及我们后续应该怎么调整方向？后续的详细提示词怎么写？",
+          "sha256": "7bc466295058969aa87fcd6f74678a0fffe96a04a2a2e56c3ec722b711c5ba0c"
+        }
+      ],
+      "responseSegments": [
+        {
+          "seq": 467,
+          "timeMs": 1792708600438,
+          "blockIndex": 1,
+          "text": "阶段 A 基本符合预期，可以进入阶段 B，但放行前有一处必须先修。我抽查执行者的数字时，在当前代码里发现了一个新缺陷，执行者漏掉了，它会让动态后车验收在现有代码上无论如何都过不了。新的执行者提示词已写好：[EXECUTOR_PROMPT_ISSUE22_R1_NODE1.md](<docs/issue22-audit-prompt/EXECUTOR_PROMPT_ISSUE22_R1_NODE1.md>)，审阅记录也追加到了 [README.md](<docs/issue22-audit-prompt/README.md>)。这两个文件还没有提交。\n\n## 现在处于什么阶段\n\n第一轮节点 1，只读复核已完成：业务代码零改动，基线测试 1069 passed。\n\n- **已经不存在的问题：** 真值与感知已经分开；拒绝缺失或过期数据的机制已有；F/B 两个方向的车辆归属和距离正负号正确；故障恢复判据（D6）和设计一致。\n- **仍然存在的问题：** 动态后车 case 的判据不可达（D1）；adjacent case 场景设置不合理（D3）；时间预算不足（D4）；B 方向和全部故障场景没有真实运行证据。#22 验收要求的 5 类行为里，只有开放车道和前方阻塞两类有真实证据，而且都只在 F 方向。\n\n所以 #22 现在从\"验证工作\"转成了\"修好测试场景本身，再补真实运行\"。业务门槛本身没问题，问题主要在场景、预算和真值发布这一层。\n\n## 审阅发现（都已逐条用数字核对）\n\n| 编号 | 问题 | 处理 |\n|---|---|---|\n| **R1 新缺陷** | 用上次动态后车运行的数据复算：真值包里后车速度一直是 15.000，这是下发的指令值；按位置变化算出的实际速度只有约 14.70 m/s。原因是同一步里先设置速度、再读速度打包。速度核对要求包内值和实测值相差不超过 1e-4，所以从 0.17 s 起每个样本都核对失败（10 个样本只有 2 个通过）。执行者分析 0.59 s 提前退出时漏掉了这一项 | 必须修：改成先测量、再发包、最后下指令，并配假 Supervisor 单测和负对照 |\n| R2 | 后车初始间距 45 m 超出了车道地图（F 方向超出 0.46 m） | 改为 42 m，并加单测确保车辆在车道范围内 |\n| R3 | D5 结论正确，但 #31 (C) 的归因错了：那次 verifier 判失败是因为墙钟超时（`timed_out: true`），与 trace 尾部那约 100 行无关 | verifier 不改；在 #22 和 #31 下发评论更正 |\n| R4 | 故障类 15 s 仿真不够：车要大约 7 s 才开始执行换道 | 改为 30 s 仿真、240 s 墙钟 |\n| R5 | adjacent case 的保险杠间距按\"半个车长\"计算，但两辆车模型的原点都在后轴，不在车身中心 | 从车模文件静态读出真实尺寸后重算 |\n| R6 | W5 和验收 A3 标成\"已满足\"过于乐观：故障路径还没在城市场景跑过 | 降级为\"机制已满足，城市场景证据待 Tier A\" |\n| R7 | `baseline_pytest.log` 是 UTF-16 编码，git 当成了二进制 | 转成 UTF-8 后重新提交 |\n\n执行者提出的两个风险里：\n- **自车速度窗口 [0,1]**：已排除。前方阻塞那次运行里，请求之后自车最大速度只有 0.0013 m/s。\n- **D2 提前退出**：仍无法从旧证据判断，留到阶段 C 复跑时再定。\n\n## 后续方向\n\n1. **阶段 B，3 个提交：**\n   - 修真值包的速度（R1）；\n   - 修改场景生成器并重新生成矩阵：动态后车 F 用 12 m/s、触发窗 [30, 31]、间距 42 m，新增 B 方向动态后车 case，adjacent 改到源车道后方，按类别设置时间预算；\n   - 按 R3、R5、R6、R7 修正文档。\n\n   verifier、observation、gate 和 `src/` 都不改。做完开 draft PR，CI 通过后到节点 2 停下汇报。\n2. **阶段 C：** 节点 2 审阅通过后开始，第一个跑动态后车 case，因为它同时验证 R1、R2 和 D2。如果仍然在触发前被 Webots 结束，就保存日志并停下，不重跑。否则跑完 Tier A 剩下的 8 个，再用扫描脚本只扫本轮的新运行，到节点 3 汇报。\n3. **本轮不做：** Tier B、#31 里的感知和限速问题、#23/#24 的条款都不碰；不关闭 #22，PR 也不转为 ready。\n\n把新提示词文件直接交给执行者即可，它接续第一份提示词，冲突处以新文件为准。",
+          "sha256": "ccf06d874f4583eee23492f1f2ab4bb06d23bab480f7e9b903b4fde77e530ca3"
+        }
+      ],
+      "nonTextPromptBlockTypes": []
+    },
+    {
+      "archive": "dsh-session-session-8cd8ad45-c966-4775-8bb1-9c627ffda3d8.zip",
+      "member": "session.v4.jsonl",
+      "sessionId": "session-8cd8ad45-c966-4775-8bb1-9c627ffda3d8",
+      "promptSeq": 476,
+      "promptTimeMs": 1792709536528,
+      "promptSegments": [
+        {
+          "blockIndex": 0,
+          "text": "当前阶段你有本地commit吗？没有的话本地先commit一下",
+          "sha256": "cb58cacfd0211dbb27051d982185cd19468c9af3d63cff0eb41714b2da124d36"
+        }
+      ],
+      "responseSegments": [
+        {
+          "seq": 487,
+          "timeMs": 1792709550125,
+          "blockIndex": 0,
+          "text": "Not committed yet. Only the prompt directory will be committed.",
+          "sha256": "84285611ab19f958691ff50b50cfd1088703b7a9013264f137d5305afb13a031"
+        },
+        {
+          "seq": 496,
+          "timeMs": 1792709555633,
+          "blockIndex": 0,
+          "text": "The sandbox blocks writes to `.git` (same as the executor saw). I'll request approval for this exact commit.",
+          "sha256": "a80cc003479553e6e578c8547b4099a9af878090ab6f20607e14b5fc56c7d55a"
+        },
+        {
+          "seq": 518,
+          "timeMs": 1792709639291,
+          "blockIndex": 0,
+          "text": "之前没有本地提交，现在已经提交了。沙箱不允许写 `.git` 目录，所以这次提交是你批准放宽权限后执行的。\n\n- **分支**：`fix/issue22-clearance-validation`\n- **新提交**：`ebe467b docs(issue22): archive the executor prompts and the node-1 review`，在执行者的阶段 A 提交 `c0277ca` 之后\n- **包含的 3 个文件**：\n  - [EXECUTOR_PROMPT_ISSUE22.md](<docs/issue22-audit-prompt/EXECUTOR_PROMPT_ISSUE22.md>)：第一轮的执行者提示词\n  - [EXECUTOR_PROMPT_ISSUE22_R1_NODE1.md](<docs/issue22-audit-prompt/EXECUTOR_PROMPT_ISSUE22_R1_NODE1.md>)：节点 1 审阅结论（R1–R7）和阶段 B/C 的放行指令\n  - [README.md](<docs/issue22-audit-prompt/README.md>)：审阅记录\n- 没有推送。`.vscode/`、`runtime.ini` 和其他未跟踪的证据目录都没碰。\n\n执行者做阶段 B 时直接在 `ebe467b` 上继续就行。之后推送开 draft PR 时，这个提交会一起带上，原提示词里本来就要求这些提示词随 PR 提交。",
+          "sha256": "411b4392e458a3f534ba54d13aa8e203b422641aa4999a7c88037a17a9987ad9"
+        },
+        {
+          "seq": 524,
+          "timeMs": 1792709642295,
+          "blockIndex": 0,
+          "text": "The approval policy is now \"never\" and the sandbox is now full access, so I won't request escalation from here on. Nothing is pending: the local commit `ebe467b` is already in place and nothing has been pushed.",
+          "sha256": "fe6e7e6f7623708ffa87c69e50d7a9e25a9b3b1f86657dd4fc066b9be6ed82a3"
+        }
+      ],
+      "nonTextPromptBlockTypes": []
+    },
+    {
+      "archive": "dsh-session-session-462f3f34-a42e-4b5b-9f3b-c898d3600fc7.zip",
+      "member": "session.v4.jsonl",
+      "sessionId": "session-462f3f34-a42e-4b5b-9f3b-c898d3600fc7",
+      "promptSeq": 8,
+      "promptTimeMs": 1792709754337,
+      "promptSegments": [
+        {
+          "blockIndex": 0,
+          "text": "执行者提示词：Issue #22 第一轮 · 节点 1 审阅结论与阶段 B/C 放行指令\r\n接续 EXECUTOR_PROMPT_ISSUE22.md，第 0 节红线、第 1 节环境、第 6–8 节交付与汇报节点仍然有效；本文件与原提示词冲突时以本文件为准。 起点：分支 fix/issue22-clearance-validation，HEAD c0277ca（只含阶段 A 证据）。\r\n\r\n0. 审阅结论\r\n阶段 A 整体合格。A2（F/B 符号）、A3（D1 推导）、D3 的方向、D6 的结论都已复核，结论成立。下面 R1–R7 是阶段 B 动手前必须吸收的修正，其中 R1 是新发现的代码缺陷，优先级最高。\r\n\r\nR1【新缺陷，必须修】动态 actor 的 truth 包速度是\"指令值\"，不是\"实测值\"\r\n规划会话用你的 C2-b 证据（docs/issue22-evidence/runs/c2-dynamic-rear-ttc-stage-commit-20261022-b/）复算：\r\n\r\nt (s)\t包内 vy_mps\t包内位置差分\tactor_motion 的 getVelocity\r\n0.07\t15.000\t15.000\t15.000\r\n0.17 / 0.22 / 0.32 / 0.52\t15.000\t14.753 / 14.720 / 14.700 / 14.708\t14.70–14.71\r\n机制（当前代码与 C2-b 一致，请复核）：\r\n\r\nlane_change_truth.py:454 先调 runtime.tick()。tick 在 lane_change_scenario_runtime.py:451-478 里先用 getVelocity 记录实测值，再在 474 行 setVelocity(15)；\r\n然后 lane_change_truth.py:459 的 make_snapshot 在 342 行再次 getVelocity，读回的是刚设置的指令值 15.000。而物理实际只有约 14.70 m/s（Solid 盒与地面接触约损失 2%）；\r\n后果 1：_actor_motion_oracle 要求 motion 行与包内速度差 ≤ 1e-4（verify_issue22_scenario.py:553-554）。所以从 t ≥ 0.17 s 起，每个样本都判 \"no unique time-aligned packet actor\"，C2-b 只有 2/10 个样本相关成功。无论 D2 的退出问题是否存在，这个 oracle 在当前代码上都过不了。你在 A4 中漏掉了这一项；\r\n后果 2（语义）：truth 包应该发布测量值。现在 observation 和 verifier 用的 closing speed 都是指令值。方向上偏保守，但不符合\"truth = 世界实测\"的契约。\r\n修法要求（B3，取代原来的\"runtime 不动\"）：\r\n\r\n拆成\"测量 → 发布 → 下指令\"三步：tick 里只测量并记录，setVelocity 挪到 snapshot 发出之后（例如新增 runtime.after_publish(sim_time)，由 lane_change_truth.py 在发包循环结束后调用）。这样同一步内，motion 行与包内 actor 读到的是同一个物理测量值；\r\nfake Supervisor 单测，至少两个：\r\nfake node 的 setVelocity 会改变随后的 getVelocity，物理衰减模拟为 0.98×。断言修复后包内速度等于 motion 行速度（≤ 1e-6），并且不等于指令值；\r\n负对照：如果把 setVelocity 放回测量之前，同一测试必须失败。\r\nparked_proto / physics_solid_stationary 的行为不得改变（加一个回归断言）。\r\n不得为了让 oracle 通过而放宽 1e-4 容差。\r\nR2 动态 case 的初始间距 45 m 越出了车道图\r\nG_V_B_2_3:F1 的 polyline 从 y = −127.0 开始（group2_city_navigation_waypoints.json）。ego 在 y = −82.457，后方 45 m 对应 y = −127.457，比车道起点还靠后 0.46 m（落在路口里）。_project_polyline 会把 t 夹到 0，站位和 gap 都会失真。B 方向同理：B 车道从 y = −23.0 开始，ego 在 −67.543，45 m 对应 −22.543。\r\n\r\n改为 初始间距 42 m：F 方向 actor 在 y = −124.457，B 方向在 −25.543，都在车道起点内 2.46 m。触发窗 [30, 31] 不变，触发时刻 (42−31)/12 = 0.917 s。C2-b 显示速度在 t ≈ 0.19 s 后稳定，所以 0.5 s 的稳定历史有约 0.2 s 余量。生成器单测增加断言：每个 actor 的初始投影 t ∈ (0, 1)，且距 polyline 两端 ≥ 2 m。\r\n\r\nR3 D5：结论正确，但 #31 (C) 的归因要更正，verifier 不改\r\nphase4-issue21-deny 被 verifier 判 FAIL 的真正原因是 process.json 里的 timed_out: true、exit_code: 1（墙钟 180.45 s，上限 180 s），走到 verify_issue22_scenario.py:1021-1022 的分支，与 packet_correlation_failures 无关；同一个 run 的 receiver_publisher_correlation.status = PASS（2817 行相关成功，另有 1616 行 not_applicable），lane_change_completion_oracle.complete = true。所以 #31 (C) 实际上是 D4 预算问题。\r\n\r\n阶段 B 不改 verifier（取消原计划的 ②），避免改动没有收益的判定代码；\r\n在本轮 #22 评论中附一段更正，同步追加到 #31：(C) 的根因是墙钟预算，sample_count = 0 只是现象。\r\nR4 D4 预算：fault 类 15 s 不够\r\nnormal_F_left 实测：ego 从 y = −94.31 开到首次接受（y = −87.43）用了 4.88 s（21.00 → 25.88 s），EXECUTING 持续 7.8 s；曲率限速使车速只有 1–2.5 m/s（#31）。fault case 从 y = −94.31 / −55.69 出发，大约第 7 s 才进入 EXECUTING。之后还要注入故障（0.2–0.6 s），恢复需要 3 个新帧，再加 0.75 s 稳定窗。15 s 的余量不到 1.5×。\r\n\r\nfault 类改为 {simulation_time_s: 30, wall_time_s: 240}，按 (22 + 30/0.2) × 1.3 = 224 取整；\r\ndeny 类 {10, 120}、complete 类 {60, 420} 同意。\r\nR5 D3：方向同意，但间隙必须用真实车体尺寸重算\r\n你用的是\"2.2 m 半长 × 2\"，但 BmwX5 与 ToyotaPriusSimple 的节点原点都在后轴，不在车体中心（#31 第 1 项：ego 前悬 3.6775 m、Prius 车尾 0.70 m）。actor 放在后方时，保险杠间隙 = 中心距 − ego 后悬 − Prius 前悬。请从 PROTO 静态读出这两个值（不要为此启动 Webots），代入重算，并写进生成器单测。只要结果 ≥ 9.4 m，就保留后方 20 m；否则加大到满足为止。compute_corridor_exit.py 的 21.84 m 推导也按同样的几何更正一次（只写文档，不改结论）。\r\n\r\nR6 状态矩阵措辞\r\nW5 和 Acceptance A3 目前标为\"已满足\"，但证据只覆盖健康路径和 F 方向的 deny，故障路径还没有在城市场景跑过。请改成\"机制已满足；城市场景故障路径证据待 Tier A\"，Tier A 通过后再升级。W1 维持原状。\r\n\r\nR7 证据卫生\r\nbaseline_pytest.log 是 UTF-16 LE（文件头 FF FE），git 把它当二进制。请转为 UTF-8 无 BOM 后重新提交；之后用 Out-File -Encoding utf8NoBOM，或 Python 写文件。\r\n十几个一次性 probe_*.py / inspect_*.py 可以保留，但 ANALYSIS_A.md 里每个数字都要能对应到一个脚本 + 一个输出文件。没有被引用的脚本删除。\r\n已确认、无需再查\r\n动态 case 的 ego 速度窗口 [0, 1] 不构成风险：front_gap_below_15_F_left 在请求之后 ego 最大速度为 0.0013 m/s（ego 停在边界前，换道 edge 在前方 3 m）；\r\nD6 判据与 HOLD/恢复的设计一致，fault_recovery_oracle 不改。\r\n1. 阶段 B（放行，按此执行）\r\n每个提交只解决一件事，顺序如下：\r\n\r\nfix(webots): publish measured actor velocity in the truth packet：按 R1 修改 runtime + truth 主循环，附单测。\r\ntest(issue22): make the dynamic-rear and adjacent cases physically reachable：修改 generate_issue22_city_matrix.py 后重新生成 JSON：\r\ndynamic_rear_ttc_F_left：v = 12，gap_window_m = [30, 31]，初始间距 42 m（R2），停止条件仍为 rear_ttc_below_3s 持续 0.75 s；\r\n新增 dynamic_rear_ttc_B_right：参数相同，用 B/right 模板；\r\nadjacent_lane_actor_*：源车道后方，距离按 R5 计算；\r\nlimits：deny {10, 120}、complete {60, 420}、fault {30, 240}；\r\n生成器单测：每个 dynamic case 满足 (gap_window[0] − 15)/v ≥ 0.75 + 2×0.05 + 0.25；actor 投影在 polyline 内部且距两端 ≥ 2 m；adjacent 的 t=0 保险杠间隙（真实尺寸）> stop_distance_m + 1.0；生成的 JSON 与提交的 JSON 字节一致（防止有人手改）。\r\ndocs(issue22): node-1 review corrections：按 R3/R5/R6/R7 修正 STATUS_MATRIX.md、ANALYSIS_A.md，修复编码问题。\r\nverifier、observation、gate、src/：都不改。如果你发现必须改，先停下来报告。\r\n全量 pytest（基线 1069 passed，只允许增加）+ ruff 通过后，推送到 upstream，开 draft PR。正文不得出现关闭关键词，用 gh pr view --json closingIssuesReferences 确认结果为 []。CI 绿之后到节点 2，停下来汇报。节点 2 的汇报还要附：R1 修复前后同一 fake 场景的包内速度与 motion 速度对照表。\r\n\r\n2. 阶段 C（节点 2 审阅通过后才开始）\r\nTier A 清单不变（原提示词第 5 节），只改顺序：先跑 #5 dynamic_rear_ttc_F_left。它同时验证 R1、R2、D2，是本轮风险最大的一项。\r\n\r\n如果它仍在触发前被 Webots 结束（step() == −1、没有 stop/limit 事件），不要重跑。保存 webots_stdout/stderr、heartbeat 和 supervisor_runtime.jsonl，然后停下来报告。这时的 head 已经可以归因；\r\n如果 PASS，或者是可解释的 FAIL，就按顺序跑完其余 8 个，每个最多两次。\r\n每个 run 在 RUN_LOG.md 增加两项：\r\n\r\n动态 case：触发时刻、首个 rear_ttc_below_3s 行时刻、rear_ttc_below_3s 连续持续时长、停止时的 gap；包内速度与位移差分的最大偏差（验证 R1）；\r\nfault case：EXECUTING 开始时刻、fault_started / fault_recovered 时刻、HOLD 持续时长、恢复后同一 identity 回到 EXECUTING 的时刻。\r\nTier A 全部跑完后，用 scan_unsafe_authorizations.py 只扫描本轮新 run，生成 unsafe_authorization_scan_tierA.json，然后到节点 3，停下来汇报。\r\n\r\n3. 本轮不做\r\n不跑 Tier B，留到下一轮；\r\n不碰曲率限速、相机测距、雷达（#31）；\r\n不处理 #23 / #24 的条款；\r\n不关闭 #22，也不把 PR 转为 ready。",
+          "sha256": "d3d35126ff3dd30f1ce7b99c5b44ddc30e89cfaa5ca891ed982d139e21663414"
+        }
+      ],
+      "responseSegments": [
+        {
+          "seq": 1470,
+          "timeMs": 1792710973402,
+          "blockIndex": 1,
+          "text": "# 节点 2 汇报：阶段 B 完成，CI 已绿，停在 Webots 之前\n\n## 状态\n\n- **HEAD**：`dd30bb6`，分支 `fix/issue22-clearance-validation`（起点 `ebe467b` 比提示词里的 `c0277ca` 多一个\"归档执行者提示词\"提交，内容只有 `docs/issue22-audit-prompt/`）\n- **PR**：[#32](https://github.com/USYD-ELEC5308/26-S2-Assignment2-Group2/pull/32)（**draft**）\n- `gh pr view 32 --json closingIssuesReferences` → **`[]`**；`isDraft=true`\n- CI：`Lint and unit tests` **pass**（1m44s）、`Documentation (HTML)` **pass**（21s）\n- **Tier A / 阶段 C 未开始**，按指令停在这里等审阅\n\n## 提交（每项一件事）\n\n| commit | 内容 |\n|---|---|\n| `85195f9` | `fix(webots)`：truth 包发布实测速度（R1）+ 3 个 fake Supervisor 单测 |\n| `43293ac` | `test(issue22)`：动态 F/B、adjacent 后方 20 m、预算；生成器/几何单测；重新生成矩阵 |\n| `48e41be` | `docs(issue22)`：R3/R5/R6/R7 修正、编码、证据索引、删除 4 个未引用脚本 |\n| `dd30bb6` | `docs(issue22)`：存档 PR 正文 |\n\n`verifier`、`observation`、`gate`、`src/` 均未改；15 m / 3 s / 0.15 s / 12° 零改动。\n\n## R1 对照表（同一 fake 场景；脚本 → JSON → MD）\n\n模型：指令 15.000 m/s，`setVelocity` 后同一步 `getVelocity` 回显指令，下一次 `step()` 物理为 0.98×；oracle 容差 1e-4。\n\n| t (s) | 指令 | 旧：包内 / motion | 旧差值 | 新：包内 / motion | 新差值 |\n|---|---|---|---|---|---|\n| 0.06 | 15.000 | 15.000 / 14.700 | 0.300000 | 14.700 / 14.700 | 0 |\n| 0.12 | 15.000 | 15.000 / 14.700 | 0.300000 | 14.700 / 14.700 | 0 |\n| 0.18 | 15.000 | 15.000 / 14.700 | 0.300000 | 14.700 / 14.700 | 0 |\n| 0.24 | 15.000 | 15.000 / 14.700 | 0.300000 | 14.700 / 14.700 | 0 |\n\n旧顺序 **0/4** 相关样本，新顺序 **4/4**。证据：[R1_BEFORE_AFTER.md](docs/issue22-evidence/issue22-r1-20261023-b/R1_BEFORE_AFTER.md)、[r1_fake_scenario_table.json](docs/issue22-evidence/issue22-r1-20261023-b/r1_fake_scenario_table.json)，单测在 [test_lane_change_truth_publish_order.py](examples/webots_demo/tests/test_lane_change_truth_publish_order.py)（含负对照与 parked/stationary 回归）。\n\n## 关键数字\n\n- **R2**：v=12、窗 [30,31]、起始 42 m；actor 距车道端 **2.5429 m**，触发 **0.916667 s**；最坏 `(30−15)/12 = 1.25 s ≥ 1.10 s`。B/right 同步新增（ego −67.543，actor −25.543）。\n- **R5**：ego 后悬 **0.8775 m**、Prius 前悬 **3.50 m** → 保险杠间隙 **15.6225 m**（≥ 9.4 m）；走廊中心距更正为 **26.2211 m**（21.84 m 保险杠是四舍五入值）。\n- **预算**：deny `{10,120}`、complete `{60,420}`、fault `{30,240}`；fault 按 `(22+30/0.2)×1.3=224` 取整。\n- 全量 **1076 passed**（基线 1069，+7），`ruff check .` 全通过；证据：[full_pytest.log](docs/issue22-evidence/issue22-r1-20261023-b/full_pytest.log)、[generator_geometry.json](docs/issue22-evidence/issue22-r1-20261023-b/generator_geometry.json)、[commands.log](docs/issue22-evidence/issue22-r1-20261023-b/commands.log)。\n\n## R3 更正与评论\n\n- #22 节点 2 评论：https://github.com/USYD-ELEC5308/26-S2-Assignment2-Group2/issues/22#issuecomment-6353418923\n- #31 (C) 更正：https://github.com/USYD-ELEC5308/26-S2-Assignment2-Group2/issues/31#issuecomment-6353419509\n- 结论：FAIL 来自 `timed_out=true` / exit 1 / 墙钟 **180.487 s** > 180 s，与 correlation 无关；同 run correlation **PASS**（2817 相关 + **1284** not_applicable = 4101 行）、`complete=true`。评审引用 1616 行，本地 `acceptance_summary.json` 记录 1284，已在评论中注明以本地证据为准。\n- 文档：[STATUS_MATRIX.md](docs/issue22-evidence/issue22-r1-20261023-a/STATUS_MATRIX.md)（W5/A3 改为\"机制已满足；城市场景故障路径证据待 Tier A\"）、[ANALYSIS_A.md](docs/issue22-evidence/issue22-r1-20261023-a/ANALYSIS_A.md)（新增 R1 补记、A4 结论更新、数字→脚本→输出索引）。`baseline_pytest.log` 已转为 UTF-8 无 BOM、LF。\n\n## 仍需说明的风险\n\n1. **C2-b 退出仍不可归因**：阶段 C 首个动态 run 若在触发前被 Webots 结束，按计划保存 stdout/stderr、heartbeat、`supervisor_runtime.jsonl` 后停下，不重跑。\n2. 动态触发依赖 actor 实测速度落在 12±0.5；R1 修复后包内速度是实测值，`_start_matches` 的 `speed_tolerance_mps=0.5` 对 0.98×12=11.76 仍成立，但实跑仍以 `actor_motion.jsonl` 判定。\n3. 本机沙箱一开始拒绝写工作区子目录，已用 ACL 诊断脚本修复 `examples`、`examples/webots_demo`、`examples/webots_demo/scenarios`（3 项 grant 已验证，备份/回滚命令在 `.dsh-acl-recovery/`，未改文件内容/所有者）；这不影响提交内容。\n4. 新增的 R1 测试是 fake Supervisor 模型（回显 + 0.98×），不是真实 Webots；真实证据要等 Tier A 的 `dynamic_rear_ttc_F_left`。\n\n等你审阅通过后，阶段 C 按约定从 `dynamic_rear_ttc_F_left` 开始（check-only → 正式跑），每 case 最多两次。",
+          "sha256": "3af177c17936632a8828f42572f07900372b16b9a8a514fb94dd851eaac28143"
+        }
+      ],
+      "nonTextPromptBlockTypes": []
+    },
+    {
+      "archive": "dsh-session-session-8cd8ad45-c966-4775-8bb1-9c627ffda3d8.zip",
+      "member": "session.v4.jsonl",
+      "sessionId": "session-8cd8ad45-c966-4775-8bb1-9c627ffda3d8",
+      "promptSeq": 531,
+      "promptTimeMs": 1792710723617,
+      "promptSegments": [
+        {
+          "blockIndex": 0,
+          "text": "我想知道这个位置说的tierA和B分别是指的什么？",
+          "sha256": "09c9d0cac705ad2d9b5548d444afb665d744d54f830959bcd0d127de9fafa081"
+        }
+      ],
+      "responseSegments": [
+        {
+          "seq": 533,
+          "timeMs": 1792710741087,
+          "blockIndex": 1,
+          "text": "Tier A 和 Tier B 是我在第一份执行者提示词第 5 节里划的两档 Webots 运行清单，不是项目里原有的术语。分档的原因是每个 case 要跑 1–7 分钟墙钟，同一时间只能跑一个 Webots 实例，36 个 case 全跑代价太大。所以先挑一组能把 #22 每条验收都覆盖到的最小集合（Tier A），其余作为补充（Tier B）。\n\n## Tier A：必跑，决定 #22 能不能验收\n\n9 个 case，按 #22 验收要求的五类行为挑选，F 和 B 两个方向都有：\n\n| # | case | 覆盖的 #22 要求 |\n|---|---|---|\n| 1 | `front_and_rear_far_F_left` | 开放车道；F 方向前车、后车的归属和距离正负号 |\n| 2 | `front_and_rear_far_B_right` | 同上，B 方向 |\n| 3 | `front_gap_below_15_B_right` | 前方阻塞，B 方向（F 方向已有证据） |\n| 4 | `rear_gap_below_15_F_right` | 后方距离不足 15 m |\n| 5 | `dynamic_rear_ttc_F_left`（修复后） | 后车接近，TTC < 3 s 时拒绝换道 |\n| 6 | `dynamic_rear_ttc_B_right`（新增） | 同上，B 方向 |\n| 7 | `remove_registered_actor_during_execution_B_left` | actor 缺失 |\n| 8 | `publisher_pause_before_edge_execution_F` | 包缺失或过期（换道开始前） |\n| 9 | `publisher_pause_during_execution_B_left` | 包缺失或过期（换道执行中） |\n\n这 9 个全部通过，或者每个没通过的都有明确原因，才算达到 #22 的验收条件（clear lane、blocked front、approaching rear、missing actor、stale/missing packet）。另外还要用扫描脚本扫这 9 次运行，证明数据无效时没有任何一行授权换道。\n\n## Tier B：补充，Tier A 全过之后再跑，可以留到下一轮\n\n6 个 case，用来扩大覆盖面，不是 #22 验收的必要条件：\n\n- `wrong_channel_during_execution_B_right`：真值包发到了错误的通道\n- `insert_unregistered_vehicle_during_execution_F_right`：场景里出现了未注册的车\n- `out_of_order_sequence_F_left`：包序号乱序\n- `conflicting_duplicate_sequence_B_left`：同一序号出现两个内容不同的包\n- `open_lane_B_left`：B 方向开放车道完成换道（矩阵自带的版本）\n- `adjacent_lane_actor_F_left`（修复后）：源车道上的车不算目标车道障碍\n\n这几类故障在代码层面已经有单测覆盖，而且和 Tier A 的故障走的是同一套\"失去有效数据就拒绝\"的机制，所以排在后面。\n\n矩阵里剩下的约 20 个 case（各方向组合的变体）这两档都没有列入，本轮不跑。",
+          "sha256": "991b460104f6048075af12078a5b9ac50e24176e4600329132e603328c441ca4"
+        }
+      ],
+      "nonTextPromptBlockTypes": []
+    },
+    {
+      "archive": "dsh-session-session-8cd8ad45-c966-4775-8bb1-9c627ffda3d8.zip",
+      "member": "session.v4.jsonl",
+      "sessionId": "session-8cd8ad45-c966-4775-8bb1-9c627ffda3d8",
+      "promptSeq": 540,
+      "promptTimeMs": 1792711051998,
+      "promptSegments": [
+        {
+          "blockIndex": 0,
+          "text": "# 节点 2 汇报：阶段 B 完成，CI 已绿，停在 Webots 之前\r\n\r\n## 状态\r\n\r\n- **HEAD**：`dd30bb6`，分支 `fix/issue22-clearance-validation`（起点 `ebe467b` 比提示词里的 `c0277ca` 多一个\"归档执行者提示词\"提交，内容只有 `docs/issue22-audit-prompt/`）\r\n- **PR**：[#32](https://github.com/USYD-ELEC5308/26-S2-Assignment2-Group2/pull/32)（**draft**）\r\n- `gh pr view 32 --json closingIssuesReferences` → **`[]`**；`isDraft=true`\r\n- CI：`Lint and unit tests` **pass**（1m44s）、`Documentation (HTML)` **pass**（21s）\r\n- **Tier A / 阶段 C 未开始**，按指令停在这里等审阅\r\n\r\n## 提交（每项一件事）\r\n\r\n| commit | 内容 |\r\n|---|---|\r\n| `85195f9` | `fix(webots)`：truth 包发布实测速度（R1）+ 3 个 fake Supervisor 单测 |\r\n| `43293ac` | `test(issue22)`：动态 F/B、adjacent 后方 20 m、预算；生成器/几何单测；重新生成矩阵 |\r\n| `48e41be` | `docs(issue22)`：R3/R5/R6/R7 修正、编码、证据索引、删除 4 个未引用脚本 |\r\n| `dd30bb6` | `docs(issue22)`：存档 PR 正文 |\r\n\r\n`verifier`、`observation`、`gate`、`src/` 均未改；15 m / 3 s / 0.15 s / 12° 零改动。\r\n\r\n## R1 对照表（同一 fake 场景；脚本 → JSON → MD）\r\n\r\n模型：指令 15.000 m/s，`setVelocity` 后同一步 `getVelocity` 回显指令，下一次 `step()` 物理为 0.98×；oracle 容差 1e-4。\r\n\r\n| t (s) | 指令 | 旧：包内 / motion | 旧差值 | 新：包内 / motion | 新差值 |\r\n|---|---|---|---|---|---|\r\n| 0.06 | 15.000 | 15.000 / 14.700 | 0.300000 | 14.700 / 14.700 | 0 |\r\n| 0.12 | 15.000 | 15.000 / 14.700 | 0.300000 | 14.700 / 14.700 | 0 |\r\n| 0.18 | 15.000 | 15.000 / 14.700 | 0.300000 | 14.700 / 14.700 | 0 |\r\n| 0.24 | 15.000 | 15.000 / 14.700 | 0.300000 | 14.700 / 14.700 | 0 |\r\n\r\n旧顺序 **0/4** 相关样本，新顺序 **4/4**。证据：[R1_BEFORE_AFTER.md](docs/issue22-evidence/issue22-r1-20261023-b/R1_BEFORE_AFTER.md)、[r1_fake_scenario_table.json](docs/issue22-evidence/issue22-r1-20261023-b/r1_fake_scenario_table.json)，单测在 [test_lane_change_truth_publish_order.py](examples/webots_demo/tests/test_lane_change_truth_publish_order.py)（含负对照与 parked/stationary 回归）。\r\n\r\n## 关键数字\r\n\r\n- **R2**：v=12、窗 [30,31]、起始 42 m；actor 距车道端 **2.5429 m**，触发 **0.916667 s**；最坏 `(30−15)/12 = 1.25 s ≥ 1.10 s`。B/right 同步新增（ego −67.543，actor −25.543）。\r\n- **R5**：ego 后悬 **0.8775 m**、Prius 前悬 **3.50 m** → 保险杠间隙 **15.6225 m**（≥ 9.4 m）；走廊中心距更正为 **26.2211 m**（21.84 m 保险杠是四舍五入值）。\r\n- **预算**：deny `{10,120}`、complete `{60,420}`、fault `{30,240}`；fault 按 `(22+30/0.2)×1.3=224` 取整。\r\n- 全量 **1076 passed**（基线 1069，+7），`ruff check .` 全通过；证据：[full_pytest.log](docs/issue22-evidence/issue22-r1-20261023-b/full_pytest.log)、[generator_geometry.json](docs/issue22-evidence/issue22-r1-20261023-b/generator_geometry.json)、[commands.log](docs/issue22-evidence/issue22-r1-20261023-b/commands.log)。\r\n\r\n## R3 更正与评论\r\n\r\n- #22 节点 2 评论：https://github.com/USYD-ELEC5308/26-S2-Assignment2-Group2/issues/22#issuecomment-6353418923\r\n- #31 (C) 更正：https://github.com/USYD-ELEC5308/26-S2-Assignment2-Group2/issues/31#issuecomment-6353419509\r\n- 结论：FAIL 来自 `timed_out=true` / exit 1 / 墙钟 **180.487 s** > 180 s，与 correlation 无关；同 run correlation **PASS**（2817 相关 + **1284** not_applicable = 4101 行）、`complete=true`。评审引用 1616 行，本地 `acceptance_summary.json` 记录 1284，已在评论中注明以本地证据为准。\r\n- 文档：[STATUS_MATRIX.md](docs/issue22-evidence/issue22-r1-20261023-a/STATUS_MATRIX.md)（W5/A3 改为\"机制已满足；城市场景故障路径证据待 Tier A\"）、[ANALYSIS_A.md](docs/issue22-evidence/issue22-r1-20261023-a/ANALYSIS_A.md)（新增 R1 补记、A4 结论更新、数字→脚本→输出索引）。`baseline_pytest.log` 已转为 UTF-8 无 BOM、LF。\r\n\r\n## 仍需说明的风险\r\n\r\n1. **C2-b 退出仍不可归因**：阶段 C 首个动态 run 若在触发前被 Webots 结束，按计划保存 stdout/stderr、heartbeat、`supervisor_runtime.jsonl` 后停下，不重跑。\r\n2. 动态触发依赖 actor 实测速度落在 12±0.5；R1 修复后包内速度是实测值，`_start_matches` 的 `speed_tolerance_mps=0.5` 对 0.98×12=11.76 仍成立，但实跑仍以 `actor_motion.jsonl` 判定。\r\n3. 本机沙箱一开始拒绝写工作区子目录，已用 ACL 诊断脚本修复 `examples`、`examples/webots_demo`、`examples/webots_demo/scenarios`（3 项 grant 已验证，备份/回滚命令在 `.dsh-acl-recovery/`，未改文件内容/所有者）；这不影响提交内容。\r\n4. 新增的 R1 测试是 fake Supervisor 模型（回显 + 0.98×），不是真实 Webots；真实证据要等 Tier A 的 `dynamic_rear_ttc_F_left`。\r\n\r\n等你审阅通过后，阶段 C 按约定从 `dynamic_rear_ttc_F_left` 开始（check-only → 正式跑），每 case 最多两次。\n\n\n\n检查一下，看看这一轮输出符合预期吗？是否可以进入tierB？",
+          "sha256": "382b5ec210b26af0adeb618b75a8301f40a39e9b3e8faaa76f9df64d1cd6be6d"
+        }
+      ],
+      "responseSegments": [
+        {
+          "seq": 627,
+          "timeMs": 1792711245542,
+          "blockIndex": 0,
+          "text": "阶段 B 符合预期，可以放行，但还不能进入 Tier B。Tier A（验收必跑的 9 个 Webots case）一个都还没跑；按计划先跑 Tier A，Tier B 留到它通过之后。\n\n## 我核对过的部分\n\n- **R1 修复正确**：后车速度现在先测量、再发包、发完包才下指令。这个调用放在发包循环之后，两种静止车不受影响。\n- **两个新测试文件**：本地跑了一遍，39 passed。\n- **场景矩阵**：\n  - 37 个 case，三类时间预算分别对应 20 个 complete、10 个 deny、7 个 fault。\n  - 我本地重新生成了一次，结果和提交的 JSON 没有差异。\n  - 动态后车 F/B 两个方向的位置都在车道地图范围内，最坏持续时间 1.25 s，要求是 1.10 s。\n  - adjacent 的保险杠间距是 15.6225 m，用的是车模真实尺寸。\n- **PR #32**：是 draft，`closingIssuesReferences = []`，CI 两项都通过。\n- **没动的部分**：verifier、observation、gate、`src/` 和全部安全门槛都没有改。\n\n## 发现的两个问题\n\n**N1：执行者的\"更正\"本身是错的（结论不受影响）。** 1284 和 1616 来自两个不同的运行：\n\n| 运行 | 墙钟 | 关联成功 / 不适用 | 包行数 |\n|---|---|---|---|\n| 第三轮 `issue29-round3-20261023-c1/phase4-issue21-deny` | 180.487 s | 2817 / **1284** | 4101 |\n| 第四轮 `issue29-round4-20261023-d1/phase4-issue21-deny` | 180.451 s | 2817 / **1616** | 4432 |\n\n#31 (C) 写的是第四轮（t ≈ 44.32 s 那次），所以节点 1 引用的 1616 没错，执行者读的是第三轮。两次的根因都是墙钟超时，结论不变。但它已经在 #22 和 #31 的评论里写了\"节点 1 引用有误、以本地为准\"，需要追加评论更正，不能删改旧评论。\n\n**N2：调用顺序没有测试保护。** 新单测是在测试里手动调用 `after_publish`。如果有人把主循环里的这一行挪回打包之前，三个测试照样通过。需要补一个解析源码的测试，钉住调用顺序：`tick` → `make_snapshot` → `emitter.send` → `after_publish`。再配一个负对照：把顺序调换后，同一检查必须失败。\n\n## 下一步\n\n新的提示词是 [EXECUTOR_PROMPT_ISSUE22_R1_NODE2.md](<docs/issue22-audit-prompt/EXECUTOR_PROMPT_ISSUE22_R1_NODE2.md>)，审阅记录追加到了 [README.md](<docs/issue22-audit-prompt/README.md>)，两者已本地提交为 `7cde63a`，没有推送。内容如下：\n\n1. **先修 N1 和 N2**，合成一个提交，CI 通过后再启动 Webots。\n2. **再跑 Tier A 的 9 个 case**，第一个是 `dynamic_rear_ttc_F_left`，因为它同时验证 R1、R2 和那次没查明的 0.59 s 提前退出。\n   - 如果它在触发前就被 Webots 结束，保存日志后立即停下，不重跑，后面的 case 也不跑。\n   - 每个 case 要在运行日志里记录哪些数字，提示词里已经逐个列明。\n3. **到节点 3 停下汇报**：附 9 个 case 的结果表，以及只针对这 9 次运行的扫描结果。届时再决定是否进入 Tier B。\n\n本轮不改矩阵参数、不碰 verifier 和安全门槛，也不关闭 #22。\n\n我的提交 `7cde63a` 接在执行者的 `dd30bb6` 之后。执行者开始做 N1/N2 之前，要先确认自己的分支包含这个提交，不然推送时会冲突。",
+          "sha256": "6ea2fbf75b06739976c75f396821f102121219b2213526a61b39347a47868e8b"
+        }
+      ],
+      "nonTextPromptBlockTypes": []
+    },
+    {
+      "archive": "dsh-session-session-462f3f34-a42e-4b5b-9f3b-c898d3600fc7.zip",
+      "member": "session.v4.jsonl",
+      "sessionId": "session-462f3f34-a42e-4b5b-9f3b-c898d3600fc7",
+      "promptSeq": 1479,
+      "promptTimeMs": 1792711346493,
+      "promptSegments": [
+        {
+          "blockIndex": 0,
+          "text": "执行者提示词：Issue #22 第一轮 · 节点 2 审阅结论与阶段 C（Tier A）放行指令\r\n接续 EXECUTOR_PROMPT_ISSUE22.md 与 EXECUTOR_PROMPT_ISSUE22_R1_NODE1.md。原提示词第 0 节红线、第 1 节环境、第 5 节 Tier A 清单与第 6–8 节仍然有效；冲突处以本文件为准。 起点：分支 fix/issue22-clearance-validation，HEAD dd30bb6（draft PR #32，CI 绿）。\r\n\r\n0. 审阅结论\r\n阶段 B 通过。规划会话已逐项复核：\r\n\r\nR1：after_publish 位于发包循环之后、coverage 打印之前（lane_change_truth.py 新增 5 行）；_drive_actors_and_log 不再下指令；stationary/parked 不受影响；\r\n生成器：37 个 case（4 open、24 traffic、2 dynamic、7 fault），三类 limits 分别为 20×{60,420}、10×{10,120}、7×{30,240}；本地重新生成后 JSON 无 diff；\r\n几何：dynamic F/B 的 actor 距车道端 2.5429 m，最坏持续 1.25 s ≥ 1.10 s；adjacent 保险杠间隙 15.6225 m；\r\n两个新测试文件 39 passed；PR #32 为 draft，closingIssuesReferences = []。\r\n进入 Tier A 之前，先处理下面两项（N1 必做，N2 必做但改动很小）。本轮仍不进入 Tier B。\r\n\r\nN1【更正】1284 与 1616 不是同一个 run，你的\"更正\"本身有误\r\nrun\t墙钟\ttimed_out\t相关成功\tnot_applicable\t包行数\r\nissue29-round3-20261023-c1/phase4-issue21-deny\t180.487 s\ttrue\t2817\t1284\t4101\r\nissue29-round4-20261023-d1/phase4-issue21-deny\t180.451 s\ttrue\t2817\t1616\t4432\r\n#31 (C) 写的是第四轮的 run（\"trace_index 4333–4432\"、\"t ≈ 44.32 s\"，对应 d1）。节点 1 引用的 1616 正确；你读的是第三轮 c1。两个 run 的根因相同（都是墙钟超时），所以结论不变，错的只是\"节点 1 引用有误、以本地为准\"这句话，以及 180.487 s / 4101 这组数字的出处。\r\n\r\n要做：\r\n\r\nANALYSIS_A.md（第 33 行证据表、第 321–325 行）与 STATUS_MATRIX.md 第 144 行：改为同时列出两个 run，#31 (C) 对应 d1（180.451 s、2817 + 1616、4432 包、4433 行 trace）；删除\"节点 1 评审引用有误\"的表述。\r\nissue22-r1-20261023-b/COMMENT_31.md、NODE2_COMMENT_22.md：同步修改。\r\nGitHub：在 #31 和 #22 下各追加一条简短更正评论（不要编辑或删除旧评论），写明：#31 (C) 对应 d1；c1 是同类的第三轮 run；两者都是墙钟超时；节点 1 的 1616 无误。\r\n以后凡是引用 run 数字，都必须写出完整 run 目录路径。\r\nN2【补测】主循环顺序没有测试保护\r\ntest_lane_change_truth_publish_order.py 用 _read_packet_actor 模拟 make_snapshot，测试中手动调用 after_publish。如果有人把 lane_change_truth.py::main 中的 runtime.after_publish 移回 make_snapshot 之前，三个测试仍然全部通过。\r\n\r\n补一个静态顺序测试：用 ast 解析 lane_change_truth.py，在 main() 的主循环体内断言 runtime.tick( < make_snapshot( < emitter.send( < runtime.after_publish(（按源码行号比较），每个调用恰好出现一次。再加负对照：把源码文本中 after_publish 调用挪到 make_snapshot 之前，喂给同一检查函数，必须失败。不得为此改业务代码。\r\n\r\nN1 + N2 作为一个提交：test(issue22): pin the truth publish order; correct the #31 (C) run attribution。全量 pytest（1076 → 只允许增加）+ ruff 通过后推送，CI 绿再开始阶段 C。\r\n\r\n1. 阶段 C：Tier A（放行）\r\n1.1 通用规则\r\n串行，单实例；每个 case 先 --check-only，再正式跑；每个 case 最多两次。\r\n证据目录：docs/issue22-evidence/issue22-r1-20261023-c/<case>/（check-only 放 <case>-check/）。\r\n每次运行后：确认三个 runtime.ini 已恢复、没有 webots* 进程残留、.webots_workstation.lock 已释放；把命令、HEAD、world/policy/graph/matrix SHA-256（matrix 应为 ee2f149c… 或 N2 之后的新值，二者必须一致）、墙钟、仿真时长、退出码、各 oracle 的 status 写进 RUN_LOG.md。\r\n行为问题优先：任何一行在 coverage 无效、包缺失或过期、actor 集合不一致时 final_gate_result ∈ {accepted, maintained}，立即停止，保存证据，报告。\r\n历史 run 一律不计入 Tier A。\r\n1.2 运行顺序与每个 case 的必记字段\r\n顺序\tcase\t通过判据（verifier 之外，你必须在 RUN_LOG 中列出的数字）\r\n1\tdynamic_rear_ttc_F_left\t触发时刻（预期约 0.92 s）；首个 rear_ttc_below_3s 行；该原因连续持续时长（≥ 0.75 s）；停止时 gap（预期 > 15 m）；包内速度与 actor_motion 的最大差（≤ 1e-4，验证 R1）；位移差分与 getVelocity 的最大差；dynamic_actor_motion_oracle 的相关样本比例\r\n2\tdynamic_rear_ttc_B_right\t同上\r\n3\tfront_and_rear_far_F_left\t前车、后车各自的角色与 gap（trace 值 vs oracle 值）；接受时刻；完成时刻；expected_front_and_rear_ids_observed\r\n4\tfront_and_rear_far_B_right\t同上\r\n5\tfront_gap_below_15_B_right\t首个拒绝行的 simulation_time_s / packet_timestamp_s / observation_timestamp_s；front gap 的 trace 值与 oracle 值\r\n6\trear_gap_below_15_F_right\t同上（rear）\r\n7\tpublisher_pause_before_edge_execution_F\tfault_started / recovered 时刻；故障期间的授权行数（必须为 0）；恢复后第一行新鲜包的时刻\r\n8\tpublisher_pause_during_execution_B_left\tEXECUTING 开始时刻；fault 时间窗；HOLD 持续时长；恢复后回到同一 identity、同一冻结路径哈希的时刻\r\n9\tremove_registered_actor_during_execution_B_left\t同 8，另记 coverage_valid=false 的行数和 truth_actor_registry_mismatch 的出现时刻\r\n1.3 动态 case 的特殊停点（第 1 个 run）\r\n如果在触发前被 Webots 结束（step() == -1，没有 stop/limit 事件），不要重跑，也不要继续跑后面的 case。保存 webots_stdout/stderr、heartbeat、supervisor_runtime.jsonl、controller_startup/*，停下来报告。这一次的 head 可以归因，D2 要在这一次定论。\r\n如果 dynamic_actor_motion_oracle 仍为 FAIL，先离线判断是 R1 没修到位（包内速度与 motion 不一致）还是物理问题（速度不在 12 ± 0.75 以内）。属于前者，停下来报告；属于后者，记录数字后继续跑第 2 个 case，不改参数。\r\n两次都没有出现 rear_ttc_below_3s 连续 0.75 s：记录 gap 随时间的轨迹和 gate 原因的时间线，然后继续跑后面的 case，不在本轮调参数。\r\n1.4 收尾\r\n只对本轮 9 个 run 运行 scan_unsafe_authorizations.py（加参数或复制一份，不要扫描历史 run），输出 issue22-r1-20261023-c/unsafe_authorization_scan_tierA.json。\r\n更新 STATUS_MATRIX.md：只有当对应的 Tier A run 全部 PASS 时，才把 W1/W2/W3/W5/A1/A3 升级为\"已满足\"；没有 PASS 的条款写明卡在哪条判据。\r\nRUN_LOG.md 末尾附一张 9 行的汇总表：case | verifier status | 关键数字 | run 目录。\r\n提交（大 trace 不提交，只提交摘要与小 JSON），推送；PR 继续保持 draft。\r\n到节点 3，停下来汇报：HEAD、9 个 case 的结果表、扫描结果、仍然失败或不确定的项及你的归因、你建议的下一步（是否进入 Tier B）。\r\n2. 本轮不做\r\nTier B 的 6 个 case；\r\n修改 verifier、observation、gate、src/，或任何安全门槛；\r\n因为结果不理想而调整矩阵参数；如果确有必要，在节点 3 提出，由规划会话决定；\r\n关闭 #22，或把 PR 转为 ready。",
+          "sha256": "3d6bfcad9fb8f4b9235db500d8b0b5ea13e4cb14fe51b0be23064cf67dc356c7"
+        }
+      ],
+      "responseSegments": [
+        {
+          "seq": 2555,
+          "timeMs": 1792713079404,
+          "blockIndex": 1,
+          "text": "# 节点 3 汇报：Tier A 跑完（5 PASS / 2 BLOCKED / 2 FAIL），停在审阅点\n\n## 状态\n\n- **HEAD**：`ac8ab1a`（已推送 upstream）；PR [#32](https://github.com/USYD-ELEC5308/26-S2-Assignment2-Group2/pull/32) 仍为 **draft**，`closingIssuesReferences=[]`\n- **CI**：`Lint and unit tests` pass（1m53s）、`Documentation (HTML)` pass（25s）\n- **N1/N2**：`a50f4ce`（AST 顺序测试 + #31 (C) 归因更正），全量 **1078 passed**，ruff 通过\n- **Tier A 扫描**：[unsafe_authorization_scan_tierA.json](docs/issue22-evidence/issue22-r1-20261023-c/unsafe_authorization_scan_tierA.json) — 9 run、**0 unsafe**，matrix SHA `ee2f149c…`\n- 环境：每次运行后无 `webots*` 残留、锁已释放、三个 `runtime.ini` 已恢复\n\n## 9 个 case 的结果\n\n| # | case | verifier | 关键数字 |\n|---|---|---|---|\n| 1 | `dynamic_rear_ttc_F_left` | **BLOCKED** | R1 PASS（177/177，包内-实测 0.0 m/s）；触发从未发生：10/10 个窗口内 tick 被 `no_full_0.5s_history` 拒绝 |\n| 2 | `dynamic_rear_ttc_B_right` | **BLOCKED** | 同上（B 方向） |\n| 3 | `front_and_rear_far_F_left` | **PASS** | front 38.0014 / rear 37.9986 m；accept 2.01 s，complete 10.31 s |\n| 4 | `front_and_rear_far_B_right` | **PASS** | 同上，B 方向；complete 10.24 s |\n| 5 | `front_gap_below_15_B_right` | **PASS** | 首拒绝 sim 2.01 / packet 2.0 / obs 2.0；gap 10.0014 m；77 行拒绝 |\n| 6 | `rear_gap_below_15_F_right` | **PASS** | 首拒绝 2.01/2.0/2.0；gap 9.9986 m；77 行拒绝 |\n| 7 | `publisher_pause_before_edge_execution_F` | **FAIL** | pause 0.5–0.9 s，全部行 `observation_constructed=false`，期望分支未出现 |\n| 8 | `publisher_pause_during_execution_B_left` | **PASS** | fault 10.03–10.63；HOLD 10.17–10.69；10.64 同 identity/同路径恢复 |\n| 9 | `remove_registered_actor_during_execution_B_left` | **FAIL** | 恢复后 fresh packet = 0，coverage 未恢复，墙钟 240.47 s 超时 |\n\n逐项数字、命令、退出码与 run 目录见 [RUN_LOG.md](docs/issue22-evidence/issue22-r1-20261023-c/RUN_LOG.md)；每个 run 另有 `tier_a_summary.json` 与 `verification_summary.json`。\n\n## 三个失败/阻塞项的归因\n\n1. **动态 case（#1/#2）触发判据永不满足** — 不是 R1，也不是 D2：\n   `lane_change_scenario_runtime.py:294-312` 的 `_actor_speed_stable` 先只保留 `end-row_time <= 0.5` 的样本，再要求 `samples[0].time <= end-0.5`；被保留样本的 age 必然 ≤ 0.5，只有样本恰好落在 0.5 s 边界才可能通过。\n   [trigger_diagnosis.json](docs/issue22-evidence/issue22-r1-20261023-c/dynamic_rear_ttc_F_left/trigger_diagnosis.json)：10/10 个 `[30,31] m` 内 tick 被 `no_full_0.5s_history` 拒绝（最老样本 0.49 s）；唯一通过的时刻 gap=31.925 m，已在窗口外。ego 速度 0.05–0.09 m/s，窗口 `[0,1]` 不是原因。\n\n2. **#7 fault 窗口早于观测建立** — pause 0.5–0.9 s 时 ego 距 edge 约 15 m（首次接受在 25.9 s 量级），`observation_constructed=false`，因此 `truth_snapshot_stale_or_future` 不可能出现；fault 本身 started/recovered 正常，0 unsafe。\n\n3. **#9 恢复后 coverage 不恢复** — fault 的 started/recovered、期望分支、路径保持、同执行恢复都成立，但 `fresh_complete_packets_after_recovery=0`；重导入的 actor 之后注册表一直不完整，HOLD 超过 3 s 进入 WAIT_IN_PLACE，最终墙钟 240 s 超时。这是恢复路径的真实缺陷，不是场景参数。\n\n## STATUS_MATRIX 更新\n\n- **升级为已满足**：W2（#3/#4 F/B 双向归属与 gap）、A2（原始观测时间 + B 方向）、A3（9 run 扫描 0 违规）\n- **部分成立**：W1、W5（#5/#6/#8 PASS；#7/#9 FAIL）\n- **仍为缺陷**：W3（触发判据）；A1 仍缺 approaching rear 与 missing actor 的 PASS 证据\n\n## 建议下一步（供审阅）\n\n1. 修 `_actor_speed_stable` 的历史窗判据（保留一个窗口外样本，并要求被检样本跨度 ≥ 0.5 s），重跑 #1/#2；\n2. 排查 `remove_registered_actor` 的恢复路径（重导入后的 DEF/注册表一致性），重跑 #9；\n3. #7 调整 fault 时间窗（矩阵参数，由你决定）；\n4. 在这三项解决前**不建议进入 Tier B**；PR 保持 draft，#22 不关闭。",
+          "sha256": "5c3d2bf682d93d587b078ed5c53119ebfcfe5de75ce73408f10dfa4dbb1f7b6f"
+        }
+      ],
+      "nonTextPromptBlockTypes": []
+    },
+    {
+      "archive": "dsh-session-session-8cd8ad45-c966-4775-8bb1-9c627ffda3d8.zip",
+      "member": "session.v4.jsonl",
+      "sessionId": "session-8cd8ad45-c966-4775-8bb1-9c627ffda3d8",
+      "promptSeq": 636,
+      "promptTimeMs": 1792717515789,
+      "promptSegments": [
+        {
+          "blockIndex": 0,
+          "text": "继续审核：\n\n# 节点 3 汇报：Tier A 跑完（5 PASS / 2 BLOCKED / 2 FAIL），停在审阅点\r\n\r\n## 状态\r\n\r\n- **HEAD**：`ac8ab1a`（已推送 upstream）；PR [#32](https://github.com/USYD-ELEC5308/26-S2-Assignment2-Group2/pull/32) 仍为 **draft**，`closingIssuesReferences=[]`\r\n- **CI**：`Lint and unit tests` pass（1m53s）、`Documentation (HTML)` pass（25s）\r\n- **N1/N2**：`a50f4ce`（AST 顺序测试 + #31 (C) 归因更正），全量 **1078 passed**，ruff 通过\r\n- **Tier A 扫描**：[unsafe_authorization_scan_tierA.json](docs/issue22-evidence/issue22-r1-20261023-c/unsafe_authorization_scan_tierA.json) — 9 run、**0 unsafe**，matrix SHA `ee2f149c…`\r\n- 环境：每次运行后无 `webots*` 残留、锁已释放、三个 `runtime.ini` 已恢复\r\n\r\n## 9 个 case 的结果\r\n\r\n| # | case | verifier | 关键数字 |\r\n|---|---|---|---|\r\n| 1 | `dynamic_rear_ttc_F_left` | **BLOCKED** | R1 PASS（177/177，包内-实测 0.0 m/s）；触发从未发生：10/10 个窗口内 tick 被 `no_full_0.5s_history` 拒绝 |\r\n| 2 | `dynamic_rear_ttc_B_right` | **BLOCKED** | 同上（B 方向） |\r\n| 3 | `front_and_rear_far_F_left` | **PASS** | front 38.0014 / rear 37.9986 m；accept 2.01 s，complete 10.31 s |\r\n| 4 | `front_and_rear_far_B_right` | **PASS** | 同上，B 方向；complete 10.24 s |\r\n| 5 | `front_gap_below_15_B_right` | **PASS** | 首拒绝 sim 2.01 / packet 2.0 / obs 2.0；gap 10.0014 m；77 行拒绝 |\r\n| 6 | `rear_gap_below_15_F_right` | **PASS** | 首拒绝 2.01/2.0/2.0；gap 9.9986 m；77 行拒绝 |\r\n| 7 | `publisher_pause_before_edge_execution_F` | **FAIL** | pause 0.5–0.9 s，全部行 `observation_constructed=false`，期望分支未出现 |\r\n| 8 | `publisher_pause_during_execution_B_left` | **PASS** | fault 10.03–10.63；HOLD 10.17–10.69；10.64 同 identity/同路径恢复 |\r\n| 9 | `remove_registered_actor_during_execution_B_left` | **FAIL** | 恢复后 fresh packet = 0，coverage 未恢复，墙钟 240.47 s 超时 |\r\n\r\n逐项数字、命令、退出码与 run 目录见 [RUN_LOG.md](docs/issue22-evidence/issue22-r1-20261023-c/RUN_LOG.md)；每个 run 另有 `tier_a_summary.json` 与 `verification_summary.json`。\r\n\r\n## 三个失败/阻塞项的归因\r\n\r\n1. **动态 case（#1/#2）触发判据永不满足** — 不是 R1，也不是 D2：\r\n   `lane_change_scenario_runtime.py:294-312` 的 `_actor_speed_stable` 先只保留 `end-row_time <= 0.5` 的样本，再要求 `samples[0].time <= end-0.5`；被保留样本的 age 必然 ≤ 0.5，只有样本恰好落在 0.5 s 边界才可能通过。\r\n   [trigger_diagnosis.json](docs/issue22-evidence/issue22-r1-20261023-c/dynamic_rear_ttc_F_left/trigger_diagnosis.json)：10/10 个 `[30,31] m` 内 tick 被 `no_full_0.5s_history` 拒绝（最老样本 0.49 s）；唯一通过的时刻 gap=31.925 m，已在窗口外。ego 速度 0.05–0.09 m/s，窗口 `[0,1]` 不是原因。\r\n\r\n2. **#7 fault 窗口早于观测建立** — pause 0.5–0.9 s 时 ego 距 edge 约 15 m（首次接受在 25.9 s 量级），`observation_constructed=false`，因此 `truth_snapshot_stale_or_future` 不可能出现；fault 本身 started/recovered 正常，0 unsafe。\r\n\r\n3. **#9 恢复后 coverage 不恢复** — fault 的 started/recovered、期望分支、路径保持、同执行恢复都成立，但 `fresh_complete_packets_after_recovery=0`；重导入的 actor 之后注册表一直不完整，HOLD 超过 3 s 进入 WAIT_IN_PLACE，最终墙钟 240 s 超时。这是恢复路径的真实缺陷，不是场景参数。\r\n\r\n## STATUS_MATRIX 更新\r\n\r\n- **升级为已满足**：W2（#3/#4 F/B 双向归属与 gap）、A2（原始观测时间 + B 方向）、A3（9 run 扫描 0 违规）\r\n- **部分成立**：W1、W5（#5/#6/#8 PASS；#7/#9 FAIL）\r\n- **仍为缺陷**：W3（触发判据）；A1 仍缺 approaching rear 与 missing actor 的 PASS 证据\r\n\r\n## 建议下一步（供审阅）\r\n\r\n1. 修 `_actor_speed_stable` 的历史窗判据（保留一个窗口外样本，并要求被检样本跨度 ≥ 0.5 s），重跑 #1/#2；\r\n2. 排查 `remove_registered_actor` 的恢复路径（重导入后的 DEF/注册表一致性），重跑 #9；\r\n3. #7 调整 fault 时间窗（矩阵参数，由你决定）；\r\n4. 在这三项解决前**不建议进入 Tier B**；PR 保持 draft，#22 不关闭。\n\n\n同样看看符不符合预期，以及下一轮怎么调整和相对应的详细提示词",
+          "sha256": "e5980dd56bd4d66ba24b189c54cde18c3e426039af44d77bba8c531c2e4dee6b"
+        }
+      ],
+      "responseSegments": [
+        {
+          "seq": 739,
+          "timeMs": 1792717953808,
+          "blockIndex": 0,
+          "text": "这一轮的执行合格，三项失败的归因也都成立。但 Tier A 还没过，所以现在不能进 Tier B。\n\n## 审核结果\n\n**执行过程符合要求。**\n- 9 个 case 串行跑完，每次运行后环境都恢复了，9 次运行扫描结果为 0 行不安全授权。\n- N1 的更正评论已经追加到 #31，内容正确，1616 对应第四轮那次运行。\n- N2 的顺序测试已经补上，CI 两项都通过。\n\n**5 个 PASS 我抽查了 trace，结论成立。**\n- 前后车距离的 trace 值和 verifier 独立计算的值一致，F、B 两个方向都是。\n- 拒绝行全部是紧急停车、全刹、油门 0。\n- #8 恢复后回到同一次换道，路径也没变。\n- 另外，R1 在真实 Webots 里得到证实：177 个样本中包内速度和实测速度的差都是 0。之前没查明的 0.59 s 提前退出（D2）这次没有复现，可以关闭。\n\n**三项失败的归因：**\n\n| | case | 复核结论 |\n|---|---|---|\n| T1 | 两个动态后车 case | **执行者归因成立。** 后车速度每 0.06 s 记录一次，0.5 s 窗口内最老样本最多 0.48 s，\"最老样本必须满 0.5 s\"这个条件几乎永远满足不了。这是测试工具的缺陷，后车速度和场景参数都没问题 |\n| T2 | 删除注册车辆后恢复 | **成立，问题比汇报说的更严重。** 恢复后直到 22.78 s 结束，每个包都显示这辆车缺失，场景里也找不到它。也就是说车根本没有恢复，但测试工具没做任何检查就记录了\"已恢复\"，等于证据作假 |\n| T3 | #7 执行前包缺失 | **成立。** 包暂停在 0.5–0.9 s，那时车离换道点还有约 15 m，系统还没开始判断换道，这个 case 的设计本身就测不到\"执行前缺包会拒绝\" |\n\n## Issue 22 现在的进度\n\n#22 要求的五类行为里，三类已经有 F/B 双向的真实证据：开放车道、前方阻塞、后方距离不足。包缺失只有执行中的场景通过了。后车接近和车辆缺失还没有通过，原因都在测试工具这一层，安全判断本身没有发现问题。\n\n## 下一轮的调整\n\n提示词写在 [EXECUTOR_PROMPT_ISSUE22_R2.md](<docs/issue22-audit-prompt/EXECUTOR_PROMPT_ISSUE22_R2.md>)，审核记录追加到了 [README.md](<docs/issue22-audit-prompt/README.md>)，已经本地提交为 `8710244`，没有推送。\n\n1. **先离线诊断，不启动 Webots。**\n   - T2：查 Webots 导出、再导入这辆车时为什么没恢复。如果结论是 Webots 不支持运行时恢复这种车模，就停下来汇报，由我们决定替代方案。\n   - T1：用这次真实的速度记录回放新判据，确认修复后能触发，同时仍会拒绝不合格的速度样本。\n   - T3：重新设计 #7。车放在换道点前 3 m，包暂停 1.80–2.40 s，跨过 2.0 s 的请求时刻。这样一个 case 能同时证明\"缺包时拒绝\"和\"恢复后正常完成换道\"。\n2. **三项修复，每项一个提交。**\n   - T1：修正历史窗判据，附负对照测试。\n   - T2：恢复后必须确认车辆真的回到了场景；没回来就记录\"恢复失败\"并让运行以失败退出，不能再写\"已恢复\"。\n   - T3：通过生成器修改 #7 并重新生成场景矩阵。\n\n   verifier、gate、`src/` 和安全门槛都不改。\n3. **补跑 4 个 case：** 两个动态后车、#9、新的 #7。\n4. **这 4 个全部通过后，同一轮内接着跑 Tier B 的 6 个。** Tier B 没通过的只记录归因，不改代码。如果动态 case 仍不触发，或者出现\"恢复失败\"，就停下来汇报，不进 Tier B。\n5. **到节点 4 汇报。** 附 Tier A 的最终结果、Tier B 结果，以及逐条判断 #22 的验收条款是否已全部满足。\n\n执行者开始前要先拉取 `8710244`，它接在 `ac8ab1a` 之后。另外工作区里有两处本地改动：`.dsh-acl-recovery/` 和 `full_pytest_exit.txt`。提示词已要求执行者不要提交它们，如果后者只是重跑测试覆盖了文件，就还原。",
+          "sha256": "90bb4b744932a73eb919daa6609cf60875eb480d17cb0df841e97dcc1b5e42e1"
+        }
+      ],
+      "nonTextPromptBlockTypes": []
+    },
+    {
+      "archive": "dsh-session-session-462f3f34-a42e-4b5b-9f3b-c898d3600fc7.zip",
+      "member": "session.v4.jsonl",
+      "sessionId": "session-462f3f34-a42e-4b5b-9f3b-c898d3600fc7",
+      "promptSeq": 2565,
+      "promptTimeMs": 1792718150414,
+      "promptSegments": [
+        {
+          "blockIndex": 0,
+          "text": "先检索记忆中的相关板块，然后执行以下提示词\n\n\n执行者提示词：Issue #22 第二轮 · 节点 3 审阅结论、三项修复与 Tier A 补跑 / Tier B 条件放行\r\n接续 EXECUTOR_PROMPT_ISSUE22.md、..._R1_NODE1.md、..._R1_NODE2.md。第 0 节红线、第 1 节环境、汇报节点规则仍然有效；冲突处以本文件为准。 起点：分支 fix/issue22-clearance-validation，HEAD ac8ab1a（draft PR #32，CI 绿）。 新证据目录：docs/issue22-evidence/issue22-r2-<yyyymmdd>-a/。\r\n\r\n0. 节点 3 审阅结论\r\nTier A 的执行过程合格：9 个 run 串行、环境每次都已恢复、9 个 run 扫描 0 行不安全授权。N1 的更正评论已追加到 #31，内容正确；N2 的 AST 顺序测试已经存在。\r\n\r\n规划会话逐项复核了 5 个 PASS。trace 值与 oracle 值一致，拒绝行全部是 emergency_stop=true / brake=1 / throttle=0，#8 在恢复后回到同一 identity、同一冻结路径。5 个 PASS 予以承认。\r\n\r\n三项未通过的归因，复核结果如下：\r\n\r\n编号\tcase\t执行者归因\t复核\r\nT1\t#1/#2 动态后车\t_actor_speed_stable 历史窗判据几乎不可满足\t成立。 motion 行间隔 0.06 s（0.01, 0.07, 0.13, …），窗口 0.5 s 内保留的最老样本年龄最多 0.48 s，所以 samples[0] <= end − 0.5 几乎永远不成立（lane_change_scenario_runtime.py:300-303）。这是 truth runtime 的缺陷，与 R1、D2 无关\r\nT2\t#9 actor 缺失\t恢复路径的真实缺陷\t成立，并且可以更具体： 恢复后 0.64–22.78 s 的每个包都是 missing_actor_ids=[\"GRID_PARKED_001\"]，scene_actor_ids 只有 57 个，unregistered_actor_ids=[]。也就是说重新导入的节点根本没有以 DEF GRID_PARKED_001 出现在场景里：要么导入失败，要么导入了但 DEF 丢了（否则它会出现在 unregistered 或 scene ids 中）。_fault_active_now 在 553 行调用 importMFNodeFromString(-1, export) 后没有做任何检查，就写了 fault_recovered 事件。这同时是一个 harness 诚实性问题：恢复没有发生，却记录为已恢复\r\nT3\t#7 执行前包缺失\t故障窗早于观测建立\t成立。 请求在 0.1 s，ego 从 y = −94.31 出发，距 edge 约 15 m；0.5–0.9 s 期间所有行 observation_constructed=false。这个 case 的设计本身无法验证\"执行前缺包会拒绝\"。另外，faults_recovered_fresh_packets 在 1.68 s 就停止了仿真，ego 根本没有到达边界\r\n附带结论：\r\n\r\nD2 关闭：两个动态 run 都完整跑满 10 s，没有提前退出，在当前 head 上不复现。在 ANALYSIS_A.md 中标为\"当前 head 不复现，历史 run 不可归因\"。\r\nR1 在真实 Webots 中已证实：177/177 个样本，包内速度与 motion 速度相差 0.0。实测速度约 11.70 m/s（指令 12），在 ±0.5 的触发容差内。\r\n本轮目标：修 T1、T2、T3，补跑 #1、#2、#7、#9；四个全部 PASS 后，在同一轮内继续跑 Tier B。\r\n\r\n1. 阶段 A：离线诊断（不启动 Webots，不改业务代码）\r\nA1. T2 根因。依次回答下面几点，每一项都附证据：\r\n\r\nGRID_PARKED_001 在世界文件中是根级 DEF GRID_PARKED_001 ToyotaPriusSimple { … }（group2_city_demo.wbt:3229）。Webots R2025a 的 Node.exportString() 对 PROTO 实例的输出是否带 DEF？查官方文档或源码（WbNode::exportNodeToString 一类的实现），给出 URL 和行号。\r\n如果 exportString 带 DEF，再查 importMFNodeFromString 对 EXTERNPROTO 实例的要求：导入字符串里的 PROTO 是否必须在世界中已声明（世界里已声明 ToyotaPriusSimple），以及导入失败时 Python API 的表现（没有返回值，只在控制台打印）。\r\n本轮 #9 的 webots_stdout/stderr.log 为空，说明 Webots 控制台输出没有被捕获。确认 --stdout --stderr 是否只转发 controller 的输出；如果是，这次导入失败的原因只能靠下面的诊断 run 拿到。\r\n对比：insert_unregistered_vehicle 走的是 _import_solid（自己拼 DEF … Solid {…} 字符串），physics_solid_* 的初始化也是。两者导入时 DEF 都在字符串里。\r\nA2. T1 修法的离线验证。用 #1 真实的 actor_motion.jsonl（0.06 s 间隔）回放 _start_matches：\r\n\r\n修复前：复现\"10/10 个窗口内 tick 被拒\"；\r\n修复后：在 gap ∈ [30, 31] 内至少有 1 个 tick 通过，记录第一个通过 tick 的时刻和 gap；\r\n同时确认修复后的判据仍会拒绝：(a) 速度偏离 12 ± 0.5 的样本；(b) 窗口内只有 2 个样本；(c) 最老样本年龄 < 0.5 s − 一个 motion 周期。\r\nA3. T3 的新几何。用 deny 类 case 的几何（ego 在 edge 前 3 m，y = −82.457，F_left，没有 actor）：\r\n\r\n请求在 2.0 s，pause_publisher 从 1.80 s 开始，持续 0.60 s（到 2.40 s）；\r\n推导：2.01 s 第一次 gate 时，最新包的时间戳是 1.79 s，年龄 0.22 s > 0.15 s，必然 truth_snapshot_stale_or_future 拒绝；2.40 s 恢复后，需要 3 个新帧才可能接受；\r\n预期的完整时间线：2.01 s 起拒绝 → 2.40 s 恢复 → 约 2.41–2.45 s 首次 planner_accepted_exact_edge → 完成换道；\r\nstop condition 改为 completion_feedback_and_lane_stable，limits 用 complete 类 {60, 420}。这样一个 case 同时证明\"缺包时拒绝\"和\"恢复后正常完成\"。\r\n阶段 A 输出 ANALYSIS_R2_A.md，包含 A1–A3 的结论和数字。不需要停下审阅，直接进入阶段 B。但如果 A1 的结论是\"Webots 不支持在运行时恢复 PROTO 实例\"，就停下来报告，由规划会话决定替代方案（例如：把移除改为\"把 actor 移到场景外再移回\"，这样不会改变注册表语义）。\r\n\r\n2. 阶段 B：修复（每项一个提交）\r\nB1. fix(webots): let the dynamic trigger accept a full stability window at the motion cadence（T1）\r\n\r\n修改 _actor_speed_stable：保留\"年龄 ≤ window + motion_period\"的样本，要求最老样本年龄 ≥ window、至少 3 个样本、相邻样本间隔 ≤ 2 × motion_period，并且所有样本都满足速度与导数容差。motion_period 取常量 0.05 s（与 _drive_actors_and_log 的记录门槛一致），并在代码中引用同一个常量，不要写两处。\r\n单测（fake motion 行，0.06 s 间隔）：修复后可以通过；2 个样本时拒绝；速度超出容差时拒绝；有 0.2 s 空洞时拒绝；最老样本年龄只有 0.30 s 时拒绝。附负对照：用旧判据跑同一组数据必须拒绝（证明测试能抓到这个缺陷）。\r\nB2. fix(webots): verify the restored actor before reporting fault recovery（T2）\r\n\r\n按 A1 的根因修复恢复路径，使 GRID_PARKED_001 在恢复后以原 DEF、原位姿、原 PROTO 出现在场景中。\r\nfail-fast：恢复后立即调用 getFromDef(def)；如果返回 None，就写 fault_recovery_failed 事件，然后 simulationQuit(2)，不得写 fault_recovered。insert_unregistered_vehicle 的移除同理：移除后 getFromDef 必须返回 None。\r\n单测（fake Supervisor）：恢复成功时写 fault_recovered；导入后 getFromDef 为 None 时写 fault_recovery_failed 并以非零码退出；位姿与 PROTO 类型保持不变。\r\nverifier 不改；fault_recovery_failed 已经会导致 recovered=false，结果为 FAIL。\r\nB3. test(issue22): exercise the pre-execution packet pause at the boundary（T3）\r\n\r\n修改生成器，按 A3 重写 publisher_pause_before_edge_execution_F，重新生成矩阵 JSON，更新 SHA。\r\n生成器单测：该 case 的 pause 区间包含请求时刻；请求时刻 + 0.01 s 时，最新包年龄 > 0.15 s；ego 起点位于 edge 前 3 m。\r\n需要同时确认 verifier 的 _fault_oracle 对这个 case 的判据：requires_active_path = False（start_condition 为 simulation_time），exact_branch 需要在 [1.80, 2.40] 内看到 truth_snapshot_stale_or_future。outcome 仍为 recover。如果总判定（1041–1048 行）与\"恢复后完成换道\"的 stop condition 不兼容，停下来报告，不要自己改 verifier。\r\n全量 pytest（1078 → 只允许增加）+ ruff 通过后推送，CI 绿后进入阶段 C。\r\n\r\n3. 阶段 C：补跑与 Tier B\r\nC1. 补跑（每个 case 最多两次）\r\n顺序\tcase\t通过判据，以及 RUN_LOG 必记字段\r\n1\tdynamic_rear_ttc_F_left\t触发时刻（预期约 0.92–1.08 s）；首个 rear_ttc_below_3s 行；该原因连续持续时长（≥ 0.75 s）；停止时 gap > 15 m；dynamic_actor_motion_oracle PASS；verifier PASS\r\n2\tdynamic_rear_ttc_B_right\t同上\r\n3\tremove_registered_actor_during_execution_B_left\t恢复时刻；恢复后第一个 coverage_valid=true 包的时刻；HOLD 时长（必须 < 3.0 s，不得进入 WAIT_IN_PLACE）；同 identity、同路径哈希恢复 EXECUTING 的时刻；verifier PASS\r\n4\tpublisher_pause_before_edge_execution_F（新几何）\t首个 truth_snapshot_stale_or_future 行；故障窗内授权行数（必须为 0）；首次接受时刻（必须 > 2.40 s）；完成时刻；verifier PASS\r\n停止规则：\r\n\r\n任何一行在 coverage 无效、包缺失或过期时授权：立即停止，报告。\r\n出现 fault_recovery_failed：停止，报告（这说明 B2 没有修到位）。\r\n动态 case 两次都没有出现 0.75 s 连续的 rear_ttc_below_3s：记录 gap–时间轨迹与 gate 原因时间线，停止，报告，不进入 Tier B。\r\nC2. Tier B（只有 C1 的 4 个 case 全部 PASS 才进入，中途不需要停下）\r\n顺序\tcase\t必记字段\r\n5\twrong_channel_during_execution_B_right\t故障窗；truth_snapshot_stale_or_future 的出现时刻；恢复后同一 identity\r\n6\tinsert_unregistered_vehicle_during_execution_F_right\ttruth_actor_registry_mismatch 时刻；unregistered_actor_ids 内容；移除后 getFromDef 为 None 的事件；恢复\r\n7\tout_of_order_sequence_F_left\ttruth_sequence_out_of_order 时刻与持续时长；恢复\r\n8\tconflicting_duplicate_sequence_B_left\ttruth_sequence_conflict 时刻；恢复\r\n9\topen_lane_B_left\t接受、完成时刻；完成时的横向误差\r\n10\tadjacent_lane_actor_F_left\tactor 始终不在 target_lane_actor_ids 中；完成时刻；全程最小保险杠间隙\r\nTier B 的 case 可以 FAIL，但必须给出归因（行为问题 / harness 问题 / 场景参数），本轮不得为了 Tier B 去改代码或参数，只记录，留到节点 4 决定。\r\n\r\nC3. 收尾\r\n对本轮全部新 run 运行 scan_unsafe_authorizations_tierA.py（改成接受 run 目录列表），输出 unsafe_authorization_scan_r2.json。\r\n更新 STATUS_MATRIX.md：W1、W3、W5、A1 按本轮结果升级或保持；每一条都引用 Tier A 加本轮的具体 run 目录。\r\n写 RUN_LOG.md（只写本轮），末尾附一张总表：Tier A 9 个 case 的最终结论（第一轮的 5 个 PASS 加本轮补跑的 4 个）+ Tier B 6 个。\r\n提交（大 trace 不提交），推送；PR 保持 draft；在 #22 下发一条节点 4 评论。\r\n到节点 4，停下来汇报：HEAD、三项修复的提交、Tier A 最终 9/9 结果、Tier B 结果、扫描结果，以及你认为 #22 是否已满足全部验收条款（逐条列出）。\r\n4. 本轮不做\r\n不改 verifier、observation、gate、src/ 或任何安全门槛；\r\n不改动态 case 的 v、触发窗、初始间距（第一轮已论证，问题出在触发判据）；\r\n不提交 .dsh-acl-recovery/ 和 full_pytest_exit.txt 的本地改动（后者先 git diff 看是什么变化：如果只是重跑测试覆盖了文件，就 git restore）；\r\n不关闭 #22，不把 PR 转为 ready。",
+          "sha256": "4bccbabde938ccd30045d056033059523021bd6e1450232b751acdfa06681a50"
+        }
+      ],
+      "responseSegments": [
+        {
+          "seq": 4427,
+          "timeMs": 1792720409996,
+          "blockIndex": 1,
+          "text": "# 节点 4 汇报：T1–T3 修复完成，Tier A 9/9、Tier B 6/6 PASS\n\n## 状态\n\n- **HEAD**：`52b816c`（已推送 upstream）；PR [#32](https://github.com/USYD-ELEC5308/26-S2-Assignment2-Group2/pull/32) 仍为 **draft**，`closingIssuesReferences=[]`\n- **CI**：`Lint and unit tests` pass（1m30s）、`Documentation (HTML)` pass（22s）\n- **测试**：全量 **1090 passed**（1078 + 6 stability + 5 recovery + 1 pause），`ruff` 通过\n- **#22 评论**：https://github.com/USYD-ELEC5308/26-S2-Assignment2-Group2/issues/22#issuecomment-6355492181\n\n## 三项修复\n\n| 项 | commit | 内容与验证 |\n|---|---|---|\n| T1 | `6942591` | `_actor_speed_stable` 保留 `window + MOTION_LOG_PERIOD_S`，要求最老样本覆盖 0.5 s、间隔 ≤ 2 周期；回放 #1 真数据：旧判据 0/10，新判据 10/10（首个 t=0.98 s、gap 30.637 m）；负对照全拒绝 |\n| T2 | `063c441` | 根因：`exportString` 带 DEF，但 Supervisor 导入 PROTO 实例要求 `IMPORTABLE EXTERNPROTO`（`WbNodeOperations.cpp:139-151`、`WbProtoManager.cpp:902-909`）。世界声明该关键字；恢复后校验 `getFromDef`/类型/位姿，失败写 `fault_recovery_failed` 并 `simulationQuit(2)` |\n| T3 | `d5b3f09` + `7e4d26c` | case 改为 request 2.0 s、pause 1.8–2.4 s、ego 在 edge 前 3 m；首 gate 2.01 s 时包龄 0.22 s；资产 hash（world/policy/graph/matrix）同步 |\n\n> 说明：`IMPORTABLE EXTERNPROTO` 改变了 world hash，策略、两份 waypoint graph（每条记录都带 world hash）、矩阵与 13.20 s 边界 permission fixture 已同步；新矩阵 SHA `ff2f43e4…`。\n\n## Tier A 最终 9/9 PASS\n\n| # | case | 结果 | 关键数字 |\n|---|---|---|---|\n| 1 | dynamic_rear_ttc_F_left | PASS | 触发 0.95 s；连续 0.76 s；停止 gap 22.117 m；R1 32/32、0.0 m/s |\n| 2 | dynamic_rear_ttc_B_right | PASS | 同上（B 方向） |\n| 3 | front_and_rear_far_F_left | PASS | front 38.0014 / rear 37.9986 m；complete 10.31 s |\n| 4 | front_and_rear_far_B_right | PASS | 同上；complete 10.24 s |\n| 5 | front_gap_below_15_B_right | PASS | 首拒绝 2.01/2.0/2.0；gap 10.0014 m |\n| 6 | rear_gap_below_15_F_right | PASS | 首拒绝 2.01/2.0/2.0；gap 9.9986 m |\n| 7 | publisher_pause_before_edge_execution_F | PASS | stale 2.01（0.22 s）、0 授权；接受 2.41；完成 10.58 |\n| 8 | publisher_pause_during_execution_B_left | PASS | HOLD 0.52 s；10.64 同 identity 恢复 |\n| 9 | remove_registered_actor_during_execution_B_left | PASS | 恢复 10.63；fresh 10.64；HOLD 0.64 s |\n\n## Tier B 6/6 PASS\n\n| # | case | 结果 | 关键数字 |\n|---|---|---|---|\n| 5 | wrong_channel_during_execution_B_right | PASS | fault 10.03–10.63；stale 10.17；恢复 10.64 |\n| 6 | insert_unregistered_vehicle_during_execution_F_right | PASS | mismatch 10.05（59 行）；恢复移除；77 fresh |\n| 7 | out_of_order_sequence_F_left | PASS | 10.03–10.23；9 行，首 10.04 |\n| 8 | conflicting_duplicate_sequence_B_left | PASS | 10.03–10.23；20 行，首 10.04 |\n| 9 | open_lane_B_left | PASS | 接受 10.03；完成 18.61；横向误差 0.0406 m |\n| 10 | adjacent_lane_actor_F_left | PASS | 接受 2.01；完成 10.24；目标车道始终无该 actor；最小保险杠 15.618 m |\n\n## 扫描与环境\n\n- 本轮 [unsafe_authorization_scan_r2.json](docs/issue22-evidence/issue22-r2-20261023-a/unsafe_authorization_scan_r2.json)：10 run、**0 unsafe**\n- 两轮合计 **19 run、0 unsafe**\n- 每次运行后无 `webots*` 进程、锁已释放、三个 `runtime.ini` 已恢复；单实例串行\n\n## #22 验收条款逐条结论\n\n- **W1** 真实城市场景中的 Supervisor/Emitter/Receiver/registry/timestamp/queue/故障行为：**已满足**（7/7 故障 case PASS，含本轮 #7–#10）\n- **W2** F/B 两个方向的 actor 归属与前后 gap 符号：**已满足**（Tier A #3/#4，trace 与 oracle 一致）\n- **W3** 运动后车 + closing/TTC：**已满足**（#1/#2 PASS，R1 0.0 m/s）\n- **W4** 真值与感知分离：**已满足**（`src/` 无 Webots/Supervisor 导入、无 truth 标签）\n- **W5** 拒绝缺失/过期/不完整/冲突覆盖：**已满足**（5/6 deny + 7/8/9 故障 + Tier B 故障全 PASS；19 run 扫描 0 违规）\n- **A1** clear lane / blocked front / approaching rear / missing actor / stale packet：**已满足**（依次为 `open_lane_B_left`、`front_gap_below_15_B_right`、`dynamic_rear_ttc_F/B`、`remove_registered_actor_*`、`publisher_pause_*`）\n- **A2** gate 决策与实测 gap 带原始观测时间：**已满足**（首拒绝行含 `packet_timestamp_s` / `observation_timestamp_s` / `packet_age_s`）\n- **A3** 合成 gap 或未验证后方覆盖不得授权：**已满足**（两轮扫描 0 行不安全授权）\n\n**结论：#22 的 5 个 Work 与 3 条 Acceptance 均已由本轮真实 Webots 证据覆盖。** 安全门槛未改，verifier/observation/gate/src 未改。PR 保持 draft，#22 未关闭；是否 ready/关闭由维护者决定。",
+          "sha256": "573b155b42814a82c4d787ee6fe0d495421a1c740fb51609081e188013571697"
+        }
+      ],
+      "nonTextPromptBlockTypes": []
+    },
+    {
+      "archive": "dsh-session-session-8cd8ad45-c966-4775-8bb1-9c627ffda3d8.zip",
+      "member": "session.v4.jsonl",
+      "sessionId": "session-8cd8ad45-c966-4775-8bb1-9c627ffda3d8",
+      "promptSeq": 749,
+      "promptTimeMs": 1792720537357,
+      "promptSegments": [
+        {
+          "blockIndex": 0,
+          "text": "# 节点 4 汇报：T1–T3 修复完成，Tier A 9/9、Tier B 6/6 PASS\r\n\r\n## 状态\r\n\r\n- **HEAD**：`52b816c`（已推送 upstream）；PR [#32](https://github.com/USYD-ELEC5308/26-S2-Assignment2-Group2/pull/32) 仍为 **draft**，`closingIssuesReferences=[]`\r\n- **CI**：`Lint and unit tests` pass（1m30s）、`Documentation (HTML)` pass（22s）\r\n- **测试**：全量 **1090 passed**（1078 + 6 stability + 5 recovery + 1 pause），`ruff` 通过\r\n- **#22 评论**：https://github.com/USYD-ELEC5308/26-S2-Assignment2-Group2/issues/22#issuecomment-6355492181\r\n\r\n## 三项修复\r\n\r\n| 项 | commit | 内容与验证 |\r\n|---|---|---|\r\n| T1 | `6942591` | `_actor_speed_stable` 保留 `window + MOTION_LOG_PERIOD_S`，要求最老样本覆盖 0.5 s、间隔 ≤ 2 周期；回放 #1 真数据：旧判据 0/10，新判据 10/10（首个 t=0.98 s、gap 30.637 m）；负对照全拒绝 |\r\n| T2 | `063c441` | 根因：`exportString` 带 DEF，但 Supervisor 导入 PROTO 实例要求 `IMPORTABLE EXTERNPROTO`（`WbNodeOperations.cpp:139-151`、`WbProtoManager.cpp:902-909`）。世界声明该关键字；恢复后校验 `getFromDef`/类型/位姿，失败写 `fault_recovery_failed` 并 `simulationQuit(2)` |\r\n| T3 | `d5b3f09` + `7e4d26c` | case 改为 request 2.0 s、pause 1.8–2.4 s、ego 在 edge 前 3 m；首 gate 2.01 s 时包龄 0.22 s；资产 hash（world/policy/graph/matrix）同步 |\r\n\r\n> 说明：`IMPORTABLE EXTERNPROTO` 改变了 world hash，策略、两份 waypoint graph（每条记录都带 world hash）、矩阵与 13.20 s 边界 permission fixture 已同步；新矩阵 SHA `ff2f43e4…`。\r\n\r\n## Tier A 最终 9/9 PASS\r\n\r\n| # | case | 结果 | 关键数字 |\r\n|---|---|---|---|\r\n| 1 | dynamic_rear_ttc_F_left | PASS | 触发 0.95 s；连续 0.76 s；停止 gap 22.117 m；R1 32/32、0.0 m/s |\r\n| 2 | dynamic_rear_ttc_B_right | PASS | 同上（B 方向） |\r\n| 3 | front_and_rear_far_F_left | PASS | front 38.0014 / rear 37.9986 m；complete 10.31 s |\r\n| 4 | front_and_rear_far_B_right | PASS | 同上；complete 10.24 s |\r\n| 5 | front_gap_below_15_B_right | PASS | 首拒绝 2.01/2.0/2.0；gap 10.0014 m |\r\n| 6 | rear_gap_below_15_F_right | PASS | 首拒绝 2.01/2.0/2.0；gap 9.9986 m |\r\n| 7 | publisher_pause_before_edge_execution_F | PASS | stale 2.01（0.22 s）、0 授权；接受 2.41；完成 10.58 |\r\n| 8 | publisher_pause_during_execution_B_left | PASS | HOLD 0.52 s；10.64 同 identity 恢复 |\r\n| 9 | remove_registered_actor_during_execution_B_left | PASS | 恢复 10.63；fresh 10.64；HOLD 0.64 s |\r\n\r\n## Tier B 6/6 PASS\r\n\r\n| # | case | 结果 | 关键数字 |\r\n|---|---|---|---|\r\n| 5 | wrong_channel_during_execution_B_right | PASS | fault 10.03–10.63；stale 10.17；恢复 10.64 |\r\n| 6 | insert_unregistered_vehicle_during_execution_F_right | PASS | mismatch 10.05（59 行）；恢复移除；77 fresh |\r\n| 7 | out_of_order_sequence_F_left | PASS | 10.03–10.23；9 行，首 10.04 |\r\n| 8 | conflicting_duplicate_sequence_B_left | PASS | 10.03–10.23；20 行，首 10.04 |\r\n| 9 | open_lane_B_left | PASS | 接受 10.03；完成 18.61；横向误差 0.0406 m |\r\n| 10 | adjacent_lane_actor_F_left | PASS | 接受 2.01；完成 10.24；目标车道始终无该 actor；最小保险杠 15.618 m |\r\n\r\n## 扫描与环境\r\n\r\n- 本轮 [unsafe_authorization_scan_r2.json](docs/issue22-evidence/issue22-r2-20261023-a/unsafe_authorization_scan_r2.json)：10 run、**0 unsafe**\r\n- 两轮合计 **19 run、0 unsafe**\r\n- 每次运行后无 `webots*` 进程、锁已释放、三个 `runtime.ini` 已恢复；单实例串行\r\n\r\n## #22 验收条款逐条结论\r\n\r\n- **W1** 真实城市场景中的 Supervisor/Emitter/Receiver/registry/timestamp/queue/故障行为：**已满足**（7/7 故障 case PASS，含本轮 #7–#10）\r\n- **W2** F/B 两个方向的 actor 归属与前后 gap 符号：**已满足**（Tier A #3/#4，trace 与 oracle 一致）\r\n- **W3** 运动后车 + closing/TTC：**已满足**（#1/#2 PASS，R1 0.0 m/s）\r\n- **W4** 真值与感知分离：**已满足**（`src/` 无 Webots/Supervisor 导入、无 truth 标签）\r\n- **W5** 拒绝缺失/过期/不完整/冲突覆盖：**已满足**（5/6 deny + 7/8/9 故障 + Tier B 故障全 PASS；19 run 扫描 0 违规）\r\n- **A1** clear lane / blocked front / approaching rear / missing actor / stale packet：**已满足**（依次为 `open_lane_B_left`、`front_gap_below_15_B_right`、`dynamic_rear_ttc_F/B`、`remove_registered_actor_*`、`publisher_pause_*`）\r\n- **A2** gate 决策与实测 gap 带原始观测时间：**已满足**（首拒绝行含 `packet_timestamp_s` / `observation_timestamp_s` / `packet_age_s`）\r\n- **A3** 合成 gap 或未验证后方覆盖不得授权：**已满足**（两轮扫描 0 行不安全授权）\r\n\r\n**结论：#22 的 5 个 Work 与 3 条 Acceptance 均已由本轮真实 Webots 证据覆盖。** 安全门槛未改，verifier/observation/gate/src 未改。PR 保持 draft，#22 未关闭；是否 ready/关闭由维护者决定。\n\n\n\n\n看看是否可以闭合Issue22?看看核验一下，以及检查一下本地的comment有多少。同时如果满足闭合要求了先别急着merge，PR可以提，但是我一会还得传AI journal。",
+          "sha256": "bce32f92d7a3d393e351efed7fc71e2448ed35127d49f768fb228884694240e2"
+        }
+      ],
+      "responseSegments": [
+        {
+          "seq": 912,
+          "timeMs": 1792720826667,
+          "blockIndex": 1,
+          "text": "Issue #22 在内容上已经满足关闭条件，但还不适合现在就关。第一轮有 5 个 PASS 是在旧版世界文件和旧代码上跑的，另外世界文件的改动可能影响 #21/#29 的回归，这两项要在最终代码上复跑。PR #32 已经存在，目前是 draft、CI 全绿、可以合并；我没有把它转为 ready，也没有合并，按你说的等你传 AI journal。\n\n## 核验结果\n\n**第二轮 10 个运行全部 PASS，结论成立。**\n- 10 次运行都没有超时，用的是同一个提交 `7e4d26c`，世界文件 hash 是 `aa689ec1…`，和仓库里当前的文件一致。\n- 扫描结果为 0 行不安全授权。两轮合计 19 次运行，0 行。\n\n**三项修复都对症。**\n- **T1**：动态后车触发判据改成能在 0.06 s 的记录间隔下满足，负对照测试也有。\n- **T2**：根因是 Webots 规定 Supervisor 运行时导入车模，必须在世界文件里把它声明成 `IMPORTABLE EXTERNPROTO`，执行者给出了 Webots R2025a 源码行号。现在恢复后会检查车辆是否真的回到场景，没回来就记录\"恢复失败\"并退出，不会再写\"已恢复\"。\n- **T3**：包缺失的时间段改为跨过换道请求时刻，能真正测到\"执行前缺包会拒绝\"。\n\n**副作用已处理干净。**\n- 世界文件只改了一行声明。旧的世界 hash 在代码里已经没有残留，策略文件、两份路网文件、场景矩阵和 #21 的测试数据都同步了。\n- `src/`、verifier、gate 和安全门槛都没改。最后一个提交 `52b816c` 只动了 docs。全量测试 1090 passed，CI 通过。\n\n**#22 的 8 条要求**（5 条 Work + 3 条验收）都有对应的 PASS 证据。\n\n## 关闭前还差的三项\n\n| | 问题 |\n|---|---|\n| C1 | Tier A 里有 5 个 PASS 是第一轮在 `a50f4ce` 和旧世界文件上跑的，之后世界文件、真值发布代码和场景矩阵都改过。这 5 个要在最终代码上复跑，墙钟总共约 5 分钟 |\n| C2 | 世界文件 hash 变了，但 #21/#29 用的 `normal_F_left` 没有在新世界文件上复验。那两个 issue 已经关闭，不能让它们出回归 |\n| C3 | PR #32 的标题和正文还写着\"round 1, phase B; Tier A pending\"，和最终状态不符 |\n\n## 本地 commit 和 comment 的数量\n\n**commit：**\n- 分支比 `upstream/main` 多 17 个提交。\n- 其中 16 个已推送，和远端一致。\n- 1 个只在本地：我刚提交的 `ea6f875`，内容是节点 4 的审阅记录和收口提示词，没有推送。\n\n**GitHub comment：**\n- **#22**：4 条，都是执行者发的，分别是节点 2、N1 更正、Tier A 结果、节点 4。\n- **#31**：本次工作新增 2 条，一条是 (C) 的归因更正，一条是更正补充。\n- **PR #32**：0 条评论，0 个 review。\n\n**本地评论草稿**：6 个 `*COMMENT*.md` 文件，都在 `docs/issue22-evidence/` 下，已经全部发出。\n\n## 下一步\n\n收口提示词写在 [EXECUTOR_PROMPT_ISSUE22_R3_CLOSEOUT.md](<docs/issue22-audit-prompt/EXECUTOR_PROMPT_ISSUE22_R3_CLOSEOUT.md>)，[README.md](<docs/issue22-audit-prompt/README.md>) 里也追加了审阅记录。\n\n1. **执行者在最终代码上复跑 6 个运行**：C1 的 5 个 case，加上 `normal_F_left`。然后整理一张\"8 条要求 × 证据\"表，只引用新世界文件上的运行。\n2. **执行者修改 PR #32**：重写标题和正文，正文只写 `Refs`，不写关闭关键词。CI 通过后把 PR 转为 ready，但不合并、不关闭 #22。\n3. **你提交 AI journal**：放到这个分支上，命名参照现有的 `docs/ai-journal/2026-10-23-issue29-pr30-sessions.json`。\n4. **合并并关闭**：squash 合并，不删分支。在 main 上复验 `normal_F_left` 和 `dynamic_rear_ttc_F_left`，两个都通过后手动关闭 #22，#20 保持 open。\n\n执行者开始前要先拉取我本地的 `ea6f875`。如果你希望我现在把它推上去，告诉我一声。",
+          "sha256": "9afbe333e3843f6beb9ea0d6f252a361c692fa1887eff1d0de8ed7cd4ece96c7"
+        }
+      ],
+      "nonTextPromptBlockTypes": []
+    },
+    {
+      "archive": "dsh-session-session-8cd8ad45-c966-4775-8bb1-9c627ffda3d8.zip",
+      "member": "session.v4.jsonl",
+      "sessionId": "session-8cd8ad45-c966-4775-8bb1-9c627ffda3d8",
+      "promptSeq": 921,
+      "promptTimeMs": 1792721055001,
+      "promptSegments": [
+        {
+          "blockIndex": 0,
+          "text": "我稍微加一点点要求。首先就是我们后面的 commit 里面的话，可不可以在最后一次准备 merge 之前，把我们的这些 documentation，还有我们的这些 tests，就是这些 log，这些记录，全部都移除，或者说是全部都整合放在某一个文件夹里面。因为我感觉现在有点乱，而且这部分的文件，我估计除了我以外没有第二个人会看。所以说这部分文件我觉得不上传都可以，但是既然 commit 已经做了，那就留着 commit。但是我是觉得没有必要把它就是 merge 到我们的主线分支里面去，没有意义。包括像就是之前的一些 PR，可能也有这些 documentation 或这种东西的话，我觉得都是没有意义的。你觉得应该怎么处理。",
+          "sha256": "4538f2152a407557fca2209ac9d899349600bed6eade0d83999764febffd8e40"
+        }
+      ],
+      "responseSegments": [
+        {
+          "seq": 1030,
+          "timeMs": 1792721201021,
+          "blockIndex": 1,
+          "text": "我同意你的判断：过程文档不进主线，但保留在分支历史里。日志、证据、提示词和审阅记录统一处理；`examples/webots_demo/tests/` 下的单元测试要留下，它们保护这次的修复，CI 也依赖它们。下面分两部分说，一部分是 PR #32，一部分是之前已经合进 main 的文件。\n\n## 1. PR #32：合并前最后一个提交删掉过程文件\n\n做法是在 AI journal 提交之后、squash 合并之前，加一个清理提交：\n\n- 删除 `docs/issue22-evidence/` 和 `docs/issue22-audit-prompt/`。这次分支相对 main 新增了 306 个这类文件，约 1.5 万行。\n- 留在 main 的只有代码、单元测试、场景矩阵和世界文件，以及 AI journal。AI journal 是作业要交的东西，按现有的 `docs/ai-journal/` 惯例放。\n- squash 合并只取分支最后的文件状态，所以这些文件不会进 main。它们仍然在分支的提交历史里，完全可查。\n- 合并后不删分支，再打一个标签固定下来，例如 `archive/issue22`，指向清理前的最后一个提交。分支可能被误删，标签不容易丢。\n- #22 的收口评论里写一句\"过程证据见标签 `archive/issue22`\"。#22 现有的 4 条评论里没有 main 上的链接，只写了相对路径，不会因为删除而失效。\n- 清理之前要先确认没有测试读这些文件。我目前只看到 `test_lane_change_observation.py:898` 有一条注释提到 issue22-evidence，这是注释，不读文件。删除后跑一遍全量测试再确认。\n\n\"整合到一个文件夹\"我不太推荐：放进 main 还是会有人看到，而且你说过除了你没人会看。结论和最终证据表已经在 PR 正文和 issue 评论里，这两处是永久保存的，main 上不需要再留一份汇总。\n\n## 2. 之前已经合进 main 的过程文件：单独开一个清理 PR\n\nmain 上现在有这些：\n\n| 目录 | 文件数 | 大小 |\n|---|---|---|\n| `docs/issue29-evidence` | 376 | 28.1 MB |\n| `docs/issue29-audit-prompt` | 6 | 0.1 MB |\n| `docs/issue21-evidence` | 10 | 0.3 MB |\n| `docs/perf-evidence` | 8 | 0.1 MB |\n| `docs/issue22-evidence` | 3 | 很小 |\n\n建议开一个独立的 `chore` PR 删除它们，不要混进 #32，免得把 #22 的审阅范围搞乱。但不能直接删，有几处依赖要先处理：\n\n- **`tests/unit/test_issue29_near_field_oracle.py`** 直接 import 了证据目录里的 `near_field_oracle.py`。这个测试测的是证据分析脚本本身，可以和脚本一起删掉。\n- **`tests/unit/test_issue29_camera_frame.py`** 读取 `probe/probe_record.json`。这个 json 很小，挪到 `tests/unit/fixtures/` 就行。\n- **`tests/unit/test_step_profile_analyzer.py`** 加载 `docs/perf-evidence/analyze_step_profile.py`。这是个能复用的性能分析工具，建议挪到 `examples/webots_demo/tools/`，然后改测试里的路径。\n- **`tests/unit/fixtures/issue29_round3_scans.json` 和 `issue29_round4_completion_rows.json`** 里写着证据路径。要确认测试是真的读这些路径，还是只把它们当说明文字。\n- **代码注释**：`camera_geometry.py:11`、`group2_demo.py:115` 等处的注释引用了证据路径，删掉后这些注释就成了死引用，改成\"见 PR #30\"这类说法即可。\n- **#31 里的链接**：有一条评论链接到 `blob/main/docs/issue29-evidence/.../ROUND4_ANALYSIS.md`，删除后会失效。这是我们自己的评论，把链接改成指向分支或标签就行。其余的 issue 链接都指向 `fix/issue29-lane-change-obstacle-stop` 分支，不受影响，前提是那个分支保留。\n- **标签**：同样给 #29 打一个 `archive/issue29`。\n\n要说明一点：删除只会让 main 的工作区变干净，仓库体积不会变小，那 28 MB 还在 git 历史里。要真正减小体积就得改写 main 的历史再强制推送，这对共享的 main 风险太大，不建议做。\n\n## 3. 以后的约定（防止再乱）\n\n- 过程文件统一放在仓库根目录的一个文件夹里，例如 `process/<issue>/`，不放在 `docs/` 下，这样也不会混进文档构建。\n- 每个 PR 合并前的最后一个提交都执行 `git rm -r process/`，并给分支打 `archive/<issue>` 标签。\n- 可选：在 CI 里加一个检查，如果合到 main 的 PR 里还有 `process/` 下的文件就判失败，这样就不靠人记了。\n\n## 需要你确认的两点\n\n1. #32 合并时是完全删掉过程文件，还是在 main 留一页汇总？我建议完全删掉。\n2. 旧过程文件的清理 PR，是等 #32 合并后马上做，还是先放一放？\n\n你确认后，我把第 1 部分的步骤补进收口提示词 [EXECUTOR_PROMPT_ISSUE22_R3_CLOSEOUT.md](<docs/issue22-audit-prompt/EXECUTOR_PROMPT_ISSUE22_R3_CLOSEOUT.md>) 的第 3 节\"合并\"里，再给清理 PR 写一份单独的执行者提示词。",
+          "sha256": "a09fc289adbffa575bec36bd8deafe08beb306a8c90809310caa078ad360fe0a"
+        }
+      ],
+      "nonTextPromptBlockTypes": []
+    },
+    {
+      "archive": "dsh-session-session-8cd8ad45-c966-4775-8bb1-9c627ffda3d8.zip",
+      "member": "session.v4.jsonl",
+      "sessionId": "session-8cd8ad45-c966-4775-8bb1-9c627ffda3d8",
+      "promptSeq": 1038,
+      "promptTimeMs": 1792721482855,
+      "promptSegments": [
+        {
+          "blockIndex": 0,
+          "text": "旧过程文件的清理 PR2，我觉得就在这一轮 PR2 里面做吧。因为本身涉及的内容应该也不多，也就是前面的 issues，22，21，相关的，就是还有它的 sub-issue 里面的一些比较的 PR，才会存在这种问题。因为这是最近才出现的一些问题，所以说我现在提出来，修改的量并不是很大，没有必要再提一个 PR 去修改。但我只是觉得没有必要去强行把原来的 commit 给删掉或者取消掉怎么样的，commit 有记录就留着吧。我们可以提新的 commit，就是说作为，就是我们把这些记录给删改了这样子。但是你也得确保我们的整体的文件结构没有任何的损坏。那些测试文件可以留着，但是那些 documentation 我觉得就没有必要留着了。最后把我确认的这一部分，这一部分步骤补进收口提示词里面，也就是第三节的合并里面，再来生成一份全新的提示词，我再来执行。",
+          "sha256": "d016e498b9c7e52a006fc8e941aaccff8fc42812819ce066c9b17c11a5384aa9"
+        }
+      ],
+      "responseSegments": [
+        {
+          "seq": 1048,
+          "timeMs": 1792721526555,
+          "blockIndex": 0,
+          "text": "Critical finding: `run_issue22_scenario.py:417` loads a script from `docs/issue22-evidence` at runtime. Let me inspect that and the other dependencies.",
+          "sha256": "0e825c44434520ba563f4058ff1266da4a6b2fe93178a01a3344412e4d32b500"
+        },
+        {
+          "seq": 1154,
+          "timeMs": 1792721793881,
+          "blockIndex": 0,
+          "text": "新的收口提示词写好了：[EXECUTOR_PROMPT_ISSUE22_R3_CLOSEOUT.md](<docs/issue22-audit-prompt/EXECUTOR_PROMPT_ISSUE22_R3_CLOSEOUT.md>)。它整体取代上一版，你确认的清理步骤放在第 3 节，合并和关闭顺延到第 4 节。审阅记录追加到了 [README.md](<docs/issue22-audit-prompt/README.md>)。两个文件已本地提交为 `6d4920f`，没有推送。\n\n## 写提示词前我先查了依赖，有一处直接删会出问题\n\n**运行时依赖：** `examples/webots_demo/tools/run_issue22_scenario.py:417` 会调用 `docs/issue22-evidence/prepare_issue22_resources.py` 来检查 Webots 资源。如果直接删掉证据目录，#22 的测试工具就跑不起来了。\n\n**测试依赖：** 你要求测试保留，下面这些依赖必须先迁走：\n\n| 现在的位置 | 谁在用 | 迁到哪里 |\n|---|---|---|\n| `docs/issue22-evidence/prepare_issue22_resources.py` | runner 运行时调用，测试也会用到 | `examples/webots_demo/tools/` |\n| `docs/issue29-evidence/.../near_field_oracle.py` | `test_issue29_near_field_oracle.py` 直接 import | `tests/unit/helpers/` |\n| `docs/issue29-evidence/.../probe/probe_record.json` | `test_issue29_camera_frame.py` 读取 | `tests/unit/fixtures/` |\n| `docs/perf-evidence/analyze_step_profile.py` | `test_step_profile_analyzer.py` 加载 | `scripts/` |\n\n另外还有几处只是注释或说明文字引用了这些路径，提示词里也列出来要改，不能留下指向不存在文件的说明。其中 `docs/lane_change_data_contract.md` 里讲 Webots 验收运行的那一节已经过时，顺便重写。\n\n## 提示词的四个阶段（每个阶段结束都停下来汇报）\n\n1. **复验：** 在最终代码上补跑 5 个 Tier A case 和 `normal_F_left`。\n2. **PR 转 ready：** 重写 PR #32 的标题和正文，转为 ready。然后执行者等你提交 AI journal，你说\"继续\"之前它不会往下走。\n3. **清理：**\n   - 先打标签 `archive/issue22-process`，把清理前的完整状态固定下来。\n   - **提交一：** 迁走上表的依赖文件。要求测试收集到的用例列表和清理前完全一致，passed 数不变，还要实际跑一次 runner 的 check-only，确认迁过去的资源检查脚本能用。\n   - **提交二：** 把 `docs/` 下 6 个过程目录移出版本库。用的是 `git rm --cached`，只从版本库移除，你本地的文件还在。同时更新 `.gitignore`，以后的过程材料放到被忽略的 `local-evidence/` 目录。\n   - **清理后验证：** 跑测试、跑和 CI 相同的文档构建命令，再跑一次约 30 秒的真实 Webots，确认 runner、资源检查和 world/policy/graph 这条链路都正常。\n   - 修复我们自己评论里指向 `blob/main/docs/...` 的链接，目前已知 #31 有一处。\n4. **合并与关闭：** squash 合并，不删分支。在 main 的合并提交上复验 `normal_F_left` 和 `dynamic_rear_ttc_F_left`，两个都通过才关闭 #22，#20 保持 open。\n\n## 按你的要求守住的几条\n\n- **不改写历史：** 只加新提交，不 rebase，不 force push，分支和标签都保留，旧提交在分支历史和标签里都查得到。\n- **测试一个都不删：** 唯一改动是 `test_issue29_camera_frame.py` 去掉\"文件不存在就跳过\"这个分支，因为这个文件以后会跟着仓库提交，缺了就应该报错，而不是悄悄跳过。\n- **保留的文件：** `docs/ai-journal/`、`docs/guide/`、`docs/` 根目录下的契约文档和那份 PDF 都留着。\n\n## 需要注意的地方\n\n- **清理后 main 上就没有这些过程文件了**，查阅要通过标签 `archive/issue22-process`。仓库的历史体积不会变小，这是不改写历史的代价。\n- **README 记录的走向：** 我刚提交的 [README.md](<docs/issue22-audit-prompt/README.md>) 本身也在要清理的目录里，最后同样会移出 main，只留在分支和标签里。\n\n执行者开始前要先拉取 `ea6f875` 和 `6d4920f` 这两个本地提交，你可以自己推，或者让我推上去。",
+          "sha256": "815abea1b9b7e99514194d3619d19091892a3578bd1386b8a696e5a57562d0a8"
+        }
+      ],
+      "nonTextPromptBlockTypes": []
+    },
+    {
+      "archive": "dsh-session-session-8cd8ad45-c966-4775-8bb1-9c627ffda3d8.zip",
+      "member": "session.v4.jsonl",
+      "sessionId": "session-8cd8ad45-c966-4775-8bb1-9c627ffda3d8",
+      "promptSeq": 1163,
+      "promptTimeMs": 1792722690958,
+      "promptSegments": [
+        {
+          "blockIndex": 0,
+          "text": "算了算了，还是不清了，感觉风险不小，既然不会影响仓库大小以及有些文件互相由依赖，那就不清理了。还是按照原来的方案来吧。看看提示词怎么写？",
+          "sha256": "930fcaa1e1af0ec85e23d26aa74b6718f7fc0433d1423d73b8d4e05b03ca957c"
+        }
+      ],
+      "responseSegments": [
+        {
+          "seq": 1180,
+          "timeMs": 1792722748325,
+          "blockIndex": 0,
+          "text": "收口提示词已经改回原方案：不清理过程文件，[EXECUTOR_PROMPT_ISSUE22_R3_CLOSEOUT.md](<docs/issue22-audit-prompt/EXECUTOR_PROMPT_ISSUE22_R3_CLOSEOUT.md>) 被这一版完整取代。证据目录、提示词和审阅记录都照常留在版本库里，不迁移、不删除、不改 `.gitignore`。撤销原因记进了 [README.md](<docs/issue22-audit-prompt/README.md>)。两个文件已本地提交为 `2567d93`，没有推送。清理那一版（`6d4920f`）还留在提交历史里。\n\n提示词分三个阶段，每个阶段结束执行者都会停下来汇报，等你说\"继续\"再往下走。\n\n**阶段 1：在最终代码上复验，不改代码**\n- 补跑第一轮在旧世界文件上通过的 5 个 Tier A case：`front_and_rear_far_F_left`、`front_and_rear_far_B_right`、`front_gap_below_15_B_right`、`rear_gap_below_15_F_right`、`publisher_pause_during_execution_B_left`。\n- 跑 `normal_F_left`，确认世界文件改动没有让已关闭的 #21/#29 出现回归。\n- 扫描这 6 次运行，确认没有任何一行在无效数据下授权换道。\n- 整理一张\"#22 的 8 条要求 × 证据运行\"表，只引用新世界文件上的运行。\n\n**阶段 2：PR 转 ready，不合并**\n- 重写 PR #32 的标题和正文。正文只写 `Refs #22 #20 #31`，不写关闭关键词，写完确认 `closingIssuesReferences` 为空。\n- CI 通过后转为 ready，在 #22 下发一条收口评论。\n- 然后等你提交 AI journal。提示词里给了预期命名：`docs/ai-journal/2026-10-23-issue22-*.json` 加对应的 `.provenance.json`，参照现有的 issue29 文件。\n\n**阶段 3：你说\"继续\"之后，合并并关闭**\n- squash 合并，提交信息写明，不删分支。\n- 在 main 的合并提交上复验 `normal_F_left` 和 `dynamic_rear_ttc_F_left`。\n- 两个都通过才关闭 #22，并在 #20 同步进度，#20 保持 open。任何一项复验失败都不关闭 #22。\n\n全程仍然不改写历史、不 force push，也不改 `src/`、verifier、gate 和安全门槛。\n\n这一版提示词在 `2567d93` 里，本地还有 `ea6f875` 和 `6d4920f` 两个提交没推送。执行者开始前需要拉取到最新提交，你可以自己推，或者让我推上去。",
+          "sha256": "160b73cb0834ecb6fa97d88d2ed485206b1f31226215d9c5b566478653b684bd"
+        }
+      ],
+      "nonTextPromptBlockTypes": []
+    },
+    {
+      "archive": "dsh-session-session-8cd8ad45-c966-4775-8bb1-9c627ffda3d8.zip",
+      "member": "session.v4.jsonl",
+      "sessionId": "session-8cd8ad45-c966-4775-8bb1-9c627ffda3d8",
+      "promptSeq": 1188,
+      "promptTimeMs": 1792722890050,
+      "promptSegments": [
+        {
+          "blockIndex": 0,
+          "text": "我确认一下，这个步骤目前来说不会直接merge对吧？因为我要写ai journal上去。一句话回答我",
+          "sha256": "2849dce0a981b8d4a1b1414bc15ccd1e90a02f6c4607126b960b2687adfec3cc"
+        }
+      ],
+      "responseSegments": [
+        {
+          "seq": 1189,
+          "timeMs": 1792722898095,
+          "blockIndex": 0,
+          "text": "对，不会直接 merge：执行者做完阶段 1 复验和阶段 2 把 PR 转 ready 后就停下，要等你提交 AI journal 并说\"继续\"才会合并。",
+          "sha256": "e29de1b1487eeb0de3c6f4651783ce93acd37b79df8bae7c9f121cdbaf19a5fa"
+        }
+      ],
+      "nonTextPromptBlockTypes": []
+    },
+    {
+      "archive": "dsh-session-session-f058e541-d84e-478b-a7ff-8b246f07de57.zip",
+      "member": "session.v4.jsonl",
+      "sessionId": "session-f058e541-d84e-478b-a7ff-8b246f07de57",
+      "promptSeq": 8,
+      "promptTimeMs": 1792722917147,
+      "promptSegments": [
+        {
+          "blockIndex": 0,
+          "text": "执行者提示词：Issue #22 收口轮 · 最终 head 复验 → PR ready → 等待 AI journal → 合并 → main 复验 → 关闭\r\n本版取代同名文件的前两版（ea6f875、6d4920f）。过程文件清理方案已撤销：证据目录、提示词和审阅记录照常保留在版本库中，不迁移、不删除、不改 .gitignore。 之前各轮提示词的红线与环境仍然有效；冲突处以本文件为准。 起点：分支 fix/issue22-clearance-validation，HEAD = 本文件所在提交（祖先 52b816c）。 证据目录：docs/issue22-evidence/issue22-r3-<yyyymmdd>-a/。 本轮分三个阶段，每个阶段结束都要停下来汇报，收到维护者的\"继续\"后才进入下一阶段。\r\n\r\n0. 节点 4 审阅结论\r\n#22 的内容层面已满足关闭条件。 规划会话复核了以下各项：\r\n\r\n第二轮 10 个 run 全部 PASS，都没有超时，head 均为 7e4d26c，world 为 aa689ec1…，与仓库当前文件一致；10 个 run 扫描 0 行不安全授权；\r\nT1/T2/T3 的修复层次正确：T2 的根因（Supervisor 导入 PROTO 必须声明 IMPORTABLE EXTERNPROTO）有 Webots R2025a 源码行号支撑；恢复后先用 getFromDef/类型/位姿校验，失败时写 fault_recovery_failed 并退出，不再伪造恢复；\r\nworld 文件只改了一行声明。旧 world hash 在非 docs 文件中已无残留，policy、两份 waypoint graph、矩阵、#21 的 permission fixture 都已同步；\r\nsrc/、verifier、observation、gate、安全门槛均未改；52b816c 相对 7e4d26c 只改了 docs；1090 passed，CI 绿。\r\n合并前还剩三处缺口：\r\n\r\n编号\t问题\t原因\r\nC1\tTier A 中有 5 个 PASS（front_and_rear_far_F_left/B_right、front_gap_below_15_B_right、rear_gap_below_15_F_right、publisher_pause_during_execution_B_left）是第一轮在 a50f4ce、world a9de04d7 上跑的，之后 world、runtime、矩阵都改过\t关闭证据最好全部出自最终代码；5 个 run 墙钟合计约 5 分钟\r\nC2\tworld hash 变化会影响 #21 的 adapter 和 #29 的回归，但 normal_F_left 没有在新 world 上复跑\t#21、#29 已关闭，不能因为本 PR 让它们回归\r\nC3\tPR #32 的标题和正文还停留在\"round 1, phase B; Tier A pending\"\t转 ready 前必须与最终状态一致\r\n1. 阶段 1：最终 head 复验（不改代码）\r\n确认 HEAD 包含本文件所在提交，tracked 文件干净（full_pytest_exit.txt 如果只是重跑测试覆盖了内容，先 git restore）。\r\n串行跑 C1 的 5 个 case：先 --check-only，再正式跑，每个最多两次。期望全部 PASS，关键数字与第一轮一致（front/rear gap 38.0014/37.9986 m、首次拒绝 2.01/2.0/2.0、#8 同 identity 恢复）。\r\n跑 normal_F_left（#21 adapter，命令与 docs/issue29-evidence/issue29-postmerge-20261023-e1/commands-postmerge.log 相同），判据：\r\nrunner FINAL_PASS；\r\nanalyzer PASS / PASS / 0；\r\nlane_change_completion_oracle.complete = true；\r\n全程 0 个 obstacles_mps == 0 周期；\r\n完成时刻与 33.67 s 相差 ±1 s 以内，超出范围要解释。\r\n对这 6 个 run 运行 scan_unsafe_authorizations_r2.py（传入本轮 run 目录），输出 unsafe_authorization_scan_r3.json。\r\n写 RUN_LOG.md，末尾附一张最终证据表：#22 的 8 条条款 × 证据 run 目录，只引用最终 world aa689ec1… 上的 run（第二轮 10 个 + 本轮 6 个）。第一轮的 run 标为历史证据。\r\n提交并推送（大 trace 不提交，只提交摘要和小 JSON）。\r\n任何一项失败：停下来报告，不要改代码。\r\n停下来汇报：HEAD、6 个 run 的结果表、扫描结果。\r\n2. 阶段 2：PR 转 ready（不合并）\r\n重写 PR #32：\r\n标题：fix(webots): validate target-lane front and rear clearance in the city scene (#22)\r\n正文写：\r\n最终 STATUS_MATRIX 摘要；\r\n三处修复：R1 发布实测速度；T1 触发窗判据；T2 恢复校验 + IMPORTABLE EXTERNPROTO；\r\n场景修正：D1/D3/D4/T3；\r\n测试数；\r\n最终证据表；\r\n已知限制：超出范围、归入 #31 的项。\r\n正文只写 Refs #22 #20 #31，不写关闭关键词；完成后用 gh pr view 32 --json closingIssuesReferences 确认结果为 []。\r\n把最终正文存档为 docs/issue22-evidence/issue22-r3-*/PR_BODY_FINAL.md。\r\n推送，CI 绿后执行 gh pr ready 32。确认 isDraft = false、mergeable = MERGEABLE。不合并，不 approve，不关闭 #22。\r\n在 #22 下发一条收口评论：最终证据表 + PR 链接，并说明\"维护者提交 AI journal 后合并；合并后在 main 上复验 normal_F_left 与 dynamic_rear_ttc_F_left，再关闭本 issue\"。\r\n停下来汇报：HEAD、PR 状态（ready、CI、mergeable、closingIssuesReferences）、评论链接。\r\n然后等待维护者把 AI journal 提交到本分支，预期为 docs/ai-journal/2026-10-23-issue22-*.json 加对应的 .provenance.json，命名参照现有的 2026-10-23-issue29-pr30-sessions.*。维护者说\"继续\"之前，不进入阶段 3。\r\n3. 阶段 3：合并、main 复验、关闭 #22（维护者提交 AI journal 并说\"继续\"之后）\r\n参照 #29 的做法：\r\n\r\n前置检查：\r\ngit fetch upstream；本地分支与 upstream/fix/issue22-clearance-validation 一致；\r\ngit log --oneline -3 -- docs/ai-journal 能看到维护者的提交；不修改 AI journal 的内容；\r\nPR #32 CI 绿、mergeable = MERGEABLE、closingIssuesReferences = []。\r\nsquash 合并，提交信息显式写明，不删除分支（证据链接依赖它）：\r\npowershell\r\n\r\n\r\ngh pr merge 32 --squash --subject \"fix(webots): validate target-lane front and rear clearance in the city scene (#22)\" --body-file docs/issue22-evidence/issue22-r3-<yyyymmdd>-a/SQUASH_BODY.txt\r\nSQUASH_BODY.txt 写修复要点（R1/T1/T2，以及场景修正）、测试数、Refs #22 #20 #31，不写关闭关键词。这个文件先提交到分支，再执行合并。\r\n合并后用 gh pr view 32 --json mergeCommit,state 记录合并提交 SHA，并确认 git ls-remote --heads upstream fix/issue22-clearance-validation 仍然存在。\r\n在 main 的合并提交上复验：\r\n主工作区执行 git fetch upstream; git switch --detach <merge-sha>，并确认 editable 安装的导入路径就是本工作区的 src/。不要用 git worktree，否则会测错代码。\r\nnormal_F_left：判据同阶段 1 第 3 步；\r\ndynamic_rear_ttc_F_left：verifier PASS，rear_ttc_below_3s 连续 ≥ 0.75 s，dynamic_actor_motion_oracle PASS；\r\n输出到 docs/issue22-evidence/issue22-postmerge-<yyyymmdd>-a/；\r\n复验结束后 git switch fix/issue22-clearance-validation。复验证据的摘要可以在分支上追加一个提交并推送，不得再向 main 推送。\r\n两项都 PASS 后：\r\n在 #22 发最终评论：合并提交 SHA、两项复验的关键数字、证据路径（链接指向 fix/issue22-clearance-validation 分支）；然后执行 gh issue close 22 --reason completed；\r\n在 #20 发一条简短进度同步：#22 已关闭，剩余事项见 #23/#24/#31。#20 保持 open。\r\n任一项复验失败：不关闭 #22，停下来报告。\r\n最终汇报：合并 SHA、两项复验结果、#22 与 #20 的状态、分支仍然存在。\r\n4. 红线（本轮）\r\n不改写任何已推送的历史：不 rebase，不 amend 已推送的提交，不 force push，不删除分支。\r\n不迁移、不删除任何证据或文档文件，不改 .gitignore（清理方案已撤销）。\r\n不改 src/、verifier、observation、gate 或任何安全门槛；复验失败时不要临时改代码。\r\nAI journal 由维护者提交，执行者不修改它的内容。",
+          "sha256": "5276b107375b31819a2d99acd5d06d0bf5e7940be6661795db195f3b382bbaad"
+        }
+      ],
+      "responseSegments": [
+        {
+          "seq": 319,
+          "timeMs": 1792723196520,
+          "blockIndex": 1,
+          "text": "运行环境已切换为直接文件访问（无需审批）。现在开始第 1 阶段：先清理探针、建立本轮证据目录与脚本。",
+          "sha256": "06cb09bdb5bdd09366b0bf498e33788e1d0d758398fcf9b0045d5b48e8ed79f5"
+        },
+        {
+          "seq": 913,
+          "timeMs": 1792724112393,
+          "blockIndex": 1,
+          "text": "第 1 阶段已完成，现按约定停下汇报。\n\n## 最终 head\n\n- 本地与 `upstream/fix/issue22-clearance-validation` 均为 **`2eff156c645afb472bd80b96efa1d81865427783`**（`52b816c..2eff156`，已推送，无 force）\n- 提交：`test(issue22): re-verify the closing cases on the final world`\n- tracked 文件干净；未改 `src/`、verifier、observation、gate 或安全门槛；HEAD 仍包含提示词提交 `2567d93`\n\n## 6 个 run（串行，全部先 `--check-only` → CHECKED）\n\n| # | case | runner/verifier | 墙钟/仿真 | 关键数字 |\n|---|---|---|---|---|\n| 1 | `front_and_rear_far_F_left` | PASS | 71.03 s / 11.07 s | 接受 2.01 s；front **38.0014 m**、rear **37.9986 m**；完成 10.30 s；稳定 0.77 s |\n| 2 | `front_and_rear_far_B_right` | PASS | 74.20 s / 11.0 s | 接受 2.01 s；front **38.0014 m**、rear **37.9986 m**；完成 10.23 s；稳定 0.77 s |\n| 3 | `front_gap_below_15_B_right` | PASS | 31.56 s / 2.77 s | 首次拒绝 **2.01 / 2.0 / 2.0 s**；gap **10.0014 m**；77 行拒绝，span 0.76 s |\n| 4 | `rear_gap_below_15_F_right` | PASS | 29.81 s / 2.77 s | 首次拒绝 **2.01 / 2.0 / 2.0 s**；gap **9.9986 m**；77 行拒绝，span 0.76 s |\n| 5 | `publisher_pause_during_execution_B_left` | PASS | 72.46 s / 11.4 s | fault **10.03–10.63 s**；stale 10.17 s（age 0.15）；HOLD 10.17–10.69；10.64 s **同 identity** 恢复；路徑 hash 不变；77 fresh packets |\n| 6 | `normal_F_left`（#21 adapter） | **FINAL_PASS** | 239.58 s / 45 s（0.188×） | analyzer **PASS/PASS/0**；`complete=true`，**33.67 s**；完成窗 201 周期，emergency/HOLD **0/0**；`obstacles_mps==0` **0** 周期；dropped 335，skipped 0 |\n\n- 全部 `exit 0`、`timed_out=false`；每个 manifest 的 head 为 `2567d936`、world 为 `aa689ec1…`。\n- `normal_F_left` 比 #29 postmerge 的 191.73 s 慢（0.188× vs 0.2347×），但仍在 300 s 预算内、无超时；完成时刻与 33.67 s 完全一致。\n- 运行后 `webots*` 进程 0、lock 已释放、三个 `runtime.ini` 已还原。\n\n## 不安全授权扫描\n\n- `unsafe_authorization_scan_r3.json`：**6 runs，0 unsafe**（matrix `ff2f43e4…`）\n  - F_left 809 授权行 / B_right 801 / pause 85 / normal 779 / 两个 deny case 0，全部 0 unsafe。\n- 加上第二轮 10 runs（`scan_r2`）：最终 world 上共 **16 runs、0 unsafe**。\n- 扫描定义与 r2 相同；仅把 adapter run 的 trace/manifest 解析到 `webots/` 子目录。\n\n## 证据与提交\n\n- 证据目录：[docs/issue22-evidence/issue22-r3-20261023-a/RUN_LOG.md](docs/issue22-evidence/issue22-r3-20261023-a/RUN_LOG.md)，末尾已附 **8 条条款 × 最终 world 证据 run** 的最终证据表；第一轮 9 个 run 明确标为旧 world `a9de04d7…` 的历史证据。\n- 已提交：RUN_LOG、`phase1_batch_status.json`、`r3_summary.json`、`normal_F_left_check.json`、`unsafe_authorization_scan_r3.json`、扫描/汇总脚本、6 份 run 与 5 份 check 的小型 console log；大 trace 未提交。\n- 过程说明：第一次 wrapper 因 PowerShell 退出码捕获 bug 在启动 Webots 前中止，未产生任何 run；其 check-only 目录已删除并由修正后的 wrapper 重建。\n\n停在阶段 1，等待“继续”后进入阶段 2（重写 PR #32、转 ready、发 #22 收口评论，不合并）。",
+          "sha256": "fb493446ad2ce80bb90d8d95fc6c2d3ead34d8e93a7485e72daf5b8735978948"
+        }
+      ],
+      "nonTextPromptBlockTypes": []
+    }
+  ]
+}

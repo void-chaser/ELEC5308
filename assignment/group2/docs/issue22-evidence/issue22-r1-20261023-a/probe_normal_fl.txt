@@ -1,0 +1,17 @@
+request events: [2.0]
+t_req 2.0
+first route row t 2.0100000000000002
+first observation row t 25.88
+first gate row t 0.01 navigation_not_active
+LATENCY request->first_gate_s -1.99
+LATENCY request->first_route_s 0.01
+trace rows 4500 first t 0.01 last t 45.0
+packets rows 4500
+rows without packet identity: 1683
+first noident t 0.01 last t 45.0
+noident rows with authorization: 0
+last packet-bearing row index 3366 of 4499
+tail rows after last packet row: 1133
+tail final_gate_result: Counter({'not_requested': 1133})
+tail gate reasons: Counter({'no_lane_change_edge_in_local_horizon': 1133})
+tail planner states: Counter({'IDLE': 1133})

@@ -1,0 +1,46 @@
+files=63 with_authorized=43 authorized_rows=32352 side_rows=64704 changed=0 missing_or_changed=0
+decode_errors 0
+docs\issue21-evidence\serial-round-20261022-r2a\run-normal-F-left-r2\webots\ego_trace.jsonl 338 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 338}
+docs\issue21-evidence\serial-round-20261022-r2a\run-normal-F-left\webots\ego_trace.jsonl 1121 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 1121}
+docs\issue21-evidence\serial-round-20261022-r3a\diag-run\webots\ego_trace.jsonl 338 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 338}
+docs\issue21-evidence\serial-round-20261022-r3a\run-normal-F-left-r3\webots\ego_trace.jsonl 1913 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 1913}
+docs\issue21-evidence\serial-round-20261022-r3a\run-normal-F-left-r3b\webots\ego_trace.jsonl 1913 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 1913}
+docs\issue21-evidence\serial-round-20261022-r3a\run-normal-F-left-r3c\webots\ego_trace.jsonl 1013 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 1013}
+docs\issue22-evidence\issue22-postmerge-20261023-a\normal_F_left\webots\ego_trace.jsonl 779 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 779}
+docs\issue22-evidence\issue22-r1-20261023-c\front_and_rear_far_B_right\ego_trace.jsonl 801 0 {"[('numeric', False, True, 'numeric'), ('numeric', False, True, 'numeric')]": 801}
+docs\issue22-evidence\issue22-r1-20261023-c\front_and_rear_far_F_left\ego_trace.jsonl 809 0 {"[('numeric', False, True, 'numeric'), ('numeric', False, True, 'numeric')]": 809}
+docs\issue22-evidence\issue22-r1-20261023-c\publisher_pause_during_execution_B_left\ego_trace.jsonl 85 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 85}
+docs\issue22-evidence\issue22-r1-20261023-c\remove_registered_actor_during_execution_B_left\ego_trace.jsonl 2 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 2}
+docs\issue22-evidence\issue22-r2-20261023-a\adjacent_lane_actor_F_left\ego_trace.jsonl 823 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 823}
+docs\issue22-evidence\issue22-r2-20261023-a\conflicting_duplicate_sequence_B_left\ego_trace.jsonl 72 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 72}
+docs\issue22-evidence\issue22-r2-20261023-a\insert_unregistered_vehicle_during_execution_F_right\ego_trace.jsonl 73 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 73}
+docs\issue22-evidence\issue22-r2-20261023-a\open_lane_B_left\ego_trace.jsonl 845 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 845}
+docs\issue22-evidence\issue22-r2-20261023-a\out_of_order_sequence_F_left\ego_trace.jsonl 80 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 80}
+docs\issue22-evidence\issue22-r2-20261023-a\publisher_pause_before_edge_execution_F\ego_trace.jsonl 816 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 816}
+docs\issue22-evidence\issue22-r2-20261023-a\remove_registered_actor_during_execution_B_left\ego_trace.jsonl 73 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 73}
+docs\issue22-evidence\issue22-r2-20261023-a\wrong_channel_during_execution_B_right\ego_trace.jsonl 85 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 85}
+docs\issue22-evidence\issue22-r3-20261023-a\front_and_rear_far_B_right\ego_trace.jsonl 801 0 {"[('numeric', False, True, 'numeric'), ('numeric', False, True, 'numeric')]": 801}
+docs\issue22-evidence\issue22-r3-20261023-a\front_and_rear_far_F_left\ego_trace.jsonl 809 0 {"[('numeric', False, True, 'numeric'), ('numeric', False, True, 'numeric')]": 809}
+docs\issue22-evidence\issue22-r3-20261023-a\normal_F_left\webots\ego_trace.jsonl 779 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 779}
+docs\issue22-evidence\issue22-r3-20261023-a\publisher_pause_during_execution_B_left\ego_trace.jsonl 85 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 85}
+docs\issue22-evidence\runs\city-after-active-heading-fix-20261022-a\ego_trace.jsonl 254 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 254}
+docs\issue22-evidence\runs\city-after-startup-fixes-full-20261022-a\ego_trace.jsonl 74 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 74}
+docs\issue22-evidence\runs\city-lane-completion-long-20261022-a\ego_trace.jsonl 312 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 312}
+docs\issue23-evidence\issue23-postmerge-20261023-a\no_permission_runtime_deny\webots\ego_trace.jsonl 779 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 779}
+docs\issue23-evidence\issue23-postmerge-20261023-a\normal_F_left\webots\ego_trace.jsonl 779 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 779}
+docs\issue23-evidence\issue23-postmerge-20261023-b\no_permission_runtime_deny\webots\ego_trace.jsonl 779 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 779}
+docs\issue23-evidence\issue23-postmerge-20261023-b\normal_F_left\webots\ego_trace.jsonl 779 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 779}
+docs\issue29-evidence\issue29-postmerge-20261023-e1\postmerge-normal-F-left-run\webots\ego_trace.jsonl 779 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 779}
+docs\issue29-evidence\issue29-rootcause-20261022-a1\normal-F-left-run\webots\ego_trace.jsonl 777 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 777}
+docs\issue29-evidence\issue29-round2-20261022-b1\neg-adjacent-lane-actor-F-left\ego_trace.jsonl 3908 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 3908}
+docs\issue29-evidence\issue29-round2-20261022-b1\normal-F-left-run\webots\ego_trace.jsonl 779 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 779}
+docs\issue29-evidence\issue29-round3-20261023-c1\neg-adjacent-lane-actor-F-left\ego_trace.jsonl 1300 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 1300}
+docs\issue29-evidence\issue29-round3-20261023-c1\normal-F-left-run\webots\ego_trace.jsonl 779 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 779}
+docs\issue29-evidence\issue29-round3-20261023-c1\phase4-issue21-deny\webots\ego_trace.jsonl 779 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 779}
+docs\issue29-evidence\issue29-round3-20261023-c1\phase4-neg-adjacent-lane-actor-F-left\ego_trace.jsonl 1300 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 1300}
+docs\issue29-evidence\issue29-round3-20261023-c1\phase4-normal-F-left-run\webots\ego_trace.jsonl 779 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 779}
+docs\issue29-evidence\issue29-round4-20261023-d1\approach-5mps\ego_trace.jsonl 816 0 {"[('numeric', False, True, 'numeric'), ('none', True, True, 'none')]": 816}
+docs\issue29-evidence\issue29-round4-20261023-d1\approach-8mps\ego_trace.jsonl 589 0 {"[('numeric', False, True, 'numeric'), ('none', True, True, 'none')]": 589}
+docs\issue29-evidence\issue29-round4-20261023-d1\phase4-issue21-deny\webots\ego_trace.jsonl 779 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 779}
+docs\issue29-evidence\issue29-round4-20261023-d1\phase4-normal-F-left-run\webots\ego_trace.jsonl 779 0 {"[('none', True, True, 'none'), ('none', True, True, 'none')]": 779}
+exit=0

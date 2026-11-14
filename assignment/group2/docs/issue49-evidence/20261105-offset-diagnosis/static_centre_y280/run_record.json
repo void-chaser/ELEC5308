@@ -1,0 +1,10 @@
+{
+  "schema": "probe_run_record/v1",
+  "world": "examples/webots_demo/worlds/group2_road_only_still_centre_y280.wbt",
+  "world_sha256": "806a9ee3248c6f0f4cb859403603194d861e1b6578157b38da64c10f21ebd848",
+  "webots": "D:\\Apps\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+  "created_at_utc": "2026-11-05T01:06:58.074727+00:00",
+  "markers": [
+    "done.json"
+  ]
+}

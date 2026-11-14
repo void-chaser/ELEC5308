@@ -1,0 +1,35 @@
+{
+  "python": "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe",
+  "webots_exe": "C:\\Users\\ziyan\\AppData\\Local\\Programs\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+  "world_source": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\worlds\\group2_city_demo.wbt",
+  "world_source_sha256": "a9de04d73d5b25c28fe3ced5e4c550bcea432b9e21955a278774e3d63671cf93",
+  "started_utc": "2026-10-22T09:44:15Z",
+  "webots_processes_before": [],
+  "make_world": {
+    "exit": 0,
+    "stdout": "{\n  \"source\": \"D:\\\\Projects\\\\26-S2-Assignment2-Group2\\\\examples\\\\webots_demo\\\\worlds\\\\group2_city_demo.wbt\",\n  \"source_sha256\": \"a9de04d73d5b25c28fe3ced5e4c550bcea432b9e21955a278774e3d63671cf93\",\n  \"target\": \"D:\\\\Projects\\\\26-S2-Assignment2-Group2\\\\examples\\\\webots_demo\\\\worlds\\\\issue29_camera_probe.wbt\",\n  \"target_sha256\": \"d485696e389b94254fc6566f80614f18bd93c55758b7b2b44a22f58fdaa485a2\",\n  \"replacements\": [\n    {\n      \"old\": \"translation -301.68 -148.2 0.65\",\n      \"new\": \"translation -154.85739400036223 -67.98754627479279 0.65\\n  rotation 0 0 1 1.723526697672968\"\n    },\n    {\n      \"old\": \"controller \\\"group2_demo\\\"\",\n      \"new\": \"controller \\\"issue29_camera_probe\\\"\\n  supervisor TRUE\"\n    },\n    {\n      \"old\": \"controller \\\"lane_change_truth\\\"\",\n      \"new\": \"controller \\\"<none>\\\"\"\n    },\n    {\n      \"old\": \"controller \\\"city_traffic_lights\\\"\",\n      \"new\": \"controller \\\"<none>\\\"\"\n    }\n  ]\n}",
+    "stderr": ""
+  },
+  "world_probe_sha256": "d485696e389b94254fc6566f80614f18bd93c55758b7b2b44a22f58fdaa485a2",
+  "command": [
+    "C:\\Users\\ziyan\\AppData\\Local\\Programs\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+    "--mode=fast",
+    "--batch",
+    "--stdout",
+    "--stderr",
+    "--heartbeat=1000",
+    "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\worlds\\issue29_camera_probe.wbt"
+  ],
+  "cwd": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo",
+  "pid": 10912,
+  "wall_time_s": 12.48,
+  "exit_code": 0,
+  "timed_out": false,
+  "lock_release": "released",
+  "probe_record_sha256": "3b4954ddc22bb90a53ac6e2ee969a3ec9415023348f20d57ad1e342b2e71a823",
+  "image_sha256": "c4efead66ab72f0815b26a4666d17bded22abbcc50a0bad4a1d650e2007ac5fd",
+  "webots_processes_after": [],
+  "temporary_world_removed": true,
+  "temporary_controller_removed": true,
+  "result": "OK"
+}

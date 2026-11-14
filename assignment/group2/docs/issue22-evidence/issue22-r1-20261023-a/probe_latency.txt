@@ -1,0 +1,27 @@
+### r2-neg-front
+  head d3f60c790287 exit 0 wall 26.3 limit 180.0
+  status PASS RUN
+  t_req 2.0
+  first edge_key row t 2.0100000000000002 reason front_gap_below_minimum result denied
+  first denied row t 2.0100000000000002 reason front_gap_below_minimum builder None
+  LATENCY req->first_edge_row 0.01
+  LATENCY req->first_denied 0.01
+  last trace t 2.77 rows 277
+### r3-neg-front
+  head 9619f6e2f0eb exit 0 wall 26.8 limit 180.0
+  status PASS RUN
+  t_req 2.0
+  first edge_key row t 2.0100000000000002 reason front_gap_below_minimum result denied
+  first denied row t 2.0100000000000002 reason front_gap_below_minimum builder None
+  LATENCY req->first_edge_row 0.01
+  LATENCY req->first_denied 0.01
+  last trace t 2.77 rows 277
+### normalF
+  head 2997a18e2b0e exit 0 wall 191.7 limit 300.0
+  status PASS RUN
+  t_req 2.0
+  first edge_key row t 5.51 reason planner_did_not_take_over result denied
+  first denied row t 5.51 reason planner_did_not_take_over builder change_edge_not_imminent
+  LATENCY req->first_edge_row 3.51
+  LATENCY req->first_denied 3.51
+  last trace t 45.0 rows 4500

@@ -1,0 +1,1284 @@
+﻿Lint and unit tests	Run unit and Webots demo tests	﻿2026-10-23T11:01:55.6966810Z ##[group]Run python -m pytest
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:01:55.6967157Z ^[[36;1mpython -m pytest^[[0m
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:01:55.7032488Z shell: /usr/bin/bash -e {0}
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:01:55.7032815Z env:
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:01:55.7033148Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.17/x64
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:01:55.7033690Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.17/x64/lib/pkgconfig
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:01:55.7034221Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.17/x64
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:01:55.7034948Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.17/x64
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:01:55.7035436Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.17/x64
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:01:55.7035919Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.17/x64/lib
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:01:55.7036327Z ##[endgroup]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:03.7630773Z ============================= test session starts ==============================
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:03.7631834Z platform linux -- Python 3.11.17, pytest-9.1.1, pluggy-1.7.0
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:03.7632769Z rootdir: /home/runner/work/26-S2-Assignment2-Group2/26-S2-Assignment2-Group2
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:03.7633745Z configfile: pyproject.toml
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:03.7634364Z testpaths: tests, examples/webots_demo/tests
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:03.7635071Z plugins: anyio-4.15.1
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:03.7635652Z collected 1344 items
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:03.7636027Z 
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.0109394Z tests/integration/test_lane_visualisation_headless.py ......             [  0%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.0341990Z tests/integration/test_perception_planning_control.py .....              [  0%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.0571138Z tests/integration/test_traffic_sign_pipeline_integration.py ..           [  0%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.0803801Z tests/unit/test_a2_perception.py .................                       [  2%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.0923188Z tests/unit/test_a2_replay.py ....                                        [  2%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.1186066Z tests/unit/test_a2_sign_geometry.py ....                                 [  2%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.1395387Z tests/unit/test_a2_traffic_light.py ..............                       [  3%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.1524567Z tests/unit/test_a2_unified_and_evaluation.py ........                    [  4%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.1899137Z tests/unit/test_basic_controller.py .................................... [  7%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.1917253Z .                                                                        [  7%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.2503955Z tests/unit/test_basic_planner.py ....................................... [ 10%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.3448057Z ........................................................................ [ 15%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.3558139Z ..                                                                       [ 15%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.3899200Z tests/unit/test_carla_adapter.py ............................            [ 17%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.4032052Z tests/unit/test_core_types.py ............                               [ 18%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.4482917Z tests/unit/test_demo_pipeline.py .....                                   [ 18%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.4603690Z tests/unit/test_highway_env_adapter.py ..........                        [ 19%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.4636841Z tests/unit/test_highway_env_demo.py ...                                  [ 19%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.4716721Z tests/unit/test_interface_contracts.py ......                            [ 20%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.4840711Z tests/unit/test_issue29_camera_frame.py ...........                      [ 21%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.5045693Z tests/unit/test_issue29_completion_endgame.py ..........                 [ 21%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.5327990Z tests/unit/test_issue29_completion_label.py ........                     [ 22%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.5479214Z tests/unit/test_issue29_frame_convention.py ..............               [ 23%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.5741932Z tests/unit/test_issue29_lidar_shadow.py .....................            [ 25%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.6002116Z tests/unit/test_issue29_near_field_oracle.py ......                      [ 25%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.6116999Z tests/unit/test_issue29_obstacle_envelope.py ..........                  [ 26%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.6220652Z tests/unit/test_issue29_range_fusion_hardening.py ........               [ 26%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.6553208Z tests/unit/test_issue29_range_obstacles.py ............................  [ 29%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.6618948Z tests/unit/test_lane_backend.py ......                                   [ 29%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.7407048Z tests/unit/test_lane_change_evidence_loss.py .......                     [ 29%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.7771731Z tests/unit/test_lane_change_integration.py .......................       [ 31%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.8180917Z tests/unit/test_lane_change_stateful.py ...........                      [ 32%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.8436699Z tests/unit/test_lane_offset.py ....................                      [ 34%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:04.8856458Z tests/unit/test_lane_postprocessing.py .....................             [ 35%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:05.1821214Z tests/unit/test_lane_segmentation.py .............                       [ 36%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:05.2086026Z tests/unit/test_multitask_road.py ......                                 [ 36%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:05.2211743Z tests/unit/test_navigation_coordinates.py ...........                    [ 37%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:05.2225013Z tests/unit/test_package.py .                                             [ 37%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:05.2288435Z tests/unit/test_perception_bridge.py .....                               [ 38%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:05.2595921Z tests/unit/test_perception_deep_lane.py ...................              [ 39%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:05.2640953Z tests/unit/test_perception_detection_tracking.py ...                     [ 39%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:05.2829771Z tests/unit/test_perception_distance.py .................                 [ 41%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:05.2889336Z tests/unit/test_perception_gating.py .....                               [ 41%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:05.4525571Z tests/unit/test_perception_lane.py ....................................  [ 44%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:05.5438090Z tests/unit/test_perception_pipeline.py .......................           [ 45%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:05.5699469Z tests/unit/test_perception_review.py ................                    [ 47%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:05.5786962Z tests/unit/test_perception_segmentation.py ...                           [ 47%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:05.6378807Z tests/unit/test_perception_traffic_sign.py ............................. [ 49%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:05.6418415Z .                                                                        [ 49%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:05.6497227Z tests/unit/test_perception_traffic_sign_distance.py .......              [ 50%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:05.6571955Z tests/unit/test_perception_traffic_sign_weights.py ....                  [ 50%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:05.6880982Z tests/unit/test_planning_control_lane_change.py .................        [ 51%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:05.7154902Z tests/unit/test_sign_tracking.py ....................                    [ 53%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:05.7222661Z tests/unit/test_step_profile_analyzer.py ..                              [ 53%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:05.7423071Z tests/unit/test_step_profiler.py ...........                             [ 54%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:05.7701285Z tests/unit/test_stop_line.py ........................                    [ 55%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:05.8183545Z tests/unit/test_traffic_light_integration.py ........................... [ 57%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:05.8490156Z .............                                                            [ 58%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:05.8848828Z tests/unit/test_webots_adapter.py ...............................        [ 61%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:05.8999248Z tests/unit/test_webots_demo_visualisation.py ...........                 [ 61%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:05.9020444Z tests/unit/test_yolo_detection.py .                                      [ 62%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:13.3753285Z examples/webots_demo/tests/test_check_lane_change_map.py FF.......F.     [ 62%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:16.0829791Z examples/webots_demo/tests/test_issue21_acceptance_tools.py ............ [ 63%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:35.9396640Z ...............                                                          [ 64%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:43.2544182Z examples/webots_demo/tests/test_issue22_scenario_harness.py ............ [ 65%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:43.8194511Z .........................                                                [ 67%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:45.6659414Z examples/webots_demo/tests/test_lane_change_closed_loop_model.py ....... [ 68%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:46.8878461Z ...                                                                      [ 68%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:46.8969610Z examples/webots_demo/tests/test_lane_change_demo_integration.py ........ [ 68%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:47.0066127Z .........                                                                [ 69%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:49.7935299Z examples/webots_demo/tests/test_lane_change_map.py ..........            [ 70%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:50.3219799Z examples/webots_demo/tests/test_lane_change_observation.py ............. [ 71%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:50.6981186Z ..............................................                           [ 74%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:50.8660540Z examples/webots_demo/tests/test_lane_change_policy_fail_closed.py ...... [ 75%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:52.5324329Z ........................................................................ [ 80%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:52.7448387Z ........................................................................ [ 85%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:52.8277462Z ........................................................................ [ 91%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:52.9227145Z .....................                                                    [ 92%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:52.9333630Z examples/webots_demo/tests/test_lane_change_scene_inventory.py ......... [ 93%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:52.9351426Z .                                                                        [ 93%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:52.9410417Z examples/webots_demo/tests/test_lane_change_test_faults.py ....          [ 93%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:52.9645310Z examples/webots_demo/tests/test_lane_change_truth_publish_order.py ..... [ 94%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:52.9653705Z                                                                          [ 94%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:52.9756681Z examples/webots_demo/tests/test_lane_change_truth_recovery.py .....      [ 94%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:52.9822934Z examples/webots_demo/tests/test_lane_change_truth_stability.py ......    [ 95%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:52.9899005Z examples/webots_demo/tests/test_navigation_followup_regressions.py ..... [ 95%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.0008904Z .......                                                                  [ 95%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.0049857Z examples/webots_demo/tests/test_navigation_guidance.py ...               [ 96%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.0131755Z examples/webots_demo/tests/test_navigation_opt_in_static.py ..           [ 96%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.0252221Z examples/webots_demo/tests/test_navigation_planner_bridge.py ........... [ 97%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.0491620Z ...............                                                          [ 98%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.0581034Z examples/webots_demo/tests/test_navigation_review_regressions.py ....... [ 98%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.0659585Z .....                                                                    [ 99%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2143871Z examples/webots_demo/tests/test_webots_workstation_lock.py ...........   [100%]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2147299Z 
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2148335Z =================================== FAILURES ===================================
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2149574Z _________________________ test_checked_in_chain_passes _________________________
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2150275Z 
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2150632Z     def test_checked_in_chain_passes():
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2151339Z         report = checker.run_checks()
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2152193Z         assert [item["name"] for item in report["checks"]] == EXPECTED_CHECKS
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2153253Z >       assert report["summary"]["verdict"] == "PASS"
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2154090Z E       AssertionError: assert 'FAIL' == 'PASS'
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2155168Z E         
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2155690Z E         - PASS
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2156236Z E         + FAIL
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2156631Z 
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2157215Z examples/webots_demo/tests/test_check_lane_change_map.py:68: AssertionError
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2158573Z ________________ test_main_returns_zero_on_the_checked_in_chain ________________
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2159293Z 
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2159788Z capsys = <_pytest.capture.CaptureFixture object at 0x7f8d1c52ac10>
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2160727Z 
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2161179Z     def test_main_returns_zero_on_the_checked_in_chain(capsys):
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2161990Z >       assert checker.main([]) == 0
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2162652Z E       assert 1 == 0
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2163337Z E        +  where 1 = <function main at 0x7f8d2819b740>([])
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2164270Z E        +    where <function main at 0x7f8d2819b740> = checker.main
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2164927Z 
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2165466Z examples/webots_demo/tests/test_check_lane_change_map.py:74: AssertionError
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2166482Z ----------------------------- Captured stdout call -----------------------------
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2167259Z {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2167989Z   "tool": "check_lane_change_map.py",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2168698Z   "generated_utc": "2026-10-23T11:02:08Z",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2169374Z   "inputs": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2170471Z     "world": "/home/runner/work/26-S2-Assignment2-Group2/26-S2-Assignment2-Group2/examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2172340Z     "policy": "/home/runner/work/26-S2-Assignment2-Group2/26-S2-Assignment2-Group2/examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2174187Z     "graph": "/home/runner/work/26-S2-Assignment2-Group2/26-S2-Assignment2-Group2/examples/webots_demo/waypoints/group2_city_demo_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2176045Z     "navigation_graph": "/home/runner/work/26-S2-Assignment2-Group2/26-S2-Assignment2-Group2/examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2178129Z     "matrix": "/home/runner/work/26-S2-Assignment2-Group2/26-S2-Assignment2-Group2/examples/webots_demo/scenarios/issue22_city_matrix.json"
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2179300Z   },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2179748Z   "checks": [
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2180198Z     {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2180690Z       "name": "world_sha256_matches_policy",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2181301Z       "status": "PASS",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2181814Z       "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2182780Z         "world": "/home/runner/work/26-S2-Assignment2-Group2/26-S2-Assignment2-Group2/examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2184159Z         "world_sha256": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2185355Z         "policy_source_world_sha256": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b"
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2186264Z       }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2186695Z     },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2187116Z     {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2187816Z       "name": "policy_rebuild_is_byte_identical",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2188469Z       "status": "PASS",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2188975Z       "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2189451Z         "generated_bytes": 157420,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2190011Z         "committed_bytes": 157420,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2190821Z         "generated_sha256": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2191936Z         "committed_sha256": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2192815Z         "actor_defs": 58,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2193352Z         "crossings": 152
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2193858Z       }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2194299Z     },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2194736Z     {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2195241Z       "name": "graph_metadata_matches_policy",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2195857Z       "status": "PASS",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2196348Z       "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2196828Z         "expected_boundaries": 152,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2197880Z         "graphs": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2198423Z           "demo": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2199671Z             "path": "/home/runner/work/26-S2-Assignment2-Group2/26-S2-Assignment2-Group2/examples/webots_demo/waypoints/group2_city_demo_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2201136Z             "graph_sha256": "8f6e2d26f713fd3ad8e6e1ee365da9ccc75322c90bbe539c927cd4fd7d5b8f03",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2202294Z             "policy_sha256_expected": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2203764Z             "policy_sha256_declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2205020Z             "world_sha256_expected": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2206564Z             "world_sha256_declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2207761Z             "boundary_count_declared": 152,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2208411Z             "boundary_records": 152,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2209023Z             "boundaries_equal_policy": true,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2209631Z             "validated": true,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2210195Z             "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2210691Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2211183Z           "navigation": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2212327Z             "path": "/home/runner/work/26-S2-Assignment2-Group2/26-S2-Assignment2-Group2/examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2214072Z             "graph_sha256": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2215246Z             "policy_sha256_expected": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2216465Z             "policy_sha256_declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2217846Z             "world_sha256_expected": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2219060Z             "world_sha256_declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2219963Z             "boundary_count_declared": 152,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2220792Z             "boundary_records": 152,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2221406Z             "boundaries_equal_policy": true,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2221993Z             "validated": true,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2222527Z             "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2222999Z           }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2223437Z         }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2223878Z       }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2224309Z     },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2224744Z     {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2225242Z       "name": "matrix_scene_hashes_match_files",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2225869Z       "status": "FAIL",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2226361Z       "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2227412Z         "matrix": "/home/runner/work/26-S2-Assignment2-Group2/26-S2-Assignment2-Group2/examples/webots_demo/scenarios/issue22_city_matrix.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2228786Z         "cases": 37,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2229313Z         "top_level_scene_ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2229855Z         "failures": [
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2230344Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2230832Z             "scenario_id": "open_lane_F_left",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2231432Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2231922Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2232495Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2233091Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2233777Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2234843Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2236065Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2236960Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2237513Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2238424Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2239667Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2240853Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2242036Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2242874Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2243658Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2244144Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2244956Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2246026Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2247070Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2248154Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2248684Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2249163Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2249619Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2250069Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2250515Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2251010Z             "scenario_id": "open_lane_F_right",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2251642Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2252293Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2252920Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2253534Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2254179Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2255138Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2256280Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2257184Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2257973Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2258464Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2259213Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2260279Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2261336Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2262164Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2262681Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2263177Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2263996Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2265082Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2266108Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2266913Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2267424Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2268050Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2268499Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2268931Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2269367Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2269850Z             "scenario_id": "open_lane_B_left",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2270444Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2270937Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2271443Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2271941Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2272590Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2273535Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2274587Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2275395Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2275897Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2276378Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2277222Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2278705Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2279772Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2280587Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2281102Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2281813Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2282608Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2283675Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2284716Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2285530Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2286053Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2286517Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2286976Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2287422Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2288044Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2288538Z             "scenario_id": "open_lane_B_right",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2289150Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2289640Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2290162Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2290669Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2291320Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2292269Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2293344Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2294173Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2294688Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2295163Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2295914Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2296969Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2298199Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2299024Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2299674Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2300221Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2300988Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2302086Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2303132Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2303954Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2304466Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2304934Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2305391Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2305923Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2306369Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2306898Z             "scenario_id": "front_gap_below_15_F_left",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2307543Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2308225Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2308741Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2309252Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2309882Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2310854Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2311883Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2312691Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2313191Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2313653Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2314399Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2315677Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2316713Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2317528Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2318203Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2318675Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2319681Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2320738Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2321771Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2322603Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2323122Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2323583Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2324024Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2324485Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2324941Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2325463Z             "scenario_id": "rear_gap_below_15_F_left",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2326120Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2326630Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2327172Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2327864Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2328521Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2329489Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2330603Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2331417Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2331940Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2332436Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2333198Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2334325Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2335395Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2336316Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2336857Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2337344Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2338349Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2339439Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2340504Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2341343Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2341882Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2342376Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2342839Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2343331Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2343786Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2344285Z             "scenario_id": "far_equal_speed_F_left",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2344926Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2345565Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2346125Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2346638Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2347284Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2348453Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2349518Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2350338Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2350839Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2351308Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2352078Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2353636Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2354690Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2355520Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2356040Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2356529Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2357527Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2358790Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2359806Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2360586Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2361098Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2361548Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2362012Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2362475Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2362903Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2363420Z             "scenario_id": "far_slow_vehicle_F_left",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2364044Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2364529Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2365034Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2365537Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2366167Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2367121Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2368396Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2369308Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2369904Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2370435Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2371252Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2372487Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2373606Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2374430Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2374949Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2375435Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2376254Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2377339Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2378681Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2379477Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2379981Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2380449Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2380912Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2381367Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2381859Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2382410Z             "scenario_id": "front_and_rear_far_F_left",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2383065Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2383583Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2384145Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2384684Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2385353Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2386334Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2387410Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2388433Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2388952Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2389426Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2390177Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2391240Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2392560Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2393366Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2394020Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2394612Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2395471Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2396908Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2398162Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2399019Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2399538Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2399996Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2400438Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2400887Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2401347Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2401850Z             "scenario_id": "adjacent_lane_actor_F_left",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2402483Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2403004Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2403527Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2404046Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2404689Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2405739Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2406825Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2407830Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2408366Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2408842Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2409598Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2410658Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2411711Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2412528Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2413020Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2413499Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2414300Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2415366Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2416420Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2417224Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2417931Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2418396Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2418849Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2419288Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2419741Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2420262Z             "scenario_id": "front_gap_below_15_F_right",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2420883Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2421381Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2421901Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2422405Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2423075Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2424029Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2425155Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2425998Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2426520Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2426994Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2427954Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2429035Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2430326Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2431152Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2431665Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2432176Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2432969Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2434291Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2435321Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2436104Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2436609Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2437059Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2437516Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2438151Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2438586Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2439091Z             "scenario_id": "rear_gap_below_15_F_right",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2439674Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2440154Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2440763Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2441302Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2441951Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2442961Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2444060Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2444912Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2445413Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2445879Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2446626Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2447852Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2448913Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2449727Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2450220Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2450695Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2451454Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2452493Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2453497Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2454271Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2454767Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2455224Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2455665Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2456110Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2456540Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2457102Z             "scenario_id": "far_equal_speed_F_right",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2457862Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2458385Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2458927Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2459456Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2460118Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2461143Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2462285Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2463159Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2463691Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2464180Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2464961Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2466059Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2467378Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2468446Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2468970Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2469476Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2470264Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2471591Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2472692Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2473537Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2474062Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2474540Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2475016Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2475481Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2475938Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2476477Z             "scenario_id": "far_slow_vehicle_F_right",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2477139Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2477823Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2478377Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2478908Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2479578Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2480549Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2481651Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2482583Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2483078Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2483542Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2484282Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2485387Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2486530Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2487482Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2488238Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2488910Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2489852Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2491015Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2492096Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2492928Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2493453Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2493935Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2494419Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2494881Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2495358Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2495897Z             "scenario_id": "front_and_rear_far_F_right",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2496546Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2497085Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2497772Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2498324Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2498990Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2499979Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2501037Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2501910Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2502472Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2502952Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2503717Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2504777Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2506111Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2506911Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2507449Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2508130Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2508937Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2510213Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2511247Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2512037Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2512559Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2513012Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2513459Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2513910Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2514349Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2514856Z             "scenario_id": "adjacent_lane_actor_F_right",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2515484Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2515974Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2516485Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2516981Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2517763Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2518801Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2519893Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2520716Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2521213Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2521688Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2522411Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2523418Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2524449Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2525239Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2525725Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2526205Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2526977Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2528202Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2529222Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2530021Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2530517Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2530971Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2531421Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2531877Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2532310Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2532809Z             "scenario_id": "front_gap_below_15_B_left",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2533424Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2533910Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2534401Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2535173Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2536020Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2537099Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2539154Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2540211Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2540990Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2541633Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2542560Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2618605Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2620373Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2621447Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2622088Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2622655Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2623595Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2625139Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2626371Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2627271Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2628141Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2628724Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2629201Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2629645Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2630086Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2630594Z             "scenario_id": "rear_gap_below_15_B_left",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2631217Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2631722Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2632232Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2632723Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2633358Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2634293Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2635353Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2636158Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2636650Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2637128Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2638192Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2639270Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2640301Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2641124Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2641640Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2642125Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2642911Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2643943Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2644998Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2645785Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2646286Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2646735Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2647191Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2647816Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2648376Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2649002Z             "scenario_id": "far_equal_speed_B_left",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2649811Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2650416Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2651080Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2651716Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2652503Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2653653Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2654969Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2655930Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2656533Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2657082Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2658405Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2659484Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2660527Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2661603Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2662110Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2662595Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2663363Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2664392Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2665599Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2666381Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2666885Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2667344Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2668017Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2668477Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2668914Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2669402Z             "scenario_id": "far_slow_vehicle_B_left",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2670156Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2670721Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2671264Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2671774Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2672442Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2673388Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2674424Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2675234Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2675737Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2676216Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2676945Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2678289Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2679546Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2680626Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2681265Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2681875Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2682878Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2684359Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2685728Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2686784Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2687423Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2688247Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2688823Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2689377Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2689928Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2690554Z             "scenario_id": "front_and_rear_far_B_left",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2691317Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2691964Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2692593Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2693209Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2693975Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2695147Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2696525Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2697855Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2698433Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2698916Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2699644Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2700700Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2701768Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2702868Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2703380Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2703870Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2704743Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2705778Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2707012Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2708173Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2708829Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2709306Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2709764Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2710205Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2710643Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2711165Z             "scenario_id": "adjacent_lane_actor_B_left",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2711785Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2712306Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2712881Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2713497Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2714171Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2715128Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2716199Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2717032Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2717527Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2718277Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2719018Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2720064Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2721138Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2722119Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2722771Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2723264Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2724101Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2725261Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2726351Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2727149Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2727861Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2728468Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2729050Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2729634Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2730203Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2730855Z             "scenario_id": "front_gap_below_15_B_right",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2731649Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2732286Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2732940Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2733557Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2734340Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2735536Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2736884Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2738203Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2738847Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2739457Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2740409Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2741736Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2743025Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2744334Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2744953Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2745572Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2746572Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2748183Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2749509Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2750327Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2750849Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2751317Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2751775Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2752223Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2752668Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2753196Z             "scenario_id": "rear_gap_below_15_B_right",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2753821Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2754314Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2754830Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2755336Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2755967Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2756928Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2758176Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2759007Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2759521Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2760004Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2760737Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2761784Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2762809Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2763631Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2764135Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2764631Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2765431Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2766486Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2767507Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2768684Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2769319Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2769787Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2770250Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2770700Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2771137Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2771640Z             "scenario_id": "far_equal_speed_B_right",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2772417Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2772972Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2773487Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2774006Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2774665Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2775603Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2776655Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2777476Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2778314Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2778911Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2779834Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2781174Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2782507Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2783869Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2784568Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2785204Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2786224Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2787854Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2789609Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2790635Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2791306Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2791887Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2792466Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2793022Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2793587Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2794224Z             "scenario_id": "far_slow_vehicle_B_right",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2795002Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2795639Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2796280Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2796893Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2797898Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2798886Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2799957Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2800798Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2801296Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2801771Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2802514Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2803566Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2804686Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2805494Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2806015Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2806510Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2807305Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2808587Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2809591Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2810389Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2810901Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2811363Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2811837Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2812281Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2812730Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2813234Z             "scenario_id": "front_and_rear_far_B_right",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2813857Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2814374Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2814873Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2815384Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2816020Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2816969Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2818304Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2819546Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2820094Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2820577Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2821328Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2822375Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2823397Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2824356Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2825176Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2825671Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2826477Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2827527Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2828764Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2829764Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2830267Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2830732Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2831178Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2831607Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2832034Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2832548Z             "scenario_id": "adjacent_lane_actor_B_right",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2833176Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2833674Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2834174Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2834692Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2835319Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2836255Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2837318Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2838443Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2839092Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2839702Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2840652Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2841989Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2843352Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2844441Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2845194Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2845814Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2846781Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2848411Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2849652Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2850457Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2850965Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2851410Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2851861Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2852310Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2852746Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2853240Z             "scenario_id": "dynamic_rear_ttc_F_left",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2854001Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2854507Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2855016Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2855508Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2856130Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2857056Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2858303Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2859125Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2859641Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2860128Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2860871Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2861898Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2862893Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2863694Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2864463Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2864954Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2865727Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2866773Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2868034Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2869362Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2870043Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2870618Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2871187Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2871741Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2872276Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2872867Z             "scenario_id": "dynamic_rear_ttc_B_right",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2873782Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2874444Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2875060Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2875674Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2876456Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2877910Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2879340Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2880386Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2881018Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2881586Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2882488Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2883778Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2885021Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2886014Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2886611Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2887214Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2888368Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2889476Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2890510Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2891325Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2891833Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2892295Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2892736Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2893174Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2893615Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2894178Z             "scenario_id": "publisher_pause_before_edge_execution_F",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2894854Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2895345Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2895847Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2896358Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2896988Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2898155Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2899214Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2900010Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2900511Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2900976Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2901724Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2902739Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2903746Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2904615Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2905227Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2906039Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2906811Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2908199Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2909527Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2910857Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2911445Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2911973Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2912525Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2913094Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2913628Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2914324Z             "scenario_id": "publisher_pause_during_execution_B_left",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2915132Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2915718Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2916340Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2916966Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2918019Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2919303Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2920593Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2921589Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2922223Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2922829Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2923734Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2924994Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2926235Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2927438Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2928451Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2928969Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2929755Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2930810Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2931820Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2932611Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2933122Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2933574Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2934011Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2934452Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2934891Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2935448Z             "scenario_id": "wrong_channel_during_execution_B_right",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2936111Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2936601Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2937100Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2937584Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2938446Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2939382Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2940444Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2941255Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2941773Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2942252Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2942997Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2944021Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2945049Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2945848Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2946351Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2947129Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2948268Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2949582Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2950795Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2952098Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2952714Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2953253Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2953801Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2954331Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2954825Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2955527Z             "scenario_id": "remove_registered_actor_during_execution_B_left",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2956436Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2957050Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2957899Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2958472Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2959236Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2960509Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2961762Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2962727Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2963344Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2963894Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2964803Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2966048Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2967334Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2968473Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2968961Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2969435Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2970200Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2971209Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2972197Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2972974Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2973464Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2973889Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2974313Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2974726Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2975147Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2975742Z             "scenario_id": "insert_unregistered_vehicle_during_execution_F_right",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2976464Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2976930Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2977413Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2978519Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2979155Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2980144Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2981156Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2981952Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2982427Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2983005Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2983720Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2984735Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2985715Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2986500Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2987321Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2988025Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2988985Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2990232Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2991439Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2992645Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2993223Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2993761Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2994258Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2994746Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2995282Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2995914Z             "scenario_id": "out_of_order_sequence_F_left",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2996657Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2997230Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2998177Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2998790Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.2999548Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3000651Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3001901Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3002857Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3003444Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3004055Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3004911Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3006112Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3007334Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3008412Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3008895Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3009363Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3010126Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3010638Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3011112Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3011390Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3011639Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3011887Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3012125Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3012376Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3012620Z           {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3012995Z             "scenario_id": "conflicting_duplicate_sequence_B_left",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3013264Z             "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3013532Z               "ok": false,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3013796Z               "fields": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3014048Z                 "world": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3014453Z                   "path": "examples/webots_demo/worlds/group2_city_demo.wbt",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3014972Z                   "declared": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3015464Z                   "actual": "aa689ec12ebf9f7c9c1f3a1d740796ce59770e79cdef071fedaa5121815ef22b",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3015739Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3016008Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3016275Z                 "policy": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3016774Z                   "path": "examples/webots_demo/worlds/group2_city_demo.lane_change_policy.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3017271Z                   "declared": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3017965Z                   "actual": "6e39ee15e7f49125d9028ebcfb85744f9b71aa167593e60bef866012837afac3",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3018265Z                   "ok": true
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3018513Z                 },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3019074Z                 "waypoint_graph": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3019569Z                   "path": "examples/webots_demo/waypoints/group2_city_navigation_waypoints.json",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3020069Z                   "declared": "7b30c051bc7aead484e741be5290dad1425af638e2b4698fe738492f594518a0",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3020549Z                   "actual": "876446302720dcc5e5538303ed7d776905561eaec531960fcb4287a09167511e",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3021014Z                   "ok": false
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3021268Z                 }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3021511Z               }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3021759Z             }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3022012Z           }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3022261Z         ]
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3022512Z       },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3022810Z       "reason": "matrix_scene_hash_mismatch"
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3023069Z     },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3023316Z     {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3023614Z       "name": "world_mesh_matches_generator",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3023880Z       "status": "PASS",
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3024138Z       "detail": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3024396Z         "layers": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3024665Z           "GRID_ASPHALT": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3024923Z             "ok": true,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3025207Z             "committed_points": 2388,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3025483Z             "generated_points": 2388
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3025743Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3026011Z           "GRID_YELLOW": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3026272Z             "ok": true,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3026549Z             "committed_points": 480,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3026822Z             "generated_points": 480
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3027076Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3027341Z           "GRID_WHITE": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3027786Z             "ok": true,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3028113Z             "committed_points": 10960,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3028410Z             "generated_points": 10960
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3028698Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3028986Z           "GRID_ZEBRA": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3029278Z             "ok": true,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3029592Z             "committed_points": 1920,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3029897Z             "generated_points": 1920
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3030185Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3030581Z           "GRID_CURB": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3030866Z             "ok": true,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3031174Z             "committed_points": 7856,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3031482Z             "generated_points": 7856
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3031770Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3032074Z           "GRID_CONCRETE": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3032361Z             "ok": true,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3032678Z             "committed_points": 7856,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3032997Z             "generated_points": 7856
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3033288Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3033597Z           "GRID_CURB_VERTICAL": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3033883Z             "ok": true,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3034195Z             "committed_points": 16960,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3034510Z             "generated_points": 16960
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3034810Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3035135Z           "GRID_CONCRETE_VERTICAL": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3035422Z             "ok": true,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3035741Z             "committed_points": 16960,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3036061Z             "generated_points": 16960
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3036340Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3036641Z           "GRID_CURB_BOTTOM": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3036952Z             "ok": true,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3037284Z             "committed_points": 7856,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3037834Z             "generated_points": 7856
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3038142Z           },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3038462Z           "GRID_CONCRETE_BOTTOM": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3038739Z             "ok": true,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3039054Z             "committed_points": 7856,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3039378Z             "generated_points": 7856
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3039672Z           }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3039938Z         },
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3040771Z         "note": "only the mesh layer is compared; the world file itself is not byte-reproducible (Viewpoint and number formatting differ)"
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3041377Z       }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3041682Z     }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3041984Z   ],
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3042290Z   "summary": {
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3042598Z     "checks": 5,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3042923Z     "passed": 4,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3043234Z     "failed": 1,
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3043888Z     "verdict": "FAIL"
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.3044203Z   }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7222825Z }
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7224093Z ----------------------------- Captured stderr call -----------------------------
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7225491Z 4/5 checks passed: FAIL
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7226636Z FAIL matrix_scene_hashes_match_files: matrix_scene_hash_mismatch
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7229015Z _______________ test_full_report_fails_when_one_link_is_tampered _______________
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7230162Z 
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7231032Z tmp_path = PosixPath('/tmp/pytest-of-runner/pytest-0/test_full_report_fails_when_on0')
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7232720Z capsys = <_pytest.capture.CaptureFixture object at 0x7f8d2159e550>
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7233601Z 
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7234255Z     def test_full_report_fails_when_one_link_is_tampered(tmp_path, capsys):
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7235555Z         assert checker.main(["--world", str(tamper_world(tmp_path))]) == 1
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7236622Z         payload = json.loads(capsys.readouterr().out)
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7237481Z         assert payload["summary"]["verdict"] == "FAIL"
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7238563Z         # Only the links that read the tampered file may fail; a check that never
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7239540Z         # looks at it must still pass, so a real regression stays distinguishable.
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7240490Z         assert status_of(payload, "world_sha256_matches_policy") == "FAIL"
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7241436Z         assert status_of(payload, "policy_rebuild_is_byte_identical") == "FAIL"
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7242393Z >       assert status_of(payload, "matrix_scene_hashes_match_files") == "PASS"
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7243224Z E       AssertionError: assert 'FAIL' == 'PASS'
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7243817Z E         
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7244240Z E         - PASS
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7244696Z E         + FAIL
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7245005Z 
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7245448Z examples/webots_demo/tests/test_check_lane_change_map.py:146: AssertionError
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7246330Z =========================== short test summary info ============================
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7248220Z FAILED examples/webots_demo/tests/test_check_lane_change_map.py::test_checked_in_chain_passes - AssertionError: assert 'FAIL' == 'PASS'
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7249428Z   
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7249827Z   - PASS
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7250222Z   + FAIL
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7251081Z FAILED examples/webots_demo/tests/test_check_lane_change_map.py::test_main_returns_zero_on_the_checked_in_chain - assert 1 == 0
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7252106Z  +  where 1 = <function main at 0x7f8d2819b740>([])
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7252820Z  +    where <function main at 0x7f8d2819b740> = checker.main
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7254076Z FAILED examples/webots_demo/tests/test_check_lane_change_map.py::test_full_report_fails_when_one_link_is_tampered - AssertionError: assert 'FAIL' == 'PASS'
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7255298Z   
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7255698Z   - PASS
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7256101Z   + FAIL
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:53.7256649Z ======================= 3 failed, 1341 passed in 56.84s ========================
+Lint and unit tests	Run unit and Webots demo tests	2026-10-23T11:02:54.7694459Z ##[error]Process completed with exit code 1.

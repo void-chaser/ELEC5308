@@ -1,0 +1,201 @@
+{
+  "schema": "native_city_demo_route/v1",
+  "destination_id": "EXIT_G_V_B_4_5",
+  "parking_bay_id": "PARK_G_V_B_4_5_L_04",
+  "frames_file": "D:\\Projects\\ELEC5308_Assignment2\\_d2-scratch\\d2-native-2\\frames.jsonl",
+  "frames_sha256": "00e73c030a326d41742aa174544b8f5b89ce7c9bc4f390310aac74e4932a6003",
+  "frames_bytes": 168375208,
+  "frames_rows": 14350,
+  "config_path": "examples/webots_demo/config/junction_exit_selection_v2.json",
+  "config_sha256": "ee8821bf05411bd071814a7ac1e519c5b44a79b851d72116c2b0355bfa127b3d",
+  "graph_sha256": "d33a31a438249126f935ca76434002a1e102bff63f7d5b523d0dce197d34fa0c",
+  "go_t": 14.54,
+  "last_t": 158.03,
+  "plan_goal_station_m": 673.1724130239251,
+  "route": [
+    {
+      "junction": "G_C2",
+      "connector": "G_C2:X08763026",
+      "action": "straight",
+      "entry_lane": "G_V_C_1_2:F0",
+      "exit_lane": "G_V_C_2_3:F2",
+      "first_t": 32.2,
+      "last_t": 42.76,
+      "frames": 1057,
+      "heading_start_deg": 91.36,
+      "heading_end_deg": 89.62,
+      "heading_change_deg": -1.74,
+      "start_xy_m": [
+        -2.193,
+        -175.136
+      ],
+      "end_xy_m": [
+        -8.904,
+        -125.02
+      ],
+      "merge_yield": true,
+      "yield_connectors": [
+        "G_C2:C00078"
+      ]
+    },
+    {
+      "junction": "G_C3",
+      "connector": "G_C3:X03760562",
+      "action": "left",
+      "entry_lane": "G_V_C_2_3:F2",
+      "exit_lane": "G_H_3_B_C:B0",
+      "first_t": 53.4,
+      "last_t": 67.44,
+      "frames": 1405,
+      "heading_start_deg": 89.66,
+      "heading_end_deg": -179.06,
+      "heading_change_deg": 91.28,
+      "start_xy_m": [
+        -8.548,
+        -39.905
+      ],
+      "end_xy_m": [
+        -25.0,
+        -1.123
+      ],
+      "merge_yield": true,
+      "yield_connectors": [
+        "G_C3:C00107"
+      ]
+    },
+    {
+      "junction": "G_B3",
+      "connector": "G_B3:C00041",
+      "action": "right",
+      "entry_lane": "G_H_3_B_C:B0",
+      "exit_lane": "G_V_B_3_4:F2",
+      "first_t": 76.2,
+      "last_t": 89.36,
+      "frames": 1317,
+      "heading_start_deg": -177.9,
+      "heading_end_deg": 88.57,
+      "heading_change_deg": -93.52,
+      "start_xy_m": [
+        -113.005,
+        -2.004
+      ],
+      "end_xy_m": [
+        -159.066,
+        24.979
+      ],
+      "merge_yield": false,
+      "yield_connectors": []
+    },
+    {
+      "junction": "G_B4",
+      "connector": "G_B4:C00050",
+      "action": "straight",
+      "entry_lane": "G_V_B_3_4:F2",
+      "exit_lane": "G_V_B_4_5:F1",
+      "first_t": 97.9,
+      "last_t": 118.94,
+      "frames": 2105,
+      "heading_start_deg": 89.62,
+      "heading_end_deg": 90.19,
+      "heading_change_deg": 0.57,
+      "start_xy_m": [
+        -158.651,
+        107.029
+      ],
+      "end_xy_m": [
+        -155.169,
+        174.972
+      ],
+      "merge_yield": false,
+      "yield_connectors": []
+    }
+  ],
+  "junctions": [
+    "G_C2",
+    "G_C3",
+    "G_B3",
+    "G_B4"
+  ],
+  "no_east_detour": true,
+  "handovers": [
+    {
+      "junction": "G_C2",
+      "connector": "G_C2:X08763026",
+      "reacquire_start_t": 42.77,
+      "reacquire_end_t": 43.08,
+      "reacquire_s": 0.31,
+      "station_at_start_m": 175.797,
+      "station_at_handover_m": 177.181,
+      "distance_since_reacquire_start_m": 1.384,
+      "lane_confidence": 0.8937,
+      "path_source": "ego_corridor"
+    },
+    {
+      "junction": "G_C3",
+      "connector": "G_C3:X03760562",
+      "reacquire_start_t": 67.45,
+      "reacquire_end_t": 67.76,
+      "reacquire_s": 0.31,
+      "station_at_start_m": 309.811,
+      "station_at_handover_m": 310.943,
+      "distance_since_reacquire_start_m": 1.132,
+      "lane_confidence": 0.8929,
+      "path_source": "ego_corridor"
+    },
+    {
+      "junction": "G_B3",
+      "connector": "G_B3:C00041",
+      "reacquire_start_t": 89.37,
+      "reacquire_end_t": 89.68,
+      "reacquire_s": 0.31,
+      "station_at_start_m": 460.983,
+      "station_at_handover_m": 462.339,
+      "distance_since_reacquire_start_m": 1.356,
+      "lane_confidence": 0.8934,
+      "path_source": "ego_corridor"
+    },
+    {
+      "junction": "G_B4",
+      "connector": "G_B4:C00050",
+      "reacquire_start_t": 118.95,
+      "reacquire_end_t": 119.26,
+      "reacquire_s": 0.31,
+      "station_at_start_m": 611.172,
+      "station_at_handover_m": 612.559,
+      "distance_since_reacquire_start_m": 1.387,
+      "lane_confidence": 0.8933,
+      "path_source": "ego_corridor"
+    }
+  ],
+  "merge_gate": {
+    "connector": "G_C3:X03760562",
+    "yield_connector": "G_C3:C00107",
+    "states": {
+      "clear": 975,
+      "unknown": 79,
+      "not_required": 351
+    },
+    "coverage_fraction": [
+      1.0
+    ],
+    "max_conflict_wait_s": 0.0,
+    "max_unknown_wait_s": 0.79,
+    "bounded_wait_s": 8.0
+  },
+  "road_station_at_takeover_m": 638.372,
+  "parking_phase_distance_m": 34.709,
+  "driven_road_length_m": 638.74,
+  "driven_total_length_m": 673.47,
+  "final": {
+    "state": "PARKED",
+    "parked": true,
+    "parking_phase": "PARK_COMPLETE",
+    "parking_bay_id": "PARK_G_V_B_4_5_L_04",
+    "reason": "parked in the declared bay; restart requires a simulator reset",
+    "x": -158.752,
+    "y": 236.528,
+    "heading_rad": 1.65719,
+    "heading_deg": 94.95,
+    "speed_mps": 0.0
+  }
+}

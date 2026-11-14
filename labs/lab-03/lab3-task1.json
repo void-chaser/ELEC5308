@@ -1,0 +1,65 @@
+{
+    "TASK_1a": {
+        "TESTED_IMAGE_INDICES": [
+            99,
+            734,
+            1028
+        ],
+        "TUNED_CONFIG_PARAMS": {
+            "white_lower": [
+                0,
+                0,
+                200
+            ],
+            "white_upper": [
+                180,
+                30,
+                255
+            ],
+            "yellow_lower": [
+                15,
+                80,
+                100
+            ],
+            "yellow_upper": [
+                35,
+                255,
+                255
+            ],
+            "blur_ksize": 5,
+            "canny_low": 50,
+            "canny_high": 1000,
+            "hough_threshold": 30,
+            "hough_min_line_length": 30,
+            "hough_max_line_gap": 200,
+            "min_slope": 0.3,
+            "roi_top_fraction": 0.6,
+            "roi_top_width_fraction": 0.45
+        },
+        "MOST_SENSITIVE_STAGE": "Canny edge detection was the most sensitive stage during tuning.\nIncreasing canny_high to several hundred or even around 1000 produced a\ncleaner edge map, but it also removed weaker lane-marking edges. A moderate\nthreshold around 150 gave more consistent results across different images\nand more often retained both left and right lane boundaries.",
+        "LOW_CANNY_EFFECT": "Setting canny_high to a very low value such as 30 makes the Canny detector\nmuch more sensitive. The edge image contains many additional edges from road\ntexture, vehicles, shadows and other non-lane objects. Although more weak lane\nedges may be preserved, the extra noise makes the ROI and Hough-transform\nstages less reliable and can produce incorrect or unstable lane detections."
+    },
+    "TASK_1b": {
+        "FAILURE_CASE_INDICES": [
+            626,
+            3384
+        ],
+        "FAILURE_ANALYSES": [
+            {
+                "sample_idx": 626,
+                "failed_stage": "HSV thresholding",
+                "reason": "The lane markings in sample 626 are faint, low-contrast and partly discontinuous. \nThe fixed HSV thresholds discard much of the useful lane signal, causing Canny edge \ndetection to produce sparse and fragmented edges. After ROI masking, too few \ncontinuous and consistently aligned pixels remain for the Hough transform and lane \nfitting stages to reconstruct both lane boundaries reliably.",
+                "lecture_connection": "Slide 31 \u2014 The World Is Not a Perfect Highway: classical pipelines depend on lighting, lane visibility and clear lane markings; weak visual contrast causes colour filtering and edge detection to lose the information they depend on."
+            },
+            {
+                "sample_idx": 3384,
+                "failed_stage": "Canny edge detection",
+                "reason": "Sample 3384 shows a pale concrete road whose lane boundaries are represented\nmainly by faint surface joints and isolated reflective markers rather than\ncontinuous high-contrast white or yellow paint. The fixed HSV thresholds retain\nonly a few bright pixels, so Canny edge detection produces sparse and disconnected\nedge fragments. After ROI masking, insufficient continuous evidence remains for\nthe Hough transform and lane fitting stages to recover either lane boundary.",
+                "lecture_connection": "Slide 31 \u2014 The World Is Not a Perfect Highway: illumination changes, reflections and complex visual patterns can create missing or false edges that classical lane-detection pipelines cannot semantically distinguish."
+            }
+        ]
+    },
+    "TASK_1c": {
+        "REFLECTION": "Classical lane detection pipelines are unreliable in urban environments because\nthey rely on fixed hand-crafted assumptions about illumination, road geometry\nand lane markings. HSV thresholding may fail when lane colours change under\nshadows or different lighting, while Canny edge detection can respond strongly\nto unrelated structures such as crosswalks, vehicles or road texture. ROI\nmasking also assumes that lanes appear within a predictable region. In complex\nurban scenes, tram tracks, construction markings and specular reflection may\ngenerate misleading edges. The Hough transform cannot understand their semantic\nmeaning, so these false or missing edges can produce incorrect lane estimates."
+    }
+}

@@ -1,0 +1,193 @@
+normal_F_left: exec_rows=779 start=3.5000 end=-0.0023 residual=0.0004 max_abs=3.500 max_heading_err_deg=2.16 growth=1
+  GROWTH {'time_s': 33.660000000000004, 'offset_m': -0.002267169532586877, 'abs_increase_m': 0.0012710182940338655, 'heading_change_deg': -0.07296822024346415, 'cause': 'post_arrival_overshoot'}
+  gaps front(n=0) min_centre=None min_bumper=None rear(n=0) min_centre=None min_bumper=None
+front_and_rear_far_B_right: exec_rows=822 start=-3.5000 end=0.0030 residual=0.0019 max_abs=3.500 max_heading_err_deg=2.16 growth=0
+  gaps front(n=823) min_centre=14.489115394995377 min_bumper=10.111615394995377 rear(n=823) min_centre=37.998637493556245 min_bumper=33.62113749355625
+open_lane_B_left: exec_rows=858 start=3.5001 end=-0.0042 residual=-0.0016 max_abs=3.500 max_heading_err_deg=2.14 growth=3
+  GROWTH {'time_s': 18.580000000000002, 'offset_m': -0.0016016952498603132, 'abs_increase_m': 0.001353920317541224, 'heading_change_deg': -0.0692913446102411, 'cause': 'post_arrival_overshoot'}
+  GROWTH {'time_s': 18.59, 'offset_m': -0.002920245952395817, 'abs_increase_m': 0.0013185507025355037, 'heading_change_deg': -0.07015152631100811, 'cause': 'post_arrival_overshoot'}
+  GROWTH {'time_s': 18.6, 'offset_m': -0.00420235938244673, 'abs_increase_m': 0.001282113430050913, 'heading_change_deg': -0.07103502129173135, 'cause': 'post_arrival_overshoot'}
+  gaps front(n=0) min_centre=None min_bumper=None rear(n=0) min_centre=None min_bumper=None
+front_and_rear_far_F_left: no execution
+front_gap_below_15_B_right: no execution
+issue29_approach_8mps: exec_rows=589 start=3.5000 end=-0.0541 residual=-0.0492 max_abs=3.500 max_heading_err_deg=2.88 growth=16
+  GROWTH {'time_s': 7.74, 'offset_m': -0.0038849812898149594, 'abs_increase_m': 0.0033135174262781675, 'heading_change_deg': -0.12294679851990553, 'cause': 'post_arrival_overshoot'}
+  GROWTH {'time_s': 7.75, 'offset_m': -0.008220127987073056, 'abs_increase_m': 0.0043351466972580965, 'heading_change_deg': -0.12486803171480386, 'cause': 'post_arrival_overshoot'}
+  GROWTH {'time_s': 7.76, 'offset_m': -0.012434662163883559, 'abs_increase_m': 0.004214534176810503, 'heading_change_deg': -0.12700253935200764, 'cause': 'post_arrival_overshoot'}
+  GROWTH {'time_s': 7.7700000000000005, 'offset_m': -0.01652305072963145, 'abs_increase_m': 0.004088388565747891, 'heading_change_deg': -0.1291161848383885, 'cause': 'post_arrival_overshoot'}
+  GROWTH {'time_s': 7.78, 'offset_m': -0.020481393487727928, 'abs_increase_m': 0.003958342758096478, 'heading_change_deg': -0.13127479094069844, 'cause': 'post_arrival_overshoot'}
+  GROWTH {'time_s': 7.79, 'offset_m': -0.02430700236899952, 'abs_increase_m': 0.0038256088812715916, 'heading_change_deg': -0.1335332748349666, 'cause': 'post_arrival_overshoot'}
+  GROWTH {'time_s': 7.8, 'offset_m': -0.02799755652949898, 'abs_increase_m': 0.0036905541604994596, 'heading_change_deg': -0.13591768877824173, 'cause': 'post_arrival_overshoot'}
+  GROWTH {'time_s': 7.8100000000000005, 'offset_m': -0.0315214236931638, 'abs_increase_m': 0.0035238671636648178, 'heading_change_deg': -0.13717085657851083, 'cause': 'post_arrival_overshoot'}
+  GROWTH {'time_s': 7.82, 'offset_m': -0.03486145467491042, 'abs_increase_m': 0.0033400309817466223, 'heading_change_deg': -0.13790547983357035, 'cause': 'post_arrival_overshoot'}
+  GROWTH {'time_s': 7.83, 'offset_m': -0.03803887002061401, 'abs_increase_m': 0.0031774153457035936, 'heading_change_deg': -0.13990091112786665, 'cause': 'post_arrival_overshoot'}
+  GROWTH {'time_s': 7.84, 'offset_m': -0.04107128801754811, 'abs_increase_m': 0.0030324179969341003, 'heading_change_deg': -0.1427404070400079, 'cause': 'post_arrival_overshoot'}
+  GROWTH {'time_s': 7.8500000000000005, 'offset_m': -0.043964633085380456, 'abs_increase_m': 0.0028933450678323425, 'heading_change_deg': -0.14603494449804813, 'cause': 'post_arrival_overshoot'}
+  GROWTH {'time_s': 7.86, 'offset_m': -0.04672080022095315, 'abs_increase_m': 0.0027561671355726958, 'heading_change_deg': -0.14966767888018298, 'cause': 'post_arrival_overshoot'}
+  GROWTH {'time_s': 7.87, 'offset_m': -0.04933177733255434, 'abs_increase_m': 0.002610977111601187, 'heading_change_deg': -0.15332284306491872, 'cause': 'post_arrival_overshoot'}
+  GROWTH {'time_s': 7.88, 'offset_m': -0.05179072941464824, 'abs_increase_m': 0.0024589520820939015, 'heading_change_deg': -0.15706083252253453, 'cause': 'post_arrival_overshoot'}
+  GROWTH {'time_s': 7.890000000000001, 'offset_m': -0.054092453664082996, 'abs_increase_m': 0.0023017242494347556, 'heading_change_deg': -0.16096120542348888, 'cause': 'post_arrival_overshoot'}
+  gaps front(n=590) min_centre=17.866110905576264 min_bumper=13.488610905576264 rear(n=0) min_centre=None min_bumper=None
+EXECUTION_BY_DIRECTION_SIDE: {
+ "F_left": {
+  "runs": [
+   {
+    "path": "docs\\issue22-evidence\\issue22-postmerge-20261023-a\\normal_F_left\\webots\\ego_trace.jsonl",
+    "scenario_id": "normal_F_left",
+    "execution_rows": 779,
+    "offset_first_m": 3.5000033348170234,
+    "offset_last_m": -0.002267169532586877
+   },
+   {
+    "path": "docs\\issue22-evidence\\issue22-r1-20261023-c\\front_and_rear_far_F_left\\ego_trace.jsonl",
+    "scenario_id": "front_and_rear_far_F_left",
+    "execution_rows": 829,
+    "offset_first_m": 3.4999990182861893,
+    "offset_last_m": -0.0015693027543477456
+   },
+   {
+    "path": "docs\\issue22-evidence\\issue22-r2-20261023-a\\adjacent_lane_actor_F_left\\ego_trace.jsonl",
+    "scenario_id": "adjacent_lane_actor_F_left",
+    "execution_rows": 823,
+    "offset_first_m": 3.4999990182861893,
+    "offset_last_m": -0.0012266494080677148
+   },
+   {
+    "path": "docs\\issue22-evidence\\issue22-r2-20261023-a\\out_of_order_sequence_F_left\\ego_trace.jsonl",
+    "scenario_id": "out_of_order_sequence_F_left",
+    "execution_rows": 96,
+    "offset_first_m": 3.499903811009318,
+    "offset_last_m": 3.496069434185074
+   },
+   {
+    "path": "docs\\issue22-evidence\\issue22-r2-20261023-a\\publisher_pause_before_edge_execution_F\\ego_trace.jsonl",
+    "scenario_id": "publisher_pause_before_edge_execution_F",
+    "execution_rows": 816,
+    "offset_first_m": 3.4999990183303282,
+    "offset_last_m": -0.002936826763203726
+   },
+   {
+    "path": "docs\\issue22-evidence\\issue22-r3-20261023-a\\front_and_rear_far_F_left\\ego_trace.jsonl",
+    "scenario_id": "front_and_rear_far_F_left",
+    "execution_rows": 829,
+    "offset_first_m": 3.4999990182861893,
+    "offset_last_m": -0.0015693027543477456
+   },
+   {
+    "path": "docs\\issue22-evidence\\issue22-r3-20261023-a\\normal_F_left\\webots\\ego_trace.jsonl",
+    "scenario_id": "normal_F_left",
+    "execution_rows": 779,
+    "offset_first_m": 3.5000033348170234,
+    "offset_last_m": -0.002267169532586877
+   },
+   {
+    "path": "docs\\issue22-evidence\\runs\\city-after-active-heading-fix-20261022-a\\ego_trace.jsonl",
+    "scenario_id": "open_lane_F_left",
+    "execution_rows": 254,
+    "offset_first_m": 3.499903811009318,
+    "offset_last_m": 2.956651380940059
+   },
+   {
+    "path": "docs\\issue22-evidence\\runs\\city-after-startup-fixes-full-20261022-a\\ego_trace.jsonl",
+    "scenario_id": "open_lane_F_left",
+    "execution_rows": 74,
+    "offset_first_m": 3.499903811009318,
+    "offset_last_m": 3.4894650158798584
+   },
+   {
+    "path": "docs\\issue22-evidence\\runs\\city-lane-completion-long-20261022-a\\ego_trace.jsonl",
+    "scenario_id": "open_lane_F_left",
+    "execution_rows": 1571,
+    "offset_first_m": 3.499903811009318,
+    "offset_last_m": 2.2702302211843914
+   }
+  ],
+  "total_execution_rows": 6850
+ },
+ "B_right": {
+  "runs": [
+   {
+    "path": "docs\\issue22-evidence\\issue22-r1-20261023-c\\front_and_rear_far_B_right\\ego_trace.jsonl",
+    "scenario_id": "front_and_rear_far_B_right",
+    "execution_rows": 822,
+    "offset_first_m": -3.4999990200537354,
+    "offset_last_m": 0.002990294720092379
+   },
+   {
+    "path": "docs\\issue22-evidence\\issue22-r2-20261023-a\\wrong_channel_during_execution_B_right\\ego_trace.jsonl",
+    "scenario_id": "wrong_channel_during_execution_B_right",
+    "execution_rows": 138,
+    "offset_first_m": -3.499896651525603,
+    "offset_last_m": -3.4960484640430423
+   },
+   {
+    "path": "docs\\issue22-evidence\\issue22-r3-20261023-a\\front_and_rear_far_B_right\\ego_trace.jsonl",
+    "scenario_id": "front_and_rear_far_B_right",
+    "execution_rows": 822,
+    "offset_first_m": -3.4999990200537354,
+    "offset_last_m": 0.002990294720092379
+   }
+  ],
+  "total_execution_rows": 1782
+ },
+ "B_left": {
+  "runs": [
+   {
+    "path": "docs\\issue22-evidence\\issue22-r1-20261023-c\\publisher_pause_during_execution_B_left\\ego_trace.jsonl",
+    "scenario_id": "publisher_pause_during_execution_B_left",
+    "execution_rows": 138,
+    "offset_first_m": 3.500103348474397,
+    "offset_last_m": 3.4959823456709103
+   },
+   {
+    "path": "docs\\issue22-evidence\\issue22-r1-20261023-c\\remove_registered_actor_during_execution_B_left\\ego_trace.jsonl",
+    "scenario_id": "remove_registered_actor_during_execution_B_left",
+    "execution_rows": 1276,
+    "offset_first_m": 3.500103348474397,
+    "offset_last_m": 3.499807596981242
+   },
+   {
+    "path": "docs\\issue22-evidence\\issue22-r2-20261023-a\\conflicting_duplicate_sequence_B_left\\ego_trace.jsonl",
+    "scenario_id": "conflicting_duplicate_sequence_B_left",
+    "execution_rows": 98,
+    "offset_first_m": 3.500103348474397,
+    "offset_last_m": 3.4975158491565423
+   },
+   {
+    "path": "docs\\issue22-evidence\\issue22-r2-20261023-a\\open_lane_B_left\\ego_trace.jsonl",
+    "scenario_id": "open_lane_B_left",
+    "execution_rows": 858,
+    "offset_first_m": 3.500103348474397,
+    "offset_last_m": -0.00420235938244673
+   },
+   {
+    "path": "docs\\issue22-evidence\\issue22-r2-20261023-a\\remove_registered_actor_during_execution_B_left\\ego_trace.jsonl",
+    "scenario_id": "remove_registered_actor_during_execution_B_left",
+    "execution_rows": 138,
+    "offset_first_m": 3.500103348474397,
+    "offset_last_m": 3.4970921883987387
+   },
+   {
+    "path": "docs\\issue22-evidence\\issue22-r3-20261023-a\\publisher_pause_during_execution_B_left\\ego_trace.jsonl",
+    "scenario_id": "publisher_pause_during_execution_B_left",
+    "execution_rows": 138,
+    "offset_first_m": 3.500103348474397,
+    "offset_last_m": 3.4959823456709103
+   }
+  ],
+  "total_execution_rows": 2646
+ },
+ "F_right": {
+  "runs": [
+   {
+    "path": "docs\\issue22-evidence\\issue22-r2-20261023-a\\insert_unregistered_vehicle_during_execution_F_right\\ego_trace.jsonl",
+    "scenario_id": "insert_unregistered_vehicle_during_execution_F_right",
+    "execution_rows": 138,
+    "offset_first_m": -3.500096188990682,
+    "offset_last_m": -3.497098871361743
+   }
+  ],
+  "total_execution_rows": 138
+ }
+}
+exit=0

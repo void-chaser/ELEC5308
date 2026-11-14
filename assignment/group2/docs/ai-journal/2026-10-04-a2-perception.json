@@ -1,0 +1,93 @@
+{
+  "studentId": "Tianyu-Lin1",
+  "groupId": "2",
+  "taskId": "Assignment 2 - Object and Traffic Perception",
+  "tool": "ChatGPT (Codex)",
+  "isPaid": false,
+  "modelVersion": "GPT-6 (Codex; exact model variant not exposed)",
+  "language": "Chinese (Simplified) 🇨🇳",
+  "interactions": [
+    {
+      "prompt": "Implement A2 hazard/relevance filtering and traffic-sign temporal confirmation on feature/yolo-detector. Preserve YOLO26n, DeepSORT, distance estimation and existing modular interfaces.",
+      "response": "Inspected the real repository and added a separate HazardFilter, an optional hazard_detections output, and lightweight IoU sign association with recent-window voting, missed-observation expiry and reset. Raw detections remain available. Vehicles use the current lane corridor and pedestrians a wider safety corridor. Unconfirmed signs remain unknown_sign.",
+      "intent": "Implementation",
+      "aiAccuracy": "Mostly Correct",
+      "verificationMethod": "Unit testing and validation",
+      "evaluationConfidence": 4
+    },
+    {
+      "prompt": "I manage traffic signs and object detection; planning and control are outside my responsibility. Keep the changes in my scope.",
+      "response": "Initially added planner consumption of the hazard subset, then withdrew those planner edits following the scope correction. The current planner, controller and adapters are unchanged. The documentation states that the planning owner must consume hazard_detections and implement traffic-light driving rules before these perception outputs affect the corresponding driving behaviour.",
+      "intent": "Design Analysis",
+      "aiAccuracy": "Mostly Correct",
+      "verificationMethod": "Manual Trace",
+      "evaluationConfidence": 4
+    },
+    {
+      "prompt": "Complete my remaining perception work: traffic lights, Webots sign wiring, complex-scene evaluation and shared detection. I have not installed or tested Webots locally.",
+      "response": "Added HSV red/yellow/green/unknown recognition, independent temporal light confirmation, fresh-observation-only voting and protection against emitting historical green when current evidence changes. Added a shared YOLO runtime, sign-box reuse with colour fallback, Webots perception initialization/overlays/optional recording, offline replay, annotated evaluation and training entry points. Webots closed-loop execution and road-scene detection accuracy remain unverified.",
+      "intent": "Implementation",
+      "aiAccuracy": "Mostly Correct",
+      "verificationMethod": "Unit testing and validation",
+      "evaluationConfidence": 4
+    },
+    {
+      "prompt": "Verify the new perception modules using the existing local weights, data and tests.",
+      "response": "Real-image smoke checks found a red lamp colour candidate could be classified and temporally confirmed as a stop sign. Added colour-only outline and class-specific internal-pattern checks, a regression test, and rechecked the same smoke input: no stop sign was confirmed. Existing CNN evaluation on 4,350 supported-class GTSRB test crops measured 4,115 correct predictions (94.60%); speed_limit_60 and mandatory_keep_left remain weaker. This is crop-classification evidence, not road-scene detection accuracy.",
+      "intent": "Debugging",
+      "aiAccuracy": "Mostly Correct",
+      "verificationMethod": "Unit testing and validation",
+      "evaluationConfidence": 4
+    },
+    {
+      "prompt": "Explain how I run the local checks. I ran the smoke, preview, scenarios and full check commands and supplied their outputs.",
+      "response": "Added a PowerShell launcher and Chinese usage guide. The user independently ran the real YOLO/DeepSORT smoke workflow, image preview, seven synthetic scenarios and Ruff/full pytest. All scenario assertions passed; Ruff passed and pytest reported 355 passed. Explained that repeated still images, synthetic supplied boxes/calibration and unlabelled previews do not establish real-world tracking, distance or detection accuracy.",
+      "intent": "Testing",
+      "aiAccuracy": "Perfect",
+      "verificationMethod": "Unit testing and validation",
+      "evaluationConfidence": 5
+    },
+    {
+      "prompt": "We do not need the complete unified model for now. Can we stop for this stage, then write the AI journal and submit to GitHub? For this journal, isPaid should be false.",
+      "response": "Kept the current hybrid YOLO plus colour/CNN sign architecture and deferred training all-class unified weights. Prepared this structured journal and Git contribution with explicit ownership and validation limits, excluding images, weights, datasets and generated reports from the submission. A future training entry point exists but has not been used to train a replacement model.",
+      "intent": "Design Analysis",
+      "aiAccuracy": "Mostly Correct",
+      "verificationMethod": "Manual Trace",
+      "evaluationConfidence": 4
+    },
+    {
+      "prompt": "Add traffic-sign tracking/stabilization so transient 80 -> 60 -> 50 -> 30 predictions do not overwrite stable speed limits; preserve immediate safety behavior and run validation.",
+      "response": "Added stable classification retention, eligible-confidence voting, immediate STOP/no-entry hold and 12 regressions in commit e5d10d8. Validation: 501 tests passed, Ruff and strict Sphinx passed. Reviewer later identified the unbounded safety hold as requiring recovery; addressed in the next entry.",
+      "intent": "Implementation",
+      "aiAccuracy": "Mostly Correct",
+      "verificationMethod": "Unit testing and PR review",
+      "evaluationConfidence": 4
+    },
+    {
+      "prompt": "Address PR #5 safety-sign false-positive recovery, projection failure fallback and cached traffic-light freshness; also add stop-line distance. Update the existing PR. Webots closed-loop testing is outside my responsibility.",
+      "response": "Added a renewable three-fresh-update safety hold with recovery, retained unlocalized hazards conservatively, marked cached lights unknown/nonfresh with original inference timestamps, and added calibrated ego-lane transverse-marking distance as a backward-compatible PerceptionResult field and recording output. Added regressions and documented ownership/heuristic limits. Final validation: 549 pytest tests passed; full Ruff checks, changed-file formatting checks and strict Sphinx HTML build passed; Webots was not run and end-to-end integration is not claimed.",
+      "intent": "Implementation",
+      "aiAccuracy": "Mostly Correct",
+      "verificationMethod": "Unit testing, Ruff, strict Sphinx and diff review",
+      "evaluationConfidence": 4
+    }
+  ],
+  "metaReflection": {
+    "utilityScore": 4,
+    "processEvolution": "I began with two observed perception problems: side detections affecting obstacle decisions and partially visible traffic signs producing premature classifications. I clarified that my ownership was perception rather than planning, and the initial planner edit was reverted. I then expanded the perception outputs to light states and shared sign detection, used offline tools because Webots was not installed, and independently ran the provided checks. I decided to defer full unified-model training until appropriate labelled road-scene data is available.",
+    "criticalMoment": "The important correction was separating stable detection from trustworthy control evidence. DeepSORT or repeated voting can also stabilise a false positive. A real-image smoke check exposed a red lamp promoted to a stop sign, so additional source-specific geometry, colour and internal-pattern evidence was added rather than assuming multi-frame confirmation alone solved false detections. I also corrected the ownership scope so planner changes were not submitted as my work.",
+    "skillDependency": "AI helped inspect unfamiliar module interfaces, organize temporal state and reset rules, design targeted tests, and build repeatable offline evaluation tools. I still needed to specify module ownership, run and inspect the commands, distinguish synthetic tests from measured accuracy, and decide whether unified-model training belonged in this stage.",
+    "synthesis": "The submitted stage has passing automated checks and documented perception outputs, not complete autonomous-driving acceptance. Ruff and 355 tests pass, synthetic relevance/confirmation scenarios match expectations, and real YOLO/DeepSORT and CNN inference run locally. The 94.60% GTSRB figure measures supported-class crop classification only. Webots integration has been wired but not executed locally; road-scene labelled accuracy, calibrated physical distances and planning-side consumption remain future integration tasks. Full unified weights were explicitly deferred."
+  },
+  "tags": [
+    "Assignment2",
+    "perception",
+    "YOLO26n",
+    "traffic-signs",
+    "traffic-lights",
+    "temporal-confirmation"
+  ],
+  "status": "complete",
+  "id": "02cd6c3c-4d6b-41d6-82bc-9454a981e139",
+  "createdAt": "2026-10-03T15:55:53.067Z"
+}

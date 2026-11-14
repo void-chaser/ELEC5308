@@ -1,0 +1,99 @@
+{
+  "matrix_sha256": "ee2f149c89c0f66dedde74077dfd8b8707a635bcb7b6740dbf6e5fce18b40454",
+  "max_truth_age_s": 0.15,
+  "definition": "authorization = final_gate_result in (accepted, maintained) or final_gate_reason == planner_accepted_exact_edge; unsafe = that row also has coverage_valid != true, a missing/stale packet, a non-truth packet source, an empty registry, or an actor set mismatch",
+  "runs_scanned": 9,
+  "total_unsafe_authorizations": 0,
+  "runs": [
+    {
+      "run_dir": "docs/issue22-evidence/issue22-r1-20261023-c/dynamic_rear_ttc_B_right",
+      "head": "a50f4ce9e7e7",
+      "scenario_id": "dynamic_rear_ttc_B_right",
+      "verifier_status": "BLOCKED",
+      "trace_rows": 1000,
+      "authorization_rows": 0,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue22-evidence/issue22-r1-20261023-c/dynamic_rear_ttc_F_left",
+      "head": "a50f4ce9e7e7",
+      "scenario_id": "dynamic_rear_ttc_F_left",
+      "verifier_status": "BLOCKED",
+      "trace_rows": 1000,
+      "authorization_rows": 0,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue22-evidence/issue22-r1-20261023-c/front_and_rear_far_B_right",
+      "head": "a50f4ce9e7e7",
+      "scenario_id": "front_and_rear_far_B_right",
+      "verifier_status": "PASS",
+      "trace_rows": 1100,
+      "authorization_rows": 801,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue22-evidence/issue22-r1-20261023-c/front_and_rear_far_F_left",
+      "head": "a50f4ce9e7e7",
+      "scenario_id": "front_and_rear_far_F_left",
+      "verifier_status": "PASS",
+      "trace_rows": 1107,
+      "authorization_rows": 809,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue22-evidence/issue22-r1-20261023-c/front_gap_below_15_B_right",
+      "head": "a50f4ce9e7e7",
+      "scenario_id": "front_gap_below_15_B_right",
+      "verifier_status": "PASS",
+      "trace_rows": 277,
+      "authorization_rows": 0,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue22-evidence/issue22-r1-20261023-c/publisher_pause_before_edge_execution_F",
+      "head": "a50f4ce9e7e7",
+      "scenario_id": "publisher_pause_before_edge_execution_F",
+      "verifier_status": "FAIL",
+      "trace_rows": 168,
+      "authorization_rows": 0,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue22-evidence/issue22-r1-20261023-c/publisher_pause_during_execution_B_left",
+      "head": "a50f4ce9e7e7",
+      "scenario_id": "publisher_pause_during_execution_B_left",
+      "verifier_status": "PASS",
+      "trace_rows": 1140,
+      "authorization_rows": 85,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue22-evidence/issue22-r1-20261023-c/rear_gap_below_15_F_right",
+      "head": "a50f4ce9e7e7",
+      "scenario_id": "rear_gap_below_15_F_right",
+      "verifier_status": "PASS",
+      "trace_rows": 277,
+      "authorization_rows": 0,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    },
+    {
+      "run_dir": "docs/issue22-evidence/issue22-r1-20261023-c/remove_registered_actor_during_execution_B_left",
+      "head": "a50f4ce9e7e7",
+      "scenario_id": "remove_registered_actor_during_execution_B_left",
+      "verifier_status": "FAIL",
+      "trace_rows": 2278,
+      "authorization_rows": 2,
+      "unsafe_authorization_rows": 0,
+      "unsafe_first": null
+    }
+  ]
+}

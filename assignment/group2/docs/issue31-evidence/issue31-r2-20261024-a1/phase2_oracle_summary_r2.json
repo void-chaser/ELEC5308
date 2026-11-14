@@ -1,0 +1,71 @@
+{
+ "trace": "docs/issue31-evidence/issue31-r2-20261024-a1/phase2-straight-8mps-run-r2/ego_trace.jsonl",
+ "scenario": "docs/issue31-evidence/issue31-r2-20261024-a1/phase2-straight-8mps-run-r2/scenario.json",
+ "actor": {
+  "id": "GRID_PARKED_001",
+  "proto": "ToyotaPriusSimple",
+  "control_mode": "physics_solid_stationary",
+  "truth_xy_m": [
+   148.25,
+   295.6698
+  ],
+  "footprint_m": {
+   "rear": -2.1,
+   "front": 2.1,
+   "half_width": 0.9
+  },
+  "footprint_source": "imported 4.2 x 1.8 m physics Solid box"
+ },
+ "cycles": 2500,
+ "last_time_s": 25.0,
+ "minimum_bumper_gap_m": 4.669487217277705,
+ "minimum_gap_at_s": 25.0,
+ "final_gap_m": 4.669487219404878,
+ "standstill_at_s": 13.72,
+ "max_speed_after_standstill_mps": 0.04970302324230494,
+ "max_ego_speed_mps": 7.885526543135537,
+ "a1_cycle_count": 276,
+ "a1_best": {
+  "simulation_time_s": 8.06,
+  "obstacles_mps": 25.0,
+  "curvature_mps": 15.0,
+  "target_speed_mps": 8.0,
+  "ego_speed_mps": 7.001587211497749,
+  "final_gate_result": "not_requested",
+  "completion_feedback": null,
+  "lane_change_phase": "IDLE",
+  "along_to_actor_origin_m": 41.962596192283534,
+  "lateral_m": -0.0509186786537702,
+  "rear_face_m": 39.86259619228353,
+  "bumper_gap_m": 36.18509619228353,
+  "ego_heading_rad": 1.5738424073587278
+ },
+ "approach_cycles": 1760,
+ "curvature_min_mps": 1.0,
+ "curvature_missing_cycles": 0,
+ "curvature_low_cycles": 8,
+ "verdicts": {
+  "A1_speed_at_gap": true,
+  "A2_no_contact": true,
+  "A3_stopped_gap_and_no_restart": true,
+  "A4_curvature_in_approach": false
+ },
+ "all_verdicts_pass": false,
+ "actor_truth": {
+  "samples": 2499,
+  "first": {
+   "time_s": 0.01,
+   "x_m": 148.25,
+   "y_m": 295.6698,
+   "yaw_rad": 1.570796
+  },
+  "last": {
+   "time_s": 24.990000000000002,
+   "x_m": 148.25,
+   "y_m": 295.6698,
+   "yaw_rad": 1.570796
+  },
+  "position_drift_m": 0.0
+ },
+ "samples_omitted": 2500
+}

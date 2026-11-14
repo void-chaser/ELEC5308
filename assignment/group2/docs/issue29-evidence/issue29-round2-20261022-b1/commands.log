@@ -1,0 +1,57 @@
+# Issue #29 round 2 — commands actually run
+# host: Jackal-TX-AIR-2024   python: C:\Users\ziyan\miniconda3\envs\elec5308\python.exe
+# branch: fix/issue29-lane-change-obstacle-stop   base commit: b4068d6
+# code commit under acceptance: d3f60c7
+
+# ---------------------------------------------------------------- phase A ----
+# the round-1 root cause (camera 1.7178 m, forward offset 1.72 m) is NOT redone
+& $py docs/issue29-evidence/issue29-round2-20261022-b1/inspect_probe.py
+& $py docs/issue29-evidence/issue29-round2-20261022-b1/dump_rows.py <trace> 3360 3369 <fields>
+& $py docs/issue29-evidence/issue29-round2-20261022-b1/a2_progress.py <trace> 3358 3367
+& $py docs/issue29-evidence/issue29-round2-20261022-b1/a1_reachability.py before docs/issue29-evidence/issue29-round2-20261022-b1/a1_reachability_before.json
+& $py docs/issue29-evidence/issue29-round2-20261022-b1/a1_reachability.py after  docs/issue29-evidence/issue29-round2-20261022-b1/a1_reachability_after.json
+#   -> A1 table: a lead car 2-12 m ahead saturates at 7.373 m, obstacles_mps >= 11.865
+
+# B2 offline preview: would the fail-closed near-field rule stop for GRID_PARKED_006?
+& $py docs/issue29-evidence/issue29-round2-20261022-b1/b2_preview.py \
+      docs/issue29-evidence/issue29-rootcause-20261022-a1/normal-F-left-run/webots/ego_trace.jsonl \
+      docs/issue29-evidence/issue29-round2-20261022-b1/b2_preview.json
+#   -> 471 bottom-clipped cycles (t = 31.79-36.49 s), 471/471 would stop => B2 BLOCKED
+
+# ---------------------------------------------------------------- phase B ----
+& $py .pytest-workaround/run_pytest.py -q -p no:cacheprovider          # 988 passed
+& $py -m ruff check --no-cache .                                      # All checks passed
+
+# 2026-10-22 22:5x  git commit d3f60c7 (src/, examples/, tests/)  Refs #29
+
+# ---------------------------------------------------------------- phase C ----
+# check-only (preflight): exit 2 = assertions PENDING_RUNTIME, bounded_runner_exit_code 0
+& $py examples/webots_demo/tools/issue21_runtime_adapter.py --case normal_F_left \
+    --output docs/issue29-evidence/issue29-round2-20261022-b1/normal-F-left-check --check-only
+# acceptance run: exit 0, status FINAL_PASS, 221 s wall for 45 s simulation
+& $py examples/webots_demo/tools/issue21_runtime_adapter.py --case normal_F_left \
+    --output docs/issue29-evidence/issue29-round2-20261022-b1/normal-F-left-run \
+    --mode fast --batch --rendering --simulation-time-s 45 --wall-time-s 300
+
+& $py docs/issue29-evidence/issue29-round2-20261022-b1/check_acceptance.py \
+      docs/issue29-evidence/issue29-round2-20261022-b1/normal-F-left-run \
+      --console docs/issue29-evidence/issue29-round2-20261022-b1/normal-F-left-run.console.log
+& $py docs/issue29-evidence/issue29-round2-20261022-b1/stop_cycles.py \
+      docs/issue29-evidence/issue29-round2-20261022-b1/normal-F-left-run
+& $py docs/issue29-evidence/issue29-round2-20261022-b1/run_facts.py
+
+# negative controls (one managed Webots instance at a time)
+& $py examples/webots_demo/tools/run_issue22_scenario.py \
+    --scenario examples/webots_demo/scenarios/issue22_city_matrix.json \
+    --case adjacent_lane_actor_F_left \
+    --output docs/issue29-evidence/issue29-round2-20261022-b1/neg-adjacent-lane-actor-F-left \
+    --mode fast --batch --rendering
+& $py examples/webots_demo/tools/run_issue22_scenario.py \
+    --scenario examples/webots_demo/scenarios/issue22_city_matrix.json \
+    --case front_gap_below_15_F_left \
+    --output docs/issue29-evidence/issue29-round2-20261022-b1/neg-front-gap-below-15-F-left \
+    --mode fast --batch --rendering
+
+# cleanup: no webots* process, runtime.ini untracked and unmodified
+Get-Process -Name webots*
+git status --short examples/webots_demo/controllers/*/runtime.ini

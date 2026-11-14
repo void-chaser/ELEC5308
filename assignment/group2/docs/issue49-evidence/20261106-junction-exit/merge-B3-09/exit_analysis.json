@@ -1,0 +1,110 @@
+{
+  "checks": {
+    "channels": {
+      "lidar": true,
+      "lidar_enabled": true,
+      "lights": true,
+      "objects": true,
+      "obstacle_decisions": true,
+      "status": "PASS"
+    },
+    "connectivity": {
+      "planned": [
+        "G_B3:X09324864"
+      ],
+      "required": [
+        "G_B3:X09324864"
+      ],
+      "required_present": true,
+      "status": "PASS",
+      "windows": [
+        {
+          "action": "straight",
+          "connector_id": "G_B3:X09324864",
+          "entered": true,
+          "entry_station_m": 35.6571,
+          "exit_station_m": 81.65710000000207,
+          "junction_id": "G_B3",
+          "left": true,
+          "passed": true,
+          "station_coverage": 1.0,
+          "traverse_frames": 2459
+        }
+      ]
+    },
+    "exit_handover": {
+      "connectors": [
+        {
+          "connector_id": "G_B3:X09324864",
+          "exit_lane_id": "G_V_B_2_3:B1",
+          "exit_lane_match_frames": 31,
+          "first_vision_distance_past_m": 3.422,
+          "first_vision_time_past_s": 0.31,
+          "passed": true,
+          "reacquire_frames": 31,
+          "vision_stable_frames": 673
+        }
+      ],
+      "status": "PASS"
+    },
+    "final": {
+      "effective_stop_reason": null,
+      "expected_state": true,
+      "failure": null,
+      "no_failure": true,
+      "no_unexpected_stop": true,
+      "state": "ARRIVED",
+      "status": "PASS"
+    },
+    "merge": {
+      "merge_conflict_observation_frames": 507,
+      "merge_conflict_wait_s": 5.07,
+      "merge_unknown_observation_frames": 53,
+      "merge_unknown_wait_s": 0.53,
+      "merge_yield_frames": 560,
+      "note": "a merge connector is only committed on a covered, fresh observation; held frames are reported, not failed",
+      "status": "PASS"
+    },
+    "motion": {
+      "braking_samples": 1643,
+      "emergency_samples": 0,
+      "legal_wait_total_s": 8.4,
+      "max_speed_mps": 4.92,
+      "moving_samples": 2652,
+      "moving_time_s": 26.52,
+      "route_length_m": 108.4,
+      "sample_period_s": 0.01,
+      "samples": 4670,
+      "status": "PASS",
+      "stopped_samples": 1862,
+      "stopped_time_s": 18.62,
+      "t_first": 0.01,
+      "t_last": 46.7
+    },
+    "provenance": {
+      "candidate_commit": "4c92c96a23d6f059d7d5bebb3427d32dfe7a54d7",
+      "config_hashed": true,
+      "graph_file_hashed": true,
+      "monitor_reason": "arrived",
+      "records_present": true,
+      "source_clean": true,
+      "source_unchanged": true,
+      "status": "PASS",
+      "t_last": 46.7,
+      "wall_duration_s": 51.792
+    },
+    "sources": {
+      "forbidden": [],
+      "sources": [
+        "ego_corridor",
+        "junction_connector",
+        "junction_exit_lane",
+        "none"
+      ],
+      "status": "PASS"
+    }
+  },
+  "overall": "PASS",
+  "run_dir": "docs\\issue49-evidence\\20261106-junction-exit\\merge-B3-09",
+  "schema": "junction_exit_run_analysis/v1"
+}

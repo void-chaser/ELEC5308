@@ -1,0 +1,84 @@
+{
+  "run_dir": "D:\\Projects\\ELEC5308_Assignment2\\_issue54-scratch\\run-d11-dynamic-p1",
+  "frames": 13589,
+  "sim_last_s": 135.89,
+  "final_state": "PARKED",
+  "planned_lane_count": 5,
+  "driven_lanes": [
+    "G_H_4_C_D:F1",
+    "G_H_4_D_E:F0",
+    "G_V_C_1_2:F0",
+    "G_V_C_2_3:F0",
+    "G_V_C_3_4:F0"
+  ],
+  "all_planned_lanes_driven": true,
+  "segments": [
+    {
+      "junction": "G_C2",
+      "connector": "G_C2:C00073",
+      "passed": true,
+      "logged": true
+    },
+    {
+      "junction": "G_C3",
+      "connector": "G_C3:C00101",
+      "passed": true,
+      "logged": true
+    },
+    {
+      "junction": "G_C4",
+      "connector": "G_C4:C00127",
+      "passed": true,
+      "logged": true
+    },
+    {
+      "junction": "G_D4",
+      "connector": "G_D4:C00224",
+      "passed": true,
+      "logged": true
+    }
+  ],
+  "all_segments_passed": true,
+  "handover": [
+    {
+      "junction": "G_C2",
+      "connector": "G_C2:C00073",
+      "exit_lane": "G_V_C_2_3:F0",
+      "frames": 248,
+      "on_exit_lane": 248,
+      "fraction": 1.0,
+      "passed": true
+    },
+    {
+      "junction": "G_C3",
+      "connector": "G_C3:C00101",
+      "exit_lane": "G_V_C_3_4:F0",
+      "frames": 248,
+      "on_exit_lane": 248,
+      "fraction": 1.0,
+      "passed": true
+    },
+    {
+      "junction": "G_C4",
+      "connector": "G_C4:C00127",
+      "exit_lane": "G_H_4_C_D:F1",
+      "frames": 362,
+      "on_exit_lane": 362,
+      "fraction": 1.0,
+      "passed": true
+    },
+    {
+      "junction": "G_D4",
+      "connector": "G_D4:C00224",
+      "exit_lane": "G_H_4_D_E:F0",
+      "frames": 253,
+      "on_exit_lane": 253,
+      "fraction": 1.0,
+      "passed": true
+    }
+  ],
+  "ambiguous_frames": 0,
+  "off_lane_frames": 4311,
+  "exit_lane_driven": true,
+  "kerb_lane_driven": false
+}

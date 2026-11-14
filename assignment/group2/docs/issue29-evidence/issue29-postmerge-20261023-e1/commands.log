@@ -1,0 +1,151 @@
+# Issue #29 第五轮（文档更正 → squash 合并 → main 复验 → 关闭 #29）
+
+run id: **issue29-postmerge-20261023-e1**
+时间: 2026-10-23（+11:00）
+范围: 本轮不改任何代码——只改文档与 GitHub 文本，然后合并、在合并后的 main 上复验。
+环境: Python `C:\Users\ziyan\miniconda3\envs\elec5308\python.exe`；
+所有 git 命令都带 `GIT_TERMINAL_PROMPT=0`。
+
+---
+
+## 0. 第 0 阶段：确认第四轮成果已提交并推送（只读）
+
+```powershell
+$env:GIT_TERMINAL_PROMPT=0
+git fetch upstream
+git status -sb
+git rev-parse upstream/fix/issue29-lane-change-obstacle-stop
+git log --oneline -2
+git diff --name-only upstream/fix/issue29-lane-change-obstacle-stop HEAD
+git status --short --untracked-files=no
+git rev-list --count upstream/fix/issue29-lane-change-obstacle-stop..upstream/main
+```
+
+结果（逐条与预期一致）：
+
+| 检查 | 期望 | 实际 |
+|---|---|---|
+| `upstream/fix/issue29-lane-change-obstacle-stop` | 83a7551… | `83a7551551b71f61157080101f0e11bc33ff53d6` |
+| log 最上面两条 | 审阅人本地提交在上、83a7551 在下 | `ab60f22 docs(issue29): archive the round-5 prompt and fix the archived prompts` / `83a7551 docs(issue29): avoid overstating the approach speed in the PR body` |
+| `git diff --name-only` vs 远端分支 head | 只有 `docs/issue29-audit-prompt/` | `EXECUTOR_PROMPT_ISSUE29_ROUND2.md`、`ROUND3`、`ROUND4`、`ROUND5`、`README.md`（5 个文件） |
+| `git status --short --untracked-files=no` | 空 | 空 |
+| 当前分支 | fix/issue29-lane-change-obstacle-stop | 同 |
+| 落后 main | 0 | 0（`upstream/main = 2d4dfc56899bf6374ce92ca9fbc9256244944bd9`） |
+
+结论：第四轮的成果已经全部提交并推送，不需要空提交；审阅人的本地提交
+（`ab60f22`）仍只在本地，随本轮的文档提交一起推送。
+
+## 1. 开工前的审阅事实复核
+
+### F1 进度已保存
+
+见第 0 阶段。`ab60f22` 只改 `docs/issue29-audit-prompt/`：新增
+`EXECUTOR_PROMPT_ISSUE29_ROUND5.md`（248 行）、更新 `README.md`、修正第二到四轮
+提示词归档时误带的反斜杠；`git show --stat` 合计 5 个文件、431 insertions(+)、
+166 deletions(-)。本轮不再处理这个目录。
+
+### F2 合并会自动关闭 #29（已核实）
+
+```powershell
+gh pr view 30 --repo USYD-ELEC5308/26-S2-Assignment2-Group2 --json closingIssuesReferences,headRefOid,mergeable,state
+```
+
+改动前返回：
+
+```json
+{"closingIssuesReferences":[{"number":29,...}],"headRefOid":"83a7551551b71f61157080101f0e11bc33ff53d6","mergeable":"MERGEABLE","number":30,"state":"OPEN"}
+```
+
+即 PR 正文里的 `Fixes #29` 与 "…will close #29 on merge" 被 GitHub 识别成关闭引用
+（反引号挡不住）。第 2 阶段会重写正文并复查。
+
+### F3 §6.1 归因错误（用脚本复算）
+
+脚本：`recheck_round4_limited_cycles.py`（本目录），输出
+`recheck_round4_limited_cycles.json`。输入是第四轮与第三轮
+`phase4-normal-F-left-run/webots/ego_trace.jsonl`（本机，未提交）。
+
+```powershell
+& $py recheck_round4_limited_cycles.py --round4 .../issue29-round4-20261023-d1/phase4-normal-F-left-run/webots/ego_trace.jsonl --round3 .../issue29-round3-20261023-c1/phase4-normal-F-left-run/webots/ego_trace.jsonl --out recheck_round4_limited_cycles.json
+```
+
+摘要（`summary` 原文数字）：
+
+* 4500 / 4500 行；**45** 个限速周期，t = **13.05–24.94 s**；`geometry_source` 全部是
+  `camera`；
+* 前向 **27.157–41.407 m**、间隙 **23.479–37.729 m**；
+* 规划路径长 **16.70–19.32 m**（40 个周期），最后 5 个周期只有 **1.75–1.82 m**；
+  `beyond_path_end` = true（45/45）；
+* 包络 √(2·2.5·(间隙−5)) 与记录的 `obstacles_mps` **逐周期相等**（最大差 0.0），
+  范围 **9.612–12.792 m/s**；
+* 第三轮同一时刻的 `obstacles_mps` **45 个周期都是 25.0**；其中 **40** 个周期的最近
+  重叠检测完全相同，**5** 个周期（t = 24.90–24.94）第三轮没有最近重叠检测
+  （`dropped_detections = 1`）；
+* `obstacles_mps` 低于当时目标速度的周期：**0/45**；
+* `dropped_detections`：第四轮 **335**、第三轮 **410**（逐行求和，脚本复核）。
+
+与审阅预期的差异（以复算为准）：预期写的"前向 27.2–39.6 m、间隙 23.5–35.9 m"覆盖面偏小，
+实测最大前向 41.407 m、最大间隙 37.729 m（39.558 m 只是 t = 13.05–13.09 那一个检测）；
+"路径长 16.7–19.3 m"只对 40 个周期成立。
+
+### F4 高速接近只有离线证据（复核）
+
+按 `approach_5mps_oracle.json` / `approach_8mps_oracle.json` 的 `samples` 复算：
+
+* 8 m/s 档：接近峰值 5.752–5.778 m/s，出现在间隙≈12.0 m；间隙 10 m 附近 3.62 m/s、
+  8 m 附近 2.74 m/s、6 m 附近 1.79 m/s、停车前 1.0–1.1 m/s；
+* 5 m/s 档：接近峰值 3.979 m/s；间隙 < 8 m 后最高 1.836 m/s。
+
+即 8 m/s 档的 Webots 接近段没有跑到 8 m/s，"8 m/s 也能停住"目前只有离线模型
+（包络下最终间隙 4.15 m）+ 运动学余量（包络 2.5 m/s² vs 实测满刹约 4.3 m/s²）支撑。
+写进 `ROUND4_ANALYSIS.md` §7.3 与 #31。
+
+### F5 harness 问题（复核）
+
+`phase4-issue21-deny` 的 runner 退出码仍是 2；`issue21_analysis/summary.json` 是
+PASS / PASS / 0（4433 样本），失败的是 #22 verifier 的
+`independent_traffic_geometry_oracle`（`webots/acceptance_summary.json`）：
+`sample_count = 0`，`packet_correlation_failures` **100** 行（trace_index
+**4333–4432**，reason `trace row has no valid packet identity`），而
+`packet_target_lane_actor_ids_tail` 的最后一行是 **t = 44.32 s**——即 truth 包流结束
+之后 controller 又写了约 1 s 的 trace。这是 harness 层面，与 #21 判定无关。本轮不修，
+记入 #31。
+
+### F6 BOM（已修正）
+
+三个文件开头是 `EF BB BF`：
+
+* `docs/issue29-evidence/issue29-round3-20261023-c1/phase4-issue21-deny.console.log`（2773 → 2770 字节）
+* `docs/issue29-evidence/issue29-round3-20261023-c1/phase4-neg-adjacent-lane-actor-F-left.console.log`（2227 → 2224）
+* `docs/issue29-evidence/issue29-round3-20261023-c1/phase4-neg-front-gap-below-15-F-left.console.log`（2219 → 2216）
+
+用 `strip_bom_and_check.py` 按原字节去掉开头的 3 个字节（不改换行符）。全量检查
+`git ls-files docs/issue29-evidence docs/issue29-audit-prompt`（**379** 个已跟踪文件）：
+
+```
+checked 379 tracked files
+bom_or_utf16 0
+```
+
+### F7 POST_MERGE_CHECKLIST 的两处错误（已修正）
+
+* (a) 原文用 `git fetch origin` / `origin/main`，而 `origin` 是 fork；已全部改成
+  `upstream`；
+* (b) 原文建议新建 worktree；但 elec5308 是 editable 安装
+  （`__editable__.elec5308_group2_autonomy-0.1.0.pth` → `D:\Projects\26-S2-Assignment2-Group2\src`），
+  `issue21_runtime_adapter` 启动 Webots 时不设 `PYTHONPATH`，worktree 里跑也会导入
+  主工作区的 src。已改成"主工作区 detach 到合并后的 main + 运行前核实导入路径"；
+* 追加写明合并后**不要删除** `fix/issue29-lane-change-obstacle-stop`（证据链接依赖它）。
+
+## 2. 第 1 阶段的改动
+
+| 文件 | 改动 |
+|---|---|
+| `issue29-round4-20261023-d1/ROUND4_ANALYSIS.md` | 只追加 §7（更正 §6.1 归因、说明包络含义、更正 §5 高速接近的证据强度）；§1–§6 一行未改 |
+| `issue29-round4-20261023-d1/POST_MERGE_CHECKLIST.md` | 开头加"第五轮更正"，改 upstream、删 worktree、加"不要删分支" |
+| `issue29-round3-20261023-c1/*.console.log`（3 个） | 去掉 UTF-8 BOM |
+| `issue29-postmerge-20261023-e1/recheck_round4_limited_cycles.py` | 新增（复算脚本） |
+| `issue29-postmerge-20261023-e1/recheck_round4_limited_cycles.json` | 新增（复算输出） |
+| `issue29-postmerge-20261023-e1/commands.log` | 新增（本文件） |
+
+CI 结果与合并记录追加在下面（本机部分不提交）。

@@ -1,0 +1,62 @@
+{
+  "schema": "vision_navigation_exit_tolerances/v1",
+  "purpose": "Frozen contract for the original city-demo start and the original EXIT_G_V_B_1_2 parking destination. The explore scenario is the only place ALLOW_PLAN_ONLY is enabled; the formal scenario uses the normal gate after the matrix is promoted.",
+  "fixed_before_runs": true,
+  "speed_cap_mps": 5,
+  "stopped_speed_mps": 0.05,
+  "moving_speed_mps": 1,
+  "perception_age_limit_s": 0.2,
+  "arrival_station_margin_m": 6.5,
+  "arrival_hold_s": 1,
+  "idle_seconds": 12,
+  "channels": [
+    "objects",
+    "lidar",
+    "lights"
+  ],
+  "forbidden_features": [
+    "synthetic_map_reference",
+    "vision_loss_injection",
+    "obstacle_release_stimulus",
+    "timed_green_fallback",
+    "left_turn_signal_exemption"
+  ],
+  "parking_arrival": {
+    "bay_id": "PARK_G_V_D_3_4_L_03",
+    "position_tol_m": 0.4,
+    "heading_tol_deg": 5,
+    "body_clearance_m": 0.3,
+    "hold_s": 0.8,
+    "approach_lane_id": "G_V_D_3_4:F2",
+    "forward_only": true,
+    "bay_center": [
+      137.75,
+      79.66667
+    ],
+    "bay_length_m": 9.33333,
+    "bay_width_m": 3.5,
+    "bay_heading_rad": 1.5707963267948966
+  },
+  "scenarios": {
+    "original_exit_explore": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation_city_start.wbt",
+      "destination_id": "EXIT_G_V_B_1_2",
+      "parking_space_id": "PARK_G_V_B_1_2_R_04",
+      "approach_lane_id": "G_V_B_1_2:B0",
+      "request_at_s": 4,
+      "max_sim_s": 120,
+      "faults": {
+        "GROUP2_VISION_NAV_TEST_FAULTS": "1",
+        "GROUP2_VISION_NAV_ALLOW_PLAN_ONLY": "1"
+      }
+    },
+    "original_exit": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation_city_start.wbt",
+      "destination_id": "EXIT_G_V_B_1_2",
+      "parking_space_id": "PARK_G_V_B_1_2_R_04",
+      "approach_lane_id": "G_V_B_1_2:B0",
+      "request_at_s": 4,
+      "max_sim_s": 120
+    }
+  }
+}

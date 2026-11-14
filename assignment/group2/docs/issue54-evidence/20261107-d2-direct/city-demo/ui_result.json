@@ -1,0 +1,78 @@
+{
+  "page": "http://localhost:1234/robot_windows/group2_navigation_map/group2_navigation_map.html?name=vehicle",
+  "world": "examples/webots_demo/worlds/group2_city_demo.wbt",
+  "world_sha256": "febf6dc7024939754cd5e8f2d62329131fc9f9221553de3bd0c0ba9f17edbdfa",
+  "config_sha256": "ee8821bf05411bd071814a7ac1e519c5b44a79b851d72116c2b0355bfa127b3d",
+  "coverage_sha256": "70d8798657444b50d27ca0593e8416ee47e4e19cafbf8adb331cfa5f43d88972",
+  "graph_sha256": "d33a31a438249126f935ca76434002a1e102bff63f7d5b523d0dce197d34fa0c",
+  "ready": {
+    "status": "WAITING_FOR_DESTINATION",
+    "detail": "Path none",
+    "select": ""
+  },
+  "go_wall_time": "2026-11-07T12:13:45.853Z",
+  "selected": "EXIT_G_V_B_4_5",
+  "timeline": [
+    {
+      "wall_time": "2026-11-07T12:13:47.093Z",
+      "elapsed_s": 0,
+      "status": "DRIVING",
+      "detail": "Destination EXIT_G_V_B_4_5 \u00b7 Phase ROAD_LANE_KEEP \u00b7 Path ego_corridor",
+      "select": "EXIT_G_V_B_4_5"
+    },
+    {
+      "wall_time": "2026-11-07T12:15:23.508Z",
+      "elapsed_s": 96,
+      "status": "TRAFFIC_WAIT",
+      "detail": "Destination EXIT_G_V_B_4_5 \u00b7 Phase JUNCTION_TRAVERSE \u00b7 Path junction_connector",
+      "select": "EXIT_G_V_B_4_5"
+    },
+    {
+      "wall_time": "2026-11-07T12:15:27.628Z",
+      "elapsed_s": 101,
+      "status": "DRIVING",
+      "detail": "Destination EXIT_G_V_B_4_5 \u00b7 Phase JUNCTION_TRAVERSE \u00b7 Path junction_connector",
+      "select": "EXIT_G_V_B_4_5"
+    },
+    {
+      "wall_time": "2026-11-07T12:15:47.988Z",
+      "elapsed_s": 121,
+      "status": "PARKING_APPROACH",
+      "detail": "Destination EXIT_G_V_B_4_5 \u00b7 Phase PARK_APPROACH \u00b7 Path parking_approach",
+      "select": "EXIT_G_V_B_4_5"
+    },
+    {
+      "wall_time": "2026-11-07T12:15:52.116Z",
+      "elapsed_s": 125,
+      "status": "PARKING_EXECUTE",
+      "detail": "Destination EXIT_G_V_B_4_5 \u00b7 Phase PARK_EXECUTE \u00b7 Path parking_trajectory",
+      "select": "EXIT_G_V_B_4_5"
+    },
+    {
+      "wall_time": "2026-11-07T12:16:10.279Z",
+      "elapsed_s": 143,
+      "status": "PARKED",
+      "detail": "Destination EXIT_G_V_B_4_5 \u00b7 Phase PARK_COMPLETE \u00b7 Path none \u2014 parked in the declared bay; restart requires a simulator reset",
+      "select": "EXIT_G_V_B_4_5"
+    }
+  ],
+  "final": {
+    "status": "PARKED",
+    "detail": "Destination EXIT_G_V_B_4_5 \u00b7 Phase PARK_COMPLETE \u00b7 Path none \u2014 parked in the declared bay; restart requires a simulator reset",
+    "select": "EXIT_G_V_B_4_5"
+  },
+  "parked": true,
+  "screenshots": [
+    "01-ready.png",
+    "02-go-clicked.png",
+    "03-driving.png",
+    "04-traffic-wait.png",
+    "05-parking-approach.png",
+    "07-parking-execute.png",
+    "08-parked.png",
+    "09-final.png",
+    "10-webots-parked.png"
+  ],
+  "final_wall_time": "2026-11-07T12:16:10.378Z",
+  "screenshots_note": "01 ready page; 02 D2 selected and GO clicked; 03 driving after the red-light wait; 04 traffic wait during the B4 traverse; 05 parking approach; 07 parking execute; 08 PARKED page; 09 final duplicate; 10 Webots desktop at the end."
+}

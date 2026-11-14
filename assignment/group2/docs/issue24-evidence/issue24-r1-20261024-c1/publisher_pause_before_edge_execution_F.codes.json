@@ -1,0 +1,7 @@
+{
+    "case":  "publisher_pause_before_edge_execution_F",
+    "check":  0,
+    "run":  0,
+    "verify":  0,
+    "analyzer":  1
+}

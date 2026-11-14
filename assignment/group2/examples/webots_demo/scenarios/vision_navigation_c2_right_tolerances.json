@@ -1,0 +1,44 @@
+{
+  "schema": "vision_navigation_road_regression_tolerances/v1",
+  "purpose": "Frozen contract for the original road destinations after the parking and arrival changes. Same thresholds as the accepted normal-entry criteria; adds the missing C2_RIGHT scenario.",
+  "fixed_before_runs": true,
+  "speed_cap_mps": 5,
+  "stopped_speed_mps": 0.05,
+  "moving_speed_mps": 1,
+  "perception_age_limit_s": 0.2,
+  "arrival_station_margin_m": 6.5,
+  "arrival_hold_s": 1,
+  "idle_seconds": 12,
+  "channels": [
+    "objects",
+    "lidar",
+    "lights"
+  ],
+  "forbidden_features": [
+    "synthetic_map_reference",
+    "vision_loss_injection",
+    "obstacle_release_stimulus",
+    "timed_green_fallback",
+    "left_turn_signal_exemption"
+  ],
+  "scenarios": {
+    "c2_right": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "C2_RIGHT",
+      "request_at_s": 4,
+      "max_sim_s": 100
+    },
+    "two_junctions": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "C3_RIGHT",
+      "request_at_s": 4,
+      "max_sim_s": 160
+    },
+    "detour": {
+      "world": "examples/webots_demo/worlds/group2_vision_navigation.wbt",
+      "destination_id": "LEFT_EXIT_DETOUR",
+      "request_at_s": 4,
+      "max_sim_s": 260
+    }
+  }
+}

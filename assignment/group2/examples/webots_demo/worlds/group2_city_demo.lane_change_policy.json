@@ -1,0 +1,4237 @@
+{
+  "schema_version": 2,
+  "policy_id": "group2_city_white_dashes_only_v2",
+  "source_world_file": "group2_city_demo.wbt",
+  "source_world_sha256": "0d0abc9255e97af95217330c2698a9f9807b8c6a9cc6d15402823ca2816dc3a5",
+  "coordinate_system": "Webots world XY; road_s_m is arc length from Road.wayPoints[0]",
+  "policy": {
+    "candidate_allowed_marking": "dashed_white",
+    "double_yellow": "prohibited",
+    "curb": "prohibited",
+    "junction_and_crosswalk": "prohibited",
+    "other_or_unknown": "prohibited",
+    "junction_exclusion_m": 20.0,
+    "trajectory_reserve_m": 25.0
+  },
+  "marking_evidence": [
+    {
+      "boundary_type": "same_direction_lane_divider",
+      "marking_type": "dashed_white",
+      "crossing_permission": "candidate_allowed",
+      "marking_layers": [
+        "GRID_WHITE"
+      ],
+      "generator": "examples/webots_demo/tools/generate_grid_roads.py:road_meshes",
+      "rule": "interior same-direction divider; 0.15 m white dashes, 4 m long every 10 m"
+    },
+    {
+      "boundary_type": "opposing_traffic_divider",
+      "marking_type": "double_yellow_solid",
+      "crossing_permission": "prohibited",
+      "marking_layers": [
+        "GRID_YELLOW"
+      ],
+      "generator": "examples/webots_demo/tools/generate_grid_roads.py:road_meshes",
+      "rule": "two continuous 0.13 m yellow lines at offsets -0.22 m and +0.22 m; cut only at zebra crossing"
+    },
+    {
+      "boundary_type": "outer_road_edge_and_curb",
+      "marking_type": "solid_white_with_raised_curb",
+      "crossing_permission": "prohibited",
+      "marking_layers": [
+        "GRID_WHITE",
+        "GRID_CURB",
+        "GRID_CONCRETE"
+      ],
+      "generator": "examples/webots_demo/tools/generate_grid_roads.py:road_meshes",
+      "rule": "continuous 0.14 m white edge stripe with raised curb and sidewalk"
+    },
+    {
+      "boundary_type": "junction_and_crosswalk",
+      "marking_type": "zebra_and_stop_line",
+      "crossing_permission": "prohibited",
+      "marking_layers": [
+        "GRID_ZEBRA",
+        "GRID_WHITE"
+      ],
+      "generator": "examples/webots_demo/tools/generate_grid_roads.py:junction_meshes",
+      "rule": "junction approach zebra stripes and inbound stop line; no lane change through junction/crosswalk region"
+    }
+  ],
+  "actor_defs": [
+    "GRID_PARKED_001",
+    "GRID_PARKED_002",
+    "GRID_PARKED_003",
+    "GRID_PARKED_004",
+    "GRID_PARKED_005",
+    "GRID_PARKED_006",
+    "GRID_PARKED_007",
+    "GRID_PARKED_008",
+    "GRID_PARKED_009",
+    "GRID_PARKED_010",
+    "GRID_PARKED_011",
+    "GRID_PARKED_012",
+    "GRID_PARKED_013",
+    "GRID_PARKED_014",
+    "GRID_PARKED_015",
+    "GRID_PARKED_016",
+    "GRID_PARKED_017",
+    "GRID_PARKED_018",
+    "GRID_PARKED_019",
+    "GRID_PARKED_020",
+    "GRID_PARKED_021",
+    "GRID_PARKED_022",
+    "GRID_PARKED_023",
+    "GRID_PARKED_024",
+    "GRID_PARKED_025",
+    "GRID_PARKED_026",
+    "GRID_PARKED_027",
+    "GRID_PARKED_028",
+    "GRID_PARKED_029",
+    "GRID_PARKED_030",
+    "GRID_PARKED_031",
+    "GRID_PARKED_032",
+    "GRID_PARKED_033",
+    "GRID_PARKED_034",
+    "GRID_PARKED_035",
+    "GRID_PARKED_036",
+    "GRID_PARKED_037",
+    "GRID_PARKED_038",
+    "GRID_PARKED_039",
+    "GRID_PARKED_040",
+    "GRID_PARKED_041",
+    "GRID_PARKED_042",
+    "GRID_PARKED_043",
+    "GRID_PARKED_044",
+    "GRID_PARKED_045",
+    "GRID_PARKED_046",
+    "GRID_PARKED_047",
+    "GRID_PARKED_048",
+    "GRID_PARKED_049",
+    "GRID_PARKED_050",
+    "GRID_PARKED_051",
+    "GRID_PARKED_052",
+    "GRID_PARKED_053",
+    "GRID_PARKED_054",
+    "GRID_PARKED_055",
+    "GRID_PARKED_056",
+    "GRID_PARKED_057",
+    "GRID_PARKED_058"
+  ],
+  "roads": [
+    {
+      "road_id": "G_V_B_1_2",
+      "length_m": 127.0,
+      "lanes_each_way": 1,
+      "lane_width_m": 3.5,
+      "start_junction": null,
+      "end_junction": "G_B2",
+      "mesh_evidence": {
+        "marking_layer": "GRID_WHITE",
+        "rule": "same-direction dividers are 0.15 m white dashes, 4 m long every 10 m",
+        "source": "examples/webots_demo/tools/generate_grid_roads.py:road_meshes"
+      }
+    },
+    {
+      "road_id": "G_V_B_2_3",
+      "length_m": 104.0,
+      "lanes_each_way": 2,
+      "lane_width_m": 3.5,
+      "start_junction": "G_B2",
+      "end_junction": "G_B3",
+      "mesh_evidence": {
+        "marking_layer": "GRID_WHITE",
+        "rule": "same-direction dividers are 0.15 m white dashes, 4 m long every 10 m",
+        "source": "examples/webots_demo/tools/generate_grid_roads.py:road_meshes"
+      }
+    },
+    {
+      "road_id": "G_V_B_3_4",
+      "length_m": 104.0,
+      "lanes_each_way": 3,
+      "lane_width_m": 3.5,
+      "start_junction": "G_B3",
+      "end_junction": "G_B4",
+      "mesh_evidence": {
+        "marking_layer": "GRID_WHITE",
+        "rule": "same-direction dividers are 0.15 m white dashes, 4 m long every 10 m",
+        "source": "examples/webots_demo/tools/generate_grid_roads.py:road_meshes"
+      }
+    },
+    {
+      "road_id": "G_V_B_4_5",
+      "length_m": 127.0,
+      "lanes_each_way": 2,
+      "lane_width_m": 3.5,
+      "start_junction": "G_B4",
+      "end_junction": null,
+      "mesh_evidence": {
+        "marking_layer": "GRID_WHITE",
+        "rule": "same-direction dividers are 0.15 m white dashes, 4 m long every 10 m",
+        "source": "examples/webots_demo/tools/generate_grid_roads.py:road_meshes"
+      }
+    },
+    {
+      "road_id": "G_V_C_1_2",
+      "length_m": 127.0,
+      "lanes_each_way": 2,
+      "lane_width_m": 3.5,
+      "start_junction": null,
+      "end_junction": "G_C2",
+      "mesh_evidence": {
+        "marking_layer": "GRID_WHITE",
+        "rule": "same-direction dividers are 0.15 m white dashes, 4 m long every 10 m",
+        "source": "examples/webots_demo/tools/generate_grid_roads.py:road_meshes"
+      }
+    },
+    {
+      "road_id": "G_V_C_2_3",
+      "length_m": 104.0,
+      "lanes_each_way": 3,
+      "lane_width_m": 3.5,
+      "start_junction": "G_C2",
+      "end_junction": "G_C3",
+      "mesh_evidence": {
+        "marking_layer": "GRID_WHITE",
+        "rule": "same-direction dividers are 0.15 m white dashes, 4 m long every 10 m",
+        "source": "examples/webots_demo/tools/generate_grid_roads.py:road_meshes"
+      }
+    },
+    {
+      "road_id": "G_V_C_3_4",
+      "length_m": 104.0,
+      "lanes_each_way": 4,
+      "lane_width_m": 3.5,
+      "start_junction": "G_C3",
+      "end_junction": "G_C4",
+      "mesh_evidence": {
+        "marking_layer": "GRID_WHITE",
+        "rule": "same-direction dividers are 0.15 m white dashes, 4 m long every 10 m",
+        "source": "examples/webots_demo/tools/generate_grid_roads.py:road_meshes"
+      }
+    },
+    {
+      "road_id": "G_V_C_4_5",
+      "length_m": 127.0,
+      "lanes_each_way": 3,
+      "lane_width_m": 3.5,
+      "start_junction": "G_C4",
+      "end_junction": null,
+      "mesh_evidence": {
+        "marking_layer": "GRID_WHITE",
+        "rule": "same-direction dividers are 0.15 m white dashes, 4 m long every 10 m",
+        "source": "examples/webots_demo/tools/generate_grid_roads.py:road_meshes"
+      }
+    },
+    {
+      "road_id": "G_V_D_1_2",
+      "length_m": 127.0,
+      "lanes_each_way": 3,
+      "lane_width_m": 3.5,
+      "start_junction": null,
+      "end_junction": "G_D2",
+      "mesh_evidence": {
+        "marking_layer": "GRID_WHITE",
+        "rule": "same-direction dividers are 0.15 m white dashes, 4 m long every 10 m",
+        "source": "examples/webots_demo/tools/generate_grid_roads.py:road_meshes"
+      }
+    },
+    {
+      "road_id": "G_V_D_2_3",
+      "length_m": 104.0,
+      "lanes_each_way": 4,
+      "lane_width_m": 3.5,
+      "start_junction": "G_D2",
+      "end_junction": "G_D3",
+      "mesh_evidence": {
+        "marking_layer": "GRID_WHITE",
+        "rule": "same-direction dividers are 0.15 m white dashes, 4 m long every 10 m",
+        "source": "examples/webots_demo/tools/generate_grid_roads.py:road_meshes"
+      }
+    },
+    {
+      "road_id": "G_V_D_3_4",
+      "length_m": 104.0,
+      "lanes_each_way": 3,
+      "lane_width_m": 3.5,
+      "start_junction": "G_D3",
+      "end_junction": "G_D4",
+      "mesh_evidence": {
+        "marking_layer": "GRID_WHITE",
+        "rule": "same-direction dividers are 0.15 m white dashes, 4 m long every 10 m",
+        "source": "examples/webots_demo/tools/generate_grid_roads.py:road_meshes"
+      }
+    },
+    {
+      "road_id": "G_V_D_4_5",
+      "length_m": 127.0,
+      "lanes_each_way": 2,
+      "lane_width_m": 3.5,
+      "start_junction": "G_D4",
+      "end_junction": null,
+      "mesh_evidence": {
+        "marking_layer": "GRID_WHITE",
+        "rule": "same-direction dividers are 0.15 m white dashes, 4 m long every 10 m",
+        "source": "examples/webots_demo/tools/generate_grid_roads.py:road_meshes"
+      }
+    },
+    {
+      "road_id": "G_H_2_A_B",
+      "length_m": 127.0,
+      "lanes_each_way": 2,
+      "lane_width_m": 3.5,
+      "start_junction": null,
+      "end_junction": "G_B2",
+      "mesh_evidence": {
+        "marking_layer": "GRID_WHITE",
+        "rule": "same-direction dividers are 0.15 m white dashes, 4 m long every 10 m",
+        "source": "examples/webots_demo/tools/generate_grid_roads.py:road_meshes"
+      }
+    },
+    {
+      "road_id": "G_H_2_B_C",
+      "length_m": 104.0,
+      "lanes_each_way": 3,
+      "lane_width_m": 3.5,
+      "start_junction": "G_B2",
+      "end_junction": "G_C2",
+      "mesh_evidence": {
+        "marking_layer": "GRID_WHITE",
+        "rule": "same-direction dividers are 0.15 m white dashes, 4 m long every 10 m",
+        "source": "examples/webots_demo/tools/generate_grid_roads.py:road_meshes"
+      }
+    },
+    {
+      "road_id": "G_H_2_C_D",
+      "length_m": 104.0,
+      "lanes_each_way": 4,
+      "lane_width_m": 3.5,
+      "start_junction": "G_C2",
+      "end_junction": "G_D2",
+      "mesh_evidence": {
+        "marking_layer": "GRID_WHITE",
+        "rule": "same-direction dividers are 0.15 m white dashes, 4 m long every 10 m",
+        "source": "examples/webots_demo/tools/generate_grid_roads.py:road_meshes"
+      }
+    },
+    {
+      "road_id": "G_H_2_D_E",
+      "length_m": 127.0,
+      "lanes_each_way": 3,
+      "lane_width_m": 3.5,
+      "start_junction": "G_D2",
+      "end_junction": null,
+      "mesh_evidence": {
+        "marking_layer": "GRID_WHITE",
+        "rule": "same-direction dividers are 0.15 m white dashes, 4 m long every 10 m",
+        "source": "examples/webots_demo/tools/generate_grid_roads.py:road_meshes"
+      }
+    },
+    {
+      "road_id": "G_H_3_A_B",
+      "length_m": 127.0,
+      "lanes_each_way": 3,
+      "lane_width_m": 3.5,
+      "start_junction": null,
+      "end_junction": "G_B3",
+      "mesh_evidence": {
+        "marking_layer": "GRID_WHITE",
+        "rule": "same-direction dividers are 0.15 m white dashes, 4 m long every 10 m",
+        "source": "examples/webots_demo/tools/generate_grid_roads.py:road_meshes"
+      }
+    },
+    {
+      "road_id": "G_H_3_B_C",
+      "length_m": 104.0,
+      "lanes_each_way": 2,
+      "lane_width_m": 3.5,
+      "start_junction": "G_B3",
+      "end_junction": "G_C3",
+      "mesh_evidence": {
+        "marking_layer": "GRID_WHITE",
+        "rule": "same-direction dividers are 0.15 m white dashes, 4 m long every 10 m",
+        "source": "examples/webots_demo/tools/generate_grid_roads.py:road_meshes"
+      }
+    },
+    {
+      "road_id": "G_H_3_C_D",
+      "length_m": 104.0,
+      "lanes_each_way": 1,
+      "lane_width_m": 3.5,
+      "start_junction": "G_C3",
+      "end_junction": "G_D3",
+      "mesh_evidence": {
+        "marking_layer": "GRID_WHITE",
+        "rule": "same-direction dividers are 0.15 m white dashes, 4 m long every 10 m",
+        "source": "examples/webots_demo/tools/generate_grid_roads.py:road_meshes"
+      }
+    },
+    {
+      "road_id": "G_H_3_D_E",
+      "length_m": 127.0,
+      "lanes_each_way": 2,
+      "lane_width_m": 3.5,
+      "start_junction": "G_D3",
+      "end_junction": null,
+      "mesh_evidence": {
+        "marking_layer": "GRID_WHITE",
+        "rule": "same-direction dividers are 0.15 m white dashes, 4 m long every 10 m",
+        "source": "examples/webots_demo/tools/generate_grid_roads.py:road_meshes"
+      }
+    },
+    {
+      "road_id": "G_H_4_A_B",
+      "length_m": 127.0,
+      "lanes_each_way": 4,
+      "lane_width_m": 3.5,
+      "start_junction": null,
+      "end_junction": "G_B4",
+      "mesh_evidence": {
+        "marking_layer": "GRID_WHITE",
+        "rule": "same-direction dividers are 0.15 m white dashes, 4 m long every 10 m",
+        "source": "examples/webots_demo/tools/generate_grid_roads.py:road_meshes"
+      }
+    },
+    {
+      "road_id": "G_H_4_B_C",
+      "length_m": 104.0,
+      "lanes_each_way": 3,
+      "lane_width_m": 3.5,
+      "start_junction": "G_B4",
+      "end_junction": "G_C4",
+      "mesh_evidence": {
+        "marking_layer": "GRID_WHITE",
+        "rule": "same-direction dividers are 0.15 m white dashes, 4 m long every 10 m",
+        "source": "examples/webots_demo/tools/generate_grid_roads.py:road_meshes"
+      }
+    },
+    {
+      "road_id": "G_H_4_C_D",
+      "length_m": 104.0,
+      "lanes_each_way": 2,
+      "lane_width_m": 3.5,
+      "start_junction": "G_C4",
+      "end_junction": "G_D4",
+      "mesh_evidence": {
+        "marking_layer": "GRID_WHITE",
+        "rule": "same-direction dividers are 0.15 m white dashes, 4 m long every 10 m",
+        "source": "examples/webots_demo/tools/generate_grid_roads.py:road_meshes"
+      }
+    },
+    {
+      "road_id": "G_H_4_D_E",
+      "length_m": 127.0,
+      "lanes_each_way": 1,
+      "lane_width_m": 3.5,
+      "start_junction": "G_D4",
+      "end_junction": null,
+      "mesh_evidence": {
+        "marking_layer": "GRID_WHITE",
+        "rule": "same-direction dividers are 0.15 m white dashes, 4 m long every 10 m",
+        "source": "examples/webots_demo/tools/generate_grid_roads.py:road_meshes"
+      }
+    }
+  ],
+  "crossings": [
+    {
+      "id": "G_V_B_2_3:F0->G_V_B_2_3:F1:left",
+      "road_id": "G_V_B_2_3",
+      "direction": "F",
+      "from_lane_id": "G_V_B_2_3:F0",
+      "to_lane_id": "G_V_B_2_3:F1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_B_2_3:F1->G_V_B_2_3:F0:right",
+      "road_id": "G_V_B_2_3",
+      "direction": "F",
+      "from_lane_id": "G_V_B_2_3:F1",
+      "to_lane_id": "G_V_B_2_3:F0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_B_2_3:B0->G_V_B_2_3:B1:left",
+      "road_id": "G_V_B_2_3",
+      "direction": "B",
+      "from_lane_id": "G_V_B_2_3:B0",
+      "to_lane_id": "G_V_B_2_3:B1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_B_2_3:B1->G_V_B_2_3:B0:right",
+      "road_id": "G_V_B_2_3",
+      "direction": "B",
+      "from_lane_id": "G_V_B_2_3:B1",
+      "to_lane_id": "G_V_B_2_3:B0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_B_3_4:F0->G_V_B_3_4:F1:left",
+      "road_id": "G_V_B_3_4",
+      "direction": "F",
+      "from_lane_id": "G_V_B_3_4:F0",
+      "to_lane_id": "G_V_B_3_4:F1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_B_3_4:F1->G_V_B_3_4:F0:right",
+      "road_id": "G_V_B_3_4",
+      "direction": "F",
+      "from_lane_id": "G_V_B_3_4:F1",
+      "to_lane_id": "G_V_B_3_4:F0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_B_3_4:F1->G_V_B_3_4:F2:left",
+      "road_id": "G_V_B_3_4",
+      "direction": "F",
+      "from_lane_id": "G_V_B_3_4:F1",
+      "to_lane_id": "G_V_B_3_4:F2",
+      "from_lane_index": 1,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_B_3_4:F2->G_V_B_3_4:F1:right",
+      "road_id": "G_V_B_3_4",
+      "direction": "F",
+      "from_lane_id": "G_V_B_3_4:F2",
+      "to_lane_id": "G_V_B_3_4:F1",
+      "from_lane_index": 2,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_B_3_4:B0->G_V_B_3_4:B1:left",
+      "road_id": "G_V_B_3_4",
+      "direction": "B",
+      "from_lane_id": "G_V_B_3_4:B0",
+      "to_lane_id": "G_V_B_3_4:B1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_B_3_4:B1->G_V_B_3_4:B0:right",
+      "road_id": "G_V_B_3_4",
+      "direction": "B",
+      "from_lane_id": "G_V_B_3_4:B1",
+      "to_lane_id": "G_V_B_3_4:B0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_B_3_4:B1->G_V_B_3_4:B2:left",
+      "road_id": "G_V_B_3_4",
+      "direction": "B",
+      "from_lane_id": "G_V_B_3_4:B1",
+      "to_lane_id": "G_V_B_3_4:B2",
+      "from_lane_index": 1,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_B_3_4:B2->G_V_B_3_4:B1:right",
+      "road_id": "G_V_B_3_4",
+      "direction": "B",
+      "from_lane_id": "G_V_B_3_4:B2",
+      "to_lane_id": "G_V_B_3_4:B1",
+      "from_lane_index": 2,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_B_4_5:F0->G_V_B_4_5:F1:left",
+      "road_id": "G_V_B_4_5",
+      "direction": "F",
+      "from_lane_id": "G_V_B_4_5:F0",
+      "to_lane_id": "G_V_B_4_5:F1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_B_4_5:F1->G_V_B_4_5:F0:right",
+      "road_id": "G_V_B_4_5",
+      "direction": "F",
+      "from_lane_id": "G_V_B_4_5:F1",
+      "to_lane_id": "G_V_B_4_5:F0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_B_4_5:B0->G_V_B_4_5:B1:left",
+      "road_id": "G_V_B_4_5",
+      "direction": "B",
+      "from_lane_id": "G_V_B_4_5:B0",
+      "to_lane_id": "G_V_B_4_5:B1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_B_4_5:B1->G_V_B_4_5:B0:right",
+      "road_id": "G_V_B_4_5",
+      "direction": "B",
+      "from_lane_id": "G_V_B_4_5:B1",
+      "to_lane_id": "G_V_B_4_5:B0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_1_2:F0->G_V_C_1_2:F1:left",
+      "road_id": "G_V_C_1_2",
+      "direction": "F",
+      "from_lane_id": "G_V_C_1_2:F0",
+      "to_lane_id": "G_V_C_1_2:F1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_1_2:F1->G_V_C_1_2:F0:right",
+      "road_id": "G_V_C_1_2",
+      "direction": "F",
+      "from_lane_id": "G_V_C_1_2:F1",
+      "to_lane_id": "G_V_C_1_2:F0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_1_2:B0->G_V_C_1_2:B1:left",
+      "road_id": "G_V_C_1_2",
+      "direction": "B",
+      "from_lane_id": "G_V_C_1_2:B0",
+      "to_lane_id": "G_V_C_1_2:B1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_1_2:B1->G_V_C_1_2:B0:right",
+      "road_id": "G_V_C_1_2",
+      "direction": "B",
+      "from_lane_id": "G_V_C_1_2:B1",
+      "to_lane_id": "G_V_C_1_2:B0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_2_3:F0->G_V_C_2_3:F1:left",
+      "road_id": "G_V_C_2_3",
+      "direction": "F",
+      "from_lane_id": "G_V_C_2_3:F0",
+      "to_lane_id": "G_V_C_2_3:F1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_2_3:F1->G_V_C_2_3:F0:right",
+      "road_id": "G_V_C_2_3",
+      "direction": "F",
+      "from_lane_id": "G_V_C_2_3:F1",
+      "to_lane_id": "G_V_C_2_3:F0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_2_3:F1->G_V_C_2_3:F2:left",
+      "road_id": "G_V_C_2_3",
+      "direction": "F",
+      "from_lane_id": "G_V_C_2_3:F1",
+      "to_lane_id": "G_V_C_2_3:F2",
+      "from_lane_index": 1,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_2_3:F2->G_V_C_2_3:F1:right",
+      "road_id": "G_V_C_2_3",
+      "direction": "F",
+      "from_lane_id": "G_V_C_2_3:F2",
+      "to_lane_id": "G_V_C_2_3:F1",
+      "from_lane_index": 2,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_2_3:B0->G_V_C_2_3:B1:left",
+      "road_id": "G_V_C_2_3",
+      "direction": "B",
+      "from_lane_id": "G_V_C_2_3:B0",
+      "to_lane_id": "G_V_C_2_3:B1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_2_3:B1->G_V_C_2_3:B0:right",
+      "road_id": "G_V_C_2_3",
+      "direction": "B",
+      "from_lane_id": "G_V_C_2_3:B1",
+      "to_lane_id": "G_V_C_2_3:B0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_2_3:B1->G_V_C_2_3:B2:left",
+      "road_id": "G_V_C_2_3",
+      "direction": "B",
+      "from_lane_id": "G_V_C_2_3:B1",
+      "to_lane_id": "G_V_C_2_3:B2",
+      "from_lane_index": 1,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_2_3:B2->G_V_C_2_3:B1:right",
+      "road_id": "G_V_C_2_3",
+      "direction": "B",
+      "from_lane_id": "G_V_C_2_3:B2",
+      "to_lane_id": "G_V_C_2_3:B1",
+      "from_lane_index": 2,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_3_4:F0->G_V_C_3_4:F1:left",
+      "road_id": "G_V_C_3_4",
+      "direction": "F",
+      "from_lane_id": "G_V_C_3_4:F0",
+      "to_lane_id": "G_V_C_3_4:F1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_3_4:F1->G_V_C_3_4:F0:right",
+      "road_id": "G_V_C_3_4",
+      "direction": "F",
+      "from_lane_id": "G_V_C_3_4:F1",
+      "to_lane_id": "G_V_C_3_4:F0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_3_4:F1->G_V_C_3_4:F2:left",
+      "road_id": "G_V_C_3_4",
+      "direction": "F",
+      "from_lane_id": "G_V_C_3_4:F1",
+      "to_lane_id": "G_V_C_3_4:F2",
+      "from_lane_index": 1,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_3_4:F2->G_V_C_3_4:F1:right",
+      "road_id": "G_V_C_3_4",
+      "direction": "F",
+      "from_lane_id": "G_V_C_3_4:F2",
+      "to_lane_id": "G_V_C_3_4:F1",
+      "from_lane_index": 2,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_3_4:F2->G_V_C_3_4:F3:left",
+      "road_id": "G_V_C_3_4",
+      "direction": "F",
+      "from_lane_id": "G_V_C_3_4:F2",
+      "to_lane_id": "G_V_C_3_4:F3",
+      "from_lane_index": 2,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 10.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_3_4:F3->G_V_C_3_4:F2:right",
+      "road_id": "G_V_C_3_4",
+      "direction": "F",
+      "from_lane_id": "G_V_C_3_4:F3",
+      "to_lane_id": "G_V_C_3_4:F2",
+      "from_lane_index": 3,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 10.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_3_4:B0->G_V_C_3_4:B1:left",
+      "road_id": "G_V_C_3_4",
+      "direction": "B",
+      "from_lane_id": "G_V_C_3_4:B0",
+      "to_lane_id": "G_V_C_3_4:B1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_3_4:B1->G_V_C_3_4:B0:right",
+      "road_id": "G_V_C_3_4",
+      "direction": "B",
+      "from_lane_id": "G_V_C_3_4:B1",
+      "to_lane_id": "G_V_C_3_4:B0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_3_4:B1->G_V_C_3_4:B2:left",
+      "road_id": "G_V_C_3_4",
+      "direction": "B",
+      "from_lane_id": "G_V_C_3_4:B1",
+      "to_lane_id": "G_V_C_3_4:B2",
+      "from_lane_index": 1,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_3_4:B2->G_V_C_3_4:B1:right",
+      "road_id": "G_V_C_3_4",
+      "direction": "B",
+      "from_lane_id": "G_V_C_3_4:B2",
+      "to_lane_id": "G_V_C_3_4:B1",
+      "from_lane_index": 2,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_3_4:B2->G_V_C_3_4:B3:left",
+      "road_id": "G_V_C_3_4",
+      "direction": "B",
+      "from_lane_id": "G_V_C_3_4:B2",
+      "to_lane_id": "G_V_C_3_4:B3",
+      "from_lane_index": 2,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -10.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_3_4:B3->G_V_C_3_4:B2:right",
+      "road_id": "G_V_C_3_4",
+      "direction": "B",
+      "from_lane_id": "G_V_C_3_4:B3",
+      "to_lane_id": "G_V_C_3_4:B2",
+      "from_lane_index": 3,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -10.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_4_5:F0->G_V_C_4_5:F1:left",
+      "road_id": "G_V_C_4_5",
+      "direction": "F",
+      "from_lane_id": "G_V_C_4_5:F0",
+      "to_lane_id": "G_V_C_4_5:F1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_4_5:F1->G_V_C_4_5:F0:right",
+      "road_id": "G_V_C_4_5",
+      "direction": "F",
+      "from_lane_id": "G_V_C_4_5:F1",
+      "to_lane_id": "G_V_C_4_5:F0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_4_5:F1->G_V_C_4_5:F2:left",
+      "road_id": "G_V_C_4_5",
+      "direction": "F",
+      "from_lane_id": "G_V_C_4_5:F1",
+      "to_lane_id": "G_V_C_4_5:F2",
+      "from_lane_index": 1,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 7.0,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_4_5:F2->G_V_C_4_5:F1:right",
+      "road_id": "G_V_C_4_5",
+      "direction": "F",
+      "from_lane_id": "G_V_C_4_5:F2",
+      "to_lane_id": "G_V_C_4_5:F1",
+      "from_lane_index": 2,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 7.0,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_4_5:B0->G_V_C_4_5:B1:left",
+      "road_id": "G_V_C_4_5",
+      "direction": "B",
+      "from_lane_id": "G_V_C_4_5:B0",
+      "to_lane_id": "G_V_C_4_5:B1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_4_5:B1->G_V_C_4_5:B0:right",
+      "road_id": "G_V_C_4_5",
+      "direction": "B",
+      "from_lane_id": "G_V_C_4_5:B1",
+      "to_lane_id": "G_V_C_4_5:B0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_4_5:B1->G_V_C_4_5:B2:left",
+      "road_id": "G_V_C_4_5",
+      "direction": "B",
+      "from_lane_id": "G_V_C_4_5:B1",
+      "to_lane_id": "G_V_C_4_5:B2",
+      "from_lane_index": 1,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -7.0,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_C_4_5:B2->G_V_C_4_5:B1:right",
+      "road_id": "G_V_C_4_5",
+      "direction": "B",
+      "from_lane_id": "G_V_C_4_5:B2",
+      "to_lane_id": "G_V_C_4_5:B1",
+      "from_lane_index": 2,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -7.0,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_1_2:F0->G_V_D_1_2:F1:left",
+      "road_id": "G_V_D_1_2",
+      "direction": "F",
+      "from_lane_id": "G_V_D_1_2:F0",
+      "to_lane_id": "G_V_D_1_2:F1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_1_2:F1->G_V_D_1_2:F0:right",
+      "road_id": "G_V_D_1_2",
+      "direction": "F",
+      "from_lane_id": "G_V_D_1_2:F1",
+      "to_lane_id": "G_V_D_1_2:F0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_1_2:F1->G_V_D_1_2:F2:left",
+      "road_id": "G_V_D_1_2",
+      "direction": "F",
+      "from_lane_id": "G_V_D_1_2:F1",
+      "to_lane_id": "G_V_D_1_2:F2",
+      "from_lane_index": 1,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 7.0,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_1_2:F2->G_V_D_1_2:F1:right",
+      "road_id": "G_V_D_1_2",
+      "direction": "F",
+      "from_lane_id": "G_V_D_1_2:F2",
+      "to_lane_id": "G_V_D_1_2:F1",
+      "from_lane_index": 2,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 7.0,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_1_2:B0->G_V_D_1_2:B1:left",
+      "road_id": "G_V_D_1_2",
+      "direction": "B",
+      "from_lane_id": "G_V_D_1_2:B0",
+      "to_lane_id": "G_V_D_1_2:B1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_1_2:B1->G_V_D_1_2:B0:right",
+      "road_id": "G_V_D_1_2",
+      "direction": "B",
+      "from_lane_id": "G_V_D_1_2:B1",
+      "to_lane_id": "G_V_D_1_2:B0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_1_2:B1->G_V_D_1_2:B2:left",
+      "road_id": "G_V_D_1_2",
+      "direction": "B",
+      "from_lane_id": "G_V_D_1_2:B1",
+      "to_lane_id": "G_V_D_1_2:B2",
+      "from_lane_index": 1,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -7.0,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_1_2:B2->G_V_D_1_2:B1:right",
+      "road_id": "G_V_D_1_2",
+      "direction": "B",
+      "from_lane_id": "G_V_D_1_2:B2",
+      "to_lane_id": "G_V_D_1_2:B1",
+      "from_lane_index": 2,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -7.0,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_2_3:F0->G_V_D_2_3:F1:left",
+      "road_id": "G_V_D_2_3",
+      "direction": "F",
+      "from_lane_id": "G_V_D_2_3:F0",
+      "to_lane_id": "G_V_D_2_3:F1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_2_3:F1->G_V_D_2_3:F0:right",
+      "road_id": "G_V_D_2_3",
+      "direction": "F",
+      "from_lane_id": "G_V_D_2_3:F1",
+      "to_lane_id": "G_V_D_2_3:F0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_2_3:F1->G_V_D_2_3:F2:left",
+      "road_id": "G_V_D_2_3",
+      "direction": "F",
+      "from_lane_id": "G_V_D_2_3:F1",
+      "to_lane_id": "G_V_D_2_3:F2",
+      "from_lane_index": 1,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_2_3:F2->G_V_D_2_3:F1:right",
+      "road_id": "G_V_D_2_3",
+      "direction": "F",
+      "from_lane_id": "G_V_D_2_3:F2",
+      "to_lane_id": "G_V_D_2_3:F1",
+      "from_lane_index": 2,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_2_3:F2->G_V_D_2_3:F3:left",
+      "road_id": "G_V_D_2_3",
+      "direction": "F",
+      "from_lane_id": "G_V_D_2_3:F2",
+      "to_lane_id": "G_V_D_2_3:F3",
+      "from_lane_index": 2,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 10.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_2_3:F3->G_V_D_2_3:F2:right",
+      "road_id": "G_V_D_2_3",
+      "direction": "F",
+      "from_lane_id": "G_V_D_2_3:F3",
+      "to_lane_id": "G_V_D_2_3:F2",
+      "from_lane_index": 3,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 10.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_2_3:B0->G_V_D_2_3:B1:left",
+      "road_id": "G_V_D_2_3",
+      "direction": "B",
+      "from_lane_id": "G_V_D_2_3:B0",
+      "to_lane_id": "G_V_D_2_3:B1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_2_3:B1->G_V_D_2_3:B0:right",
+      "road_id": "G_V_D_2_3",
+      "direction": "B",
+      "from_lane_id": "G_V_D_2_3:B1",
+      "to_lane_id": "G_V_D_2_3:B0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_2_3:B1->G_V_D_2_3:B2:left",
+      "road_id": "G_V_D_2_3",
+      "direction": "B",
+      "from_lane_id": "G_V_D_2_3:B1",
+      "to_lane_id": "G_V_D_2_3:B2",
+      "from_lane_index": 1,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_2_3:B2->G_V_D_2_3:B1:right",
+      "road_id": "G_V_D_2_3",
+      "direction": "B",
+      "from_lane_id": "G_V_D_2_3:B2",
+      "to_lane_id": "G_V_D_2_3:B1",
+      "from_lane_index": 2,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_2_3:B2->G_V_D_2_3:B3:left",
+      "road_id": "G_V_D_2_3",
+      "direction": "B",
+      "from_lane_id": "G_V_D_2_3:B2",
+      "to_lane_id": "G_V_D_2_3:B3",
+      "from_lane_index": 2,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -10.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_2_3:B3->G_V_D_2_3:B2:right",
+      "road_id": "G_V_D_2_3",
+      "direction": "B",
+      "from_lane_id": "G_V_D_2_3:B3",
+      "to_lane_id": "G_V_D_2_3:B2",
+      "from_lane_index": 3,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -10.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_3_4:F0->G_V_D_3_4:F1:left",
+      "road_id": "G_V_D_3_4",
+      "direction": "F",
+      "from_lane_id": "G_V_D_3_4:F0",
+      "to_lane_id": "G_V_D_3_4:F1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_3_4:F1->G_V_D_3_4:F0:right",
+      "road_id": "G_V_D_3_4",
+      "direction": "F",
+      "from_lane_id": "G_V_D_3_4:F1",
+      "to_lane_id": "G_V_D_3_4:F0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_3_4:F1->G_V_D_3_4:F2:left",
+      "road_id": "G_V_D_3_4",
+      "direction": "F",
+      "from_lane_id": "G_V_D_3_4:F1",
+      "to_lane_id": "G_V_D_3_4:F2",
+      "from_lane_index": 1,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_3_4:F2->G_V_D_3_4:F1:right",
+      "road_id": "G_V_D_3_4",
+      "direction": "F",
+      "from_lane_id": "G_V_D_3_4:F2",
+      "to_lane_id": "G_V_D_3_4:F1",
+      "from_lane_index": 2,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_3_4:B0->G_V_D_3_4:B1:left",
+      "road_id": "G_V_D_3_4",
+      "direction": "B",
+      "from_lane_id": "G_V_D_3_4:B0",
+      "to_lane_id": "G_V_D_3_4:B1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_3_4:B1->G_V_D_3_4:B0:right",
+      "road_id": "G_V_D_3_4",
+      "direction": "B",
+      "from_lane_id": "G_V_D_3_4:B1",
+      "to_lane_id": "G_V_D_3_4:B0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_3_4:B1->G_V_D_3_4:B2:left",
+      "road_id": "G_V_D_3_4",
+      "direction": "B",
+      "from_lane_id": "G_V_D_3_4:B1",
+      "to_lane_id": "G_V_D_3_4:B2",
+      "from_lane_index": 1,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_3_4:B2->G_V_D_3_4:B1:right",
+      "road_id": "G_V_D_3_4",
+      "direction": "B",
+      "from_lane_id": "G_V_D_3_4:B2",
+      "to_lane_id": "G_V_D_3_4:B1",
+      "from_lane_index": 2,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_4_5:F0->G_V_D_4_5:F1:left",
+      "road_id": "G_V_D_4_5",
+      "direction": "F",
+      "from_lane_id": "G_V_D_4_5:F0",
+      "to_lane_id": "G_V_D_4_5:F1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_4_5:F1->G_V_D_4_5:F0:right",
+      "road_id": "G_V_D_4_5",
+      "direction": "F",
+      "from_lane_id": "G_V_D_4_5:F1",
+      "to_lane_id": "G_V_D_4_5:F0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_4_5:B0->G_V_D_4_5:B1:left",
+      "road_id": "G_V_D_4_5",
+      "direction": "B",
+      "from_lane_id": "G_V_D_4_5:B0",
+      "to_lane_id": "G_V_D_4_5:B1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_V_D_4_5:B1->G_V_D_4_5:B0:right",
+      "road_id": "G_V_D_4_5",
+      "direction": "B",
+      "from_lane_id": "G_V_D_4_5:B1",
+      "to_lane_id": "G_V_D_4_5:B0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_A_B:F0->G_H_2_A_B:F1:left",
+      "road_id": "G_H_2_A_B",
+      "direction": "F",
+      "from_lane_id": "G_H_2_A_B:F0",
+      "to_lane_id": "G_H_2_A_B:F1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_A_B:F1->G_H_2_A_B:F0:right",
+      "road_id": "G_H_2_A_B",
+      "direction": "F",
+      "from_lane_id": "G_H_2_A_B:F1",
+      "to_lane_id": "G_H_2_A_B:F0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_A_B:B0->G_H_2_A_B:B1:left",
+      "road_id": "G_H_2_A_B",
+      "direction": "B",
+      "from_lane_id": "G_H_2_A_B:B0",
+      "to_lane_id": "G_H_2_A_B:B1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_A_B:B1->G_H_2_A_B:B0:right",
+      "road_id": "G_H_2_A_B",
+      "direction": "B",
+      "from_lane_id": "G_H_2_A_B:B1",
+      "to_lane_id": "G_H_2_A_B:B0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_B_C:F0->G_H_2_B_C:F1:left",
+      "road_id": "G_H_2_B_C",
+      "direction": "F",
+      "from_lane_id": "G_H_2_B_C:F0",
+      "to_lane_id": "G_H_2_B_C:F1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_B_C:F1->G_H_2_B_C:F0:right",
+      "road_id": "G_H_2_B_C",
+      "direction": "F",
+      "from_lane_id": "G_H_2_B_C:F1",
+      "to_lane_id": "G_H_2_B_C:F0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_B_C:F1->G_H_2_B_C:F2:left",
+      "road_id": "G_H_2_B_C",
+      "direction": "F",
+      "from_lane_id": "G_H_2_B_C:F1",
+      "to_lane_id": "G_H_2_B_C:F2",
+      "from_lane_index": 1,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_B_C:F2->G_H_2_B_C:F1:right",
+      "road_id": "G_H_2_B_C",
+      "direction": "F",
+      "from_lane_id": "G_H_2_B_C:F2",
+      "to_lane_id": "G_H_2_B_C:F1",
+      "from_lane_index": 2,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_B_C:B0->G_H_2_B_C:B1:left",
+      "road_id": "G_H_2_B_C",
+      "direction": "B",
+      "from_lane_id": "G_H_2_B_C:B0",
+      "to_lane_id": "G_H_2_B_C:B1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_B_C:B1->G_H_2_B_C:B0:right",
+      "road_id": "G_H_2_B_C",
+      "direction": "B",
+      "from_lane_id": "G_H_2_B_C:B1",
+      "to_lane_id": "G_H_2_B_C:B0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_B_C:B1->G_H_2_B_C:B2:left",
+      "road_id": "G_H_2_B_C",
+      "direction": "B",
+      "from_lane_id": "G_H_2_B_C:B1",
+      "to_lane_id": "G_H_2_B_C:B2",
+      "from_lane_index": 1,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_B_C:B2->G_H_2_B_C:B1:right",
+      "road_id": "G_H_2_B_C",
+      "direction": "B",
+      "from_lane_id": "G_H_2_B_C:B2",
+      "to_lane_id": "G_H_2_B_C:B1",
+      "from_lane_index": 2,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_C_D:F0->G_H_2_C_D:F1:left",
+      "road_id": "G_H_2_C_D",
+      "direction": "F",
+      "from_lane_id": "G_H_2_C_D:F0",
+      "to_lane_id": "G_H_2_C_D:F1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_C_D:F1->G_H_2_C_D:F0:right",
+      "road_id": "G_H_2_C_D",
+      "direction": "F",
+      "from_lane_id": "G_H_2_C_D:F1",
+      "to_lane_id": "G_H_2_C_D:F0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_C_D:F1->G_H_2_C_D:F2:left",
+      "road_id": "G_H_2_C_D",
+      "direction": "F",
+      "from_lane_id": "G_H_2_C_D:F1",
+      "to_lane_id": "G_H_2_C_D:F2",
+      "from_lane_index": 1,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_C_D:F2->G_H_2_C_D:F1:right",
+      "road_id": "G_H_2_C_D",
+      "direction": "F",
+      "from_lane_id": "G_H_2_C_D:F2",
+      "to_lane_id": "G_H_2_C_D:F1",
+      "from_lane_index": 2,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_C_D:F2->G_H_2_C_D:F3:left",
+      "road_id": "G_H_2_C_D",
+      "direction": "F",
+      "from_lane_id": "G_H_2_C_D:F2",
+      "to_lane_id": "G_H_2_C_D:F3",
+      "from_lane_index": 2,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 10.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_C_D:F3->G_H_2_C_D:F2:right",
+      "road_id": "G_H_2_C_D",
+      "direction": "F",
+      "from_lane_id": "G_H_2_C_D:F3",
+      "to_lane_id": "G_H_2_C_D:F2",
+      "from_lane_index": 3,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 10.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_C_D:B0->G_H_2_C_D:B1:left",
+      "road_id": "G_H_2_C_D",
+      "direction": "B",
+      "from_lane_id": "G_H_2_C_D:B0",
+      "to_lane_id": "G_H_2_C_D:B1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_C_D:B1->G_H_2_C_D:B0:right",
+      "road_id": "G_H_2_C_D",
+      "direction": "B",
+      "from_lane_id": "G_H_2_C_D:B1",
+      "to_lane_id": "G_H_2_C_D:B0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_C_D:B1->G_H_2_C_D:B2:left",
+      "road_id": "G_H_2_C_D",
+      "direction": "B",
+      "from_lane_id": "G_H_2_C_D:B1",
+      "to_lane_id": "G_H_2_C_D:B2",
+      "from_lane_index": 1,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_C_D:B2->G_H_2_C_D:B1:right",
+      "road_id": "G_H_2_C_D",
+      "direction": "B",
+      "from_lane_id": "G_H_2_C_D:B2",
+      "to_lane_id": "G_H_2_C_D:B1",
+      "from_lane_index": 2,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_C_D:B2->G_H_2_C_D:B3:left",
+      "road_id": "G_H_2_C_D",
+      "direction": "B",
+      "from_lane_id": "G_H_2_C_D:B2",
+      "to_lane_id": "G_H_2_C_D:B3",
+      "from_lane_index": 2,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -10.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_C_D:B3->G_H_2_C_D:B2:right",
+      "road_id": "G_H_2_C_D",
+      "direction": "B",
+      "from_lane_id": "G_H_2_C_D:B3",
+      "to_lane_id": "G_H_2_C_D:B2",
+      "from_lane_index": 3,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -10.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_D_E:F0->G_H_2_D_E:F1:left",
+      "road_id": "G_H_2_D_E",
+      "direction": "F",
+      "from_lane_id": "G_H_2_D_E:F0",
+      "to_lane_id": "G_H_2_D_E:F1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_D_E:F1->G_H_2_D_E:F0:right",
+      "road_id": "G_H_2_D_E",
+      "direction": "F",
+      "from_lane_id": "G_H_2_D_E:F1",
+      "to_lane_id": "G_H_2_D_E:F0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_D_E:F1->G_H_2_D_E:F2:left",
+      "road_id": "G_H_2_D_E",
+      "direction": "F",
+      "from_lane_id": "G_H_2_D_E:F1",
+      "to_lane_id": "G_H_2_D_E:F2",
+      "from_lane_index": 1,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 7.0,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_D_E:F2->G_H_2_D_E:F1:right",
+      "road_id": "G_H_2_D_E",
+      "direction": "F",
+      "from_lane_id": "G_H_2_D_E:F2",
+      "to_lane_id": "G_H_2_D_E:F1",
+      "from_lane_index": 2,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 7.0,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_D_E:B0->G_H_2_D_E:B1:left",
+      "road_id": "G_H_2_D_E",
+      "direction": "B",
+      "from_lane_id": "G_H_2_D_E:B0",
+      "to_lane_id": "G_H_2_D_E:B1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_D_E:B1->G_H_2_D_E:B0:right",
+      "road_id": "G_H_2_D_E",
+      "direction": "B",
+      "from_lane_id": "G_H_2_D_E:B1",
+      "to_lane_id": "G_H_2_D_E:B0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_D_E:B1->G_H_2_D_E:B2:left",
+      "road_id": "G_H_2_D_E",
+      "direction": "B",
+      "from_lane_id": "G_H_2_D_E:B1",
+      "to_lane_id": "G_H_2_D_E:B2",
+      "from_lane_index": 1,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -7.0,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_2_D_E:B2->G_H_2_D_E:B1:right",
+      "road_id": "G_H_2_D_E",
+      "direction": "B",
+      "from_lane_id": "G_H_2_D_E:B2",
+      "to_lane_id": "G_H_2_D_E:B1",
+      "from_lane_index": 2,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -7.0,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_3_A_B:F0->G_H_3_A_B:F1:left",
+      "road_id": "G_H_3_A_B",
+      "direction": "F",
+      "from_lane_id": "G_H_3_A_B:F0",
+      "to_lane_id": "G_H_3_A_B:F1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_3_A_B:F1->G_H_3_A_B:F0:right",
+      "road_id": "G_H_3_A_B",
+      "direction": "F",
+      "from_lane_id": "G_H_3_A_B:F1",
+      "to_lane_id": "G_H_3_A_B:F0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_3_A_B:F1->G_H_3_A_B:F2:left",
+      "road_id": "G_H_3_A_B",
+      "direction": "F",
+      "from_lane_id": "G_H_3_A_B:F1",
+      "to_lane_id": "G_H_3_A_B:F2",
+      "from_lane_index": 1,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 7.0,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_3_A_B:F2->G_H_3_A_B:F1:right",
+      "road_id": "G_H_3_A_B",
+      "direction": "F",
+      "from_lane_id": "G_H_3_A_B:F2",
+      "to_lane_id": "G_H_3_A_B:F1",
+      "from_lane_index": 2,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 7.0,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_3_A_B:B0->G_H_3_A_B:B1:left",
+      "road_id": "G_H_3_A_B",
+      "direction": "B",
+      "from_lane_id": "G_H_3_A_B:B0",
+      "to_lane_id": "G_H_3_A_B:B1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_3_A_B:B1->G_H_3_A_B:B0:right",
+      "road_id": "G_H_3_A_B",
+      "direction": "B",
+      "from_lane_id": "G_H_3_A_B:B1",
+      "to_lane_id": "G_H_3_A_B:B0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_3_A_B:B1->G_H_3_A_B:B2:left",
+      "road_id": "G_H_3_A_B",
+      "direction": "B",
+      "from_lane_id": "G_H_3_A_B:B1",
+      "to_lane_id": "G_H_3_A_B:B2",
+      "from_lane_index": 1,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -7.0,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_3_A_B:B2->G_H_3_A_B:B1:right",
+      "road_id": "G_H_3_A_B",
+      "direction": "B",
+      "from_lane_id": "G_H_3_A_B:B2",
+      "to_lane_id": "G_H_3_A_B:B1",
+      "from_lane_index": 2,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -7.0,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_3_B_C:F0->G_H_3_B_C:F1:left",
+      "road_id": "G_H_3_B_C",
+      "direction": "F",
+      "from_lane_id": "G_H_3_B_C:F0",
+      "to_lane_id": "G_H_3_B_C:F1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_3_B_C:F1->G_H_3_B_C:F0:right",
+      "road_id": "G_H_3_B_C",
+      "direction": "F",
+      "from_lane_id": "G_H_3_B_C:F1",
+      "to_lane_id": "G_H_3_B_C:F0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_3_B_C:B0->G_H_3_B_C:B1:left",
+      "road_id": "G_H_3_B_C",
+      "direction": "B",
+      "from_lane_id": "G_H_3_B_C:B0",
+      "to_lane_id": "G_H_3_B_C:B1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_3_B_C:B1->G_H_3_B_C:B0:right",
+      "road_id": "G_H_3_B_C",
+      "direction": "B",
+      "from_lane_id": "G_H_3_B_C:B1",
+      "to_lane_id": "G_H_3_B_C:B0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_3_D_E:F0->G_H_3_D_E:F1:left",
+      "road_id": "G_H_3_D_E",
+      "direction": "F",
+      "from_lane_id": "G_H_3_D_E:F0",
+      "to_lane_id": "G_H_3_D_E:F1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_3_D_E:F1->G_H_3_D_E:F0:right",
+      "road_id": "G_H_3_D_E",
+      "direction": "F",
+      "from_lane_id": "G_H_3_D_E:F1",
+      "to_lane_id": "G_H_3_D_E:F0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_3_D_E:B0->G_H_3_D_E:B1:left",
+      "road_id": "G_H_3_D_E",
+      "direction": "B",
+      "from_lane_id": "G_H_3_D_E:B0",
+      "to_lane_id": "G_H_3_D_E:B1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_3_D_E:B1->G_H_3_D_E:B0:right",
+      "road_id": "G_H_3_D_E",
+      "direction": "B",
+      "from_lane_id": "G_H_3_D_E:B1",
+      "to_lane_id": "G_H_3_D_E:B0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_4_A_B:F0->G_H_4_A_B:F1:left",
+      "road_id": "G_H_4_A_B",
+      "direction": "F",
+      "from_lane_id": "G_H_4_A_B:F0",
+      "to_lane_id": "G_H_4_A_B:F1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_4_A_B:F1->G_H_4_A_B:F0:right",
+      "road_id": "G_H_4_A_B",
+      "direction": "F",
+      "from_lane_id": "G_H_4_A_B:F1",
+      "to_lane_id": "G_H_4_A_B:F0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_4_A_B:F1->G_H_4_A_B:F2:left",
+      "road_id": "G_H_4_A_B",
+      "direction": "F",
+      "from_lane_id": "G_H_4_A_B:F1",
+      "to_lane_id": "G_H_4_A_B:F2",
+      "from_lane_index": 1,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 7.0,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_4_A_B:F2->G_H_4_A_B:F1:right",
+      "road_id": "G_H_4_A_B",
+      "direction": "F",
+      "from_lane_id": "G_H_4_A_B:F2",
+      "to_lane_id": "G_H_4_A_B:F1",
+      "from_lane_index": 2,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 7.0,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_4_A_B:F2->G_H_4_A_B:F3:left",
+      "road_id": "G_H_4_A_B",
+      "direction": "F",
+      "from_lane_id": "G_H_4_A_B:F2",
+      "to_lane_id": "G_H_4_A_B:F3",
+      "from_lane_index": 2,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 10.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_4_A_B:F3->G_H_4_A_B:F2:right",
+      "road_id": "G_H_4_A_B",
+      "direction": "F",
+      "from_lane_id": "G_H_4_A_B:F3",
+      "to_lane_id": "G_H_4_A_B:F2",
+      "from_lane_index": 3,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 10.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_4_A_B:B0->G_H_4_A_B:B1:left",
+      "road_id": "G_H_4_A_B",
+      "direction": "B",
+      "from_lane_id": "G_H_4_A_B:B0",
+      "to_lane_id": "G_H_4_A_B:B1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_4_A_B:B1->G_H_4_A_B:B0:right",
+      "road_id": "G_H_4_A_B",
+      "direction": "B",
+      "from_lane_id": "G_H_4_A_B:B1",
+      "to_lane_id": "G_H_4_A_B:B0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_4_A_B:B1->G_H_4_A_B:B2:left",
+      "road_id": "G_H_4_A_B",
+      "direction": "B",
+      "from_lane_id": "G_H_4_A_B:B1",
+      "to_lane_id": "G_H_4_A_B:B2",
+      "from_lane_index": 1,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -7.0,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_4_A_B:B2->G_H_4_A_B:B1:right",
+      "road_id": "G_H_4_A_B",
+      "direction": "B",
+      "from_lane_id": "G_H_4_A_B:B2",
+      "to_lane_id": "G_H_4_A_B:B1",
+      "from_lane_index": 2,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -7.0,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_4_A_B:B2->G_H_4_A_B:B3:left",
+      "road_id": "G_H_4_A_B",
+      "direction": "B",
+      "from_lane_id": "G_H_4_A_B:B2",
+      "to_lane_id": "G_H_4_A_B:B3",
+      "from_lane_index": 2,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -10.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_4_A_B:B3->G_H_4_A_B:B2:right",
+      "road_id": "G_H_4_A_B",
+      "direction": "B",
+      "from_lane_id": "G_H_4_A_B:B3",
+      "to_lane_id": "G_H_4_A_B:B2",
+      "from_lane_index": 3,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -10.5,
+      "longitudinal_range_m": [
+        20.0,
+        82.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_4_B_C:F0->G_H_4_B_C:F1:left",
+      "road_id": "G_H_4_B_C",
+      "direction": "F",
+      "from_lane_id": "G_H_4_B_C:F0",
+      "to_lane_id": "G_H_4_B_C:F1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_4_B_C:F1->G_H_4_B_C:F0:right",
+      "road_id": "G_H_4_B_C",
+      "direction": "F",
+      "from_lane_id": "G_H_4_B_C:F1",
+      "to_lane_id": "G_H_4_B_C:F0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_4_B_C:F1->G_H_4_B_C:F2:left",
+      "road_id": "G_H_4_B_C",
+      "direction": "F",
+      "from_lane_id": "G_H_4_B_C:F1",
+      "to_lane_id": "G_H_4_B_C:F2",
+      "from_lane_index": 1,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_4_B_C:F2->G_H_4_B_C:F1:right",
+      "road_id": "G_H_4_B_C",
+      "direction": "F",
+      "from_lane_id": "G_H_4_B_C:F2",
+      "to_lane_id": "G_H_4_B_C:F1",
+      "from_lane_index": 2,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_4_B_C:B0->G_H_4_B_C:B1:left",
+      "road_id": "G_H_4_B_C",
+      "direction": "B",
+      "from_lane_id": "G_H_4_B_C:B0",
+      "to_lane_id": "G_H_4_B_C:B1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_4_B_C:B1->G_H_4_B_C:B0:right",
+      "road_id": "G_H_4_B_C",
+      "direction": "B",
+      "from_lane_id": "G_H_4_B_C:B1",
+      "to_lane_id": "G_H_4_B_C:B0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_4_B_C:B1->G_H_4_B_C:B2:left",
+      "road_id": "G_H_4_B_C",
+      "direction": "B",
+      "from_lane_id": "G_H_4_B_C:B1",
+      "to_lane_id": "G_H_4_B_C:B2",
+      "from_lane_index": 1,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_4_B_C:B2->G_H_4_B_C:B1:right",
+      "road_id": "G_H_4_B_C",
+      "direction": "B",
+      "from_lane_id": "G_H_4_B_C:B2",
+      "to_lane_id": "G_H_4_B_C:B1",
+      "from_lane_index": 2,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -7.0,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_4_C_D:F0->G_H_4_C_D:F1:left",
+      "road_id": "G_H_4_C_D",
+      "direction": "F",
+      "from_lane_id": "G_H_4_C_D:F0",
+      "to_lane_id": "G_H_4_C_D:F1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_4_C_D:F1->G_H_4_C_D:F0:right",
+      "road_id": "G_H_4_C_D",
+      "direction": "F",
+      "from_lane_id": "G_H_4_C_D:F1",
+      "to_lane_id": "G_H_4_C_D:F0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": 3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_4_C_D:B0->G_H_4_C_D:B1:left",
+      "road_id": "G_H_4_C_D",
+      "direction": "B",
+      "from_lane_id": "G_H_4_C_D:B0",
+      "to_lane_id": "G_H_4_C_D:B1",
+      "from_lane_index": 0,
+      "from_side": "left",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    },
+    {
+      "id": "G_H_4_C_D:B1->G_H_4_C_D:B0:right",
+      "road_id": "G_H_4_C_D",
+      "direction": "B",
+      "from_lane_id": "G_H_4_C_D:B1",
+      "to_lane_id": "G_H_4_C_D:B0",
+      "from_lane_index": 1,
+      "from_side": "right",
+      "boundary_offset_from_road_center_m": -3.5,
+      "longitudinal_range_m": [
+        20.0,
+        59.0
+      ],
+      "marking_type": "dashed_white",
+      "crossing_permission": "allowed",
+      "evidence": {
+        "kind": "generated_webots_mesh",
+        "world_file": "group2_city_demo.wbt",
+        "marking_layer": "GRID_WHITE",
+        "generator": "examples/webots_demo/tools/generate_grid_roads.py",
+        "rule": "road_meshes same-direction lane divider loop; lane_width=3.5 m; dash=4 m / 10 m pitch",
+        "source_world_sha256": null,
+        "review_scope": "project simulation policy only; candidate permission, not real-road legal advice"
+      }
+    }
+  ]
+}

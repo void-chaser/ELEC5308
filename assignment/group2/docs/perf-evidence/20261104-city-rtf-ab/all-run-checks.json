@@ -1,0 +1,1808 @@
+{
+  "criteria": {
+    "clean_exit_to_target": "run.json killed_after_target_sim_time is true",
+    "end_state_ok": "stopped with a zero target, or cut at the budget while still driving",
+    "moved_m": {
+      "gate_min_m": 50.0,
+      "long_min_m": 300.0,
+      "source": "telemetry.mileage_m"
+    },
+    "moving_share_driving": {
+      "min": 0.8,
+      "source": "telemetry.driving_moving_share",
+      "window": "first to last 1 Hz sample above 1 m/s"
+    },
+    "no_hard_stops": "telemetry.hard_stop_samples == 0",
+    "not_judged": {
+      "telemetry.speed_above_1mps_share": "whole-recording share, including the parked tail after arrival; reference only, never judged"
+    },
+    "route_accepted": "run.json phases.route_accepted is true"
+  },
+  "evidence_root": "20261104-city-rtf-ab",
+  "runs": [
+    {
+      "arm": "BASE",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 4.675492658433041e-10,
+            "final_target_speed_mps": 0.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "arrived",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 377.33016153145127,
+          "group": "long",
+          "passed": true,
+          "threshold": 300.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "long",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 0.6619718309859155
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.5810999605082182,
+      "run_id": "ab-1-base",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "OPT",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 5.756252236414748e-10,
+            "final_target_speed_mps": 0.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "arrived",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 377.32580187992806,
+          "group": "long",
+          "passed": true,
+          "threshold": 300.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "long",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 0.676056338028169
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.581299893903454,
+      "run_id": "ab-2-opt",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "BASE",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 5.215869062237331e-10,
+            "final_target_speed_mps": 0.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "arrived",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 377.32863663340885,
+          "group": "long",
+          "passed": true,
+          "threshold": 300.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "long",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 0.6619718309859155
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.4780476036874916,
+      "run_id": "ab-3-base",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "OPT",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 5.391978463877494e-10,
+            "final_target_speed_mps": 0.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "arrived",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 377.3258018800172,
+          "group": "long",
+          "passed": true,
+          "threshold": 300.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "long",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 0.676056338028169
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.504826626933591,
+      "run_id": "ab-4-opt",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "BASE",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 4.5115004183598115e-10,
+            "final_target_speed_mps": 0.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "arrived",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 377.33016153149265,
+          "group": "long",
+          "passed": true,
+          "threshold": 300.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "long",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 0.6619718309859155
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.48208882441821876,
+      "run_id": "ab-5-base",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "OPT",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 5.756252236414748e-10,
+            "final_target_speed_mps": 0.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "arrived",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 377.32580187992806,
+          "group": "long",
+          "passed": true,
+          "threshold": 300.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "long",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 0.676056338028169
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.5108397944425954,
+      "run_id": "ab-6-opt",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "P1",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 5.756252236414748e-10,
+            "final_target_speed_mps": 0.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "arrived",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 377.32580187992806,
+          "group": "long",
+          "passed": true,
+          "threshold": 300.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "long",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 0.676056338028169
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.5241127273978692,
+      "run_id": "abl-1-p1",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "P2",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 5.756252236414748e-10,
+            "final_target_speed_mps": 0.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "arrived",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 377.32580187992806,
+          "group": "long",
+          "passed": true,
+          "threshold": 300.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "long",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 0.676056338028169
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.5045225999632431,
+      "run_id": "abl-2-p2",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "P1",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 4.324239539925584e-10,
+            "final_target_speed_mps": 0.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "arrived",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 377.3301615315369,
+          "group": "long",
+          "passed": true,
+          "threshold": 300.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "long",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 0.6619718309859155
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.4637599923544327,
+      "run_id": "abl-3-p1",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "P2",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 5.679007032939631e-10,
+            "final_target_speed_mps": 0.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "arrived",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 377.3258018799452,
+          "group": "long",
+          "passed": true,
+          "threshold": 300.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "long",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 0.676056338028169
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.5375187954122465,
+      "run_id": "abl-4-p2",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "P1",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 5.011228036430076e-10,
+            "final_target_speed_mps": 0.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "arrived",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 377.32863663345995,
+          "group": "long",
+          "passed": true,
+          "threshold": 300.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "long",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 0.6619718309859155
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.609658688401687,
+      "run_id": "ablq-1-p1",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "P2",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 4.586376787443177e-10,
+            "final_target_speed_mps": 0.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "arrived",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 377.33062200172714,
+          "group": "long",
+          "passed": true,
+          "threshold": 300.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "long",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 0.6571428571428571
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.8430408658687946,
+      "run_id": "ablq-2-p2",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "P1",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 5.324702865772122e-10,
+            "final_target_speed_mps": 0.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "arrived",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 377.3258018800332,
+          "group": "long",
+          "passed": true,
+          "threshold": 300.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "long",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 0.676056338028169
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.6139762570871029,
+      "run_id": "ablq-3-p1",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "P2",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 4.948765288339566e-10,
+            "final_target_speed_mps": 0.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "arrived",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 377.3286366334749,
+          "group": "long",
+          "passed": true,
+          "threshold": 300.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "long",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 0.6619718309859155
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.843926262191968,
+      "run_id": "ablq-4-p2",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "BASE",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 4.4561123756914595e-10,
+            "final_target_speed_mps": 0.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "arrived",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 377.3301615315061,
+          "group": "long",
+          "passed": true,
+          "threshold": 300.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "long",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 0.6619718309859155
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.6017938653959932,
+      "run_id": "abq-1-base",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "OPT",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 4.324239539925584e-10,
+            "final_target_speed_mps": 0.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "arrived",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 377.3301615315369,
+          "group": "long",
+          "passed": true,
+          "threshold": 300.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "long",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 0.6619718309859155
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.8876450724641166,
+      "run_id": "abq-2-opt",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "BASE",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 5.756252236414748e-10,
+            "final_target_speed_mps": 0.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "arrived",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 377.32580187992806,
+          "group": "long",
+          "passed": true,
+          "threshold": 300.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "long",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 0.676056338028169
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.5930462638020558,
+      "run_id": "abq-3-base",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "OPT",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 4.928985096342473e-10,
+            "final_target_speed_mps": 0.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "arrived",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 377.33193868663784,
+          "group": "long",
+          "passed": true,
+          "threshold": 300.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "long",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 0.6571428571428571
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.873616819060152,
+      "run_id": "abq-4-opt",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "BASE",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 5.011228036430076e-10,
+            "final_target_speed_mps": 0.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "arrived",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 377.32863663345995,
+          "group": "long",
+          "passed": true,
+          "threshold": 300.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "long",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 0.6619718309859155
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.5923881223908712,
+      "run_id": "abq-5-base",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "OPT",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 4.594889122036928e-10,
+            "final_target_speed_mps": 0.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "arrived",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 377.3286366335608,
+          "group": "long",
+          "passed": true,
+          "threshold": 300.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "long",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 0.6619718309859155
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.8797601332209575,
+      "run_id": "abq-6-opt",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "OPT_AMP",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 5.324702865772122e-10,
+            "final_target_speed_mps": 0.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "arrived",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 377.3258018800332,
+          "group": "long",
+          "passed": true,
+          "threshold": 300.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "long",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 0.676056338028169
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.8815903988017159,
+      "run_id": "amp-opt-1",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "OPT_AMP",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 5.324702865772122e-10,
+            "final_target_speed_mps": 0.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "arrived",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 377.3258018800332,
+          "group": "long",
+          "passed": true,
+          "threshold": 300.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "long",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 0.676056338028169
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.8891304733871591,
+      "run_id": "amp-opt-2",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "OPT_AMP",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 5.261912762539623e-10,
+            "final_target_speed_mps": 0.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "arrived",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 377.32580188004914,
+          "group": "long",
+          "passed": true,
+          "threshold": 300.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "long",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 0.676056338028169
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.8874803762115887,
+      "run_id": "amp-opt-3",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "BASE",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 5.756252236414748e-10,
+            "final_target_speed_mps": 0.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "arrived",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 377.32580187992806,
+          "group": "long",
+          "passed": true,
+          "threshold": 300.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "long",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 0.676056338028169
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.5896142353549951,
+      "run_id": "cbase-1",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "BASE",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 5.115763044046224e-10,
+            "final_target_speed_mps": 0.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "arrived",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 377.32902751734855,
+          "group": "long",
+          "passed": true,
+          "threshold": 300.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "long",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 0.6619718309859155
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.5986787642651678,
+      "run_id": "cbase-2",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "BASE",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 5.73339152562635,
+            "final_target_speed_mps": 6.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "truncated_while_driving_by_design",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 263.42655388781174,
+          "group": "gate",
+          "passed": true,
+          "threshold": 50.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "gate",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 1.0
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.600550093206628,
+      "run_id": "gate-base-01",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "OPT",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 5.7156919947451525,
+            "final_target_speed_mps": 6.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "truncated_while_driving_by_design",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 262.91223719691635,
+          "group": "gate",
+          "passed": true,
+          "threshold": 50.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "gate",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 1.0
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.5514713570502717,
+      "run_id": "gate-opt-01",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "BASE",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 8.92120633413894e-13,
+            "final_target_speed_mps": 0.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "arrived",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 377.3258018813368,
+          "group": "long",
+          "passed": true,
+          "threshold": 300.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "long",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 0.39669421487603307
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.5063222801396293,
+      "run_id": "loop-base-01",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "OPT",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 1.291264860468088e-12,
+            "final_target_speed_mps": 0.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "arrived",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 377.3258018813368,
+          "group": "long",
+          "passed": true,
+          "threshold": 300.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "long",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 0.39669421487603307
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.521903465391438,
+      "run_id": "loop-opt-01",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "OPT",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 4.594889122036928e-10,
+            "final_target_speed_mps": 0.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "arrived",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 377.3286366335608,
+          "group": "long",
+          "passed": true,
+          "threshold": 300.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "long",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 0.6619718309859155
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.8726130233192343,
+      "run_id": "quiet-opt-1",
+      "verdict": "PASS"
+    },
+    {
+      "arm": "OPT",
+      "checks": {
+        "clean_exit_to_target": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        },
+        "end_state_ok": {
+          "actual": {
+            "final_speed_mps": 4.586376787443177e-10,
+            "final_target_speed_mps": 0.0,
+            "killed_after_target_sim_time": true
+          },
+          "basis": "arrived",
+          "passed": true,
+          "threshold": "speed <= 0.05 m/s and target <= 0.01 m/s, or cut at the budget while still driving above 0.5 m/s"
+        },
+        "moved_m": {
+          "actual": 377.33062200172714,
+          "group": "long",
+          "passed": true,
+          "threshold": 300.0
+        },
+        "moving_share_driving": {
+          "actual": 1.0,
+          "passed": true,
+          "threshold": 0.8
+        },
+        "no_hard_stops": {
+          "actual": 0.0,
+          "passed": true,
+          "threshold": 0
+        },
+        "route_accepted": {
+          "actual": true,
+          "passed": true,
+          "threshold": true
+        }
+      },
+      "failed_checks": [],
+      "group": "long",
+      "reference": {
+        "note": "whole-recording share, including the parked tail after arrival; reference only, never judged",
+        "speed_above_1mps_share": 0.6571428571428571
+      },
+      "route": {
+        "destination_id": "EXIT_G_V_B_4_5",
+        "goal_id": "PARK_G_V_B_4_5_L_04:016",
+        "lane_change_edges": 0,
+        "start_id": "G_V_B_2_3:F0:00002",
+        "waypoint_count": 376
+      },
+      "rtf": 0.8798143664212652,
+      "run_id": "quiet-opt-2",
+      "verdict": "PASS"
+    }
+  ],
+  "schema": 1,
+  "summary": {
+    "by_group": {
+      "gate": {
+        "passed": 2,
+        "total": 2
+      },
+      "long": {
+        "passed": 29,
+        "total": 29
+      }
+    },
+    "failed": 0,
+    "failed_run_ids": [],
+    "passed": 31,
+    "total": 31
+  }
+}

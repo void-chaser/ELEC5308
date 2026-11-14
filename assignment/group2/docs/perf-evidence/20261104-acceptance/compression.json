@@ -1,0 +1,35 @@
+{
+  "note": "the large JSONL artifacts are stored gzip-compressed; the comparison tool reads both forms",
+  "files": [
+    {
+      "file": "opt/webots/actor_motion.jsonl",
+      "raw_bytes": 0,
+      "gzip_bytes": 39
+    },
+    {
+      "file": "opt/webots/controller_startup/group2_demo_startup.jsonl",
+      "raw_bytes": 4816,
+      "gzip_bytes": 940
+    },
+    {
+      "file": "opt/webots/controller_startup/lane_change_truth_startup.jsonl",
+      "raw_bytes": 5293,
+      "gzip_bytes": 698
+    },
+    {
+      "file": "opt/webots/ego_trace.jsonl",
+      "raw_bytes": 45176223,
+      "gzip_bytes": 1581265
+    },
+    {
+      "file": "opt/webots/publisher_packets.jsonl",
+      "raw_bytes": 55348665,
+      "gzip_bytes": 423248
+    },
+    {
+      "file": "opt/webots/supervisor_runtime.jsonl",
+      "raw_bytes": 2614,
+      "gzip_bytes": 947
+    }
+  ]
+}

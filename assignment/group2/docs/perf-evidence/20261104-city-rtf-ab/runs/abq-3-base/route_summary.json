@@ -1,0 +1,14 @@
+{
+  "destination_id": "EXIT_G_V_B_4_5",
+  "start_id": "G_V_B_2_3:F0:00002",
+  "goal_id": "PARK_G_V_B_4_5_L_04:016",
+  "waypoint_count": 376,
+  "edge_count": 375,
+  "edge_kinds": {
+    "follow": 224,
+    "straight": 48,
+    "right": 87,
+    "park": 16
+  },
+  "lane_change_edges": 0
+}

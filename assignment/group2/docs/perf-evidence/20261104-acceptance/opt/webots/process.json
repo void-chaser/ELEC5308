@@ -1,0 +1,54 @@
+{
+  "argv": [
+    "D:\\Apps\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+    "--mode=fast",
+    "--batch",
+    "--stdout",
+    "--stderr",
+    "--heartbeat=1000",
+    "D:\\Projects\\ELEC5308_Assignment2\\_ab-opt\\examples\\webots_demo\\worlds\\group2_city_demo.wbt"
+  ],
+  "cwd": "D:\\Projects\\ELEC5308_Assignment2\\_ab-opt\\examples\\webots_demo",
+  "started_at_utc": "2026-11-03T23:44:48.236243+00:00",
+  "wall_time_s": 242.8496413230896,
+  "wall_time_limit_s": 900.0,
+  "rendering_enabled": true,
+  "timed_out": false,
+  "exit_code": 0,
+  "root_pid": 51344,
+  "controller_pid_handshakes": [
+    72232,
+    74048
+  ],
+  "only_owned_process_tree_terminated": false,
+  "workstation_lock": {
+    "path": "D:\\Projects\\ELEC5308_Assignment2\\_ab-opt\\.webots_workstation.lock",
+    "owner": {
+      "schema": 1,
+      "issue": 21,
+      "run_id": "6a669827bc3c468d96edcb604080be71",
+      "pid": 73208,
+      "process_start_token": "134382230721822856",
+      "host": "HX370-Windows",
+      "launcher": "run_issue22_scenario",
+      "argv": [
+        "examples\\webots_demo\\tools\\issue21_runtime_adapter.py",
+        "--case",
+        "normal_F_left",
+        "--output",
+        "D:\\Projects\\ELEC5308_Assignment2\\_ab-runs\\opt-clean",
+        "--simulation-time-s",
+        "60",
+        "--wall-time-s",
+        "900",
+        "--mode",
+        "fast"
+      ],
+      "cwd": "D:\\Projects\\ELEC5308_Assignment2\\_ab-opt",
+      "acquired_utc": "2026-11-03T23:44:45.761088+00:00",
+      "preexisting_webots_processes": []
+    },
+    "release": "released",
+    "events": []
+  }
+}

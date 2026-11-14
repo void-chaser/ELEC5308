@@ -1,0 +1,63 @@
+Webots Waypoint Tools - Quick Start
+==================================
+
+Run all commands from the Assignment 2 repository root.
+Python 3.9+ is required. Install matplotlib for plotting:
+
+  python -m pip install matplotlib
+
+1. GENERATE THE WAYPOINT GRAPH
+
+  python examples/webots_demo/tools/generate_webots_waypoints.py examples/webots_demo/worlds/group2_city_demo.wbt -o examples/webots_demo/waypoints/group2_city_demo_waypoints.json
+
+  Optional denser sampling and lower turn speed:
+
+  python examples/webots_demo/tools/generate_webots_waypoints.py examples/webots_demo/worlds/group2_city_demo.wbt -o examples/webots_demo/waypoints/group2_city_demo_waypoints.json --spacing 3 --turn-spacing 2 --turn-speed 4.0
+
+  Common parameters:
+    --spacing N                 Road waypoint interval (metres; default 5)
+    --turn-spacing N            Junction waypoint interval (metres; default 3)
+    --traffic-side right|left   Lane travel direction convention (default right)
+    --turn-speed N              Turn speed cap (m/s; default 5.56)
+    --straight-junction-speed N Straight junction speed cap (m/s; default 8.33)
+    --turn-rules FILE           Optional JSON of junction restrictions
+    -o FILE                     Output waypoint JSON
+
+2. PLOT THE WAYPOINT MAP
+
+  python examples/webots_demo/tools/plot_waypoint_graph.py examples/webots_demo/waypoints/group2_city_demo_waypoints.json --output waypoint_map.png
+
+  Zoom in on a junction:
+
+  python examples/webots_demo/tools/plot_waypoint_graph.py examples/webots_demo/waypoints/group2_city_demo_waypoints.json --junction J_0_0 --radius 65 --output junction_map.png
+
+  Common parameters: --junction, --radius, --route, --output.
+
+3. PLAN AN A* ROUTE
+
+  python examples/webots_demo/tools/plan_waypoint_route.py examples/webots_demo/waypoints/group2_city_demo_waypoints.json --start-id CUSTOM_R_0019:F0:00020 --goal-id CUSTOM_R_0063:B2:00010 -o planned_route.json
+
+  Or use actual Webots XY coordinates (replace these sample coordinates):
+
+  python examples/webots_demo/tools/plan_waypoint_route.py examples/webots_demo/waypoints/group2_city_demo_waypoints.json --start -80 0 --goal 0 -70 --start-heading 0 --goal-heading -90 -o planned_route.json
+
+  Common parameters: --start-id, --goal-id, --start X Y, --goal X Y,
+                     --start-heading, --goal-heading, -o.
+
+4. PLOT THE FULL NAVIGATION ROUTE
+
+  python examples/webots_demo/tools/plot_navigation_route.py examples/webots_demo/waypoints/group2_city_demo_waypoints.json planned_route.json --annotate-turns --output navigation_route.png
+
+  Zoom in around the route:
+
+  python examples/webots_demo/tools/plot_navigation_route.py examples/webots_demo/waypoints/group2_city_demo_waypoints.json planned_route.json --crop --margin 40 --output navigation_route_crop.png
+
+  Common parameters: --annotate-turns, --crop, --margin, --output.
+
+NOTES
+
+- Re-run step 1 whenever the Webots road geometry or lane configuration changes.
+- Waypoint speed limits come from the Webots Road data; junction speeds are configurable planning caps.
+- A* can include turns and lane-change connections, but does not check surrounding traffic or guarantee that every candidate movement is permitted.
+- These commands generate and visualise routes. They do not make the Webots vehicle automatically follow them.
+- See waypoint_README.md for the data format, junction restrictions, and limitations.

@@ -1,0 +1,57 @@
+{
+  "artifact": "issue24_offset_trace_analysis",
+  "checks": {
+    "offset_consistency": {
+      "status": "PASS",
+      "rows": 138,
+      "max_difference_m": 4.440892098500626e-16,
+      "failures": [],
+      "failure_count": 0
+    },
+    "execution_convergence": {
+      "status": "FAIL",
+      "segments": 1,
+      "rows": 138,
+      "side": "left",
+      "start_offset_m": 3.500103348474397,
+      "end_offset_m": 3.4959823456709103,
+      "arrival_residual_m": 3.4959823456709103,
+      "max_abs_offset_m": 3.500103348474397,
+      "zero_crossing_index": null,
+      "crossed_zero": false,
+      "increase_steps": 29,
+      "max_single_step_increase_m": 4.2327261979835384e-05,
+      "step_violations": [],
+      "failures": [
+        "end |offset|=3.496 > 0.35"
+      ]
+    },
+    "authorized_freshness": {
+      "status": "PASS",
+      "authorized_rows": 85,
+      "failure_count": 0,
+      "failures": []
+    },
+    "authorized_clearance": {
+      "status": "PASS",
+      "authorized_rows": 85,
+      "failure_count": 0,
+      "failures": []
+    },
+    "null_semantics": {
+      "status": "PASS",
+      "early_denial_rows": 1002,
+      "finite_on_post_projection_denial": 47,
+      "failure_count": 0,
+      "failures": []
+    }
+  },
+  "heading_error": {
+    "rows": 138,
+    "max_abs_deg": 0.6225202471397876
+  },
+  "convergence_required": false,
+  "overall": "PASS",
+  "trace": "docs\\issue24-evidence\\issue24-r1-20261024-c1\\publisher_pause_during_execution_B_left\\ego_trace.jsonl",
+  "graph": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\waypoints\\group2_city_navigation_waypoints.json"
+}

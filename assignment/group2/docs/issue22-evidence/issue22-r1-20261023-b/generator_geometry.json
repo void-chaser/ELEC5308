@@ -1,0 +1,116 @@
+{
+  "adjacent": [
+    {
+      "bumper_gap_m": 15.6225,
+      "centre_gap_m": 20.0,
+      "control_mode": "parked_proto",
+      "projection": {
+        "distance_from_end_m": 79.4571,
+        "distance_from_start_m": 24.5429,
+        "lane_id": "G_V_B_2_3:F0",
+        "lane_length_m": 104.0,
+        "lateral_error_m": 7.516e-06,
+        "station_m": 24.5429
+      },
+      "release_distance_m": 6.0,
+      "scenario_id": "adjacent_lane_actor_F_left",
+      "stop_distance_m": 5.0
+    },
+    {
+      "bumper_gap_m": 15.6225,
+      "centre_gap_m": 20.0,
+      "control_mode": "parked_proto",
+      "projection": {
+        "distance_from_end_m": 79.4571,
+        "distance_from_start_m": 24.5429,
+        "lane_id": "G_V_B_2_3:F1",
+        "lane_length_m": 104.0,
+        "lateral_error_m": 7.516e-06,
+        "station_m": 24.5429
+      },
+      "release_distance_m": 6.0,
+      "scenario_id": "adjacent_lane_actor_F_right",
+      "stop_distance_m": 5.0
+    },
+    {
+      "bumper_gap_m": 15.6225,
+      "centre_gap_m": 20.0,
+      "control_mode": "parked_proto",
+      "projection": {
+        "distance_from_end_m": 79.4571,
+        "distance_from_start_m": 24.5429,
+        "lane_id": "G_V_B_2_3:B0",
+        "lane_length_m": 104.0,
+        "lateral_error_m": 7.516e-06,
+        "station_m": 79.4571
+      },
+      "release_distance_m": 6.0,
+      "scenario_id": "adjacent_lane_actor_B_left",
+      "stop_distance_m": 5.0
+    },
+    {
+      "bumper_gap_m": 15.6225,
+      "centre_gap_m": 20.0,
+      "control_mode": "parked_proto",
+      "projection": {
+        "distance_from_end_m": 79.4571,
+        "distance_from_start_m": 24.5429,
+        "lane_id": "G_V_B_2_3:B1",
+        "lane_length_m": 104.0,
+        "lateral_error_m": 7.516e-06,
+        "station_m": 79.4571
+      },
+      "release_distance_m": 6.0,
+      "scenario_id": "adjacent_lane_actor_B_right",
+      "stop_distance_m": 5.0
+    }
+  ],
+  "dynamic": [
+    {
+      "gap_window_m": [
+        30.0,
+        31.0
+      ],
+      "hold_at_lower_edge_s": 1.25,
+      "initial_centre_gap_m": 42.0,
+      "projection": {
+        "distance_from_end_m": 101.457099,
+        "distance_from_start_m": 2.542901,
+        "lane_id": "G_V_B_2_3:F1",
+        "lane_length_m": 104.0,
+        "lateral_error_m": 1.6648e-05,
+        "station_m": 2.542901
+      },
+      "required_hold_s": 1.1,
+      "scenario_id": "dynamic_rear_ttc_F_left",
+      "speed_mps": 12.0,
+      "stable_history_before_trigger_s": 0.916667,
+      "trigger_time_s": 0.916667,
+      "ttc_window_s": 1.75
+    },
+    {
+      "gap_window_m": [
+        30.0,
+        31.0
+      ],
+      "hold_at_lower_edge_s": 1.25,
+      "initial_centre_gap_m": 42.0,
+      "projection": {
+        "distance_from_end_m": 101.457099,
+        "distance_from_start_m": 2.542901,
+        "lane_id": "G_V_B_2_3:B0",
+        "lane_length_m": 104.0,
+        "lateral_error_m": 1.6648e-05,
+        "station_m": 101.457099
+      },
+      "required_hold_s": 1.1,
+      "scenario_id": "dynamic_rear_ttc_B_right",
+      "speed_mps": 12.0,
+      "stable_history_before_trigger_s": 0.916667,
+      "trigger_time_s": 0.916667,
+      "ttc_window_s": 1.75
+    }
+  ],
+  "matrix": "examples\\webots_demo\\scenarios\\issue22_city_matrix.json",
+  "matrix_sha256": "ee2f149c89c0f66dedde74077dfd8b8707a635bcb7b6740dbf6e5fce18b40454"
+}

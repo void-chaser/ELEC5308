@@ -1,0 +1,618 @@
+{
+  "status": "FAIL",
+  "runtime_status": "RUN",
+  "scenario_id": "remove_registered_actor_during_execution_B_left",
+  "webots_process": {
+    "argv": [
+      "C:\\Users\\ziyan\\AppData\\Local\\Programs\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+      "--mode=fast",
+      "--batch",
+      "--stdout",
+      "--stderr",
+      "--heartbeat=1000",
+      "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo\\worlds\\group2_city_demo.wbt"
+    ],
+    "cwd": "D:\\Projects\\26-S2-Assignment2-Group2\\examples\\webots_demo",
+    "started_at_utc": "2026-10-22T23:42:50.683449+00:00",
+    "wall_time_s": 240.46710968017578,
+    "wall_time_limit_s": 240.0,
+    "rendering_enabled": true,
+    "timed_out": true,
+    "exit_code": 1,
+    "root_pid": 34316,
+    "controller_pid_handshakes": [
+      22580,
+      23244
+    ],
+    "only_owned_process_tree_terminated": true,
+    "workstation_lock": {
+      "path": "D:\\Projects\\26-S2-Assignment2-Group2\\.webots_workstation.lock",
+      "owner": {
+        "schema": 1,
+        "issue": 22,
+        "run_id": "cb47a13addba416cb647cef35871af3b",
+        "pid": 35916,
+        "process_start_token": "134371861578328745",
+        "host": "Jackal-TX-AIR-2024",
+        "launcher": "run_issue22_scenario",
+        "argv": [
+          "examples/webots_demo/tools/run_issue22_scenario.py",
+          "--scenario",
+          "examples/webots_demo/scenarios/issue22_city_matrix.json",
+          "--case",
+          "remove_registered_actor_during_execution_B_left",
+          "--output",
+          "docs/issue22-evidence/issue22-r1-20261023-c/remove_registered_actor_during_execution_B_left",
+          "--mode",
+          "fast",
+          "--batch",
+          "--rendering",
+          "--controller-python",
+          "C:\\Users\\ziyan\\miniconda3\\envs\\elec5308\\python.exe"
+        ],
+        "cwd": "D:\\Projects\\26-S2-Assignment2-Group2",
+        "acquired_utc": "2026-10-22T23:42:49.398252+00:00",
+        "preexisting_webots_processes": []
+      },
+      "release": "released",
+      "events": []
+    }
+  },
+  "publisher_packet_oracle": {
+    "valid_channel_42_coverage_packets": 1003,
+    "longest_contiguous_rows": 1003,
+    "span_s": 10.02,
+    "source_timestamps_s": [
+      0.01,
+      10.03
+    ],
+    "sequence_range": [
+      0,
+      1002
+    ],
+    "session_id": "a440d9fe9bbc4ea69a2227cab570dbb7"
+  },
+  "receiver_publisher_correlation": {
+    "correlated_observation_rows": 804,
+    "longest_contiguous_correlated_rows": 804,
+    "span_s": 8.03,
+    "session_id": "a440d9fe9bbc4ea69a2227cab570dbb7",
+    "sequence_range": [
+      199,
+      1002
+    ],
+    "source_timestamp_range_s": [
+      2.0,
+      10.03
+    ],
+    "age_min_s": 0.009999999999999787,
+    "age_max_s": 0.010000000000001563,
+    "correlation_failures": [
+      {
+        "trace_index": 2228,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2229,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2230,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2231,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2232,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2233,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2234,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2235,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2236,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2237,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2238,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2239,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2240,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2241,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2242,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2243,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2244,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2245,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2246,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2247,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2248,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2249,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2250,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2251,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2252,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2253,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2254,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2255,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2256,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2257,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2258,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2259,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2260,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2261,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2262,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2263,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2264,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2265,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2266,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2267,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2268,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2269,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2270,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2271,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2272,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2273,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2274,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2275,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2276,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      },
+      {
+        "trace_index": 2277,
+        "reason": "no unique packet with matching session, sequence, and source time"
+      }
+    ],
+    "correlation_not_applicable_count": 200,
+    "correlation_not_applicable_samples": [
+      {
+        "trace_index": 0,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 1,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 2,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 3,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 4,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 5,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 6,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 7,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 8,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 9,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 10,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 11,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 12,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 13,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 14,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 15,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 16,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 17,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 18,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 19,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 20,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 21,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 22,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 23,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 24,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 25,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 26,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 27,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 28,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 29,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 30,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 31,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 32,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 33,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 34,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 35,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 36,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 37,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 38,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 39,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 40,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 41,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 42,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 43,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 44,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 45,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 46,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 47,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 48,
+        "reason": "no packet observed or claimed for this planning cycle"
+      },
+      {
+        "trace_index": 49,
+        "reason": "no packet observed or claimed for this planning cycle"
+      }
+    ],
+    "status": "PASS"
+  },
+  "independent_traffic_geometry_oracle": {
+    "sample_count": 0,
+    "expected_actor_roles_observed": {
+      "front": [],
+      "rear": []
+    },
+    "expected_front_and_rear_ids_observed": false,
+    "expected_adjacent_actor_excluded_from_target_lane": false,
+    "expected_actor_front_gap_below_15_matches": [],
+    "expected_actor_rear_gap_below_15_matches": [],
+    "expected_actor_far_no_ttc_matches": []
+  },
+  "dynamic_actor_motion_oracle": {
+    "applicable": false,
+    "status": "NOT_APPLICABLE"
+  },
+  "lane_change_completion_oracle": {
+    "route_contains_exact_edge": true,
+    "route_epoch": 1,
+    "edge_key": "1:5:G_V_B_2_3:B0:00016->G_V_B_2_3:B1:00018:change_left",
+    "exact_edge_acceptance_rows": 1,
+    "acceptance_precedes_completion_feedback": false,
+    "identity_completion_feedback_rows": 0,
+    "identity_completion_feedback_time_s": null,
+    "post_feedback_trace_rows": 0,
+    "stable_target_lane_samples": 0,
+    "stable_target_lane_span_s": 0.0,
+    "stable_target_lane_window_times_s": [],
+    "max_stable_lateral_error_m": null,
+    "stable_sample_gap_limit_s": 0.12,
+    "stable_window_model": "continuous original trace order; exact edge/epoch, IDLE, lateral bound, increasing nonnegative time, bounded sample gap",
+    "complete": false
+  },
+  "rejection_measurement_gate_oracle": {},
+  "fault_recovery_oracle": [
+    {
+      "fault_id": "remove-actor-active",
+      "injection_layer": "supervisor_scene_topology",
+      "fault": "remove_registered_actor",
+      "started": true,
+      "recovered": true,
+      "expected_gate_branch_observed": true,
+      "during_fault_trace_rows": 61,
+      "measured_speed_mps_during_fault": [
+        0.9421352327748966,
+        0.9611445363730758,
+        0.9810686169712343,
+        0.9092772736153354,
+        0.8258538641090809,
+        0.7441836807241616,
+        0.6652783452411498,
+        0.5887160039682132,
+        0.5143182894627726,
+        0.4422187439349525,
+        0.3727968989043439,
+        0.30668073561152726,
+        0.24481510096327028,
+        0.18856526406649723,
+        0.13975383930161708,
+        0.10027729442354363,
+        0.07064119000007564,
+        0.04813280564738613,
+        0.028573305171169145,
+        0.01145787731537061,
+        0.013826062960518243,
+        0.02967106310974217,
+        0.04505387739567363,
+        0.058851921120224054,
+        0.07084993126787897,
+        0.08097789540529769,
+        0.08921691496591676,
+        0.0955799296900746,
+        0.10010625249173298,
+        0.10285875927002452,
+        0.10392147035067424,
+        0.10339704290352256,
+        0.1014040982451221,
+        0.09807443359454146,
+        0.09355020083352585,
+        0.08798112578143473,
+        0.08152182141875365,
+        0.0743292332032469,
+        0.0665602484546932,
+        0.058369505293019826,
+        0.04990745436639355,
+        0.04131878008545392,
+        0.03274146215039351,
+        0.024307438435943955,
+        0.016149374404938306,
+        0.008448851457076566,
+        0.0024883346582941896,
+        0.006677178058170737,
+        0.01278204824457166,
+        0.018397928993418584,
+        0.02337392536287749,
+        0.027661752592975312,
+        0.031240124998551236,
+        0.03410351756728335,
+        0.03625879010937762,
+        0.037723451165606825,
+        0.038524351409422036,
+        0.03869649544511863,
+        0.038281882841149806,
+        0.03732835641704845,
+        0.035888459000983045
+      ],
+      "measured_speed_range_mps": [
+        0.0024883346582941896,
+        0.9810686169712343
+      ],
+      "active_path_sha256_values": [
+        "6ce0908f41443115779a8868314d6e24a7c6b811eeb688f38aa09cf47d47146b"
+      ],
+      "path_preserved_during_fault": true,
+      "same_execution_resumed_after_recovery": true,
+      "packets_logged_during_fault": 61,
+      "fresh_complete_packets_after_recovery": 0
+    }
+  ],
+  "expected_gate_branch": "truth_actor_registry_mismatch",
+  "expected_gate_branch_observed_by_log_or_oracle": true
+}

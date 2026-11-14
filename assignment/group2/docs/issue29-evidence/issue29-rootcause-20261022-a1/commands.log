@@ -1,0 +1,26 @@
+# Issue #29 evidence — commands actually run in this round
+# host: Jackal-TX-AIR-2024   python: C:\Users\ziyan\miniconda3\envs\elec5308\python.exe
+# branch base: upstream/main 2d4dfc5   world sha256: a9de04d73d5b25c28fe3ced5e4c550bcea432b9e21955a278774e3d63671cf93
+
+# 0. branch
+git fetch upstream
+git switch -c fix/issue29-lane-change-obstacle-stop upstream/main
+
+# 1. trace review (read only)
+python docs/issue29-evidence/issue29-rootcause-20261022-a1/timeline_r3c.py
+python docs/issue29-evidence/issue29-rootcause-20261022-a1/dump_record.py 32.37
+python docs/issue29-evidence/issue29-rootcause-20261022-a1/extract_stop_cycles.py 31.0 36.5
+
+# 2. A1/A2 one-shot Supervisor probe (one Webots instance, committed world untouched)
+python docs/issue29-evidence/issue29-rootcause-20261022-a1/probe/run_camera_probe.py
+#   -> probe/probe_record.json, probe/camera_frame.png, probe/run.json
+#   result: exit 0, 12.5 s wall, temporary world+controller removed, no webots process left
+
+# 3. A3/A4 offline decomposition
+python docs/issue29-evidence/issue29-rootcause-20261022-a1/analysis_a3.py
+python docs/issue29-evidence/issue29-rootcause-20261022-a1/a3_a4_analysis.py
+
+# 4. phase B checks
+python .pytest-workaround/run_pytest.py -q -p no:cacheprovider tests/unit/test_issue29_camera_frame.py
+python .pytest-workaround/run_pytest.py -q -p no:cacheprovider
+python -m ruff check --no-cache .

@@ -1,0 +1,72 @@
+{
+  "artifact": "issue24_case6_hold_progress",
+  "case": "publisher_pause_during_execution_B_left",
+  "hold": {
+    "rows": 53,
+    "start_s": 10.17,
+    "end_s": 10.69,
+    "duration_s": 0.5199999999999996,
+    "commanded_speed_mps_values": [
+      0.0
+    ],
+    "brake_values": [
+      1.0
+    ],
+    "emergency_stop_values": [
+      true
+    ],
+    "planner_state_values": [
+      "EXECUTING"
+    ],
+    "distinct_lane_change_phase": 1,
+    "distinct_edge_key": 1,
+    "distinct_active_identity": 1,
+    "distinct_route_epoch": 1,
+    "distinct_execution_start_station": 1,
+    "distinct_frozen_path": 1,
+    "distinct_planned_local_path": 53,
+    "recovery_count_values": [
+      0,
+      1,
+      2
+    ],
+    "physical_path_length_m": 0.09255357720160795,
+    "physical_straight_line_m": 0.0838848780935036,
+    "observed_station_delta_m": 0.08787024687505607,
+    "observed_station_start_m": 61.29851150926432,
+    "observed_station_end_m": 61.21462693710894,
+    "lateral_offset_start_m": 3.4997860899563875,
+    "lateral_offset_end_m": 3.4995595351723523,
+    "authorized_rows_during_hold": 0,
+    "gate_results": [
+      "denied"
+    ],
+    "builder_denial_reasons": [
+      "None",
+      "truth_snapshot_stale_or_future"
+    ]
+  },
+  "recovery": {
+    "first_active_after_hold_s": 10.700000000000001,
+    "rows_after_hold": 71,
+    "trace_end_s": 11.4,
+    "seconds_of_trace_after_recovery": 0.6999999999999993,
+    "completion_feedback_values": [
+      "null"
+    ],
+    "completed_identity_values": [
+      "null"
+    ]
+  },
+  "verifier": {
+    "status": "PASS",
+    "fault_path_sha256_values": [
+      "6ce0908f41443115779a8868314d6e24a7c6b811eeb688f38aa09cf47d47146b"
+    ],
+    "path_preserved_during_fault": true,
+    "same_execution_resumed_after_recovery": true,
+    "completion_complete": false,
+    "completion_feedback_rows": 0,
+    "acceptance_precedes_completion_feedback": false
+  }
+}
